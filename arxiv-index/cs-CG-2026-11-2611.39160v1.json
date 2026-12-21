@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2611.39160v1",
+  "arxiv_id_base": "2611.39160",
+  "version": 1,
+  "title": "Computing the Delaunay Graph in High Dimensions",
+  "authors": [
+    "Tyler H. Chang"
+  ],
+  "abstract": "The Delaunay graph is a $d$-dimensional spatial network, induced by connecting pairs of spatially-oriented nodes that share an edge in their Delaunay triangulation. Current state-of-the-art software for computing the Delaunay graph in arbitrary dimensions requires computation of the entire $d$-dimensional Delaunay triangulation, which is infeasible in even moderate dimensions. Therefore, recent works have proposed individually checking each potential connection in the graph when the problem dimension is sufficiently high. This edge-checking strategy is appropriate in settings where the problem dimension is moderate or high, but the number of nodes is relatively low. This paper presents the first thorough algorithmic analysis of the edge-checking strategy, which leads us to recommend a new value for its look-ahead batch size parameter. We are also able to show that properly setting this batch size parameter drastically improves real-world performance, although the exact optimal value for this parameter is surprisingly difficult to determine. We provide an open-source implementation of our modified edge-checking algorithm, and empirically compare this against existing techniques for calculating the Delaunay graph, showing when this strategy becomes more efficient than the alternatives. Next, we demonstrate that our proposed algorithm achieves strong parallel scaling on a real-world dataset. Finally, based on anomalies in our performance results, we use our edge-checking code to investigate the topology of high-dimensional Delaunay graphs, revealing an unusual pattern in the number of simplices needed to cover the graph.",
+  "categories": [
+    "cs.CG"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2026-11-28T23:23:41Z",
+  "updated": "2026-11-28T23:23:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.39160v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39160v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39160v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:47:43Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.14339v1",
+  "arxiv_id_base": "2508.14339",
+  "version": 1,
+  "title": "Lagrangian Simulation Volume-Based Contour Tree Simplification",
+  "authors": [
+    "Domantas Dilys",
+    "Hamish Carr",
+    "Steven Boeing"
+  ],
+  "abstract": "Many scientific and engineering problems are modelled by simulating scalar fields defined either on space-filling meshes (Eulerian) or as particles (Lagrangian). For analysis and visualization, topological primitives such as contour trees can be used, but these often need simplification to filter out small-scale features. For parcel-based convective cloud simulations, simplification of the contour tree requires a volumetric measure rather than persistence. Unlike for cubic meshes, volume cannot be approximated by counting regular vertices. Typically, this is addressed by resampling irregular data onto a uniform grid. Unfortunately, the spatial proximity of parcels requires a high sampling frequency, resulting in a massive increase in data size for processing. We therefore extend volume-based contour tree simplification to parcel-in-cell simulations with a graph adaptor in Viskores (VTK-m), using Delaunay tetrahedralization of the parcel centroids as input. Instead of relying on a volume approximation by counting regular vertices -- as was done for cubic meshes -- we adapt the 2D area splines reported by Bajaj et al. 10.1145/259081.259279, and Zhou et al. 10.1109/TVCG.2018.2796555. We implement this in Viskores (formerly called VTK-m) as prefix-sum style hypersweeps for parallel efficiency and show how it can be generalized to compute any integrable property. Finally, our results reveal that contour trees computed directly on the parcels are orders of magnitude faster than computing them on a resampled grid, while also arguably offering better quality segmentation, avoiding interpolation artifacts.",
+  "categories": [
+    "cs.CG",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2025-08-20T01:28:25Z",
+  "updated": "2025-08-20T01:28:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 Pages. To be published at the IEEE Workshop on Topological Data Analysis and Visualization (TopoInVis) in conjunction with IEEE VIS 2025, Vienna, Austria",
+  "abs_url": "https://arxiv.org/abs/2508.14339v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.14339v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.14339v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:43:18Z",
+  "is_verified": "not_verified_yet"
+}

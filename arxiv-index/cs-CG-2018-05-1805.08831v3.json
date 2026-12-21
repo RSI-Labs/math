@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1805.08831v3",
+  "arxiv_id_base": "1805.08831",
+  "version": 3,
+  "title": "One machine, one minute, three billion tetrahedra",
+  "authors": [
+    "Célestin Marot",
+    "Jeanne Pellerin",
+    "Jean-François Remacle"
+  ],
+  "abstract": "This paper presents a new scalable parallelization scheme to generate the 3D Delaunay triangulation of a given set of points. Our first contribution is an efficient serial implementation of the incremental Delaunay insertion algorithm. A simple dedicated data structure, an efficient sorting of the points and the optimization of the insertion algorithm have permitted to accelerate reference implementations by a factor three. Our second contribution is a multi-threaded version of the Delaunay kernel that is able to concurrently insert vertices. Moore curve coordinates are used to partition the point set, avoiding heavy synchronization overheads. Conflicts are managed by modifying the partitions with a simple rescaling of the space-filling curve. The performances of our implementation have been measured on three different processors, an Intel core-i7, an Intel Xeon Phi and an AMD EPYC, on which we have been able to compute 3 billion tetrahedra in 53 seconds. This corresponds to a generation rate of over 55 million tetrahedra per second. We finally show how this very efficient parallel Delaunay triangulation can be integrated in a Delaunay refinement mesh generator which takes as input the triangulated surface boundary of the volume to mesh.",
+  "categories": [
+    "cs.CG",
+    "cs.GR"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2018-05-22T19:40:50Z",
+  "updated": "2018-11-06T13:34:33Z",
+  "doi": "10.1002/nme.5987",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1805.08831v3",
+  "pdf_url": "https://arxiv.org/pdf/1805.08831v3.pdf",
+  "html_url": "https://arxiv.org/abs/1805.08831v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:26:32Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.19743v1",
+  "arxiv_id_base": "2512.19743",
+  "version": 1,
+  "title": "From Theory to Throughput: CUDA-Optimized APML for Large-Batch 3D Learning",
+  "authors": [
+    "Sasan Sharifipour",
+    "Constantino Álvarez Casado",
+    "Manuel Lage Cañellas",
+    "Miguel Bordallo López"
+  ],
+  "abstract": "Loss functions are fundamental to learning accurate 3D point cloud models, yet common choices trade geometric fidelity for computational cost. Chamfer Distance is efficient but permits many-to-one correspondences, while Earth Mover Distance better reflects one-to-one transport at high computational cost. APML approximates transport with differentiable Sinkhorn iterations and an analytically derived temperature, but its dense formulation scales quadratically in memory. We present CUDA-APML, a sparse GPU implementation that thresholds negligible assignments and runs adaptive softmax, bidirectional symmetrization, and Sinkhorn normalization directly in COO form. This yields near-linear memory scaling and preserves gradients on the stored support, while pairwise distance evaluation remains quadratic in the current implementation. On ShapeNet and MM-Fi, CUDA-APML matches dense APML within a small tolerance while reducing peak GPU memory by 99.9%. Code available at: https://github.com/Multimodal-Sensing-Lab/apml",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CG"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-12-17T23:18:51Z",
+  "updated": "2025-12-17T23:18:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 2 figures, 2 tables, 5 formulas, 34 references, journal paper",
+  "abs_url": "https://arxiv.org/abs/2512.19743v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.19743v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.19743v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:44:34Z",
+  "is_verified": "not_verified_yet"
+}

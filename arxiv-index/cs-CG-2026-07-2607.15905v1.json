@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.15905v1",
+  "arxiv_id_base": "2607.15905",
+  "version": 1,
+  "title": "trueform: Fast And Robust Mesh CSG Via Topological Aggregation",
+  "authors": [
+    "Žiga Sajovic",
+    "Dejan Knez"
+  ],
+  "abstract": "Mesh CSG output is consumed in floating point: however exact the computation, every emitted coordinate is materialised -- rounded to a representable position -- and the next stage can observe crossings and orderings the exact result never had. Only index-based topology survives materialisation. We keep it exact: within the build, the arrangement's radial structure is ordered by exact predicates on the original input planes -- exact without exact constructions -- and where a decision spans faces, the intended answer is recovered by topological aggregation: a majority vote over the disagreeing geometric observations within their topological unit. We compute the arrangement locally with integer-exact predicates, every stage a graph problem on graphs it never explicitly constructs. Pairwise intersections are classified into five canonical types (VV, VE, VF, EE, EF), each cut face is arranged in its own plane, and a two-level identity keeps the result consistent across faces with no global structure. The arrangement and its domain partition are built once and queried arbitrarily often: a boolean of any arity is a per-domain bit test, volumetric regions read straight off the partition, and open surfaces -- declared as oriented sheets -- cut volumes through the same algebra. The method is implemented in the header-only trueform library, in C++ with Python and TypeScript bindings. Compared to prior art, it produces valid, watertight output while running up to two orders of magnitude faster, and stays interactive in the browser.",
+  "categories": [
+    "cs.CG"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2026-07-17T12:30:05Z",
+  "updated": "2026-07-17T12:30:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.15905v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.15905v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.15905v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:46:12Z",
+  "is_verified": "not_verified_yet"
+}

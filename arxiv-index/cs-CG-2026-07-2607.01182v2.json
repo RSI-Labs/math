@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.01182v2",
+  "arxiv_id_base": "2607.01182",
+  "version": 2,
+  "title": "The Decode-Work Law: Margin-Governed, Provably-Exact Spatial Joins over Compressed Geometry",
+  "authors": [
+    "Madhulatha Mandarapu",
+    "Sandeep Kunkunuru"
+  ],
+  "abstract": "Filter-and-refine spatial joins have always avoided touching exact geometry for certified candidate pairs, but the field never modeled the decompression cost of the pairs that survive the filter. When geometry is stored in a compressed, progressively-decodable multiresolution codec, the join's true cost is bytes decoded. We study provably-exact polygon intersection joins over a Douglas-Peucker level-of-detail (LOD) ladder, certified by a two-sided Hausdorff-margin test, and make two contributions. First, a reproducible mechanism and harness: on real U.S. Census TIGER water polygons, our progressive certificate join returns the exact join result while decoding 3.4-16.8x (median 5.9x) fewer vertices than naive decompress-then-refine, and about 4.9x fewer than the single-approximation multi-step baseline of Brinkhoff et al. (1994), with zero correctness violations (set-equality against a full-precision oracle) across 31 workloads. Second, a characterization we call the decode-work law: decode work is governed by each pair's signed-clearance margin -- how close it is to the predicate-flip boundary -- independent of object size, because the certificate descends the ladder only until its resolution beats the margin. The law is clean on controlled geometry (held-out R2=0.87, size-independent) and directional on real data (R2 ~= 0.55). We are explicit about what does not hold: a near-boundary-vertex predictor is the wrong model (we pre-registered one and rejected it), a selectivity regime forecaster did not materialize, and the worst case is the trivial Omega(v) read bound on adversarially interleaved boundaries. We contribute the mechanism, budget-honest decode accounting, and an open harness; we do not claim a new index.",
+  "categories": [
+    "cs.DB",
+    "cs.CG"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-07-01T17:14:08Z",
+  "updated": "2026-07-10T07:22:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 2 figures. v2: headline unchanged, better supported. v1 claimed to count LOD header bytes and did not; now charged to all methods (byte advantage 2.02x -> 1.91x; progressive loses at 0.99x on the adversarial fixture). Five pre-registered controls, none reported in v1, are now reported; the relabel null confirms the law. Code: https://github.com/samyama-ai/spatial-join-on-compressed",
+  "abs_url": "https://arxiv.org/abs/2607.01182v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.01182v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.01182v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:45:50Z",
+  "is_verified": "not_verified_yet"
+}

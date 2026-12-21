@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2006.12838v2",
+  "arxiv_id_base": "2006.12838",
+  "version": 2,
+  "title": "Analytic Solution to the Piecewise Linear Interface Construction Problem and its Application in Curvature Calculation for Volume-of-Fluid Simulation Codes",
+  "authors": [
+    "Moritz Lehmann",
+    "Stephan Gekle"
+  ],
+  "abstract": "The plane-cube intersection problem has been around in literature since 1984 and iterative solutions to it have been used as part of piecewise linear interface construction (PLIC) in computational fluid dynamics simulation codes ever since. In many cases, PLIC is the bottleneck of these simulations regarding compute time, so a faster, analytic solution to the plane-cube intersection would greatly reduce compute time for such simulations. We derive an analytic solution for all intersection cases and compare it to the one previous solution from Scardovelli and Zaleski (Ruben Scardovelli and Stephane Zaleski. \"Analytical relations connecting linear interfaces and volume fractions in rectangular grids\". In: Journal of Computational Physics 164.1 (2000), pp. 228-237.), which we further improve to include edge cases and micro-optimize to reduce arithmetic operations and branching. We then extend our comparison regarding compute time and accuracy to include two different iterative solutions as well. We find that the best choice depends on the employed hardware platform: on the CPU, Newton-Raphson is fastest with vectorization while analytic solutions perform better without. The reason for this is that vectorization instruction sets do not include trigonometric functions as used in the analytic solutions. On the GPU, the fastest method is our optimized version of the analytic SZ solution. We finally provide details on one of the applications of PLIC: curvature calculation for the Volume-of-Fluid model used for free surface fluid simulations in combination with the lattice Boltzmann method.",
+  "categories": [
+    "physics.comp-ph",
+    "cs.CG",
+    "physics.flu-dyn"
+  ],
+  "primary_category": "physics.comp-ph",
+  "published": "2020-06-23T08:54:36Z",
+  "updated": "2021-02-18T13:01:33Z",
+  "doi": "10.3390/computation10020021",
+  "journal_ref": null,
+  "comments": "18 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2006.12838v2",
+  "pdf_url": "https://arxiv.org/pdf/2006.12838v2.pdf",
+  "html_url": "https://arxiv.org/abs/2006.12838v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:31:46Z",
+  "is_verified": "not_verified_yet"
+}

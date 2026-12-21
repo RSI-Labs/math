@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2010.02379v3",
+  "arxiv_id_base": "2010.02379",
+  "version": 3,
+  "title": "A Parallel Batch-Dynamic Data Structure for the Closest Pair Problem",
+  "authors": [
+    "Yiqiu Wang",
+    "Shangdi Yu",
+    "Yan Gu",
+    "Julian Shun"
+  ],
+  "abstract": "We propose a theoretically-efficient and practical parallel batch-dynamic data structure for the closest pair problem. Our solution is based on a serial dynamic closest pair data structure by Golin et al., and supports batches of insertions and deletions in parallel. For a data set of size $n$, our data structure supports a batch of insertions or deletions of size $m$ in $O(m(1+\\log ((n+m)/m)))$ expected work and $O(\\log (n+m)\\log^*(n+m))$ depth with high probability, and takes linear space. The key techniques for achieving these bounds are a new work-efficient parallel batch-dynamic binary heap, and careful management of the computation across sets of points to minimize work and depth. We provide an optimized multicore implementation of our data structure using dynamic hash tables, parallel heaps, and dynamic $k$-d trees. Our experiments on a variety of synthetic and real-world data sets show that it achieves a parallel speedup of up to 38.57x (15.10x on average) on 48 cores with hyper-threading. In addition, we also implement and compare four parallel algorithms for static closest pair problem, for which we are not aware of any existing practical implementations. On 48 cores with hyper-threading, the static algorithms achieve up to 51.45x (29.42x on average) speedup, and Rabin's algorithm performs the best on average. Comparing our dynamic algorithm to the fastest static algorithm, we find that it is advantageous to use the dynamic algorithm for batch sizes of up to 20\\% of the data set. As far as we know, our work is the first to experimentally evaluate parallel closest pair algorithms, in both the static and the dynamic settings.",
+  "categories": [
+    "cs.DS",
+    "cs.CG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2020-10-05T22:50:33Z",
+  "updated": "2021-03-23T23:26:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2010.02379v3",
+  "pdf_url": "https://arxiv.org/pdf/2010.02379v3.pdf",
+  "html_url": "https://arxiv.org/abs/2010.02379v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:32:10Z",
+  "is_verified": "not_verified_yet"
+}

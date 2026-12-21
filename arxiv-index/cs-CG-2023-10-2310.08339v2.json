@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2310.08339v2",
+  "arxiv_id_base": "2310.08339",
+  "version": 2,
+  "title": "TTK is Getting MPI-Ready",
+  "authors": [
+    "Eve Le Guillou",
+    "Michael Will",
+    "Pierre Guillou",
+    "Jonas Lukasczyk",
+    "Pierre Fortin",
+    "Christoph Garth",
+    "Julien Tierny"
+  ],
+  "abstract": "This system paper documents the technical foundations for the extension of the Topology ToolKit (TTK) to distributed-memory parallelism with the Message Passing Interface (MPI). While several recent papers introduced topology-based approaches for distributed-memory environments, these were reporting experiments obtained with tailored, mono-algorithm implementations. In contrast, we describe in this paper a versatile approach (supporting both triangulated domains and regular grids) for the support of topological analysis pipelines, i.e. a sequence of topological algorithms interacting together. While developing this extension, we faced several algorithmic and software engineering challenges, which we document in this paper. We describe an MPI extension of TTK's data structure for triangulation representation and traversal, a central component to the global performance and generality of TTK's topological implementations. We also introduce an intermediate interface between TTK and MPI, both at the global pipeline level, and at the fine-grain algorithmic level. We provide a taxonomy for the distributed-memory topological algorithms supported by TTK, depending on their communication needs and provide examples of hybrid MPI+thread parallelizations. Performance analyses show that parallel efficiencies range from 20% to 80% (depending on the algorithms), and that the MPI-specific preconditioning introduced by our framework induces a negligible computation time overhead. We illustrate the new distributed-memory capabilities of TTK with an example of advanced analysis pipeline, combining multiple algorithms, run on the largest publicly available dataset we have found (120 billion vertices) on a cluster with 64 nodes (for a total of 1536 cores). Finally, we provide a roadmap for the completion of TTK's MPI extension, along with generic recommendations for each algorithm communication category.",
+  "categories": [
+    "cs.DC",
+    "cs.CG",
+    "cs.CV",
+    "cs.LG",
+    "cs.MS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2023-10-12T13:57:32Z",
+  "updated": "2024-04-15T09:51:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 13 figures",
+  "abs_url": "https://arxiv.org/abs/2310.08339v2",
+  "pdf_url": "https://arxiv.org/pdf/2310.08339v2.pdf",
+  "html_url": "https://arxiv.org/abs/2310.08339v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:39:21Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.21604v1",
+  "arxiv_id_base": "2606.21604",
+  "version": 1,
+  "title": "Learning to Place Guards by Reinforcement: A Geo-Free Neural Policy for the Vertex-Guard Art Gallery Problem",
+  "authors": [
+    "Domagoj Ševerdija",
+    "Jurica Maltar",
+    "Nathan Chappel",
+    "Domagoj Matijević"
+  ],
+  "abstract": "Neural combinatorial optimization (NCO) has shown that policies trained by reinforcement can construct strong solutions to NP-hard problems directly from raw instances. What such a policy actually learns, as opposed to what its decoder expresses, remains much less clear. We study this distinction on the vertex-guard Art Gallery Problem, the NP-hard task of choosing polygon vertices from which to observe an entire region. A pointer-network policy is trained from a coverage-aware reward over its own rollouts under the constraint we call geo-free inference: at test time it sees only vertex coordinates, with no visibility computation and no geometric oracle. The policy places guards economically but leaves a tail of under-covered polygons that widens far beyond the training range. To locate the cause, we freeze the trained encoder and read its embeddings with a small single-shot classifier, still geo-free at inference. The classifier closes most of the feasibility gap, in and out of distribution and at up to roughly five times the training range, cutting under-covered polygons by about an order of magnitude at an explicitly reported cost in guard count. We read this as evidence that the reinforcement-trained representation already encodes the geometry required for feasibility, and that residual failures reflect decoder calibration rather than missing knowledge. Probing a frozen encoder thus offers a practical way to ask what a neural combinatorial solver has internalized.",
+  "categories": [
+    "cs.LG",
+    "cs.CG"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-19T17:06:58Z",
+  "updated": "2026-06-19T17:06:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "29 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2606.21604v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.21604v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.21604v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:45:50Z",
+  "is_verified": "not_verified_yet"
+}

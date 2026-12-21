@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1405.3454v2",
+  "arxiv_id_base": "1405.3454",
+  "version": 2,
+  "title": "A Straightforward Preprocessing Approach for Accelerating Convex Hull Computations on the GPU",
+  "authors": [
+    "Gang Mei"
+  ],
+  "abstract": "An effective strategy for accelerating the calculation of convex hulls for point sets is to filter the input points by discarding interior points. In this paper, we present such a straightforward and efficient preprocessing approach by exploiting the GPU. The basic idea behind our approach is to discard the points that locate inside a convex polygon formed by 16 extreme points. Due to the fact that the extreme points of a point set do not alter when all points are rotated in the same angle, four groups of extreme points with min or max x or y coordinates can be found in the original point set and three rotated point sets. These 16 extreme points are then used to form a convex polygon. We check all input points and discard the points that locate inside the convex polygon. We use the remaining points to calculate the expected convex hull. Experimental results show that: when employing the proposed preprocessing algorithm, it achieves the speedups of about 4x ~5x on average and 5x ~ 6x in the best cases over the cases where the proposed approach is not used. In addition, more than 99% input points can be discarded in most experimental tests.",
+  "categories": [
+    "cs.CG"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2014-05-14T11:16:36Z",
+  "updated": "2014-05-28T20:52:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint version of a short paper, for reviewing",
+  "abs_url": "https://arxiv.org/abs/1405.3454v2",
+  "pdf_url": "https://arxiv.org/pdf/1405.3454v2.pdf",
+  "html_url": "https://arxiv.org/abs/1405.3454v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:20:10Z",
+  "is_verified": "not_verified_yet"
+}

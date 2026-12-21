@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2508.17496v1",
+  "arxiv_id_base": "2508.17496",
+  "version": 1,
+  "title": "Practical Insertion-Only Convex Hull",
+  "authors": [
+    "Ivor van der Hoog",
+    "Henrik Reinstädtler",
+    "Eva Rotenberg"
+  ],
+  "abstract": "Convex hull data structures are fundamental in computational geometry. We study insertion-only data structures, supporting various containment and intersection queries. When $P$ is sorted by $x$- or $y$-coordinate, convex hulls can be constructed in linear time using classical algorithms such as Graham scan. We investigate a variety of methods tailored to the insertion-only setting. We explore a broad selection of trade-offs involving robustness, memory access patterns, and space usage, providing an extensive evaluation of both existing and novel techniques. Logarithmic-time methods rely on pointer-based tree structures, which suffer in practice due to poor memory locality. Motivated by this, we develop a vector-based solution inspired by Overmars' logarithmic method. Our structure has worse asymptotic bounds, supporting queries in $O(\\log^2 n)$ time, but stores data in $O(\\log n)$ contiguous vectors, greatly improving cache performance. Through empirical evaluation on real-world and synthetic data sets, we uncover surprising trends. Let $h$ denote the size of the convex hull. We show that a naïve $O(h)$ insertion-only algorithm based on Graham scan consistently outperforms both theoretical and practical state-of-the-art methods under realistic workloads, even on data sets with rather large convex hulls. While tree-based methods with $O(\\log h)$ update times offer solid theoretical guarantees, they are never optimal in practice. In contrast, our vector-based logarithmic method, despite its theoretically inferior bounds, is highly competitive across all tested scenarios. It is optimal whenever the convex hull becomes large.",
+  "categories": [
+    "cs.CG"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2025-08-24T19:28:22Z",
+  "updated": "2025-08-24T19:28:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.17496v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.17496v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.17496v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:43:18Z",
+  "is_verified": "not_verified_yet"
+}

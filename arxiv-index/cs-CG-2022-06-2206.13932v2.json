@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2206.13932v2",
+  "arxiv_id_base": "2206.13932",
+  "version": 2,
+  "title": "Discrete Morse Sandwich: Fast Computation of Persistence Diagrams for Scalar Data -- An Algorithm and A Benchmark",
+  "authors": [
+    "Pierre Guillou",
+    "Jules Vidal",
+    "Julien Tierny"
+  ],
+  "abstract": "This paper introduces an efficient algorithm for persistence diagram computation, given an input piecewise linear scalar field $f$ defined on a $d$-dimensional simplicial complex $K$, with $d \\leq 3$. Our work revisits the seminal algorithm \"PairSimplices\" [31], [103] with discrete Morse theory (DMT) [34], [80], which greatly reduces the number of input simplices to consider. Further, we also extend to DMT and accelerate the stratification strategy described in \"PairSimplices\" for the fast computation of the $0^{th}$ and $(d - 1)^{th}$ diagrams, noted $D_0(f)$ and $D_{d-1}(f)$. Minima-saddle persistence pairs ($D_0(f)$) and saddle-maximum persistence pairs ($D_{d-1}(f)$) are efficiently computed by processing, with a Union-Find, the unstable sets of $1$-saddles and the stable sets of $(d - 1)$-saddles. This fast pre-computation for the dimensions $0$ and $(d - 1)$ enables an aggressive specialization of [4] to the 3D case, which results in a drastic reduction of the number of input simplices for the computation of $D_1(f)$, the intermediate layer of the sandwich. Finally, we document several performance improvements via shared-memory parallelism. We provide an open-source implementation of our algorithm for reproducibility purposes. We also contribute a reproducible benchmark package, which exploits three-dimensional data from a public repository and compares our algorithm to a variety of publicly available implementations. Extensive experiments indicate that our algorithm improves by two orders of magnitude the time performance of the seminal \"PairSimplices\" algorithm it extends. Moreover, it also improves memory footprint and time performance over a selection of 14 competing approaches, with a substantial gain over the fastest available approaches, while producing a strictly identical output.",
+  "categories": [
+    "cs.LG",
+    "cs.CG",
+    "cs.CV",
+    "cs.GR",
+    "eess.IV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-06-27T10:54:24Z",
+  "updated": "2023-01-13T11:08:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2206.13932v2",
+  "pdf_url": "https://arxiv.org/pdf/2206.13932v2.pdf",
+  "html_url": "https://arxiv.org/abs/2206.13932v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:36:32Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.07728v2",
+  "arxiv_id_base": "2512.07728",
+  "version": 2,
+  "title": "On computing the (exact) Fréchet distance with a frog",
+  "authors": [
+    "Jacobus Conradi",
+    "Ivor van der Hoog",
+    "Eva Rotenberg"
+  ],
+  "abstract": "The continuous Frechet distance between two polygonal curves is classically computed by exploring their free space diagram. Recently, Har-Peled, Raichel, and Robson [SoCG'25] proposed a radically different approach: instead of directly traversing the continuous free space, they approximate the distance by computing paths in a discrete graph derived from the discrete free space, recursively bisecting edges until the discrete distance converges to the continuous Frechet distance. They implement this so-called frog-based technique and report substantial practical speedups over the state of the art. We revisit the frog-based approach and address three of its limitations. First, the method does not compute the Frechet distance exactly. Second, the recursive bisection procedure only introduces the monotonicity events required to realise the Frechet distance asymptotically, that is, only in the limit. Third, the applied simplification technique is heuristic. Motivated by theoretical considerations, we develop new techniques that guarantee exactness, polynomial-time convergence, and near-optimal lossless simplifications. We provide an open-source C++ implementation of our variant. Our primary contribution is an extensive empirical evaluation. As expected, exact computation introduces overhead and increases the median running time. Yet, our method is often faster in the worst case, the slowest ten percent of instances, or even on average due to its convergence guarantees. More surprisingly, in our experiments, the implementation of Bringmann, Kuennemann, and Nusser [SoCG'19] consistently outperforms all frog-based approaches in practice. This appears to contrast published claims of the efficiency of the frog-based techniques. These results thereby provide nuanced perspective on frogs: highlighting both the theoretical appeal, but also the practical limitations.",
+  "categories": [
+    "cs.CG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2025-12-08T17:18:26Z",
+  "updated": "2025-12-09T08:47:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.07728v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.07728v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.07728v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:44:05Z",
+  "is_verified": "not_verified_yet"
+}

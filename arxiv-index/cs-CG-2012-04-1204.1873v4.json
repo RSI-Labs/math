@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1204.1873v4",
+  "arxiv_id_base": "1204.1873",
+  "version": 4,
+  "title": "A Characterization Theorem and An Algorithm for A Convex Hull Problem",
+  "authors": [
+    "Bahman Kalantari"
+  ],
+  "abstract": "Given $S= \\{v_1, \\dots, v_n\\} \\subset \\mathbb{R} ^m$ and $p \\in \\mathbb{R} ^m$, testing if $p \\in conv(S)$, the convex hull of $S$, is a fundamental problem in computational geometry and linear programming. First, we prove a Euclidean {\\it distance duality}, distinct from classical separation theorems such as Farkas Lemma: $p$ lies in $conv(S)$ if and only if for each $p' \\in conv(S)$ there exists a {\\it pivot}, $v_j \\in S$ satisfying $d(p',v_j) \\geq d(p,v_j)$. Equivalently, $p \\not \\in conv(S)$ if and only if there exists a {\\it witness}, $p' \\in conv(S)$ whose Voronoi cell relative to $p$ contains $S$. A witness separates $p$ from $conv(S)$ and approximate $d(p, conv(S))$ to within a factor of two. Next, we describe the {\\it Triangle Algorithm}: given $ε\\in (0,1)$, an {\\it iterate}, $p' \\in conv(S)$, and $v \\in S$, if $d(p, p') < εd(p,v)$, it stops. Otherwise, if there exists a pivot $v_j$, it replace $v$ with $v_j$ and $p'$ with the projection of $p$ onto the line $p'v_j$. Repeating this process, the algorithm terminates in $O(mn \\min \\{ε^{-2}, c^{-1}\\ln ε^{-1} \\})$ arithmetic operations, where $c$ is the {\\it visibility factor}, a constant satisfying $c \\geq ε^2$ and $\\sin (\\angle pp'v_j) \\leq 1/\\sqrt{1+c}$, over all iterates $p'$. Additionally, (i) we prove a {\\it strict distance duality} and a related minimax theorem, resulting in more effective pivots; (ii) describe $O(mn \\ln ε^{-1})$-time algorithms that may compute a witness or a good approximate solution; (iii) prove {\\it generalized distance duality} and describe a corresponding generalized Triangle Algorithm; (iv) prove a {\\it sensitivity theorem} to analyze the complexity of solving LP feasibility via the Triangle Algorithm. The Triangle Algorithm is practical and competitive with the simplex method, sparse greedy approximation and first-order methods.",
+  "categories": [
+    "cs.CG"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2012-04-09T13:44:44Z",
+  "updated": "2013-10-13T20:51:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "42 pages, 17 figures, 2 tables. This revision only corrects minor typos",
+  "abs_url": "https://arxiv.org/abs/1204.1873v4",
+  "pdf_url": "https://arxiv.org/pdf/1204.1873v4.pdf",
+  "html_url": "https://arxiv.org/abs/1204.1873v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:17:03Z",
+  "is_verified": "not_verified_yet"
+}
