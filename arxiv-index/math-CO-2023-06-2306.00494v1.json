@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2306.00494v1",
+  "arxiv_id_base": "2306.00494",
+  "version": 1,
+  "title": "Graph decomposition techniques for solving combinatorial optimization problems with variational quantum algorithms",
+  "authors": [
+    "Moises Ponce",
+    "Rebekah Herrman",
+    "Phillip C. Lotshaw",
+    "Sarah Powers",
+    "George Siopsis",
+    "Travis Humble",
+    "James Ostrowski"
+  ],
+  "abstract": "The quantum approximate optimization algorithm (QAOA) has the potential to approximately solve complex combinatorial optimization problems in polynomial time. However, current noisy quantum devices cannot solve large problems due to hardware constraints. In this work, we develop an algorithm that decomposes the QAOA input problem graph into a smaller problem and solves MaxCut using QAOA on the reduced graph. The algorithm requires a subroutine that can be classical or quantum--in this work, we implement the algorithm twice on each graph. One implementation uses the classical solver Gurobi in the subroutine and the other uses QAOA. We solve these reduced problems with QAOA. On average, the reduced problems require only approximately 1/10 of the number of vertices than the original MaxCut instances. Furthermore, the average approximation ratio of the original MaxCut problems is 0.75, while the approximation ratios of the decomposed graphs are on average of 0.96 for both Gurobi and QAOA. With this decomposition, we are able to measure optimal solutions for ten 100-vertex graphs by running single-layer QAOA circuits on the Quantinuum trapped-ion quantum computer H1-1, sampling each circuit only 500 times. This approach is best suited for sparse, particularly $k$-regular graphs, as $k$-regular graphs on $n$ vertices can be decomposed into a graph with at most $\\frac{nk}{k+1}$ vertices in polynomial time. Further reductions can be obtained with a potential trade-off in computational time. While this paper applies the decomposition method to the MaxCut problem, it can be applied to more general classes of combinatorial optimization problems.",
+  "categories": [
+    "quant-ph",
+    "math.CO"
+  ],
+  "primary_category": "quant-ph",
+  "published": "2023-06-01T09:44:17Z",
+  "updated": "2023-06-01T09:44:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2306.00494v1",
+  "pdf_url": "https://arxiv.org/pdf/2306.00494v1.pdf",
+  "html_url": "https://arxiv.org/abs/2306.00494v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T20:30:24Z",
+  "is_verified": "not_verified_yet"
+}
