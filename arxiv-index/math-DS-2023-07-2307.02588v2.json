@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.02588v2",
+  "arxiv_id_base": "2307.02588",
+  "version": 2,
+  "title": "TransformerG2G: Adaptive time-stepping for learning temporal graph embeddings using transformers",
+  "authors": [
+    "Alan John Varghese",
+    "Aniruddha Bora",
+    "Mengjia Xu",
+    "George Em Karniadakis"
+  ],
+  "abstract": "Dynamic graph embedding has emerged as a very effective technique for addressing diverse temporal graph analytic tasks (i.e., link prediction, node classification, recommender systems, anomaly detection, and graph generation) in various applications. Such temporal graphs exhibit heterogeneous transient dynamics, varying time intervals, and highly evolving node features throughout their evolution. Hence, incorporating long-range dependencies from the historical graph context plays a crucial role in accurately learning their temporal dynamics. In this paper, we develop a graph embedding model with uncertainty quantification, TransformerG2G, by exploiting the advanced transformer encoder to first learn intermediate node representations from its current state ($t$) and previous context (over timestamps [$t-1, t-l$], $l$ is the length of context). Moreover, we employ two projection layers to generate lower-dimensional multivariate Gaussian distributions as each node's latent embedding at timestamp $t$. We consider diverse benchmarks with varying levels of ``novelty\" as measured by the TEA (Temporal Edge Appearance) plots. Our experiments demonstrate that the proposed TransformerG2G model outperforms conventional multi-step methods and our prior work (DynG2G) in terms of both link prediction accuracy and computational efficiency, especially for high degree of novelty. Furthermore, the learned time-dependent attention weights across multiple graph snapshots reveal the development of an automatic adaptive time stepping enabled by the transformer. Importantly, by examining the attention weights, we can uncover temporal dependencies, identify influential elements, and gain insights into the complex interactions within the graph structure. For example, we identified a strong correlation between attention weights and node degree at the various stages of the graph topology evolution.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "math.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-07-05T18:34:22Z",
+  "updated": "2023-12-22T19:12:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2307.02588v2",
+  "pdf_url": "https://arxiv.org/pdf/2307.02588v2.pdf",
+  "html_url": "https://arxiv.org/abs/2307.02588v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T22:22:52Z",
+  "is_verified": "not_verified_yet"
+}

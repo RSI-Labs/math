@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.07307v1",
+  "arxiv_id_base": "2608.07307",
+  "version": 1,
+  "title": "GPU-Accelerated Orbit Propagation with High-Fidelity Solar Radiation Pressure Modeling",
+  "authors": [
+    "Leandro Zardaín",
+    "Ariadna Farrés",
+    "Anna Puig",
+    "Kevin Muntal",
+    "Albert Mir"
+  ],
+  "abstract": "Solar Radiation Pressure (SRP), the force exerted by photons emitted by the Sun, is one of the main non-gravitational perturbations affecting spacecraft trajectories, making its accurate modeling essential for high-fidelity orbit propagation. While physically-based ray-tracing models improve SRP accuracy, their computational cost becomes a limitation during numerical integration, where the SRP force must be evaluated repeatedly throughout the trajectory propagation. This paper investigates the integration of high-fidelity SRP models into orbit propagation through two complementary contributions: a Vulkan-based GPU implementation that accelerates direct SRP evaluation, and an extension of the SRP model to account for the dynamic orientation of solar panels. These contributions are evaluated independently through orbit propagation experiments, while a precomputed SRP interpolation strategy (SPAD) is included as an alternative approach for reducing computational cost through offline sampling and interpolation. Numerical validation shows that the Vulkan implementation preserves the accuracy of the original OpenGL-based method, showing relative differences below $5\\times10^{-4}$ while achieving speed-ups of up to 9.4 for individual SRP computations and up to 15.2 for complete orbit propagation, particularly for geometrically complex spacecraft. The movable solar panel model shows that neglecting panel motion can produce significant long-term propagation errors, especially for spacecraft with large articulated solar panels, while introducing only a moderate computational overhead. Based on the experimental evaluation, this work concludes with practical guidelines for integrating high-fidelity SRP models into orbit propagation frameworks, identifying the scenarios under which interpolation-based methods are sufficient and when online high-fidelity SRP computation is justified.",
+  "categories": [
+    "math.DS",
+    "astro-ph.EP",
+    "astro-ph.IM",
+    "cs.GR",
+    "math.NA"
+  ],
+  "primary_category": "math.DS",
+  "published": "2026-08-07T15:02:26Z",
+  "updated": "2026-08-07T15:02:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.07307v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.07307v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.07307v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:03:45Z",
+  "is_verified": "not_verified_yet"
+}

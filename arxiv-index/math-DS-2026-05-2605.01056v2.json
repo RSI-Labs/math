@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2605.01056v2",
+  "arxiv_id_base": "2605.01056",
+  "version": 2,
+  "title": "Numerical Reliability of Logistic Gene Regulatory Network Models: Preventing Expression Shutdown and Robust Integration of Boolean-Derived ODE Systems",
+  "authors": [
+    "Ismail Belgacem"
+  ],
+  "abstract": "Gene regulatory networks are routinely translated from Boolean update rules into large continuous ODE systems integrated numerically for attractor identification, sensitivity analysis, and control design. The reliability of that integration depends critically on the sigmoidal kernel representing regulation. This simulation study shows that the Hill function -- the near-universal choice -- is a generically unreliable kernel, while the logistic function is a robust replacement. Two failure modes are demonstrated. First, because the Hill function vanishes at zero input, bistable circuits acquire an absorbing off-state: with experimentally grounded \\textit{E. coli} galactose-operon autoregulation parameters, a Hill model stays trapped below the unstable separatrix, whereas the logistic model -- whose basal rate is strictly positive by construction -- escapes in about $44$~minutes through basal production alone, matching an analytical estimate of ${\\approx}58$~min. A saddle-node analysis characterises the bistable window via an explicit transcendental equation and identifies the threshold $λθ=2$ separating monostable from bistable regimes. Second, when the Hill exponent is non-integer -- as in dose-response fits -- the power law $x^n=e^{n\\ln x}$ turns complex-valued whenever a solver overshoots into negative concentrations. On an $80$-gene Boolean-derived benchmark with $n\\approx3.509$, the Hill solver is silently contaminated by complex values from $t\\approx52.64$, yielding smooth but spurious trajectories, whereas the logistic formulation completes $t\\in[0,200]$ without a single warning. Because the logistic vector field is globally Lipschitz with explicit constant, we further prove an a priori global-error bound of classical order -- a guarantee structurally unavailable to the Hill formulation.",
+  "categories": [
+    "q-bio.MN",
+    "math.DS"
+  ],
+  "primary_category": "q-bio.MN",
+  "published": "2026-05-01T19:44:15Z",
+  "updated": "2026-06-16T21:24:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: text overlap with arXiv:2512.14325",
+  "abs_url": "https://arxiv.org/abs/2605.01056v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.01056v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.01056v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T22:58:44Z",
+  "is_verified": "not_verified_yet"
+}

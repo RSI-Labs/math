@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2605.05378v5",
+  "arxiv_id_base": "2605.05378",
+  "version": 5,
+  "title": "On a Generalized Gauss Continued-Fraction Map as a Baseline for Pseudorandom Number Generation",
+  "authors": [
+    "Benjamin V. Holt"
+  ],
+  "abstract": "Many well-known chaotic systems, such as the logistic and tent maps, have been used to generate pseudorandom numbers, yet the Gauss continued-fraction map has received limited attention as a baseline for this purpose. This work investigates the family of $r$-continued-fraction maps---a generalization of the Gauss map---and derives from them a second-order map for pseudorandom number generation. After confirming chaotic behavior via the maximum Lyapunov exponent and evaluating baseline statistical randomness in floating-point arithmetic, we transition the map to fixed-precision 64-bit integers. In this discrete regime, we analyze its dynamics to verify the mitigation of dynamic degradation and evaluate its diffusion properties using the strict avalanche and bit independence criteria. While these raw dynamics already exhibit long periods, rarely encounter singularities, and pass standard statistical tests, the proposed generator incorporates safeguards to enforce a minimum period length and handle edge cases, yielding pseudorandom output that passes both the PractRand and TestU01 (BigCrush) statistical suites. Since its high arithmetic complexity prioritizes statistical randomness over throughput, the generator incurs a substantial performance penalty when compared to standard designs, making it best suited for specialized applications.",
+  "categories": [
+    "math.DS",
+    "math.NA"
+  ],
+  "primary_category": "math.DS",
+  "published": "2026-05-06T19:00:30Z",
+  "updated": "2026-12-08T15:29:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "31 pages, 9 figures. Revised and restructured version (v5): simplifies the architecture from an n-dimensional coupled system (v1-v4) to a second-order r-CF map, transitions to 64-bit fixed-precision integer arithmetic, and adds finite-precision scaling, SAC/BIC diffusion, updated throughput benchmarks, and 32 TB PractRand validation. Code and logs: https://github.com/benjaminvholt/rcfprng",
+  "abs_url": "https://arxiv.org/abs/2605.05378v5",
+  "pdf_url": "https://arxiv.org/pdf/2605.05378v5.pdf",
+  "html_url": "https://arxiv.org/abs/2605.05378v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T22:59:08Z",
+  "is_verified": "not_verified_yet"
+}

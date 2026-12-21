@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.23434v1",
+  "arxiv_id_base": "2611.23434",
+  "version": 1,
+  "title": "Replicating chaotic dynamics from sparse sensors with recurrent latent states",
+  "authors": [
+    "Jan P. Williams",
+    "J. Nathan Kutz",
+    "Krithika Manohar"
+  ],
+  "abstract": "Forecasting a high-dimensional nonlinear system from a few point sensors requires an estimate of the current state and a model of its evolution. Reduced-order models usually take the full state as input, so with only sparse sensors they require an auxiliary full-state estimate whose error is inherited by the latent representation. We instead build the latent state from sensor measurements alone, using a shallow recurrent decoder (SHRED) network that encodes a history of point measurements, and train an echo state network to advance that latent state autonomously. We show that the resulting latent dynamics replicate the long-term dynamical invariants of the underlying system rather than merely tracking its short-term trajectory. For the Kuramoto-Sivashinsky equation, the autonomous latent model reproduces the leading Lyapunov exponents of the full system from 25 of 128 state components, using a latent state with 6-14% as many components as the full state. Because Lyapunov exponents are invariant under smooth coordinate changes, this is consistent with the recurrent encoder recovering an embedding of the attractor, in the spirit of Takens' delay embedding theorem. The recurrent encoding also decouples forecast skill from reconstruction accuracy. SHRED reconstructs less accurately than a convolutional autoencoder given the full state, yet it forecasts comparably on the simpler chaotic case and better on the more complex one. For Kolmogorov flow, with sensors at 6% of grid points and a latent state 0.3% the size of the vorticity field, the autonomous model remains on the learned latent manifold over long horizons.",
+  "categories": [
+    "nlin.CD",
+    "math.DS"
+  ],
+  "primary_category": "nlin.CD",
+  "published": "2026-11-17T19:38:19Z",
+  "updated": "2026-11-17T19:38:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.23434v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.23434v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.23434v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:10:29Z",
+  "is_verified": "not_verified_yet"
+}

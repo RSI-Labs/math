@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.23874v4",
+  "arxiv_id_base": "2604.23874",
+  "version": 4,
+  "title": "Deep Learning of Solver-Aware Turbulence Closures from Nudged LES Dynamics",
+  "authors": [
+    "Ashwin Suriyanarayanan",
+    "Dibyajyoti Chakraborty",
+    "Romit Maulik"
+  ],
+  "abstract": "The differentiable physics paradigm may be leveraged as an a-posteriori approach for discovering turbulence closure models by embedding a neural network parameterization directly inside the solver and optimizing it given potentially sparse target data. This addresses a key limitation of a-priori learning where direct numerical simulation (DNS) data is used to approximate the subgrid stress with the assumption of a low-pass filter. Closures trained in this a-priori manner frequently lead to unstable deployments due to the mismatch between the assumed filter and the effect of numerical discretizations and coarse-graining. In comparison, while typically stable during deployment, a-posteriori learning incurs high computational costs due to the need to backpropagate through a large eddy simulation (LES) solver. Furthermore, a-posteriori methods are challenging to apply broadly since they require significant modification of existing solvers. Finally, both approaches are limited when generalization is desired across different numerical schemes with their implicit filtering characteristics. In this work, we present a deep-learning approach for turbulence closure modeling built on the continuous data assimilation framework. Our approach enables the a-priori training of closures using DNS data observed only at coarse-grid points without modifying or differentiating through the LES solver, while preserving stability during deployment for the recovery of long-term statistics. We focus on the model's ability to adapt to different discretizations by explicitly conditioning it on the numerical scheme. We use two- and three-dimensional canonical cases to test our framework and show that the learned correction systematically tracks the discretization error of the coarse solver.",
+  "categories": [
+    "physics.flu-dyn",
+    "cs.LG",
+    "math.DS",
+    "physics.comp-ph",
+    "physics.geo-ph"
+  ],
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-04-26T20:36:12Z",
+  "updated": "2026-11-22T15:35:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.23874v4",
+  "pdf_url": "https://arxiv.org/pdf/2604.23874v4.pdf",
+  "html_url": "https://arxiv.org/abs/2604.23874v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T22:58:44Z",
+  "is_verified": "not_verified_yet"
+}

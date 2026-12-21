@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.21568v2",
+  "arxiv_id_base": "2603.21568",
+  "version": 2,
+  "title": "Stability and Bifurcation Analysis of Nonlinear PDEs via Random Projection-based PINNs: A Krylov-Arnoldi Approach",
+  "authors": [
+    "Gianluca Fabiani",
+    "Michail E. Kavousanakis",
+    "Constantinos Siettos",
+    "Ioannis G. Kevrekidis"
+  ],
+  "abstract": "We present a numerical framework for the stability and bifurcation analysis of nonlinear partial differential equations (PDEs) in which the solutions are sought in the function space spanned by physics-informed random projection neural networks (PI-RPNNs), and discretized via a collocation approach. These are shallow, single-hidden-layer networks with randomly sampled and fixed a priori hidden-layer weights; only the linear output layer weights are optimized, reducing training to a single least-squares solve. This linear output structure enables the explicit generalized eigenvalue formulation governing the linear stability of stationary solutions, separating the physical domain interior dynamics from the algebraic constraints imposed by boundary conditions (BCs), at no additional training cost and without requiring additional PDE solves. However, the random projection collocation matrix is inherently numerically rank-deficient, rendering naive eigenvalue computation unreliable and contaminating the true eigenvalue spectrum with spurious near-zero modes. To overcome this limitation, we introduce a matrix-free shift-invert Krylov-Arnoldi method that operates directly in weight space, avoiding explicit inversion of the numerically rank-deficient collocation matrix and enabling the reliable computation of several leading eigenpairs of the physical Jacobian - the discretized Frechet derivative of the PDE operator with respect to the solution field, whose eigenvalue spectrum determines linear stability. We further prove that the PI-RPNN-based generalized eigenvalue problem is almost surely regular, guaranteeing solvability with standard eigensolvers, and that the singular values of the random projection collocation matrix decay exponentially for analytic activation functions, rigorously explaining the observed ill-conditioning.",
+  "categories": [
+    "math.NA",
+    "cs.LG",
+    "math.DS"
+  ],
+  "primary_category": "math.NA",
+  "published": "2026-03-23T04:41:10Z",
+  "updated": "2026-09-20T15:01:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "47 pages, 7 figures",
+  "abs_url": "https://arxiv.org/abs/2603.21568v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.21568v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.21568v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T22:57:08Z",
+  "is_verified": "not_verified_yet"
+}

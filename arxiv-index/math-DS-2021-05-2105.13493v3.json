@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2105.13493v3",
+  "arxiv_id_base": "2105.13493",
+  "version": 3,
+  "title": "Efficient and Accurate Gradients for Neural SDEs",
+  "authors": [
+    "Patrick Kidger",
+    "James Foster",
+    "Xuechen Li",
+    "Terry Lyons"
+  ],
+  "abstract": "Neural SDEs combine many of the best qualities of both RNNs and SDEs: memory efficient training, high-capacity function approximation, and strong priors on model space. This makes them a natural choice for modelling many types of temporal dynamics. Training a Neural SDE (either as a VAE or as a GAN) requires backpropagating through an SDE solve. This may be done by solving a backwards-in-time SDE whose solution is the desired parameter gradients. However, this has previously suffered from severe speed and accuracy issues, due to high computational cost and numerical truncation errors. Here, we overcome these issues through several technical innovations. First, we introduce the \\textit{reversible Heun method}. This is a new SDE solver that is \\textit{algebraically reversible}: eliminating numerical gradient errors, and the first such solver of which we are aware. Moreover it requires half as many function evaluations as comparable solvers, giving up to a $1.98\\times$ speedup. Second, we introduce the \\textit{Brownian Interval}: a new, fast, memory efficient, and exact way of sampling \\textit{and reconstructing} Brownian motion. With this we obtain up to a $10.6\\times$ speed improvement over previous techniques, which in contrast are both approximate and relatively slow. Third, when specifically training Neural SDEs as GANs (Kidger et al. 2021), we demonstrate how SDE-GANs may be trained through careful weight clipping and choice of activation function. This reduces computational cost (giving up to a $1.87\\times$ speedup) and removes the numerical truncation errors associated with gradient penalty. Altogether, we outperform the state-of-the-art by substantial margins, with respect to training speed, and with respect to classification, prediction, and MMD test metrics. We have contributed implementations of all of our techniques to the torchsde library to help facilitate their adoption.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "math.DS",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2021-05-27T22:59:36Z",
+  "updated": "2021-10-19T09:08:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at NeurIPS 2021",
+  "abs_url": "https://arxiv.org/abs/2105.13493v3",
+  "pdf_url": "https://arxiv.org/pdf/2105.13493v3.pdf",
+  "html_url": "https://arxiv.org/abs/2105.13493v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T21:59:22Z",
+  "is_verified": "not_verified_yet"
+}

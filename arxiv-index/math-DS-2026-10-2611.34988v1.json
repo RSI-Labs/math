@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.34988v1",
+  "arxiv_id_base": "2611.34988",
+  "version": 1,
+  "title": "The Dynamics of Spectral Bias in Operator Learning",
+  "authors": [
+    "Conrad Ainslie",
+    "Ching-Yao Lai",
+    "Ashesh Chattopadhyay"
+  ],
+  "abstract": "Spectral bias is the phenomenon where neural networks learn the low-wavenumber content of a target before its high-wavenumber content. We analyze the training dynamics of neural operators on the discrete Poisson problem and find that the bias is a property of the eigenbasis of the kernel that governs the training update, not of the wavenumber basis in which it is usually reported. A model that does not learn the operator retains its error in the eigendirections of this kernel with small eigenvalues, the rates at which training contracts the error. Under smooth forcing, which places little variance at high wavenumbers, every model, linear or nonlinear, has small eigenvalues along eigenvectors with high-wavenumber content. Under white forcing the linear models learn the operator, while the nonlinear models retain error in slow directions that depend on the coupling between training samples in the kernel and, for the GELU dense network, vanish when that coupling is removed. A representation that omits a set of modes has a zero eigenvalue for each of them. How the retained error appears in wavenumber then depends on how these eigendirections project onto the sine modes. When they are the sine modes, as for a spectral operator or a linear Fourier neural operator under smooth forcing, each wavenumber has its own rate and the error concentrates at high wavenumbers. When they are delocalized, as for dense networks under both forcings, the error has the same magnitude at every wavenumber. The spectrum of the true solution falls with wavenumber, so the relative error grows once the true solution drops below the error, and spectral bias appears without any mode being learned more slowly than another. The eigenvalues decide how much error remains and the eigenvectors decide where it appears in wavenumber. The high-wavenumber bias usually reported is this retained error seen in the sine basis.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "math.DS",
+    "nlin.CD",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-10-29T02:48:40Z",
+  "updated": "2026-10-29T02:48:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.34988v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.34988v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.34988v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:08:53Z",
+  "is_verified": "not_verified_yet"
+}

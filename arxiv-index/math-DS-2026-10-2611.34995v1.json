@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.34995v1",
+  "arxiv_id_base": "2611.34995",
+  "version": 1,
+  "title": "A scale-balanced variational physics-informed neural network for the inverse SEIR reaction-diffusion problem",
+  "authors": [
+    "Soumyajit Saha",
+    "Aniket Banerjee"
+  ],
+  "abstract": "Spatial epidemic models add a diffusion term to the SEIR equations to describe how an outbreak spreads across a region, where its coefficient, the diffusivity $λ$, sets the speed of that spread. We ask how well $λ$ and the transmission, progression and recovery rates can be recovered from noisy space-time data. The answer is uneven: the reaction rates are recovered correctly for clean data but $λ$ is stubbornly hard, for two reasons we make precise. The compartments differ in size by orders of magnitude for a typical disease dynamics model, so an ordinary least-squares fit spends 99.94% of its effort on the susceptible population, and $λ$ multiplies the Laplacian, so it is fixed by the curvature of the fields rather than their values, and any data fitting method can match the data closely while still getting that curvature wrong. The proposed scale-balanced variational physics-informed neural network (sb-VPINN) for the SEIR reaction-diffusion problem removes the first obstacle by rescaling each compartment, and the second by writing the dynamics in weak form, that is, integrating the diffusion term by parts against smooth test functions, so that only first derivatives are ever taken and the boundary terms vanish. Across five seeds, the weak formulation reduces the mean clean-data diffusion error from 50.35% to 13.72% in one dimension. Across all six noise levels, its mean reaction-parameter errors remain below 1.3%. Improved diffusion recovery relative to the scale-balanced strong form also persists on the two-dimensional square.",
+  "categories": [
+    "q-bio.QM",
+    "math.DS",
+    "physics.comp-ph"
+  ],
+  "primary_category": "q-bio.QM",
+  "published": "2026-10-30T07:48:49Z",
+  "updated": "2026-10-30T07:48:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages; comments are welcome",
+  "abs_url": "https://arxiv.org/abs/2611.34995v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.34995v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.34995v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:09:17Z",
+  "is_verified": "not_verified_yet"
+}

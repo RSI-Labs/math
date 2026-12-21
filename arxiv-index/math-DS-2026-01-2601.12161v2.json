@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.12161v2",
+  "arxiv_id_base": "2601.12161",
+  "version": 2,
+  "title": "Streaming Operator Inference for Model Reduction of Large-Scale Dynamical Systems",
+  "authors": [
+    "Tomoki Koike",
+    "Prakash Mohan",
+    "Marc T. Henry de Frahan",
+    "Julie Bessac",
+    "Elizabeth Qian"
+  ],
+  "abstract": "Projection-based model reduction enables efficient simulation of complex dynamical systems by constructing low-dimensional surrogate models from high-dimensional data. The Operator Inference (OpInf) approach learns such reduced surrogate models through a two-step process: constructing a low-dimensional basis via Singular Value Decomposition (SVD) to compress the data, then solving a linear least-squares (LS) problem to infer reduced operators that govern the dynamics in this compressed space, all without access to the underlying code or full model operators, i.e., non-intrusively. Traditional OpInf operates as a batch learning method, where both the SVD and LS steps process all data simultaneously. This poses a barrier to deployment of the approach on large-scale applications where dataset sizes prevent the loading of all data into memory at once. Additionally, the traditional batch approach does not naturally allow model updates using new data acquired during online computation. To address these limitations, we propose Streaming OpInf, which learns reduced models from sequentially arriving data streams. Our approach employs incremental SVD for adaptive basis construction and recursive LS for streaming operator updates, eliminating the need to store complete data sets while enabling online model adaptation. The approach can flexibly combine different choices of streaming algorithms for numerical linear algebra: we systematically explore the impact of these choices both analytically and numerically to identify effective combinations for accurate reduced model learning. Numerical experiments on benchmark problems and a large-scale turbulent channel flow demonstrate that Streaming OpInf achieves accuracy comparable to batch OpInf while reducing memory requirements by over 99% and enabling dimension reductions exceeding 31,000x, resulting in orders-of-magnitude faster predictions.",
+  "categories": [
+    "math.NA",
+    "cs.LG",
+    "math.DS",
+    "physics.comp-ph"
+  ],
+  "primary_category": "math.NA",
+  "published": "2026-01-17T20:46:47Z",
+  "updated": "2026-02-05T14:45:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.12161v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.12161v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.12161v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T22:54:23Z",
+  "is_verified": "not_verified_yet"
+}

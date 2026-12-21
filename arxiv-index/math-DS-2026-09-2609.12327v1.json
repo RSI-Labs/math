@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.12327v1",
+  "arxiv_id_base": "2609.12327",
+  "version": 1,
+  "title": "LoRA-RC: Reservoir Computing with Low-Rank Adaptation",
+  "authors": [
+    "Wenbin Wan"
+  ],
+  "abstract": "Reservoir computing (RC) trains only a linear readout over a fixed recurrent layer, making it fast and data-efficient for online prediction. However, a static reservoir degrades under system drift, readout-only adaptation is then insufficient, and unconstrained reservoir adaptation can destroy the echo-state and incremental stability properties that make RC reliable. This paper proposes LoRA-RC, which adapts the recurrent matrix through a low-rank correction driven by streaming prediction errors. The base reservoir and adaptation bases are fixed offline; a small core matrix is adapted online, projected onto a spectral-norm ball, and low-pass filtered at each step. The projection guarantees that every applied recurrent matrix remains within a certified contraction set, and an incremental input-to-state stability bound is established for the reservoir along each online adaptation path, with path-independent rate and gain. On a Lorenz system with an abrupt parameter drift, LoRA-RC cuts post-drift prediction error by 56% versus a fixed RC and 51% versus readout-only adaptation; ablations over 20 seeds show that removing the projection inflates this error by more than a factor of 40.",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "eess.SY",
+    "math.DS"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-09-11T01:19:48Z",
+  "updated": "2026-09-11T01:19:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "accepted at ieee lcss",
+  "abs_url": "https://arxiv.org/abs/2609.12327v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.12327v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.12327v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:05:41Z",
+  "is_verified": "not_verified_yet"
+}

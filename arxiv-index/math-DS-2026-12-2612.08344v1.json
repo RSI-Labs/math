@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.08344v1",
+  "arxiv_id_base": "2612.08344",
+  "version": 1,
+  "title": "Accelerating adjoint-based sensitivity analysis of chaotic flows through a hybrid stabilized march approach",
+  "authors": [
+    "Pranshul Thakur",
+    "Siva Nadarajah"
+  ],
+  "abstract": "Conventional approaches to adjoint-based sensitivity analysis yield unbounded sensitivities in the presence of chaotic flows. To compute accurate chaotic sensitivities, shadowing-based approaches have been gaining traction. The least-squares shadowing (LSS) is a popular approach to that end, and the cost of LSS has been reduced significantly through the non-intrusive least-squares shadowing (NILSS) and the stabilized march approaches. While the stabilized march approach has been proven to converge to the correct sensitivity, it requires computing the adjoint unstable subspace before commencing the algorithm. The current work develops a hybrid of the stabilized march and NILSS, allowing a few modes to be solved through least-squares minimization while computing the remaining through the stabilized march. This reduces the size of the KKT system for least-squares minimization, while yielding accurate sensitivities. If $n_u$ is the dimension of the unstable subspace, $n$ is the dimension of the system, and $K$ is the number of checkpoints, then the cost of the stabilized march to solve for the coefficients of the modes scales as $\\mathcal{O}\\left(Kn_u^2\\right)$, while the cost of the NILSS approach scales as $\\mathcal{O}\\left(4N_{\\text{iter}}Kn_u^2\\right)$, where $N_{\\text{iter}}$ is the number of linear solves of the KKT system, with the hybrid approach lying between them. On the other hand, the cost of the LSS is $\\mathcal{O}\\left(n/n_u \\times n_{\\text{steps per segment}}\\right)$ times the cost of NILSS, where $n_{\\text{steps per segment}}$ is the number of time steps between two checkpoints. Using the test cases of a one-dimensional chaotic PDE and three-dimensional turbulent flow over a cylinder, we compare the computational time and memory of computing the coefficients of the adjoint solution with different number of modes being used for stabilized march and least-squares minimization.",
+  "categories": [
+    "physics.flu-dyn",
+    "math.DS",
+    "math.NA"
+  ],
+  "primary_category": "physics.flu-dyn",
+  "published": "2026-12-04T21:50:17Z",
+  "updated": "2026-12-04T21:50:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.08344v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08344v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.08344v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T23:12:02Z",
+  "is_verified": "not_verified_yet"
+}
