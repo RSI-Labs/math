@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2201.12577v10",
+  "arxiv_id_base": "2201.12577",
+  "version": 10,
+  "title": "Volley Revolver: A Novel Matrix-Encoding Method for Privacy-Preserving Neural Networks (Inference)",
+  "authors": [
+    "John Chiang"
+  ],
+  "abstract": "In this work, we present a novel matrix-encoding method that is particularly convenient for neural networks to make predictions in a privacy-preserving manner using homomorphic encryption. Based on this encoding method, we implement a convolutional neural network for handwritten image classification over encryption. For two matrices $A$ and $B$ to perform homomorphic multiplication, the main idea behind it, in a simple version, is to encrypt matrix $A$ and the transpose of matrix $B$ into two ciphertexts respectively. With additional operations, the homomorphic matrix multiplication can be calculated over encrypted matrices efficiently. For the convolution operation, we in advance span each convolution kernel to a matrix space of the same size as the input image so as to generate several ciphertexts, each of which is later used together with the ciphertext encrypting input images for calculating some of the final convolution results. We accumulate all these intermediate results and thus complete the convolution operation. In a public cloud with 40 vCPUs, our convolutional neural network implementation on the MNIST testing dataset takes $\\sim$ 287 seconds to compute ten likelihoods of 32 encrypted images of size $28 \\times 28$ simultaneously. The data owner only needs to upload one ciphertext ($\\sim 19.8$ MB) encrypting these 32 images to the public cloud.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-01-29T12:40:19Z",
+  "updated": "2026-04-15T04:59:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The encoding method we proposed in this work, $\\texttt{Volley Revolver}$, is particularly tailored for privacy-preserving neural networks. There is a great chance that it can be used to assist the private neural networks training, in which case for the backpropagation algorithm of the fully-connected layer the first matrix $A$ is revolved while the second matrix $B$ is settled to be still",
+  "abs_url": "https://arxiv.org/abs/2201.12577v10",
+  "pdf_url": "https://arxiv.org/pdf/2201.12577v10.pdf",
+  "html_url": "https://arxiv.org/abs/2201.12577v10",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:41:52Z",
+  "is_verified": "not_verified_yet"
+}

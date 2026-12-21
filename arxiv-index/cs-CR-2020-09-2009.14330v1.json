@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2009.14330v1",
+  "arxiv_id_base": "2009.14330",
+  "version": 1,
+  "title": "A machine learning approach for detecting CNAME cloaking-based tracking on the Web",
+  "authors": [
+    "Ha Dao",
+    "Kensuke Fukuda"
+  ],
+  "abstract": "Various in-browser privacy protection techniques have been designed to protect end-users from third-party tracking. In an arms race against these counter-measures, the tracking providers developed a new technique called CNAME cloaking based tracking to avoid issues with browsers that block third-party cookies and requests. To detect this tracking technique, browser extensions require on-demand DNS lookup APIs. This feature is however only supported by the Firefox browser. In this paper, we propose a supervised machine learning-based method to detect CNAME cloaking-based tracking without the on-demand DNS lookup. Our goal is to detect both sites and requests linked to CNAME cloaking-related tracking. We crawl a list of target sites and store all HTTP/HTTPS requests with their attributes. Then we label all instances automatically by looking up CNAME record of subdomain, and applying wildcard matching based on well-known tracking filter lists. After extracting features, we build a supervised classification model to distinguish site and request related to CNAME cloaking-based tracking. Our evaluation shows that the proposed approach outperforms well-known tracking filter lists: F1 scores of 0.790 for sites and 0.885 for requests. By analyzing the feature permutation importance, we demonstrate that the number of scripts and the proportion of XMLHttpRequests are discriminative for detecting sites, and the length of URL request is helpful in detecting requests. Finally, we analyze concept drift by using the 2018 dataset to train a model and obtain a reasonable performance on the 2020 dataset for detecting both sites and requests using CNAME cloaking-based tracking.",
+  "categories": [
+    "cs.CR",
+    "cs.CY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-09-29T22:33:19Z",
+  "updated": "2020-09-29T22:33:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper is going to be published in IEEE Globecom 2020",
+  "abs_url": "https://arxiv.org/abs/2009.14330v1",
+  "pdf_url": "https://arxiv.org/pdf/2009.14330v1.pdf",
+  "html_url": "https://arxiv.org/abs/2009.14330v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:18:08Z",
+  "is_verified": "not_verified_yet"
+}

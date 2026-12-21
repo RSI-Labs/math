@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2110.08303v2",
+  "arxiv_id_base": "2110.08303",
+  "version": 2,
+  "title": "Minimum Viable Device Drivers for ARM TrustZone",
+  "authors": [
+    "Liwei Guo",
+    "Felix Xiaozhu Lin"
+  ],
+  "abstract": "While TrustZone can isolate IO hardware, it lacks drivers for modern IO devices. Rather than porting drivers, we propose a novel approach to deriving minimum viable drivers: developers exercise a full driver and record the driver/device interactions; the processed recordings, dubbed driverlets, are replayed in the TEE at run time to access IO devices. Driverlets address two key challenges: correctness and expressiveness, for which they build on a key construct called interaction template. The interaction template ensures faithful reproduction of recorded IO jobs (albeit on new IO data); it accepts dynamic input values; it tolerates nondeterministic device behaviors. We demonstrate driverlets on a series of sophisticated devices, making them accessible to TrustZone for the first time to our knowledge. Our experiments show that driverlets are secure, easy to build, and incur acceptable overhead (1.4x -2.7x compared to native drivers). Driverlets fill a critical gap in the TrustZone TEE, realizing its long-promised vision of secure IO.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2021-10-15T18:22:10Z",
+  "updated": "2022-03-15T15:50:04Z",
+  "doi": "10.1145/3492321.3519565",
+  "journal_ref": null,
+  "comments": "Eurosys 2022",
+  "abs_url": "https://arxiv.org/abs/2110.08303v2",
+  "pdf_url": "https://arxiv.org/pdf/2110.08303v2.pdf",
+  "html_url": "https://arxiv.org/abs/2110.08303v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:36:31Z",
+  "is_verified": "not_verified_yet"
+}

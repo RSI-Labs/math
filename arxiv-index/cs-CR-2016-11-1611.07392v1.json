@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1611.07392v1",
+  "arxiv_id_base": "1611.07392",
+  "version": 1,
+  "title": "Call Trace and Memory Access Pattern based Runtime Insider Threat Detection for Big Data Platforms",
+  "authors": [
+    "Santosh Aditham",
+    "Nagarajan Ranganathan",
+    "Srinivas Katkoori"
+  ],
+  "abstract": "Big data platforms such as Hadoop and Spark are being widely adopted both by academia and industry. In this paper, we propose a runtime intrusion detection technique that understands and works according to the properties of such distributed compute platforms. The proposed method is based on runtime analysis of system and library calls and memory access patterns of tasks running on the datanodes (slaves). First, the primary datanode of a big data system creates a behavior profile for every task it executes. A behavior profile includes (a) trace of the system & library calls made, and (b) sequence representing the sizes of private and shared memory accesses made during task execution. Then, the process behavior profile is shared with other replica datanodes that are scheduled to execute the same task on their copy of the same data. Next, these replica datanodes verify their local tasks with the help of the information embedded in the received behavior profiles. This is realized in two steps: (i) comparing the system & library calls metadata, and (ii) statistical matching of the memory access patterns. Finally, datanodes share their observations for consensus and report an intrusion to the namenode (master) if they find any discrepancy. The proposed solution was tested on a small hadoop cluster using the default MapReduce examples and the results show that our approach can detect insider attacks that cannot be detected with the traditional analysis metrics.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2016-11-22T16:23:39Z",
+  "updated": "2016-11-22T16:23:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1611.07392v1",
+  "pdf_url": "https://arxiv.org/pdf/1611.07392v1.pdf",
+  "html_url": "https://arxiv.org/abs/1611.07392v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:34:11Z",
+  "is_verified": "not_verified_yet"
+}

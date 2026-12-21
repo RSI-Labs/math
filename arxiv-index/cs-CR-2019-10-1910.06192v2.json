@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1910.06192v2",
+  "arxiv_id_base": "1910.06192",
+  "version": 2,
+  "title": "Comment on \"AndrODet: An adaptive Android obfuscation detector\"",
+  "authors": [
+    "Alireza Mohammadinodooshan",
+    "Ulf Kargén",
+    "Nahid Shahmehri"
+  ],
+  "abstract": "We have identified a methodological problem in the empirical evaluation of the string encryption detection capabilities of the AndrODet system described by Mirzaei et al. in the recent paper \"AndrODet: An adaptive Android obfuscation detector\". The accuracy of string encryption detection is evaluated using samples from the AMD and PraGuard malware datasets. However, the authors failed to account for the fact that many of the AMD samples are highly similar due to the fact that they come from the same malware family. This introduces a risk that a machine learning system trained on these samples could fail to learn a generalizable model for string encryption detection, and might instead learn to classify samples based on characteristics of each malware family. Our own evaluation strongly indicates that the reported high accuracy of AndrODet's string encryption detection is indeed due to this phenomenon. When we evaluated AndrODet, we found that when we ensured that samples from the same family never appeared in both training and testing data, the accuracy dropped to around 50%. Moreover, the PraGuard dataset is not suitable for evaluating a static string encryption detector such as AndrODet, since the particular obfuscation tool used to produce the dataset effectively makes it impossible to extract meaningful features of static strings in Android apps.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-10-14T15:06:53Z",
+  "updated": "2020-01-18T18:50:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1910.06192v2",
+  "pdf_url": "https://arxiv.org/pdf/1910.06192v2.pdf",
+  "html_url": "https://arxiv.org/abs/1910.06192v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:02:38Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2211.15323v2",
+  "arxiv_id_base": "2211.15323",
+  "version": 2,
+  "title": "Security Analysis of the Consumer Remote SIM Provisioning Protocol",
+  "authors": [
+    "Abu Shohel Ahmed",
+    "Aleksi Peltonen",
+    "Mohit Sethi",
+    "Tuomas Aura"
+  ],
+  "abstract": "Remote SIM provisioning (RSP) for consumer devices is the protocol specified by the GSM Association for downloading SIM profiles into a secure element in a mobile device. The process is commonly known as eSIM, and it is expected to replace removable SIM cards. The security of the protocol is critical because the profile includes the credentials with which the mobile device will authenticate to the mobile network. In this paper, we present a formal security analysis of the consumer RSP protocol. We model the multi-party protocol in applied pi calculus, define formal security goals, and verify them in ProVerif. The analysis shows that the consumer RSP protocol protects against a network adversary when all the intended participants are honest. However, we also model the protocol in realistic partial compromise scenarios where the adversary controls a legitimate participant or communication channel. The security failures in the partial compromise scenarios reveal weaknesses in the protocol design. The most important observation is that the security of RSP depends unnecessarily on it being encapsulated in a TLS tunnel. Also, the lack of pre-established identifiers means that a compromised download server anywhere in the world or a compromised secure element can be used for attacks against RSP between honest participants. Additionally, the lack of reliable methods for verifying user intent can lead to serious security failures. Based on the findings, we recommend practical improvements to RSP implementations, future versions of the specification, and mobile operator processes to increase the robustness of eSIM security.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-11-28T14:00:58Z",
+  "updated": "2023-08-22T19:31:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "35 pages, 9 figures, Associated ProVerif model files located at https://github.com/peltona/rsp_model",
+  "abs_url": "https://arxiv.org/abs/2211.15323v2",
+  "pdf_url": "https://arxiv.org/pdf/2211.15323v2.pdf",
+  "html_url": "https://arxiv.org/abs/2211.15323v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:06Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1905.01233v2",
+  "arxiv_id_base": "1905.01233",
+  "version": 2,
+  "title": "A Hybrid Approach to Secure Function Evaluation Using SGX",
+  "authors": [
+    "Joseph I. Choi",
+    "Dave 'Jing' Tian",
+    "Grant Hernandez",
+    "Christopher Patton",
+    "Benjamin Mood",
+    "Thomas Shrimpton",
+    "Kevin R. B. Butler",
+    "Patrick Traynor"
+  ],
+  "abstract": "A protocol for two-party secure function evaluation (2P-SFE) aims to allow the parties to learn the output of function $f$ of their private inputs, while leaking nothing more. In a sense, such a protocol realizes a trusted oracle that computes $f$ and returns the result to both parties. There have been tremendous strides in efficiency over the past ten years, yet 2P-SFE protocols remain impractical for most real-time, online computations, particularly on modestly provisioned devices. Intel's Software Guard Extensions (SGX) provides hardware-protected execution environments, called enclaves, that may be viewed as trusted computation oracles. While SGX provides native CPU speed for secure computation, previous side-channel and micro-architecture attacks have demonstrated how security guarantees of enclaves can be compromised. In this paper, we explore a balanced approach to 2P-SFE on SGX-enabled processors by constructing a protocol for evaluating $f$ relative to a partitioning of $f$. This approach alleviates the burden of trust on the enclave by allowing the protocol designer to choose which components should be evaluated within the enclave, and which via standard cryptographic techniques. We describe SGX-enabled SFE protocols (modeling the enclave as an oracle), and formalize the strongest-possible notion of 2P-SFE for our setting. We prove our protocol meets this notion when properly realized. We implement the protocol and apply it to two practical problems: privacy-preserving queries to a database, and a version of Dijkstra's algorithm for privacy-preserving navigation. Our evaluation shows that our SGX-enabled SFE scheme enjoys a 38x increase in performance over garbled-circuit-based SFE. Finally, we justify modeling of the enclave as an oracle by implementing protections against known side-channels.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-05-03T15:41:47Z",
+  "updated": "2019-05-06T21:58:41Z",
+  "doi": "10.1145/3321705.3329835",
+  "journal_ref": null,
+  "comments": "Full version, with proofs, of conference paper at AsiaCCS 2019; updated to include copyright information",
+  "abs_url": "https://arxiv.org/abs/1905.01233v2",
+  "pdf_url": "https://arxiv.org/pdf/1905.01233v2.pdf",
+  "html_url": "https://arxiv.org/abs/1905.01233v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:55:56Z",
+  "is_verified": "not_verified_yet"
+}

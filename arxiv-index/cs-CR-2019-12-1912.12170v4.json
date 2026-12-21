@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1912.12170v4",
+  "arxiv_id_base": "1912.12170",
+  "version": 4,
+  "title": "Mitigating large adversarial perturbations on X-MAS (X minus Moving Averaged Samples)",
+  "authors": [
+    "Woohyung Chun",
+    "Sung-Min Hong",
+    "Junho Huh",
+    "Inyup Kang"
+  ],
+  "abstract": "We propose the scheme that mitigates the adversarial perturbation $ε$ on the adversarial example $X_{adv}$ ($=$ $X$ $\\pm$ $ε$, $X$ is a benign sample) by subtracting the estimated perturbation $\\hatε$ from $X$ $+$ $ε$ and adding $\\hatε$ to $X$ $-$ $ε$. The estimated perturbation $\\hatε$ comes from the difference between $X_{adv}$ and its moving-averaged outcome $W_{avg}*X_{adv}$ where $W_{avg}$ is $N \\times N$ moving average kernel that all the coefficients are one. Usually, the adjacent samples of an image are close to each other such that we can let $X$ $\\approx$ $W_{avg}*X$ (naming this relation after X-MAS[X minus Moving Averaged Samples]). By doing that, we can make the estimated perturbation $\\hatε$ falls within the range of $ε$. The scheme is also extended to do the multi-level mitigation by configuring the mitigated adversarial example $X_{adv}$ $\\pm$ $\\hatε$ as a new adversarial example to be mitigated. The multi-level mitigation gets $X_{adv}$ closer to $X$ with a smaller (i.e. mitigated) perturbation than original unmitigated perturbation by setting the moving averaged adversarial sample $W_{avg} * X_{adv}$ (which has the smaller perturbation than $X_{adv}$ if $X$ $\\approx$ $W_{avg}*X$) as the boundary condition that the multi-level mitigation cannot cross over (i.e. decreasing $ε$ cannot go below and increasing $ε$ cannot go beyond). With the multi-level mitigation, we can get high prediction accuracies even in the adversarial example having a large perturbation (i.e. $ε$ $>$ $16$). The proposed scheme is evaluated with adversarial examples crafted by the FGSM (Fast Gradient Sign Method) based attacks on ResNet-50 trained with ImageNet dataset.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2019-12-19T22:37:12Z",
+  "updated": "2020-01-23T14:16:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "X-MAS is the essential condition for the proposed mitigation as well as human beings. The codes and data for evaluation are available in https://github.com/stonylinux/mitigating_large_adversarial_perturbations_on_X-MAS",
+  "abs_url": "https://arxiv.org/abs/1912.12170v4",
+  "pdf_url": "https://arxiv.org/pdf/1912.12170v4.pdf",
+  "html_url": "https://arxiv.org/abs/1912.12170v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:05:31Z",
+  "is_verified": "not_verified_yet"
+}

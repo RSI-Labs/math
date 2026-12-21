@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1702.00719v2",
+  "arxiv_id_base": "1702.00719",
+  "version": 2,
+  "title": "Intel MPX Explained: An Empirical Study of Intel MPX and Software-based Bounds Checking Approaches",
+  "authors": [
+    "Oleksii Oleksenko",
+    "Dmitrii Kuvaiskii",
+    "Pramod Bhatotia",
+    "Pascal Felber",
+    "Christof Fetzer"
+  ],
+  "abstract": "Memory-safety violations are a prevalent cause of both reliability and security vulnerabilities in systems software written in unsafe languages like C/C++. Unfortunately, all the existing software-based solutions to this problem exhibit high performance overheads preventing them from wide adoption in production runs. To address this issue, Intel recently released a new ISA extension - Memory Protection Extensions (Intel MPX), a hardware-assisted full-stack solution to protect against memory safety violations. In this work, we perform an exhaustive study of the Intel MPX architecture to understand its advantages and caveats. We base our study along three dimensions: (a) performance overheads, (b) security guarantees, and (c) usability issues. To put our results in perspective, we compare Intel MPX with three prominent software-based approaches: (1) trip-wire - AddressSanitizer, (2) object-based - SAFECode, and (3) pointer-based - SoftBound. Our main conclusion is that Intel MPX is a promising technique that is not yet practical for widespread adoption. Intel MPX's performance overheads are still high (roughly 50% on average), and the supporting infrastructure has bugs which may cause compilation or runtime errors. Moreover, we showcase the design limitations of Intel MPX: it cannot detect temporal errors, may have false positives and false negatives in multithreaded code, and its restrictions on memory layout require substantial code changes for some programs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2017-02-02T15:51:40Z",
+  "updated": "2017-06-16T09:05:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1702.00719v2",
+  "pdf_url": "https://arxiv.org/pdf/1702.00719v2.pdf",
+  "html_url": "https://arxiv.org/abs/1702.00719v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:34:49Z",
+  "is_verified": "not_verified_yet"
+}

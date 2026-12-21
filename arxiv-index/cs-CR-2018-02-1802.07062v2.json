@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1802.07062v2",
+  "arxiv_id_base": "1802.07062",
+  "version": 2,
+  "title": "KASR: A Reliable and Practical Approach to Attack Surface Reduction of Commodity OS Kernels",
+  "authors": [
+    "Zhi Zhang",
+    "Yueqiang Cheng",
+    "Surya Nepal",
+    "Dongxi Liu",
+    "Qingni Shen",
+    "Fethi Rabhi"
+  ],
+  "abstract": "Commodity OS kernels have broad attack surfaces due to the large code base and the numerous features such as device drivers. For a real-world use case (e.g., an Apache Server), many kernel services are unused and only a small amount of kernel code is used. Within the used code, a certain part is invoked only at runtime while the rest are executed at startup and/or shutdown phases in the kernel's lifetime run. In this paper, we propose a reliable and practical system, named KASR, which transparently reduces attack surfaces of commodity OS kernels at runtime without requiring their source code. The KASR system, residing in a trusted hypervisor, achieves the attack surface reduction through a two-step approach: (1) reliably depriving unused code of executable permissions, and (2) transparently segmenting used code and selectively activating them. We implement a prototype of KASR on Xen-4.8.2 hypervisor and evaluate its security effectiveness on Linux kernel-4.4.0-87-generic. Our evaluation shows that KASR reduces the kernel attack surface by 64% and trims off 40% of CVE vulnerabilities. Besides, KASR successfully detects and blocks all 6 real-world kernel rootkits. We measure its performance overhead with three benchmark tools (i.e., SPECINT, httperf and bonnie++). The experimental results indicate that KASR imposes less than 1% performance overhead (compared to an unmodified Xen hypervisor) on all the benchmarks.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-02-20T11:08:31Z",
+  "updated": "2018-11-29T22:55:38Z",
+  "doi": "10.1007/978-3-030-00470-5_32",
+  "journal_ref": null,
+  "comments": "The work has been accepted at the 21st International Symposium on Research in Attacks, Intrusions, and Defenses 2018",
+  "abs_url": "https://arxiv.org/abs/1802.07062v2",
+  "pdf_url": "https://arxiv.org/pdf/1802.07062v2.pdf",
+  "html_url": "https://arxiv.org/abs/1802.07062v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:42:21Z",
+  "is_verified": "not_verified_yet"
+}

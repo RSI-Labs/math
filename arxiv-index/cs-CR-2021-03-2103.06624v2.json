@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2103.06624v2",
+  "arxiv_id_base": "2103.06624",
+  "version": 2,
+  "title": "Beta-CROWN: Efficient Bound Propagation with Per-neuron Split Constraints for Complete and Incomplete Neural Network Robustness Verification",
+  "authors": [
+    "Shiqi Wang",
+    "Huan Zhang",
+    "Kaidi Xu",
+    "Xue Lin",
+    "Suman Jana",
+    "Cho-Jui Hsieh",
+    "J. Zico Kolter"
+  ],
+  "abstract": "Bound propagation based incomplete neural network verifiers such as CROWN are very efficient and can significantly accelerate branch-and-bound (BaB) based complete verification of neural networks. However, bound propagation cannot fully handle the neuron split constraints introduced by BaB commonly handled by expensive linear programming (LP) solvers, leading to loose bounds and hurting verification efficiency. In this work, we develop $β$-CROWN, a new bound propagation based method that can fully encode neuron splits via optimizable parameters $β$ constructed from either primal or dual space. When jointly optimized in intermediate layers, $β$-CROWN generally produces better bounds than typical LP verifiers with neuron split constraints, while being as efficient and parallelizable as CROWN on GPUs. Applied to complete robustness verification benchmarks, $β$-CROWN with BaB is up to three orders of magnitude faster than LP-based BaB methods, and is notably faster than all existing approaches while producing lower timeout rates. By terminating BaB early, our method can also be used for efficient incomplete verification. We consistently achieve higher verified accuracy in many settings compared to powerful incomplete verifiers, including those based on convex barrier breaking techniques. Compared to the typically tightest but very costly semidefinite programming (SDP) based incomplete verifiers, we obtain higher verified accuracy with three orders of magnitudes less verification time. Our algorithm empowered the $α,\\!β$-CROWN (alpha-beta-CROWN) verifier, the winning tool in VNN-COMP 2021. Our code is available at http://PaperCode.cc/BetaCROWN",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2021-03-11T11:56:54Z",
+  "updated": "2021-10-31T22:51:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Shiqi Wang, Huan Zhang and Kaidi Xu contributed equally. Accepted by NeurIPS 2021",
+  "abs_url": "https://arxiv.org/abs/2103.06624v2",
+  "pdf_url": "https://arxiv.org/pdf/2103.06624v2.pdf",
+  "html_url": "https://arxiv.org/abs/2103.06624v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:25:37Z",
+  "is_verified": "not_verified_yet"
+}

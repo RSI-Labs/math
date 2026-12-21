@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2012.01968v1",
+  "arxiv_id_base": "2012.01968",
+  "version": 1,
+  "title": "Accelerating Number Theoretic Transformations for Bootstrappable Homomorphic Encryption on GPUs",
+  "authors": [
+    "Sangpyo Kim",
+    "Wonkyung Jung",
+    "Jaiyoung Park",
+    "Jung Ho Ahn"
+  ],
+  "abstract": "Homomorphic encryption (HE) draws huge attention as it provides a way of privacy-preserving computations on encrypted messages. Number Theoretic Transform (NTT), a specialized form of Discrete Fourier Transform (DFT) in the finite field of integers, is the key algorithm that enables fast computation on encrypted ciphertexts in HE. Prior works have accelerated NTT and its inverse transformation on a popular parallel processing platform, GPU, by leveraging DFT optimization techniques. However, these GPU-based studies lack a comprehensive analysis of the primary differences between NTT and DFT or only consider small HE parameters that have tight constraints in the number of arithmetic operations that can be performed without decryption. In this paper, we analyze the algorithmic characteristics of NTT and DFT and assess the performance of NTT when we apply the optimizations that are commonly applicable to both DFT and NTT on modern GPUs. From the analysis, we identify that NTT suffers from severe main-memory bandwidth bottleneck on large HE parameter sets. To tackle the main-memory bandwidth issue, we propose a novel NTT-specific on-the-fly root generation scheme dubbed on-the-fly twiddling (OT). Compared to the baseline radix-2 NTT implementation, after applying all the optimizations, including OT, we achieve 4.2x speedup on a modern GPU.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-12-03T14:47:03Z",
+  "updated": "2020-12-03T14:47:03Z",
+  "doi": "10.1109/IISWC50251.2020.00033",
+  "journal_ref": null,
+  "comments": "12 pages, 13 figures, to appear in IISWC 2020",
+  "abs_url": "https://arxiv.org/abs/2012.01968v1",
+  "pdf_url": "https://arxiv.org/pdf/2012.01968v1.pdf",
+  "html_url": "https://arxiv.org/abs/2012.01968v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:21:09Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1905.05726v1",
+  "arxiv_id_base": "1905.05726",
+  "version": 1,
+  "title": "ZombieLoad: Cross-Privilege-Boundary Data Sampling",
+  "authors": [
+    "Michael Schwarz",
+    "Moritz Lipp",
+    "Daniel Moghimi",
+    "Jo Van Bulck",
+    "Julian Stecklina",
+    "Thomas Prescher",
+    "Daniel Gruss"
+  ],
+  "abstract": "In early 2018, Meltdown first showed how to read arbitrary kernel memory from user space by exploiting side-effects from transient instructions. While this attack has been mitigated through stronger isolation boundaries between user and kernel space, Meltdown inspired an entirely new class of fault-driven transient execution attacks. Particularly, over the past year, Meltdown-type attacks have been extended to not only leak data from the L1 cache but also from various other microarchitectural structures, including the FPU register file and store buffer. In this paper, we present the ZombieLoad attack which uncovers a novel Meltdown-type effect in the processor's previously unexplored fill-buffer logic. Our analysis shows that faulting load instructions (i.e., loads that have to be re-issued for either architectural or microarchitectural reasons) may transiently dereference unauthorized destinations previously brought into the fill buffer by the current or a sibling logical CPU. Hence, we report data leakage of recently loaded stale values across logical cores. We demonstrate ZombieLoad's effectiveness in a multitude of practical attack scenarios across CPU privilege rings, OS processes, virtual machines, and SGX enclaves. We discuss both short and long-term mitigation approaches and arrive at the conclusion that disabling hyperthreading is the only possible workaround to prevent this extremely powerful attack on current processors.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-05-14T17:14:37Z",
+  "updated": "2019-05-14T17:14:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1905.05726v1",
+  "pdf_url": "https://arxiv.org/pdf/1905.05726v1.pdf",
+  "html_url": "https://arxiv.org/abs/1905.05726v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:56:22Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1803.00169v1",
+  "arxiv_id_base": "1803.00169",
+  "version": 1,
+  "title": "The Effect of Instruction Padding on SFI Overhead",
+  "authors": [
+    "Navid Emamdoost",
+    "Stephen McCamant"
+  ],
+  "abstract": "Software-based fault isolation (SFI) is a technique to isolate a potentially faulty or malicious software module from the rest of a system using instruction-level rewriting. SFI implementations on CISC architectures, including Google Native Client, use instruction padding to enforce an address layout invariant and restrict control flow. However this padding decreases code density and imposes runtime overhead. We analyze this overhead, and show that it can be reduced by allowing some execution of overlapping instructions, as long as those overlapping instructions are still safe according to the original per-instruction policy. We implemented this change for both 32-bit and 64-bit x86 versions of Native Client, and analyzed why the performance benefit is higher on 32-bit. The optimization leads to a consistent decrease in the number of instructions executed and savings averaging 8.6% in execution time (over compatible benchmarks from SPECint2006) for x86-32. We describe how to modify the validation algorithm to check the more permissive policy, and extend a machine-checked Coq proof to confirm that the system's security is preserved.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2018-03-01T02:12:53Z",
+  "updated": "2018-03-01T02:12:53Z",
+  "doi": "10.14722/bar.2018.23021",
+  "journal_ref": null,
+  "comments": "NDSS Workshop on Binary Analysis Research, February 2018",
+  "abs_url": "https://arxiv.org/abs/1803.00169v1",
+  "pdf_url": "https://arxiv.org/pdf/1803.00169v1.pdf",
+  "html_url": "https://arxiv.org/abs/1803.00169v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:42:47Z",
+  "is_verified": "not_verified_yet"
+}

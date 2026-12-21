@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2211.01579v3",
+  "arxiv_id_base": "2211.01579",
+  "version": 3,
+  "title": "Data-free Defense of Black Box Models Against Adversarial Attacks",
+  "authors": [
+    "Gaurav Kumar Nayak",
+    "Inder Khatri",
+    "Ruchit Rawal",
+    "Anirban Chakraborty"
+  ],
+  "abstract": "Several companies often safeguard their trained deep models (i.e., details of architecture, learnt weights, training details etc.) from third-party users by exposing them only as black boxes through APIs. Moreover, they may not even provide access to the training data due to proprietary reasons or sensitivity concerns. In this work, we propose a novel defense mechanism for black box models against adversarial attacks in a data-free set up. We construct synthetic data via generative model and train surrogate network using model stealing techniques. To minimize adversarial contamination on perturbed samples, we propose 'wavelet noise remover' (WNR) that performs discrete wavelet decomposition on input images and carefully select only a few important coefficients determined by our 'wavelet coefficient selection module' (WCSM). To recover the high-frequency content of the image after noise removal via WNR, we further train a 'regenerator' network with an objective to retrieve the coefficients such that the reconstructed image yields similar to original predictions on the surrogate model. At test time, WNR combined with trained regenerator network is prepended to the black box network, resulting in a high boost in adversarial accuracy. Our method improves the adversarial accuracy on CIFAR-10 by 38.98% and 32.01% on state-of-the-art Auto Attack compared to baseline, even when the attacker uses surrogate architecture (Alexnet-half and Alexnet) similar to the black box architecture (Alexnet) with same model stealing strategy as defender. The code is available at https://github.com/vcl-iisc/data-free-black-box-defense",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-11-03T04:19:27Z",
+  "updated": "2024-03-28T10:53:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "CVPR Workshop (Under Review)",
+  "abs_url": "https://arxiv.org/abs/2211.01579v3",
+  "pdf_url": "https://arxiv.org/pdf/2211.01579v3.pdf",
+  "html_url": "https://arxiv.org/abs/2211.01579v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:56:49Z",
+  "is_verified": "not_verified_yet"
+}

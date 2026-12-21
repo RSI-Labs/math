@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2203.02833v2",
+  "arxiv_id_base": "2203.02833",
+  "version": 2,
+  "title": "Tabula: Efficiently Computing Nonlinear Activation Functions for Secure Neural Network Inference",
+  "authors": [
+    "Maximilian Lam",
+    "Michael Mitzenmacher",
+    "Vijay Janapa Reddi",
+    "Gu-Yeon Wei",
+    "David Brooks"
+  ],
+  "abstract": "Multiparty computation approaches to secure neural network inference commonly rely on garbled circuits for securely executing nonlinear activation functions. However, garbled circuits require excessive communication between server and client, impose significant storage overheads, and incur large runtime penalties. To reduce these costs, we propose an alternative to garbled circuits: Tabula, an algorithm based on secure lookup tables. Our approach precomputes lookup tables during an offline phase that contains the result of all possible nonlinear function calls. Because these tables incur exponential storage costs in the number of operands and the precision of the input values, we use quantization to reduce these storage costs to make this approach practical. This enables an online phase where securely computing the result of a nonlinear function requires just a single round of communication, with communication cost equal to twice the number of bits of the input to the nonlinear function. In practice our approach costs 2 bytes of communication per nonlinear function call in the online phase. Compared to garbled circuits with 8-bit quantized inputs, when computing individual nonlinear functions during the online phase, experiments show Tabula with 8-bit activations uses between $280$-$560 \\times$ less communication, is over $100\\times$ faster, and uses a comparable (within a factor of 2) amount of storage; compared against other state-of-the-art protocols Tabula achieves greater than $40\\times$ communication reduction. This leads to significant performance gains over garbled circuits with quantized inputs during the online phase of secure inference of neural networks: Tabula reduces end-to-end inference communication by up to $9 \\times$ and achieves an end-to-end inference speedup of up to $50 \\times$, while imposing comparable storage and offline preprocessing costs.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-03-05T23:26:06Z",
+  "updated": "2024-06-16T23:24:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2203.02833v2",
+  "pdf_url": "https://arxiv.org/pdf/2203.02833v2.pdf",
+  "html_url": "https://arxiv.org/abs/2203.02833v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:43:38Z",
+  "is_verified": "not_verified_yet"
+}

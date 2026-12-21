@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2106.15387v1",
+  "arxiv_id_base": "2106.15387",
+  "version": 1,
+  "title": "undeSErVed trust: Exploiting Permutation-Agnostic Remote Attestation",
+  "authors": [
+    "Luca Wilke",
+    "Jan Wichelmann",
+    "Florian Sieck",
+    "Thomas Eisenbarth"
+  ],
+  "abstract": "The ongoing trend of moving data and computation to the cloud is met with concerns regarding privacy and protection of intellectual property. Cloud Service Providers (CSP) must be fully trusted to not tamper with or disclose processed data, hampering adoption of cloud services for many sensitive or critical applications. As a result, CSPs and CPU manufacturers are rushing to find solutions for secure outsourced computation in the Cloud. While enclaves, like Intel SGX, are strongly limited in terms of throughput and size, AMD's Secure Encrypted Virtualization (SEV) offers hardware support for transparently protecting code and data of entire VMs, thus removing the performance, memory and software adaption barriers of enclaves. Through attestation of boot code integrity and means for securely transferring secrets into an encrypted VM, CSPs are effectively removed from the list of trusted entities. There have been several attacks on the security of SEV, by abusing I/O channels to encrypt and decrypt data, or by moving encrypted code blocks at runtime. Yet, none of these attacks have targeted the attestation protocol, the core of the secure computing environment created by SEV. We show that the current attestation mechanism of Zen 1 and Zen 2 architectures has a significant flaw, allowing us to manipulate the loaded code without affecting the attestation outcome. An attacker may abuse this weakness to inject arbitrary code at startup -- and thus take control over the entire VM execution, without any indication to the VM's owner. Our attack primitives allow the attacker to do extensive modifications to the bootloader and the operating system, like injecting spy code or extracting secret data. We present a full end-to-end attack, from the initial exploit to leaking the key of the encrypted disk image during boot, giving the attacker unthrottled access to all of the VM's persistent data.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-06-29T13:17:27Z",
+  "updated": "2021-06-29T13:17:27Z",
+  "doi": "10.1109/SPW53761.2021.00064",
+  "journal_ref": "2021 IEEE Security and Privacy Workshops (SPW), Year 2021, Pages 456-466",
+  "comments": "11 pages, 5 figures, accepted at WOOT 2021, proceedings not yet published",
+  "abs_url": "https://arxiv.org/abs/2106.15387v1",
+  "pdf_url": "https://arxiv.org/pdf/2106.15387v1.pdf",
+  "html_url": "https://arxiv.org/abs/2106.15387v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:31:34Z",
+  "is_verified": "not_verified_yet"
+}

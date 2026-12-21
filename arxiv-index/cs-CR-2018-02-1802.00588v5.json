@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1802.00588v5",
+  "arxiv_id_base": "1802.00588",
+  "version": 5,
+  "title": "When Good Components Go Bad: Formally Secure Compilation Despite Dynamic Compromise",
+  "authors": [
+    "Carmine Abate",
+    "Arthur Azevedo de Amorim",
+    "Roberto Blanco",
+    "Ana Nora Evans",
+    "Guglielmo Fachini",
+    "Catalin Hritcu",
+    "Théo Laurent",
+    "Benjamin C. Pierce",
+    "Marco Stronati",
+    "Jérémy Thibault",
+    "Andrew Tolmach"
+  ],
+  "abstract": "We propose a new formal criterion for evaluating secure compilation schemes for unsafe languages, expressing end-to-end security guarantees for software components that may become compromised after encountering undefined behavior---for example, by accessing an array out of bounds. Our criterion is the first to model dynamic compromise in a system of mutually distrustful components with clearly specified privileges. It articulates how each component should be protected from all the others---in particular, from components that have encountered undefined behavior and become compromised. Each component receives secure compilation guarantees---in particular, its internal invariants are protected from compromised components---up to the point when this component itself becomes compromised, after which we assume an attacker can take complete control and use this component's privileges to attack other components. More precisely, a secure compilation chain must ensure that a dynamically compromised component cannot break the safety properties of the system at the target level any more than an arbitrary attacker-controlled component (with the same interface and privileges, but without undefined behaviors) already could at the source level. To illustrate the model, we construct a secure compilation chain for a small unsafe language with buffers, procedures, and components, targeting a simple abstract machine with built-in compartmentalization. We give a machine-checked proof in Coq that this compiler satisfies our secure compilation criterion. Finally, we show that the protection guarantees offered by the compartmentalized abstract machine can be achieved at the machine-code level using either software fault isolation or a tag-based reference monitor.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-02-02T07:51:13Z",
+  "updated": "2019-11-29T18:53:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "CCS paper with significant improvement of the proofs, first step towards a journal version",
+  "abs_url": "https://arxiv.org/abs/1802.00588v5",
+  "pdf_url": "https://arxiv.org/pdf/1802.00588v5.pdf",
+  "html_url": "https://arxiv.org/abs/1802.00588v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:41:54Z",
+  "is_verified": "not_verified_yet"
+}

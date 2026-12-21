@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1912.12363v1",
+  "arxiv_id_base": "1912.12363",
+  "version": 1,
+  "title": "TASE: Reducing latency of symbolic execution with transactional memory",
+  "authors": [
+    "Adam Humphries",
+    "Kartik Cating-Subramanian",
+    "Michael K. Reiter"
+  ],
+  "abstract": "We present the design and implementation of a tool called TASE that uses transactional memory to reduce the latency of symbolic-execution applications with small amounts of symbolic state. Execution paths are executed natively while operating on concrete values, and only when execution encounters symbolic values (or modeled functions) is native execution suspended and interpretation begun. Execution then returns to its native mode when symbolic values are no longer encountered. The key innovations in the design of TASE are a technique for amortizing the cost of checking whether values are symbolic over few instructions, and the use of hardware-supported transactional memory (TSX) to implement native execution that rolls back with no effect when use of a symbolic value is detected (perhaps belatedly). We show that TASE has the potential to dramatically improve some latency-sensitive applications of symbolic execution, such as methods to verify the behavior of a client in a client-server application.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-12-27T23:18:55Z",
+  "updated": "2019-12-27T23:18:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 7 figures",
+  "abs_url": "https://arxiv.org/abs/1912.12363v1",
+  "pdf_url": "https://arxiv.org/pdf/1912.12363v1.pdf",
+  "html_url": "https://arxiv.org/abs/1912.12363v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:05:31Z",
+  "is_verified": "not_verified_yet"
+}

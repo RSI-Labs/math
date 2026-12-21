@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2212.07899v1",
+  "arxiv_id_base": "2212.07899",
+  "version": 1,
+  "title": "On (the Lack of) Code Confidentiality in Trusted Execution Environments",
+  "authors": [
+    "Ivan Puddu",
+    "Moritz Schneider",
+    "Daniele Lain",
+    "Stefano Boschetto",
+    "Srdjan Čapkun"
+  ],
+  "abstract": "Trusted Execution Environments (TEEs) have been proposed as a solution to protect code confidentiality in scenarios where computation is outsourced to an untrusted operator. We study the resilience of such solutions to side-channel attacks in two commonly deployed scenarios: when a confidential code is a native binary that is shipped and executed within a TEE and when the confidential code is an intermediate representation (IR) executed on top of a runtime within a TEE. We show that executing IR code such as WASM bytecode on a runtime executing in a TEE leaks most IR instructions with high accuracy and therefore reveals the confidential code. Contrary to IR execution, native execution is much less susceptible to leakage and largely resists even the most powerful side-channel attacks. We evaluate native execution leakage in Intel SGX and AMD SEV and experimentally demonstrate end-to-end instruction extraction on Intel SGX, with WASM bytecode as IR executed within WAMR, a hybrid between a JIT compiler and interpreter developed by Intel. Our experiments show that IR code leakage from such systems is practical and therefore question the security claims of several commercial solutions which rely on TEEs+WASM for code confidentiality.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-12-15T15:35:08Z",
+  "updated": "2022-12-15T15:35:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2212.07899v1",
+  "pdf_url": "https://arxiv.org/pdf/2212.07899v1.pdf",
+  "html_url": "https://arxiv.org/abs/2212.07899v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:59:24Z",
+  "is_verified": "not_verified_yet"
+}

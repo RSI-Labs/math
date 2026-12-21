@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1807.05843v6",
+  "arxiv_id_base": "1807.05843",
+  "version": 6,
+  "title": "oo7: Low-overhead Defense against Spectre Attacks via Program Analysis",
+  "authors": [
+    "Guanhua Wang",
+    "Sudipta Chattopadhyay",
+    "Ivan Gotovchits",
+    "Tulika Mitra",
+    "Abhik Roychoudhury"
+  ],
+  "abstract": "The Spectre vulnerability in modern processors has been widely reported. The key insight in this vulnerability is that speculative execution in processors can be misused to access the secrets. Subsequently, even though the speculatively executed instructions are squashed, the secret may linger in micro-architectural states such as cache, and can potentially be accessed by an attacker via side channels. In this paper, we propose oo7, a static analysis approach that can mitigate Spectre attacks by detecting potentially vulnerable code snippets in program binaries and protecting them against the attack by patching them. Our key contribution is to balance the concerns of effectiveness, analysis time and run-time overheads. We employ control flow extraction, taint analysis, and address analysis to detect tainted conditional branches and speculative memory accesses. oo7 can detect all fifteen purpose-built Spectre-vulnerable code patterns, whereas Microsoft compiler with Spectre mitigation option can only detect two of them. We also report the results of a large-scale study on applying oo7 to over 500 program binaries (average binary size 261 KB) from different real-world projects. We protect programs against Spectre attack by selectively inserting fences only at vulnerable conditional branches to prevent speculative execution. Our approach is experimentally observed to incur around 5.9% performance overheads on SPECint benchmarks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-07-16T13:23:17Z",
+  "updated": "2019-11-12T12:39:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in IEEE Transactions on Software Engineering, 2020",
+  "abs_url": "https://arxiv.org/abs/1807.05843v6",
+  "pdf_url": "https://arxiv.org/pdf/1807.05843v6.pdf",
+  "html_url": "https://arxiv.org/abs/1807.05843v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:46:26Z",
+  "is_verified": "not_verified_yet"
+}

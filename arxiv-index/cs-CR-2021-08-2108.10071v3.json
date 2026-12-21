@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2108.10071v3",
+  "arxiv_id_base": "2108.10071",
+  "version": 3,
+  "title": "Elysium: Context-Aware Bytecode-Level Patching to Automatically Heal Vulnerable Smart Contracts",
+  "authors": [
+    "Christof Ferreira Torres",
+    "Hugo Jonker",
+    "Radu State"
+  ],
+  "abstract": "Fixing bugs is easiest by patching source code. However, source code is not always available: only 0.3% of the ~49M smart contracts that are currently deployed on Ethereum have their source code publicly available. Moreover, since contracts may call functions from other contracts, security flaws in closed-source contracts may affect open-source contracts as well. However, current state-of-the-art approaches that operate on closed-source contracts (i.e., EVM bytecode), such as EVMPatch and SmartShield, make use of purely hard-coded templates that leverage fix patching patterns. As a result, they cannot dynamically adapt to the bytecode that is being patched, which severely limits their flexibility and scalability. For instance, when patching integer overflows using hard-coded templates, a particular patch template needs to be employed as the bounds to be checked are different for each integer size. In this paper, we propose Elysium, a scalable approach towards automatic smart contract repair at the bytecode level. Elysium combines template-based and semantic-based patching by inferring context information from bytecode. Elysium is currently able to patch 7 different types of vulnerabilities in smart contracts automatically and can easily be extended with new templates and new bug-finding tools. We evaluate its effectiveness and correctness using 3 different datasets by replaying more than 500K transactions on patched contracts. We find that Elysium outperforms existing tools by patching at least 30% more contracts correctly. Finally, we also compare the overhead of Elysium in terms of deployment and transaction cost. In comparison to other tools, we find that generally Elysium minimizes the runtime cost (i.e., transaction cost) up to a factor of 1.7, for only a marginally higher deployment cost, where deployment cost is a one-time cost as compared to the runtime cost.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-08-23T11:10:30Z",
+  "updated": "2022-07-04T20:59:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2108.10071v3",
+  "pdf_url": "https://arxiv.org/pdf/2108.10071v3.pdf",
+  "html_url": "https://arxiv.org/abs/2108.10071v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:33:47Z",
+  "is_verified": "not_verified_yet"
+}

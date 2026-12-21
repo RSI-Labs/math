@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1902.05135v1",
+  "arxiv_id_base": "1902.05135",
+  "version": 1,
+  "title": "A Low-overhead Kernel Object Monitoring Approach for Virtual Machine Introspection",
+  "authors": [
+    "Dongyang Zhan",
+    "Huhua Li",
+    "Lin Ye",
+    "Hongli Zhang",
+    "Binxing Fang",
+    "Xiaojiang Du"
+  ],
+  "abstract": "Monitoring kernel object modification of virtual machine is widely used by virtual-machine-introspection-based security monitors to protect virtual machines in cloud computing, such as monitoring dentry objects to intercept file operations, etc. However, most of the current virtual machine monitors, such as KVM and Xen, only support page-level monitoring, because the Intel EPT technology can only monitor page privilege. If the out-of-virtual-machine security tools want to monitor some kernel objects, they need to intercept the operation of the whole memory page. Since there are some other objects stored in the monitored pages, the modification of them will also trigger the monitor. Therefore, page-level memory monitor usually introduces overhead to related kernel services of the target virtual machine. In this paper, we propose a low-overhead kernel object monitoring approach to reduce the overhead caused by page-level monitor. The core idea is to migrate the target kernel objects to a protected memory area and then to monitor the corresponding new memory pages. Since the new pages only contain the kernel objects to be monitored, other kernel objects will not trigger our monitor. Therefore, our monitor will not introduce runtime overhead to the related kernel service. The experimental results show that our system can monitor target kernel objects effectively only with very low overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-02-13T21:15:46Z",
+  "updated": "2019-02-13T21:15:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1902.05135v1",
+  "pdf_url": "https://arxiv.org/pdf/1902.05135v1.pdf",
+  "html_url": "https://arxiv.org/abs/1902.05135v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:53:14Z",
+  "is_verified": "not_verified_yet"
+}

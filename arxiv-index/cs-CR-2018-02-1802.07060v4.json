@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1802.07060v4",
+  "arxiv_id_base": "1802.07060",
+  "version": 4,
+  "title": "CATTmew: Defeating Software-only Physical Kernel Isolation",
+  "authors": [
+    "Yueqiang Cheng",
+    "Zhi Zhang",
+    "Surya Nepal",
+    "Zhi Wang"
+  ],
+  "abstract": "All the state-of-the-art rowhammer attacks can break the MMU-enforced inter-domain isolation because the physical memory owned by each domain is adjacent to each other. To mitigate these attacks, physical domain isolation, introduced by CATT, physically separates each domain by dividing the physical memory into multiple partitions and keeping each partition occupied by only one domain. CATT implemented physical kernel isolation as the first generic and practical software-only defense to protect kernel from being rowhammered as kernel is one of the most appealing targets. In this paper, we develop a novel exploit that could effectively defeat the physical kernel isolation and gain both root and kernel privileges. Our exploit can work without exhausting the page cache or the system memory, or relying on the information of the virtual-to-physical address mapping. The exploit is motivated by our key observation that the modern OSes have double-owned kernel buffers (e.g., video buffers and SCSI Generic buffers) owned concurrently by the kernel and user domains. The existence of such buffers invalidates the physical kernel isolation and makes the rowhammer-based attack possible again. Existing conspicuous rowhammer attacks achieving the root/kernel privilege escalation exhaust the page cache or even the whole system memory. Instead, we propose a new technique, named memory ambush. It is able to place the hammerable double-owned kernel buffers physically adjacent to the target objects (e.g., page tables) with only a small amount of memory. As a result, our exploit is stealthier and has fewer memory footprints. We also replace the inefficient rowhammer algorithm that blindly picks up addresses to hammer with an efficient one. Our algorithm selects suitable addresses based on an existing timing channel.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-02-20T11:05:42Z",
+  "updated": "2019-10-21T06:38:32Z",
+  "doi": "10.1109/TDSC.2019.2946816",
+  "journal_ref": null,
+  "comments": "Preprint of the work accepted at the IEEE Transactions on Dependable and Secure Computing 2019",
+  "abs_url": "https://arxiv.org/abs/1802.07060v4",
+  "pdf_url": "https://arxiv.org/pdf/1802.07060v4.pdf",
+  "html_url": "https://arxiv.org/abs/1802.07060v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:42:21Z",
+  "is_verified": "not_verified_yet"
+}

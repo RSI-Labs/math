@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2006.13353v1",
+  "arxiv_id_base": "2006.13353",
+  "version": 1,
+  "title": "CacheOut: Leaking Data on Intel CPUs via Cache Evictions",
+  "authors": [
+    "Stephan van Schaik",
+    "Marina Minkin",
+    "Andrew Kwong",
+    "Daniel Genkin",
+    "Yuval Yarom"
+  ],
+  "abstract": "Recent transient-execution attacks, such as RIDL, Fallout, and ZombieLoad, demonstrated that attackers can leak information while it transits through microarchitectural buffers. Named Microarchitectural Data Sampling (MDS) by Intel, these attacks are likened to \"drinking from the firehose\", as the attacker has little control over what data is observed and from what origin. Unable to prevent the buffers from leaking, Intel issued countermeasures via microcode updates that overwrite the buffers when the CPU changes security domains. In this work we present CacheOut, a new microarchitectural attack that is capable of bypassing Intel's buffer overwrite countermeasures. We observe that as data is being evicted from the CPU's L1 cache, it is often transferred back to the leaky CPU buffers where it can be recovered by the attacker. CacheOut improves over previous MDS attacks by allowing the attacker to choose which data to leak from the CPU's L1 cache, as well as which part of a cache line to leak. We demonstrate that CacheOut can leak information across multiple security boundaries, including those between processes, virtual machines, user and kernel space, and from SGX enclaves.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-06-23T21:56:39Z",
+  "updated": "2020-06-23T21:56:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2006.13353v1",
+  "pdf_url": "https://arxiv.org/pdf/2006.13353v1.pdf",
+  "html_url": "https://arxiv.org/abs/2006.13353v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:13:41Z",
+  "is_verified": "not_verified_yet"
+}

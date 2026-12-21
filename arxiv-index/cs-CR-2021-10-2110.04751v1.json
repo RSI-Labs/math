@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.04751v1",
+  "arxiv_id_base": "2110.04751",
+  "version": 1,
+  "title": "Dynamic Process Isolation",
+  "authors": [
+    "Martin Schwarzl",
+    "Pietro Borrello",
+    "Andreas Kogler",
+    "Kenton Varda",
+    "Thomas Schuster",
+    "Daniel Gruss",
+    "Michael Schwarz"
+  ],
+  "abstract": "In the quest for efficiency and performance, edge-computing providers eliminate isolation boundaries between tenants, such as strict process isolation, and instead let them compute in a more lightweight multi-threaded single-process design. Edge-computing providers support a high number of tenants per machine to reduce the physical distance to customers without requiring a large number of machines. Isolation is provided by sandboxing mechanisms, e.g., tenants can only run sandboxed V8 JavaScript code. While this is as secure as a sandbox for software vulnerabilities, microarchitectural attacks can bypass these sandboxes. In this paper, we show that it is possible to mount a Spectre attack on such a restricted environment, leaking secrets from co-located tenants. Cloudflare Workers is one of the top three edge-computing solutions and handles millions of HTTP requests per second worldwide across tens of thousands of web sites every day. We demonstrate a remote Spectre attack using amplification techniques in combination with a remote timing server, which is capable of leaking 120 bit/h. This motivates our main contribution, Dynamic Process Isolation, a process isolation mechanism that only isolates suspicious worker scripts following a detection mechanism. In the worst case of only false positives, Dynamic Process Isolation simply degrades to process isolation. Our proof-of-concept implementation augments a real-world cloud infrastructure framework, Cloudflare Workers, which is used in production at large scale. With a false-positive rate of only 0.61%, we demonstrate that our solution vastly outperforms strict process isolation in terms of performance. In our security evaluation, we show that Dynamic Process Isolation statistically provides the same security guarantees as strict process isolation, fully mitigating Spectre attacks between multiple tenants.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-10-10T10:12:42Z",
+  "updated": "2021-10-10T10:12:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2110.04751v1",
+  "pdf_url": "https://arxiv.org/pdf/2110.04751v1.pdf",
+  "html_url": "https://arxiv.org/abs/2110.04751v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:36:02Z",
+  "is_verified": "not_verified_yet"
+}

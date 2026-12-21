@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2111.13525v1",
+  "arxiv_id_base": "2111.13525",
+  "version": 1,
+  "title": "CoinPrune: Shrinking Bitcoin's Blockchain Retrospectively",
+  "authors": [
+    "Roman Matzutt",
+    "Benedikt Kalde",
+    "Jan Pennekamp",
+    "Arthur Drichel",
+    "Martin Henze",
+    "Klaus Wehrle"
+  ],
+  "abstract": "Popular cryptocurrencies continue to face serious scalability issues due to their ever-growing blockchains. Thus, modern blockchain designs began to prune old blocks and rely on recent snapshots for their bootstrapping processes instead. Unfortunately, established systems are often considered incapable of adopting these improvements. In this work, we present CoinPrune, our block-pruning scheme with full Bitcoin compatibility, to revise this popular belief. CoinPrune bootstraps joining nodes via snapshots that are periodically created from Bitcoin's set of unspent transaction outputs (UTXO set). Our scheme establishes trust in these snapshots by relying on CoinPrune-supporting miners to mutually reaffirm a snapshot's correctness on the blockchain. This way, snapshots remain trustworthy even if adversaries attempt to tamper with them. Our scheme maintains its retrospective deployability by relying on positive feedback only, i.e., blocks containing invalid reaffirmations are not rejected, but invalid reaffirmations are outpaced by the benign ones created by an honest majority among CoinPrune-supporting miners. Already today, CoinPrune reduces the storage requirements for Bitcoin nodes by two orders of magnitude, as joining nodes need to fetch and process only 6 GiB instead of 271 GiB of data in our evaluation, reducing the synchronization time of powerful devices from currently 7 h to 51 min, with even larger potential drops for less powerful devices. CoinPrune is further aware of higher-level application data, i.e., it conserves otherwise pruned application data and allows nodes to obfuscate objectionable and potentially illegal blockchain content from their UTXO set and the snapshots they distribute.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-11-26T14:45:40Z",
+  "updated": "2021-11-26T14:45:40Z",
+  "doi": "10.1109/TNSM.2021.3073270",
+  "journal_ref": "in IEEE Transactions on Network and Service Management, vol. 18, no. 3, pp. 3064-3078, Sept. 2021",
+  "comments": "arXiv admin note: substantial text overlap with arXiv:2004.06911",
+  "abs_url": "https://arxiv.org/abs/2111.13525v1",
+  "pdf_url": "https://arxiv.org/pdf/2111.13525v1.pdf",
+  "html_url": "https://arxiv.org/abs/2111.13525v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:38:48Z",
+  "is_verified": "not_verified_yet"
+}

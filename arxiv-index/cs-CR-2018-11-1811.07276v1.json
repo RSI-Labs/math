@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1811.07276v1",
+  "arxiv_id_base": "1811.07276",
+  "version": 1,
+  "title": "libmpk: Software Abstraction for Intel Memory Protection Keys",
+  "authors": [
+    "Soyeon Park",
+    "Sangho Lee",
+    "Wen Xu",
+    "Hyungon Moon",
+    "Taesoo Kim"
+  ],
+  "abstract": "Intel memory protection keys (MPK) is a new hardware feature to support thread-local permission control on groups of pages without requiring modification of page tables. Unfortunately, its current hardware implementation and software supports suffer from security, scalability, and semantic-gap problems: (1) MPK is vulnerable to protection-key-use-after-free and protection-key corruption; (2) MPK does not scale due to hardware limitations; and (3) MPK is not perfectly compatible with mprotect() because it does not support permission synchronization across threads. In this paper, we propose libmpk, a software abstraction for MPK. libmpk virtualizes protection keys to eliminate the protection-key-use-after-free and protection-key corruption problems while supporting a tremendous number of memory page groups. libmpk also prevents unauthorized writes to its metadata and supports inter-thread key synchronization. We apply libmpk to three real-world applications: OpenSSL, JavaScript JIT compiler, and Memcached for memory protection and isolation. An evaluation shows that libmpk introduces negligible performance overhead (<1%) compared with insecure versions, and improves their performance by 8.1x over secure equivalents using mprotect(). The source code of libmpk will be publicly available and maintained as an open source project.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-11-18T05:19:54Z",
+  "updated": "2018-11-18T05:19:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1811.07276v1",
+  "pdf_url": "https://arxiv.org/pdf/1811.07276v1.pdf",
+  "html_url": "https://arxiv.org/abs/1811.07276v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:50:12Z",
+  "is_verified": "not_verified_yet"
+}

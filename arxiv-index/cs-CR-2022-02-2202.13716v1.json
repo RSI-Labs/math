@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2202.13716v1",
+  "arxiv_id_base": "2202.13716",
+  "version": 1,
+  "title": "SFIP: Coarse-Grained Syscall-Flow-Integrity Protection in Modern Systems",
+  "authors": [
+    "Claudio Canella",
+    "Sebastian Dorn",
+    "Daniel Gruss",
+    "Michael Schwarz"
+  ],
+  "abstract": "Growing code bases of modern applications have led to a steady increase in the number of vulnerabilities. Control-Flow Integrity (CFI) is one promising mitigation that is more and more widely deployed and prevents numerous exploits. CFI focuses purely on one security domain. That is, transitions between user space and kernel space are not protected by CFI. Furthermore, if user space CFI is bypassed, the system and kernel interfaces remain unprotected, and an attacker can run arbitrary transitions. In this paper, we introduce the concept of syscall-flow-integrity protection (SFIP) that complements the concept of CFI with integrity for user-kernel transitions. Our proof-of-concept implementation relies on static analysis during compilation to automatically extract possible syscall transitions. An application can opt-in to SFIP by providing the extracted information to the kernel for runtime enforcement. The concept is built on three fully-automated pillars: First, a syscall state machine, representing possible transitions according to a syscall digraph model. Second, a syscall-origin mapping, which maps syscalls to the locations at which they can occur. Third, an efficient enforcement of syscall-flow integrity in a modified Linux kernel. In our evaluation, we show that SFIP can be applied to large scale applications with minimal slowdowns. In a micro- and a macrobenchmark, it only introduces an overhead of 13.1% and 1.8%, respectively. In terms of security, we discuss and demonstrate its effectiveness in preventing control-flow-hijacking attacks in real-world applications. Finally, to highlight the reduction in attack surface, we perform an analysis of the state machines and syscall-origin mappings of several real-world applications. On average, SFIP decreases the number of possible transitions by 38.6% compared to seccomp and 90.9% when no protection is applied.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-02-28T12:17:32Z",
+  "updated": "2022-02-28T12:17:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2202.13716v1",
+  "pdf_url": "https://arxiv.org/pdf/2202.13716v1.pdf",
+  "html_url": "https://arxiv.org/abs/2202.13716v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:43:11Z",
+  "is_verified": "not_verified_yet"
+}

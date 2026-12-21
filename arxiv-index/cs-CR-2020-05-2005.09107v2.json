@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2005.09107v2",
+  "arxiv_id_base": "2005.09107",
+  "version": 2,
+  "title": "NXNSAttack: Recursive DNS Inefficiencies and Vulnerabilities",
+  "authors": [
+    "Yehuda Afek",
+    "Anat Bremler-Barr",
+    "Lior Shafir"
+  ],
+  "abstract": "This paper exposes a new vulnerability and introduces a corresponding attack, the NoneXistent Name Server Attack (NXNSAttack), that disrupts and may paralyze the DNS system, making it difficult or impossible for Internet users to access websites, web e-mail, online video chats, or any other online resource. The NXNSAttack generates a storm of packets between DNS resolvers and DNS authoritative name servers. The storm is produced by the response of resolvers to unrestricted referral response messages of authoritative name servers. The attack is significantly more destructive than NXDomain attacks (e.g., the Mirai attack): i) It reaches an amplification factor of more than 1620x on the number of packets exchanged by the recursive resolver. ii) In addition to the negative cache, the attack also saturates the 'NS' section of the resolver caches. To mitigate the attack impact, we propose an enhancement to the recursive resolver algorithm, MaxFetch(k), that prevents unnecessary proactive fetches. We implemented the MaxFetch(1) mitigation enhancement on a BIND resolver and tested it on real-world DNS query datasets. Our results show that MaxFetch(1) degrades neither the recursive resolver throughput nor its latency. Following the discovery of the attack, a responsible disclosure procedure was carried out, and several DNS vendors and public providers have issued a CVE and patched their systems.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-05-18T21:51:25Z",
+  "updated": "2020-09-29T12:42:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2005.09107v2",
+  "pdf_url": "https://arxiv.org/pdf/2005.09107v2.pdf",
+  "html_url": "https://arxiv.org/abs/2005.09107v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:11:53Z",
+  "is_verified": "not_verified_yet"
+}

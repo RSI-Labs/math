@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2212.04687v2",
+  "arxiv_id_base": "2212.04687",
+  "version": 2,
+  "title": "Selective Amnesia: On Efficient, High-Fidelity and Blind Suppression of Backdoor Effects in Trojaned Machine Learning Models",
+  "authors": [
+    "Rui Zhu",
+    "Di Tang",
+    "Siyuan Tang",
+    "XiaoFeng Wang",
+    "Haixu Tang"
+  ],
+  "abstract": "In this paper, we present a simple yet surprisingly effective technique to induce \"selective amnesia\" on a backdoored model. Our approach, called SEAM, has been inspired by the problem of catastrophic forgetting (CF), a long standing issue in continual learning. Our idea is to retrain a given DNN model on randomly labeled clean data, to induce a CF on the model, leading to a sudden forget on both primary and backdoor tasks; then we recover the primary task by retraining the randomized model on correctly labeled clean data. We analyzed SEAM by modeling the unlearning process as continual learning and further approximating a DNN using Neural Tangent Kernel for measuring CF. Our analysis shows that our random-labeling approach actually maximizes the CF on an unknown backdoor in the absence of triggered inputs, and also preserves some feature extraction in the network to enable a fast revival of the primary task. We further evaluated SEAM on both image processing and Natural Language Processing tasks, under both data contamination and training manipulation attacks, over thousands of models either trained on popular image datasets or provided by the TrojAI competition. Our experiments show that SEAM vastly outperforms the state-of-the-art unlearning techniques, achieving a high Fidelity (measuring the gap between the accuracy of the primary task and that of the backdoor) within a few minutes (about 30 times faster than training a model from scratch using the MNIST dataset), with only a small amount of clean data (0.1% of training data for TrojAI models).",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-12-09T06:29:43Z",
+  "updated": "2024-07-21T04:38:34Z",
+  "doi": "10.1109/SP46215.2023.10351028",
+  "journal_ref": "44th IEEE Symposium on Security and Privacy, SP 2023, San Francisco, CA, USA, 21-25 May. IEEE, 2023, pp. 1-19",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2212.04687v2",
+  "pdf_url": "https://arxiv.org/pdf/2212.04687v2.pdf",
+  "html_url": "https://arxiv.org/abs/2212.04687v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:58Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1811.04366v4",
+  "arxiv_id_base": "1811.04366",
+  "version": 4,
+  "title": "ConcurORAM: High-Throughput Stateless Parallel Multi-Client ORAM",
+  "authors": [
+    "Anrin Chakraborti",
+    "Radu Sion"
+  ],
+  "abstract": "ConcurORAM is a parallel, multi-client oblivious RAM (ORAM) that eliminates waiting for concurrent stateless clients and allows overall throughput to scale gracefully, without requiring trusted third party components (proxies) or direct inter-client coordination. A key insight behind ConcurORAM is the fact that, during multi-client data access, only a subset of the concurrently-accessed server-hosted data structures require access privacy guarantees. Everything else can be safely implemented as oblivious data structures that are later synced securely and efficiently during an ORAM \"eviction\". Further, since a major contributor to latency is the eviction - in which client-resident data is reshuffled and reinserted back encrypted into the main server database - ConcurORAM also enables multiple concurrent clients to evict asynchronously, in parallel (without compromising consistency), and in the background without having to block ongoing queries. As a result, throughput scales well with increasing number of concurrent clients and is not significantly impacted by evictions. For example, about 65 queries per second can be executed in parallel by 30 concurrent clients, a 2x speedup over the state-of-the-art. The query access time for individual clients increases by only 2x when compared to a single-client deployment.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-11-11T07:38:57Z",
+  "updated": "2018-12-13T07:23:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1811.04366v4",
+  "pdf_url": "https://arxiv.org/pdf/1811.04366v4.pdf",
+  "html_url": "https://arxiv.org/abs/1811.04366v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:50:12Z",
+  "is_verified": "not_verified_yet"
+}

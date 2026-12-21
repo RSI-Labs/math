@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2003.05039v2",
+  "arxiv_id_base": "2003.05039",
+  "version": 2,
+  "title": "Devil is Virtual: Reversing Virtual Inheritance in C++ Binaries",
+  "authors": [
+    "Rukayat Ayomide Erinfolami",
+    "Aravind Prakash"
+  ],
+  "abstract": "Complexities that arise from implementation of object-oriented concepts in C++ such as virtual dispatch and dynamic type casting have attracted the attention of attackers and defenders alike. Binary-level defenses are dependent on full and precise recovery of class inheritance tree of a given program. While current solutions focus on recovering single and multiple inheritances from the binary, they are oblivious to virtual inheritance. Conventional wisdom among binary-level defenses is that virtual inheritance is uncommon and/or support for single and multiple inheritances provides implicit support for virtual inheritance. In this paper, we show neither to be true. Specifically, (1) we present an efficient technique to detect virtual inheritance in C++ binaries and show through a study that virtual inheritance can be found in non-negligible number (more than 10\\% on Linux and 12.5\\% on Windows) of real-world C++ programs including Mysql and libstdc++. (2) we show that failure to handle virtual inheritance introduces both false positives and false negatives in the hierarchy tree. These false positves and negatives either introduce attack surface when the hierarchy recovered is used to enforce CFI policies, or make the hierarchy difficult to understand when it is needed for program understanding (e.g., during decompilation). (3) We present a solution to recover virtual inheritance from COTS binaries. We recover a maximum of 95\\% and 95.5\\% (GCC -O0) and a minimum of 77.5\\% and 73.8\\% (Clang -O2) of virtual and intermediate bases respectively in the virtual inheritance tree.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-03-10T23:51:39Z",
+  "updated": "2020-06-03T18:11:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at CCS20. This is a technical report version",
+  "abs_url": "https://arxiv.org/abs/2003.05039v2",
+  "pdf_url": "https://arxiv.org/pdf/2003.05039v2.pdf",
+  "html_url": "https://arxiv.org/abs/2003.05039v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:08:44Z",
+  "is_verified": "not_verified_yet"
+}

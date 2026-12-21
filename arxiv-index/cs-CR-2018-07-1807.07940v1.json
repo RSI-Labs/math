@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1807.07940v1",
+  "arxiv_id_base": "1807.07940",
+  "version": 1,
+  "title": "Spectre Returns! Speculation Attacks using the Return Stack Buffer",
+  "authors": [
+    "Esmaeil Mohammadian Koruyeh",
+    "Khaled Khasawneh",
+    "Chengyu Song",
+    "Nael Abu-Ghazaleh"
+  ],
+  "abstract": "The recent Spectre attacks exploit speculative execution, a pervasively used feature of modern microprocessors, to allow the exfiltration of sensitive data across protection boundaries. In this paper, we introduce a new Spectre-class attack that we call SpectreRSB. In particular, rather than exploiting the branch predictor unit, SpectreRSB exploits the return stack buffer (RSB), a common predictor structure in modern CPUs used to predict return addresses. We show that both local attacks (within the same process such as Spectre 1) and attacks on SGX are possible by constructing proof of concept attacks. We also analyze additional types of the attack on the kernel or across address spaces and show that under some practical and widely used conditions they are possible. Importantly, none of the known defenses including Retpoline and Intel's microcode patches stop all SpectreRSB attacks. We believe that future system developers should be aware of this vulnerability and consider it in developing defenses against speculation attacks. In particular, on Core-i7 Skylake and newer processors (but not on Intel's Xeon processor line), a patch called RSB refilling is used to address a vulnerability when the RSB underfills; this defense interferes with SpectreRSB's ability to launch attacks that switch into the kernel. We recommend that this patch should be used on all machines to protect against SpectreRSB.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-07-20T16:56:40Z",
+  "updated": "2018-07-20T16:56:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper has been accepted at WOOT'18",
+  "abs_url": "https://arxiv.org/abs/1807.07940v1",
+  "pdf_url": "https://arxiv.org/pdf/1807.07940v1.pdf",
+  "html_url": "https://arxiv.org/abs/1807.07940v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:46:26Z",
+  "is_verified": "not_verified_yet"
+}

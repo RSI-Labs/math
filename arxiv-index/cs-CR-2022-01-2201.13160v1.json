@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2201.13160v1",
+  "arxiv_id_base": "2201.13160",
+  "version": 1,
+  "title": "AnyCall: Fast and Flexible System-Call Aggregation",
+  "authors": [
+    "Luis Gerhorst",
+    "Benedict Herzog",
+    "Stefan Reif",
+    "Wolfgang Schröder-Preikschat",
+    "Timo Hönig"
+  ],
+  "abstract": "Operating systems rely on system calls to allow the controlled communication of isolated processes with the kernel and other processes. Every system call includes a processor mode switch from the unprivileged user mode to the privileged kernel mode. Although processor mode switches are the essential isolation mechanism to guarantee the system's integrity, they induce direct and indirect performance costs as they invalidate parts of the processor state. In recent years, high-performance networks and storage hardware has made the user/kernel transition overhead the bottleneck for IO-heavy applications. To make matters worse, security vulnerabilities in modern processors (e.g., Meltdown) have prompted kernel mitigations that further increase the transition overhead. To decouple system calls from user/kernel transitions we propose AnyCall, which uses an in-kernel compiler to execute safety-checked user bytecode in kernel mode. This allows for very fast system calls interleaved with error checking and processing logic using only a single user/kernel transition. We have implemented AnyCall based on the Linux kernel's eBPF subsystem. Our evaluation demonstrates that system call bursts are up to 55 times faster using AnyCall and that real-world applications can be sped up by 24% even if only a minimal part of their code is run by AnyCall.",
+  "categories": [
+    "cs.CR",
+    "cs.OS",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-01-31T12:13:17Z",
+  "updated": "2022-01-31T12:13:17Z",
+  "doi": "10.1145/3477113.3487267",
+  "journal_ref": "PLOS'21: Proceedings of the 11th Workshop on Programming Languages and Operating Systems. 2021. Association for Computing Machinery (ACM), New York, NY, USA, Pages 1-8",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2201.13160v1",
+  "pdf_url": "https://arxiv.org/pdf/2201.13160v1.pdf",
+  "html_url": "https://arxiv.org/abs/2201.13160v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:41:52Z",
+  "is_verified": "not_verified_yet"
+}

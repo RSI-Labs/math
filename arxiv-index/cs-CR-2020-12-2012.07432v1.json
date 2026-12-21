@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2012.07432v1",
+  "arxiv_id_base": "2012.07432",
+  "version": 1,
+  "title": "Cross Layer Attacks and How to Use Them (for DNS Cache Poisoning, Device Tracking and More)",
+  "authors": [
+    "Amit Klein"
+  ],
+  "abstract": "We analyze the prandom pseudo random number generator (PRNG) in use in the Linux kernel (which is the kernel of the Linux operating system, as well as of Android) and demonstrate that this PRNG is weak. The prandom PRNG is in use by many \"consumers\" in the Linux kernel. We focused on three consumers at the network level -- the UDP source port generation algorithm, the IPv6 flow label generation algorithm and the IPv4 ID generation algorithm. The flawed prandom PRNG is shared by all these consumers, which enables us to mount \"cross layer attacks\" against the Linux kernel. In these attacks, we infer the internal state of the prandom PRNG from one OSI layer, and use it to either predict the values of the PRNG employed by the other OSI layer, or to correlate it to an internal state of the PRNG inferred from the other protocol. Using this approach we can mount a very efficient DNS cache poisoning attack against Linux. We collect TCP/IPv6 flow label values, or UDP source ports, or TCP/IPv4 IP ID values, reconstruct the internal PRNG state, then predict an outbound DNS query UDP source port, which speeds up the attack by a factor of x3000 to x6000. This attack works remotely, but can also be mounted locally, across Linux users and across containers, and (depending on the stub resolver) can poison the cache with an arbitrary DNS record. Additionally, we can identify and track Linux and Android devices -- we collect TCP/IPv6 flow label values and/or UDP source port values and/or TCP/IPv4 ID fields, reconstruct the PRNG internal state and correlate this new state to previously extracted PRNG states to identify the same device.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-12-14T11:37:39Z",
+  "updated": "2020-12-14T11:37:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To be published in 2021 IEEE Symposium on Security and Privacy (SP)",
+  "abs_url": "https://arxiv.org/abs/2012.07432v1",
+  "pdf_url": "https://arxiv.org/pdf/2012.07432v1.pdf",
+  "html_url": "https://arxiv.org/abs/2012.07432v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:21:35Z",
+  "is_verified": "not_verified_yet"
+}

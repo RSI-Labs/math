@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2109.14704v1",
+  "arxiv_id_base": "2109.14704",
+  "version": 1,
+  "title": "Accelerating Encrypted Computing on Intel GPUs",
+  "authors": [
+    "Yujia Zhai",
+    "Mohannad Ibrahim",
+    "Yiqin Qiu",
+    "Fabian Boemer",
+    "Zizhong Chen",
+    "Alexey Titov",
+    "Alexander Lyashevsky"
+  ],
+  "abstract": "Homomorphic Encryption (HE) is an emerging encryption scheme that allows computations to be performed directly on encrypted messages. This property provides promising applications such as privacy-preserving deep learning and cloud computing. Prior works have been proposed to enable practical privacy-preserving applications with architectural-aware optimizations on CPUs, GPUs and FPGAs. However, there is no systematic optimization for the whole HE pipeline on Intel GPUs. In this paper, we present the first-ever SYCL-based GPU backend for Microsoft SEAL APIs. We perform optimizations from instruction level, algorithmic level and application level to accelerate our HE library based on the Cheon, Kim, Kimand Song (CKKS) scheme on Intel GPUs. The performance is validated on two latest Intel GPUs. Experimental results show that our staged optimizations together with optimizations including low-level optimizations and kernel fusion accelerate the Number Theoretic Transform (NTT), a key algorithm for HE, by up to 9.93X compared with the naïve GPU baseline. The roofline analysis confirms that our optimized NTT reaches 79.8% and85.7% of the peak performance on two GPU devices. Through the highly optimized NTT and the assembly-level optimization, we obtain 2.32X - 3.05X acceleration for HE evaluation routines. In addition, our all-together systematic optimizations improve the performance of encrypted element-wise polynomial matrix multiplication application by up to 3.10X.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-09-29T20:20:21Z",
+  "updated": "2021-09-29T20:20:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2109.14704v1",
+  "pdf_url": "https://arxiv.org/pdf/2109.14704v1.pdf",
+  "html_url": "https://arxiv.org/abs/2109.14704v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:35:35Z",
+  "is_verified": "not_verified_yet"
+}

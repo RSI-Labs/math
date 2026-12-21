@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1905.11360v4",
+  "arxiv_id_base": "1905.11360",
+  "version": 4,
+  "title": "Brick: Asynchronous Payment Channels",
+  "authors": [
+    "Georgia Avarikioti",
+    "Eleftherios Kokoris Kogias",
+    "Roger Wattenhofer",
+    "Dionysis Zindros"
+  ],
+  "abstract": "Off-chain protocols (channels) are a promising solution to the scalability and privacy challenges of blockchain payments. Current proposals, however, require synchrony assumptions to preserve the safety of a channel, leaking to an adversary the exact amount of time needed to control the network for a successful attack. In this paper, we introduce Brick, the first payment channel that remains secure under network asynchrony and concurrently provides correct incentives. The core idea is to incorporate the conflict resolution process within the channel by introducing a rational committee of external parties, called Wardens. Hence, if a party wants to close a channel unilaterally, it can only get the committee's approval for the last valid state. Brick provides sub-second latency because it does not employ heavy-weight consensus. Instead, Brick uses consistent broadcast to announce updates and close the channel, a light-weight abstraction that is powerful enough to preserve safety and liveness to any rational parties. Furthermore, we consider permissioned blockchains, where the additional property of auditability might be desired for regulatory purposes. We introduce Brick+, an off-chain construction that provides auditability on top of Brick without conflicting with its privacy guarantees. We formally define the properties our payment channel construction should fulfill, and prove that both Brick and Brick+ satisfy them. We also design incentives for Brick such that honest and rational behavior aligns. Finally, we provide a reference implementation of the smart contracts in Solidity.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2019-05-27T17:45:49Z",
+  "updated": "2020-06-19T15:12:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1905.11360v4",
+  "pdf_url": "https://arxiv.org/pdf/1905.11360v4.pdf",
+  "html_url": "https://arxiv.org/abs/1905.11360v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:56:48Z",
+  "is_verified": "not_verified_yet"
+}

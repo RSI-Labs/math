@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1902.09099v1",
+  "arxiv_id_base": "1902.09099",
+  "version": 1,
+  "title": "Mitigating Power Side Channels during Compilation",
+  "authors": [
+    "Jingbo Wang",
+    "Chungha Sung",
+    "Chao Wang"
+  ],
+  "abstract": "The code generation modules inside modern compilers such as GCC and LLVM, which use a limited number of CPU registers to store a large number of program variables, may introduce side-channel leaks even in software equipped with state-of-the-art countermeasures. We propose a program analysis and transformation based method to eliminate this side channel. Our method has a type-based technique for detecting leaks, which leverages Datalog-based declarative analysis and domain-specific optimizations to achieve high efficiency and accuracy. It also has a mitigation technique for the compiler's backend, more specifically the register allocation modules, to ensure that potentially leaky intermediate computation results are always stored in different CPU registers or spilled to memory with isolation. We have implemented and evaluated our method in LLVM for the x86 instruction set architecture. Our experiments on cryptographic software show that the method is effective in removing the side channel while being efficient, i.e., our mitigated code is more compact and runs faster than code mitigated using state-of-the-art techniques.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-02-25T06:05:38Z",
+  "updated": "2019-02-25T06:05:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1902.09099v1",
+  "pdf_url": "https://arxiv.org/pdf/1902.09099v1.pdf",
+  "html_url": "https://arxiv.org/abs/1902.09099v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:53:40Z",
+  "is_verified": "not_verified_yet"
+}

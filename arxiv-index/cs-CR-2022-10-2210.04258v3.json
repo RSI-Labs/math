@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.04258v3",
+  "arxiv_id_base": "2210.04258",
+  "version": 3,
+  "title": "A unit-based symbolic execution method for detecting memory corruption vulnerabilities in executable codes",
+  "authors": [
+    "Sara Baradaran",
+    "Mahdi Heidari",
+    "Ali Kamali",
+    "Maryam Mouzarani"
+  ],
+  "abstract": "Memory corruption is a serious class of software vulnerabilities, which requires careful attention to be detected and removed from applications before getting exploited and harming the system users. Symbolic execution is a well-known method for analyzing programs and detecting various vulnerabilities, e.g., memory corruption. Although this method is sound and complete in theory, it faces some challenges, such as path explosion, when applied to real-world complex programs. In this paper, we present a method for improving the efficiency of symbolic execution and detecting four classes of memory corruption vulnerabilities in executable codes, i.e., heap-based buffer overflow, stack-based buffer overflow, use-after-free, and double-free. We perform symbolic execution only on test units rather than the whole program to lower the chance of path explosion. In our method, test units are considered parts of the program's code, which might contain vulnerable statements and are statically identified based on the specifications of memory corruption vulnerabilities. Then, each test unit is symbolically executed to calculate path and vulnerability constraints of each statement of the unit, which determine the conditions on unit input data for executing that statement or activating vulnerabilities in it, respectively. Solving these constraints gives us input values for the test unit, which execute the desired statements and reveal vulnerabilities in them. Finally, we use machine learning to approximate the correlation between system and unit input data. Thereby, we generate system inputs that enter the program, reach vulnerable instructions in the desired test unit, and reveal vulnerabilities in them. This method is implemented as a plugin for angr framework and evaluated using a group of benchmark programs. The experiments show its superiority over similar tools in accuracy and performance.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-10-09T13:16:38Z",
+  "updated": "2025-09-14T21:54:42Z",
+  "doi": "10.1007/s10207-023-00691-1",
+  "journal_ref": "International Journal of Information Security (2023)",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2210.04258v3",
+  "pdf_url": "https://arxiv.org/pdf/2210.04258v3.pdf",
+  "html_url": "https://arxiv.org/abs/2210.04258v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:55:27Z",
+  "is_verified": "not_verified_yet"
+}

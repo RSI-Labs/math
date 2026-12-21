@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2212.05197v3",
+  "arxiv_id_base": "2212.05197",
+  "version": 3,
+  "title": "Formal Model-Driven Analysis of Resilience of GossipSub to Attacks from Misbehaving Peers",
+  "authors": [
+    "Ankit Kumar",
+    "Max von Hippel",
+    "Pete Manolios",
+    "Cristina Nita-Rotaru"
+  ],
+  "abstract": "GossipSub is a new peer-to-peer communication protocol designed to counter attacks from misbehaving peers by controlling what information is sent and to whom, via a score function computed by each peer that captures positive and negative behaviors of its neighbors. The score function depends on several parameters (weights, caps, thresholds) that can be configured by applications using GossipSub. The specification for GossipSub is written in English and its resilience to attacks from misbehaving peers is supported empirically by emulation testing using an implementation in Golang. In this work we take a foundational approach to understanding the resilience of GossipSub to attacks from misbehaving peers. We build the first formal model of GossipSub, using the ACL2s theorem prover. Our model is officially endorsed by the GossipSub developers. It can simulate GossipSub networks of arbitrary size and topology, with arbitrarily configured peers, and can be used to prove and disprove theorems about the protocol. We formalize fundamental security properties stating that the score function is fair, penalizes bad behavior, and rewards good behavior. We prove that the score function is always fair, but can be configured in ways that either penalize good behavior or ignore bad behavior. Using our model, we run GossipSub with the specific configurations for two popular real-world applications: the FileCoin and Eth2.0 blockchains. We show that all properties hold for FileCoin. However, given any Eth2.0 network (of any topology and size) with any number of potentially misbehaving peers, we can synthesize attacks where these peers are able to continuously misbehave by never forwarding topic messages, while maintaining positive scores so that they are never pruned from the network by GossipSub.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-12-10T04:14:25Z",
+  "updated": "2023-11-17T06:07:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in IEEE Security and Privacy 2024 (Oakland)",
+  "abs_url": "https://arxiv.org/abs/2212.05197v3",
+  "pdf_url": "https://arxiv.org/pdf/2212.05197v3.pdf",
+  "html_url": "https://arxiv.org/abs/2212.05197v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:58Z",
+  "is_verified": "not_verified_yet"
+}

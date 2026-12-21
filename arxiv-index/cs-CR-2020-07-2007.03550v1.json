@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2007.03550v1",
+  "arxiv_id_base": "2007.03550",
+  "version": 1,
+  "title": "Detile: Fine-Grained Information Leak Detection in Script Engines",
+  "authors": [
+    "Robert Gawlik",
+    "Philipp Koppe",
+    "Benjamin Kollenda",
+    "Andre Pawlowski",
+    "Behrad Garmany",
+    "Thorsten Holz"
+  ],
+  "abstract": "Memory disclosure attacks play an important role in the exploitation of memory corruption vulnerabilities. By analyzing recent research, we observe that bypasses of defensive solutions that enforce control-flow integrity or attempt to detect return-oriented programming require memory disclosure attacks as a fundamental first step. However, research lags behind in detecting such information leaks. In this paper, we tackle this problem and present a system for fine-grained, automated detection of memory disclosure attacks against scripting engines. The basic insight is as follows: scripting languages, such as JavaScript in web browsers, are strictly sandboxed. They must not provide any insights about the memory layout in their contexts. In fact, any such information potentially represents an ongoing memory disclosure attack. Hence, to detect information leaks, our system creates a clone of the scripting engine process with a re-randomized memory layout. The clone is instrumented to be synchronized with the original process. Any inconsistency in the script contexts of both processes appears when a memory disclosure was conducted to leak information about the memory layout. Based on this detection approach, we have designed and implemented Detile (\\underline{det}ection of \\underline{i}nformation \\underline{le}aks), a prototype for the JavaScript engine in Microsoft's Internet Explorer 10/11 on Windows 8.0/8.1. An empirical evaluation shows that our tool can successfully detect memory disclosure attacks even against this proprietary software.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-07-06T15:28:05Z",
+  "updated": "2020-07-06T15:28:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2007.03550v1",
+  "pdf_url": "https://arxiv.org/pdf/2007.03550v1.pdf",
+  "html_url": "https://arxiv.org/abs/2007.03550v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:14:34Z",
+  "is_verified": "not_verified_yet"
+}

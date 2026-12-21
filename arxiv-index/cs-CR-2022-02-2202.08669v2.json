@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2202.08669v2",
+  "arxiv_id_base": "2202.08669",
+  "version": 2,
+  "title": "CryptSan: Leveraging ARM Pointer Authentication for Memory Safety in C/C++",
+  "authors": [
+    "Konrad Hohentanner",
+    "Philipp Zieris",
+    "Julian Horsch"
+  ],
+  "abstract": "Memory safety bugs remain in the top ranks of security vulnerabilities, even after decades of research on their detection and prevention. Various mitigations have been proposed for C/C++, ranging from language dialects to instrumentation. Among these, compiler-based instrumentation is particularly promising, not requiring manual code modifications and being able to achieve precise memory safety. Unfortunately, existing compiler-based solutions compromise in many areas, including performance but also usability and memory safety guarantees. New developments in hardware can help improve performance and security of compiler-based memory safety. ARM Pointer Authentication, added in the ARMv8.3 architecture, is intended to enable hardware-assisted Control Flow Integrity (CFI). But since its operations are generic, it also enables other, more comprehensive hardware-supported runtime integrity approaches. As such, we propose CryptSan, a memory safety approach based on ARM Pointer Authentication. CryptSan uses pointer signatures to retrofit memory safety to C/C++ programs, protecting heap, stack, and globals against temporal and spatial vulnerabilities. We present a full LLVM-based prototype implementation, running on an M1 MacBook Pro, i.e., on actual ARMv8.3 hardware. Our prototype evaluation shows that the system outperforms similar approaches under real-world conditions. This, together with its interoperability with uninstrumented libraries and cryptographic protection against attacks on metadata, makes CryptSan a viable solution for retrofitting memory safety to C/C++ programs.",
+  "categories": [
+    "cs.CR",
+    "cs.PL",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-02-17T14:04:01Z",
+  "updated": "2023-05-11T12:42:11Z",
+  "doi": "10.1145/3555776.3577635",
+  "journal_ref": null,
+  "comments": "Publication in The 38th ACM/SIGAPP Symposium on Applied Computing (SAC '23)",
+  "abs_url": "https://arxiv.org/abs/2202.08669v2",
+  "pdf_url": "https://arxiv.org/pdf/2202.08669v2.pdf",
+  "html_url": "https://arxiv.org/abs/2202.08669v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:42:45Z",
+  "is_verified": "not_verified_yet"
+}

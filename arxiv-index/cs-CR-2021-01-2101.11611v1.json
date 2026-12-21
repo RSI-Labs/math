@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2101.11611v1",
+  "arxiv_id_base": "2101.11611",
+  "version": 1,
+  "title": "Analyzing the Overhead of Filesystem Protection Using Linux Security Modules",
+  "authors": [
+    "Wenhui Zhang",
+    "Trent Jaeger",
+    "Peng Liu"
+  ],
+  "abstract": "Over the years, the complexity of the Linux Security Module (LSM) is keeping increasing, and the count of the authorization hooks is nearly doubled. It is important to provide up-to-date measurement results of LSM for system practitioners so that they can make prudent trade-offs between security and performance. This work evaluates the overhead of LSM for file accesses on Linux v5.3.0. We build a performance evaluation framework for LSM. It has two parts, an extension of LMBench2.5 to evaluate the overhead of file operations for different security modules, and a security module with tunable latency for policy enforcement to study the impact of the latency of policy enforcement on the end-to-end latency of file operations. In our evaluation, we find opening a file would see about 87% (Linux v5.3) performance drop when the kernel is integrated with SELinux hooks (policy enforcement disabled) than without, while the figure was 27% (Linux v2.4.2). We found that performance of the above downgrade is affected by two parts, policy enforcement and hook placement. To further investigate the impact of policy enforcement and hook placement respectively, we build a Policy Testing Module, which reuses hook placements of LSM, while alternating latency of policy enforcement. With this module, we are able to quantitatively estimate the impact of the latency of policy enforcement on the end-to-end latency of file operations by using a multiple linear regression model and count policy authorization frequencies for each syscall. We then discuss and justify the evaluation results with static analysis on our enhanced syscalls' call graphs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-01-27T20:06:45Z",
+  "updated": "2021-01-27T20:06:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2101.11611v1",
+  "pdf_url": "https://arxiv.org/pdf/2101.11611v1.pdf",
+  "html_url": "https://arxiv.org/abs/2101.11611v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:23:23Z",
+  "is_verified": "not_verified_yet"
+}

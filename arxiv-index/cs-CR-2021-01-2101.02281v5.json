@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2101.02281v5",
+  "arxiv_id_base": "2101.02281",
+  "version": 5,
+  "title": "FLAME: Taming Backdoors in Federated Learning (Extended Version 1)",
+  "authors": [
+    "Thien Duc Nguyen",
+    "Phillip Rieger",
+    "Huili Chen",
+    "Hossein Yalame",
+    "Helen Möllering",
+    "Hossein Fereidooni",
+    "Samuel Marchal",
+    "Markus Miettinen",
+    "Azalia Mirhoseini",
+    "Shaza Zeitouni",
+    "Farinaz Koushanfar",
+    "Ahmad-Reza Sadeghi",
+    "Thomas Schneider"
+  ],
+  "abstract": "Federated Learning (FL) is a collaborative machine learning approach allowing participants to jointly train a model without having to share their private, potentially sensitive local datasets with others. Despite its benefits, FL is vulnerable to backdoor attacks, in which an adversary injects manipulated model updates into the model aggregation process so that the resulting model will provide targeted false predictions for specific adversary-chosen inputs. Proposed defenses against backdoor attacks based on detecting and filtering out malicious model updates consider only very specific and limited attacker models, whereas defenses based on differential privacy-inspired noise injection significantly deteriorate the benign performance of the aggregated model. To address these deficiencies, we introduce FLAME, a defense framework that estimates the sufficient amount of noise to be injected to ensure the elimination of backdoors while maintaining the model performance. To minimize the required amount of noise, FLAME uses a model clustering and weight clipping approach. Our evaluation of FLAME on several datasets stemming from application areas including image classification, word prediction, and IoT intrusion detection demonstrates that FLAME removes backdoors effectively with a negligible impact on the benign performance of the models. Furthermore, following the considerable attention that our research has received after its presentation at USENIX SEC 2022, FLAME has become the subject of numerous investigations proposing diverse attack methodologies in an attempt to circumvent it. As a response to these endeavors, we provide a comprehensive analysis of these attempts. Our findings show that these papers (e.g., 3DFed [36]) have not fully comprehended nor correctly employed the fundamental principles underlying FLAME, i.e., our defense mechanism effectively repels these attempted attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-01-06T21:49:27Z",
+  "updated": "2023-08-05T21:56:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This extended version incorporates a novel section (Section 10) that provides a comprehensive analysis of recent proposed attacks, notably \"3DFed: Adaptive and extensible framework for covert backdoor attack in federated learning\" by Li et al. This new section addresses flawed assertions made in the papers that aim to bypass FLAME or misinterpreted its fundamental design principles",
+  "abs_url": "https://arxiv.org/abs/2101.02281v5",
+  "pdf_url": "https://arxiv.org/pdf/2101.02281v5.pdf",
+  "html_url": "https://arxiv.org/abs/2101.02281v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:22:28Z",
+  "is_verified": "not_verified_yet"
+}

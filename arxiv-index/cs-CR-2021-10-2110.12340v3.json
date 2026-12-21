@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2110.12340v3",
+  "arxiv_id_base": "2110.12340",
+  "version": 3,
+  "title": "Adversarial Prefetch: New Cross-Core Cache Side Channel Attacks",
+  "authors": [
+    "Yanan Guo",
+    "Andrew Zigerelli",
+    "Youtao Zhang",
+    "Jun Yang"
+  ],
+  "abstract": "Modern x86 processors have many prefetch instructions that can be used by programmers to boost performance. However, these instructions may also cause security problems. In particular, we found that on Intel processors, there are two security flaws in the implementation of PREFETCHW, an instruction for accelerating future writes. First, this instruction can execute on data with read-only permission. Second, the execution time of this instruction leaks the current coherence state of the target data. Based on these two design issues, we build two cross-core private cache attacks that work with both inclusive and non-inclusive LLCs, named Prefetch+Reload and Prefetch+Prefetch. We demonstrate the significance of our attacks in different scenarios. First, in the covert channel case, Prefetch+Reload and Prefetch+Prefetch achieve 782 KB/s and 822 KB/s channel capacities, when using only one shared cache line between the sender and receiver, the largest-to-date single-line capacities for CPU cache covert channels. Further, in the side channel case, our attacks can monitor the access pattern of the victim on the same processor, with almost zero error rate. We show that they can be used to leak private information of real-world applications such as cryptographic keys. Finally, our attacks can be used in transient execution attacks in order to leak more secrets within the transient window than prior work. From the experimental results, our attacks allow leaking about 2 times as many secret bytes, compared to Flush+Reload, which is widely used in transient execution attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-10-24T03:11:21Z",
+  "updated": "2022-08-17T02:27:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "camera-ready for IEEE S&P 2022",
+  "abs_url": "https://arxiv.org/abs/2110.12340v3",
+  "pdf_url": "https://arxiv.org/pdf/2110.12340v3.pdf",
+  "html_url": "https://arxiv.org/abs/2110.12340v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:36:57Z",
+  "is_verified": "not_verified_yet"
+}

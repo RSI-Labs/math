@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2212.04371v2",
+  "arxiv_id_base": "2212.04371",
+  "version": 2,
+  "title": "Skellam Mixture Mechanism: a Novel Approach to Federated Learning with Differential Privacy",
+  "authors": [
+    "Ergute Bao",
+    "Yizheng Zhu",
+    "Xiaokui Xiao",
+    "Yin Yang",
+    "Beng Chin Ooi",
+    "Benjamin Hong Meng Tan",
+    "Khin Mi Mi Aung"
+  ],
+  "abstract": "Deep neural networks have strong capabilities of memorizing the underlying training data, which can be a serious privacy concern. An effective solution to this problem is to train models with differential privacy, which provides rigorous privacy guarantees by injecting random noise to the gradients. This paper focuses on the scenario where sensitive data are distributed among multiple participants, who jointly train a model through federated learning (FL), using both secure multiparty computation (MPC) to ensure the confidentiality of each gradient update, and differential privacy to avoid data leakage in the resulting model. A major challenge in this setting is that common mechanisms for enforcing DP in deep learning, which inject real-valued noise, are fundamentally incompatible with MPC, which exchanges finite-field integers among the participants. Consequently, most existing DP mechanisms require rather high noise levels, leading to poor model utility. Motivated by this, we propose Skellam mixture mechanism (SMM), an approach to enforce DP on models built via FL. Compared to existing methods, SMM eliminates the assumption that the input gradients must be integer-valued, and, thus, reduces the amount of noise injected to preserve DP. Further, SMM allows tight privacy accounting due to the nice composition and sub-sampling properties of the Skellam distribution, which are key to accurate deep learning with DP. The theoretical analysis of SMM is highly non-trivial, especially considering (i) the complicated math of differentially private deep learning in general and (ii) the fact that the mixture of two Skellam distributions is rather complex, and to our knowledge, has not been studied in the DP literature. Extensive experiments on various practical settings demonstrate that SMM consistently and significantly outperforms existing solutions in terms of the utility of the resulting model.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-12-08T16:13:35Z",
+  "updated": "2024-07-02T18:03:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2212.04371v2",
+  "pdf_url": "https://arxiv.org/pdf/2212.04371v2.pdf",
+  "html_url": "https://arxiv.org/abs/2212.04371v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:58Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2209.01290v1",
+  "arxiv_id_base": "2209.01290",
+  "version": 1,
+  "title": "Accelerating Polynomial Multiplication for Homomorphic Encryption on GPUs",
+  "authors": [
+    "Kaustubh Shivdikar",
+    "Gilbert Jonatan",
+    "Evelio Mora",
+    "Neal Livesay",
+    "Rashmi Agrawal",
+    "Ajay Joshi",
+    "Jose Abellan",
+    "John Kim",
+    "David Kaeli"
+  ],
+  "abstract": "Homomorphic Encryption (HE) enables users to securely outsource both the storage and computation of sensitive data to untrusted servers. Not only does HE offer an attractive solution for security in cloud systems, but lattice-based HE systems are also believed to be resistant to attacks by quantum computers. However, current HE implementations suffer from prohibitively high latency. For lattice-based HE to become viable for real-world systems, it is necessary for the key bottlenecks - particularly polynomial multiplication - to be highly efficient. In this paper, we present a characterization of GPU-based implementations of polynomial multiplication. We begin with a survey of modular reduction techniques and analyze several variants of the widely-used Barrett modular reduction algorithm. We then propose a modular reduction variant optimized for 64-bit integer words on the GPU, obtaining a 1.8x speedup over the existing comparable implementations. Next, we explore the following GPU-specific improvements for polynomial multiplication targeted at optimizing latency and throughput: 1) We present a 2D mixed-radix, multi-block implementation of NTT that results in a 1.85x average speedup over the previous state-of-the-art. 2) We explore shared memory optimizations aimed at reducing redundant memory accesses, further improving speedups by 1.2x. 3) Finally, we fuse the Hadamard product with neighboring stages of the NTT, reducing the twiddle factor memory footprint by 50%. By combining our NTT optimizations, we achieve an overall speedup of 123.13x and 2.37x over the previous state-of-the-art CPU and GPU implementations of NTT kernels, respectively.",
+  "categories": [
+    "cs.CR",
+    "cs.AR",
+    "cs.DC",
+    "cs.PF"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-09-02T22:28:51Z",
+  "updated": "2022-09-02T22:28:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted, to be pusblished at SEED 2022 conference (IEEE International Symposium on Secure and Private Execution Environment Design)",
+  "abs_url": "https://arxiv.org/abs/2209.01290v1",
+  "pdf_url": "https://arxiv.org/pdf/2209.01290v1.pdf",
+  "html_url": "https://arxiv.org/abs/2209.01290v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:53:15Z",
+  "is_verified": "not_verified_yet"
+}

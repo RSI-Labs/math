@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2210.15961v1",
+  "arxiv_id_base": "2210.15961",
+  "version": 1,
+  "title": "DPVIm: Differentially Private Variational Inference Improved",
+  "authors": [
+    "Joonas Jälkö",
+    "Lukas Prediger",
+    "Antti Honkela",
+    "Samuel Kaski"
+  ],
+  "abstract": "Differentially private (DP) release of multidimensional statistics typically considers an aggregate sensitivity, e.g. the vector norm of a high-dimensional vector. However, different dimensions of that vector might have widely different magnitudes and therefore DP perturbation disproportionately affects the signal across dimensions. We observe this problem in the gradient release of the DP-SGD algorithm when using it for variational inference (VI), where it manifests in poor convergence as well as high variance in outputs for certain variational parameters, and make the following contributions: (i) We mathematically isolate the cause for the difference in magnitudes between gradient parts corresponding to different variational parameters. Using this as prior knowledge we establish a link between the gradients of the variational parameters, and propose an efficient while simple fix for the problem to obtain a less noisy gradient estimator, which we call $\\textit{aligned}$ gradients. This approach allows us to obtain the updates for the covariance parameter of a Gaussian posterior approximation without a privacy cost. We compare this to alternative approaches for scaling the gradients using analytically derived preconditioning, e.g. natural gradients. (ii) We suggest using iterate averaging over the DP parameter traces recovered during the training, to reduce the DP-induced noise in parameter estimates at no additional cost in privacy. Finally, (iii) to accurately capture the additional uncertainty DP introduces to the model parameters, we infer the DP-induced noise from the parameter traces and include that in the learned posteriors to make them $\\textit{noise aware}$. We demonstrate the efficacy of our proposed improvements through various experiments on real data.",
+  "categories": [
+    "stat.ML",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2022-10-28T07:41:32Z",
+  "updated": "2022-10-28T07:41:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2210.15961v1",
+  "pdf_url": "https://arxiv.org/pdf/2210.15961v1.pdf",
+  "html_url": "https://arxiv.org/abs/2210.15961v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:56:49Z",
+  "is_verified": "not_verified_yet"
+}

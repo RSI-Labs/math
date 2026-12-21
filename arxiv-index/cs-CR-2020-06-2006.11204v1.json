@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.11204v1",
+  "arxiv_id_base": "2006.11204",
+  "version": 1,
+  "title": "Differentially Private Variational Autoencoders with Term-wise Gradient Aggregation",
+  "authors": [
+    "Tsubasa Takahashi",
+    "Shun Takagi",
+    "Hajime Ono",
+    "Tatsuya Komatsu"
+  ],
+  "abstract": "This paper studies how to learn variational autoencoders with a variety of divergences under differential privacy constraints. We often build a VAE with an appropriate prior distribution to describe the desired properties of the learned representations and introduce a divergence as a regularization term to close the representations to the prior. Using differentially private SGD (DP-SGD), which randomizes a stochastic gradient by injecting a dedicated noise designed according to the gradient's sensitivity, we can easily build a differentially private model. However, we reveal that attaching several divergences increase the sensitivity from O(1) to O(B) in terms of batch size B. That results in injecting a vast amount of noise that makes it hard to learn. To solve the above issue, we propose term-wise DP-SGD that crafts randomized gradients in two different ways tailored to the compositions of the loss terms. The term-wise DP-SGD keeps the sensitivity at O(1) even when attaching the divergence. We can therefore reduce the amount of noise. In our experiments, we demonstrate that our method works well with two pairs of the prior distribution and the divergence.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2020-06-19T16:12:28Z",
+  "updated": "2020-06-19T16:12:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages",
+  "abs_url": "https://arxiv.org/abs/2006.11204v1",
+  "pdf_url": "https://arxiv.org/pdf/2006.11204v1.pdf",
+  "html_url": "https://arxiv.org/abs/2006.11204v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:13:41Z",
+  "is_verified": "not_verified_yet"
+}

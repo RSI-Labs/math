@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2201.04441v1",
+  "arxiv_id_base": "2201.04441",
+  "version": 1,
+  "title": "Path Transitions Tell More:Optimizing Fuzzing Schedules via Runtime Program States",
+  "authors": [
+    "Kunpeng Zhang",
+    "Xi Xiao",
+    "Xiaogang Zhu",
+    "Ruoxi Sun",
+    "Minhui Xue",
+    "Sheng Wen"
+  ],
+  "abstract": "Coverage-guided Greybox Fuzzing (CGF) is one of the most successful and widely-used techniques for bug hunting. Two major approaches are adopted to optimize CGF: (i) to reduce search space of inputs by inferring relationships between input bytes and path constraints; (ii) to formulate fuzzing processes (e.g., path transitions) and build up probability distributions to optimize power schedules, i.e., the number of inputs generated per seed. However, the former is subjective to the inference results which may include extra bytes for a path constraint, thereby limiting the efficiency of path constraints resolution, code coverage discovery, and bugs exposure; the latter formalization, concentrating on power schedules for seeds alone, is inattentive to the schedule for bytes in a seed. In this paper, we propose a lightweight fuzzing approach, Truzz, to optimize existing Coverage-guided Greybox Fuzzers (CGFs). To address two aforementioned challenges, Truzz identifies the bytes related to the validation checks (i.e., the checks guarding error-handling code), and protects those bytes from being frequently mutated, making most generated inputs examine the functionalities of programs, in lieu of being rejected by validation checks. The byte-wise relationship determination mitigates the problem of loading extra bytes when fuzzers infer the byte-constraint relation. Furthermore, the proposed path transition within Truzz can efficiently prioritize the seed as the new path, harvesting many new edges, and the new path likely belongs to a code region with many undiscovered code lines. The experimental results show that on average, Truzz can generate 16.14% more inputs flowing into functional code, in addition to 24.75% more new edges than the vanilla fuzzers. Finally, our approach exposes 13 bugs in 8 target programs, and 6 of them have not been identified by the vanilla fuzzers.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-01-12T12:33:11Z",
+  "updated": "2022-01-12T12:33:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2201.04441v1",
+  "pdf_url": "https://arxiv.org/pdf/2201.04441v1.pdf",
+  "html_url": "https://arxiv.org/abs/2201.04441v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:40:32Z",
+  "is_verified": "not_verified_yet"
+}

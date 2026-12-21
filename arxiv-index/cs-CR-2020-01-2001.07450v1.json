@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2001.07450v1",
+  "arxiv_id_base": "2001.07450",
+  "version": 1,
+  "title": "Occlum: Secure and Efficient Multitasking Inside a Single Enclave of Intel SGX",
+  "authors": [
+    "Youren Shen",
+    "Hongliang Tian",
+    "Yu Chen",
+    "Kang Chen",
+    "Runji Wang",
+    "Yi Xu",
+    "Yubin Xia"
+  ],
+  "abstract": "Intel Software Guard Extensions (SGX) enables user-level code to create private memory regions called enclaves, whose code and data are protected by the CPU from software and hardware attacks outside the enclaves. Recent work introduces library operating systems (LibOSes) to SGX so that legacy applications can run inside enclaves with few or even no modifications. As virtually any non-trivial application demands multiple processes, it is essential for LibOSes to support multitasking. However, none of the existing SGX LibOSes support multitasking both securely and efficiently. This paper presents Occlum, a system that enables secure and efficient multitasking on SGX. We implement the LibOS processes as SFI-Isolated Processes (SIPs). SFI is a software instrumentation technique for sandboxing untrusted modules (called domains). We design a novel SFI scheme named MPX-based, Multi-Domain SFI (MMDSFI) and leverage MMDSFI to enforce the isolation of SIPs. We also design an independent verifier to ensure the security guarantees of MMDSFI. With SIPs safely sharing the single address space of an enclave, the LibOS can implement multitasking efficiently. The Occlum LibOS outperforms the state-of-the-art SGX LibOS on multitasking-heavy workloads by up to 6,600X on micro-benchmarks and up to 500X on application benchmarks.",
+  "categories": [
+    "cs.OS",
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2020-01-21T11:42:17Z",
+  "updated": "2020-01-21T11:42:17Z",
+  "doi": "10.1145/3373376.3378469",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2001.07450v1",
+  "pdf_url": "https://arxiv.org/pdf/2001.07450v1.pdf",
+  "html_url": "https://arxiv.org/abs/2001.07450v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:06:28Z",
+  "is_verified": "not_verified_yet"
+}

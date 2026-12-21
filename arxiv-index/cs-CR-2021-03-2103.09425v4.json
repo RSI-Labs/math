@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2103.09425v4",
+  "arxiv_id_base": "2103.09425",
+  "version": 4,
+  "title": "Bolt-Dumbo Transformer: Asynchronous Consensus As Fast As the Pipelined BFT",
+  "authors": [
+    "Yuan Lu",
+    "Zhenliang Lu",
+    "Qiang Tang"
+  ],
+  "abstract": "An urgent demand of deploying BFT consensus over the Internet is raised for implementing blockchain services. The deterministic (partial) synchronous protocols can be simple and fast in good network conditions, but are subject to denial-of-service when synchrony assumption fails. Asynchronous protocols, on the contrary, are robust against the adversarial network, but are substantially more complicated and slower for the inherent use of randomness. Facing the issues, optimistic asynchronous atomic broadcast ( Kursawe-Shoup, 2002; Ramasamy-Cachin, 2005) was proposed to improve the normal-case performance of the slow asynchronous consensus. They run a deterministic fastlane if the network condition remains good, and can fall back to a fully asynchronous protocol via a pace-synchronization mechanism if the fastlane fails. Unfortunately, existing pace-synchronization directly uses a heavy tool of asynchronous multi-valued validated Byzantine agreement (MVBA). We present Bolt-Dumbo Transformer (BDT), a generic framework for practical optimistic asynchronous atomic broadcast. At the core of BDT, we set forth a new fastlane abstraction that is simple and fast, while preparing honest parties to gracefully face potential fastlane failures caused by malicious leader or bad network. This enables a highly efficient pace-synchronization to handle fallback. The resulting design reduces a cumbersome MVBA to a variant of the conceptually simplest binary agreement only. Besides detailed security analyses, we also give concrete instantiations of our framework and implement them. Extensive experiments demonstrate that BDT can enjoy both the low latency of deterministic protocols (e.g. 2-chain version of HotStuff) and the robustness of state-of-the-art asynchronous protocols in practice.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-03-17T03:57:47Z",
+  "updated": "2022-08-31T22:09:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2103.09425v4",
+  "pdf_url": "https://arxiv.org/pdf/2103.09425v4.pdf",
+  "html_url": "https://arxiv.org/abs/2103.09425v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:26:02Z",
+  "is_verified": "not_verified_yet"
+}

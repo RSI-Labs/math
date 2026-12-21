@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2204.06153v1",
+  "arxiv_id_base": "2204.06153",
+  "version": 1,
+  "title": "An End-to-End Analysis of EMFI on Bit-sliced Post-Quantum Implementations",
+  "authors": [
+    "Richa Singh",
+    "Saad Islam",
+    "Berk Sunar",
+    "Patrick Schaumont"
+  ],
+  "abstract": "Bit-slicing is a software implementation technique that treats an N-bit processor datapath as N parallel single-bit datapaths. The natural spatial redundancy of bit-sliced software can be used to build countermeasures against implementation attacks. While the merits of bit-slicing for side-channel countermeasures have been studied before, their application for protection of post-quantum algorithms against fault injection is still unexplored. We present an end-to-end analysis of the efficacy of bit-slicing to detect and thwart electromagnetic fault injection (EMFI) attacks on post-quantum cryptography (PQC). We study Dilithium, a digital signature finalist of the NIST PQC competition. We present a bit-slice-redundant design for the Number-Theoretic Transform (NTT), the most complex and compute-intensive component in Dilithium. We show a data-redundant countermeasure for NTT which offers two concurrent bits for every single bit in the original implementation. We then implement a full Dilithium signature sequence on a 667 MHz ARM Cortex-A9 processor integrated in a Xilinx Zynq SoC. We perform a detailed EM fault-injection parameter search to optimize the location, intensity and timing of injected EM pulses. We demonstrate that, under optimized fault injection parameters, about 10% of the injected faults become potentially exploitable. However, the bit-sliced NTT design is able to catch the majority of these potentially exploitable faults, even when the remainder of the Dilithium algorithm as well as the control flow is left unprotected. To our knowledge, this is the first demonstration of a bitslice-redundant design of Dilithium that offers distributed fault detection throughout the execution of the algorithm.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-04-13T03:34:15Z",
+  "updated": "2022-04-13T03:34:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2204.06153v1",
+  "pdf_url": "https://arxiv.org/pdf/2204.06153v1.pdf",
+  "html_url": "https://arxiv.org/abs/2204.06153v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:45:49Z",
+  "is_verified": "not_verified_yet"
+}

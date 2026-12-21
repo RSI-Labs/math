@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1404.0024v4",
+  "arxiv_id_base": "1404.0024",
+  "version": 4,
+  "title": "Towards Human Computable Passwords",
+  "authors": [
+    "Jeremiah Blocki",
+    "Manuel Blum",
+    "Anupam Datta",
+    "Santosh Vempala"
+  ],
+  "abstract": "An interesting challenge for the cryptography community is to design authentication protocols that are so simple that a human can execute them without relying on a fully trusted computer. We propose several candidate authentication protocols for a setting in which the human user can only receive assistance from a semi-trusted computer --- a computer that stores information and performs computations correctly but does not provide confidentiality. Our schemes use a semi-trusted computer to store and display public challenges $C_i\\in[n]^k$. The human user memorizes a random secret mapping $σ:[n]\\rightarrow\\mathbb{Z}_d$ and authenticates by computing responses $f(σ(C_i))$ to a sequence of public challenges where $f:\\mathbb{Z}_d^k\\rightarrow\\mathbb{Z}_d$ is a function that is easy for the human to evaluate. We prove that any statistical adversary needs to sample $m=\\tildeΩ(n^{s(f)})$ challenge-response pairs to recover $σ$, for a security parameter $s(f)$ that depends on two key properties of $f$. To obtain our results, we apply the general hypercontractivity theorem to lower bound the statistical dimension of the distribution over challenge-response pairs induced by $f$ and $σ$. Our lower bounds apply to arbitrary functions $f $ (not just to functions that are easy for a human to evaluate), and generalize recent results of Feldman et al. As an application, we propose a family of human computable password functions $f_{k_1,k_2}$ in which the user needs to perform $2k_1+2k_2+1$ primitive operations (e.g., adding two digits or remembering $σ(i)$), and we show that $s(f) = \\min\\{k_1+1, (k_2+1)/2\\}$. For these schemes, we prove that forging passwords is equivalent to recovering the secret mapping. Thus, our human computable password schemes can maintain strong security guarantees even after an adversary has observed the user login to many different accounts.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2014-03-31T20:11:51Z",
+  "updated": "2016-09-09T21:29:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Fixed bug in definition of Q^{f,j} and modified proofs accordingly",
+  "abs_url": "https://arxiv.org/abs/1404.0024v4",
+  "pdf_url": "https://arxiv.org/pdf/1404.0024v4.pdf",
+  "html_url": "https://arxiv.org/abs/1404.0024v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:23:41Z",
+  "is_verified": "not_verified_yet"
+}

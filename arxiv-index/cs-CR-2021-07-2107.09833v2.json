@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2107.09833v2",
+  "arxiv_id_base": "2107.09833",
+  "version": 2,
+  "title": "Leaking Secrets through Modern Branch Predictor in the Speculative World",
+  "authors": [
+    "Md Hafizul Islam Chowdhuryy",
+    "Fan Yao"
+  ],
+  "abstract": "Transient execution attacks that exploit speculation have raised significant concerns in computer systems. Typically, branch predictors are leveraged to trigger mis-speculation in transient execution attacks. In this work, we demonstrate a new class of speculation-based attack that targets branch prediction unit (BPU). We find that speculative resolution of conditional branches (i.e., in nested speculation) alter the states of pattern history table (PHT) in modern processors, which are not restored after the corresponding branches are later squashed. Such characteristic allows attackers to exploit BPU as the secret transmitting medium in transient execution attacks. To evaluate the discovered vulnerability, we build a novel attack framework, BranchSpectre, that enables exfiltration of unintended secrets through observing speculative PHT updates (in the form of covert and side channels). We further investigate PHT collision mechanism in the history-based predictor as well as the branch prediction mode transitions in Intel processors. Built upon such knowledge, we implement an ultra high-speed covert channel (BranchSpectre-cc) as well as two side channels (i.e., BranchSpectre-v1 and BranchSpectre-v2) that merely rely on BPU for mis-speculation trigger and secret inference in the speculative domain. Notably, BranchSpectre side channels can take advantage of much simpler code patterns than the ones used in Spectre attacks. We present an extensive BranchSpectre code gadget analysis on a set of popular real-world application code bases followed by a demonstration of real-world side channel attack on OpenSSL. The evaluation results show substantial wider existence and higher exploitability of BranchSpectre code patterns in real-world software. Finally, we discuss several secure branch prediction mechanisms that can mitigate transient execution attacks exploiting modern branch predictors.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-07-21T02:01:12Z",
+  "updated": "2021-10-29T22:14:37Z",
+  "doi": "10.1109/TC.2021.3122830",
+  "journal_ref": null,
+  "comments": "Camera ready version will appear in a future issue of IEEE Transactions on Computers (TC). DOI: https://doi.org/10.1109/TC.2021.3122830",
+  "abs_url": "https://arxiv.org/abs/2107.09833v2",
+  "pdf_url": "https://arxiv.org/pdf/2107.09833v2.pdf",
+  "html_url": "https://arxiv.org/abs/2107.09833v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:32:28Z",
+  "is_verified": "not_verified_yet"
+}

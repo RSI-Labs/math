@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.09062v1",
+  "arxiv_id_base": "2004.09062",
+  "version": 1,
+  "title": "S3Library: Automatically Eliminating C/C++ Buffer Overflow using Compatible Safer Libraries",
+  "authors": [
+    "Kang Sun",
+    "Daliang Xu",
+    "Dongwei Chen",
+    "Xu Cheng",
+    "Dong Tong"
+  ],
+  "abstract": "Annex K of C11, bounds-checking interfaces, recently introduced a set of alternative functions to mitigate buffer overflows, primarily those caused by string/memory functions. However, poor compatibility limits their adoption. Failure oblivious computing can eliminate the possibility that an attacker can exploit memory errors to corrupt the address space and significantly increase the availability of systems. In this paper, we present S3Library (Saturation-Memory-Access Safer String Library), which is compatible with the standard C library in terms of function signature. Our technique automatically replaces unsafe deprecated memory/string functions with safer versions that perform bounds checking and eliminate buffer overflows via boundless memory. S3Library employs MinFat, a very compact pointer representation following the Less is More principle, to encode metadata into unused upper bits within pointers. In addition, S3Library utilizes Saturation Memory Access to eliminate illegal memory accesses into boundless padding area. Even if an out-of-bounds access is made, the fault program will not be interrupted. We implement our scheme within the LLVM framework on X86-64 and evaluate our approach on correctness, security, runtime performance and availability.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-04-20T05:30:33Z",
+  "updated": "2020-04-20T05:30:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2004.09062v1",
+  "pdf_url": "https://arxiv.org/pdf/2004.09062v1.pdf",
+  "html_url": "https://arxiv.org/abs/2004.09062v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:10:32Z",
+  "is_verified": "not_verified_yet"
+}

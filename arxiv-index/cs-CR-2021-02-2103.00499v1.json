@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2103.00499v1",
+  "arxiv_id_base": "2103.00499",
+  "version": 1,
+  "title": "Protocol-independent Detection of \"Messaging Ordering\" Network Covert Channels",
+  "authors": [
+    "Steffen Wendzel"
+  ],
+  "abstract": "Detection methods are available for several known covert channels. However, a type of covert channel that received little attention within the last decade is the \"message ordering\" channel. Such a covert channel changes the order of PDUs (protocol data units, i.e. packets) transferred over the network to encode hidden information. The advantage of these channels is that they cannot be blocked easily as they do not modify header content but instead mimic typical network behavior such as TCP segments that arrive in a different order than they were sent. Contribution: In this paper, we show a protocol-independent approach to detect message ordering channels. Our approach is based on a modified compressibility score. We analyze the detectability of message ordering channels and whether several types of message ordering channels differ in their detectability. Results: Our results show that the detection of message ordering channels depends on their number of utilized PDUs. First, we performed a rough threshold selection by hand, which we later optimized using the C4.5 decision tree classifier. We were able to detect message ordering covert channels with an accuracy and F1 score of >= 99.5% and a false-positive rate < 1% and < 0.1% if they use sequences of 3 or 4 PDUs, respectively. Simpler channels that only manipulate a sequence of two PDUs were detectable with an accuracy and F1 score of 94.5% and were linked to a false-positive rate of 5.19%. We thus consider our approach suitable for real-world detection scenarios with channels utilizing 3 or 4 PDUs while the detection of channels utilizing 2 PDUs should be improved further.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-02-28T13:02:07Z",
+  "updated": "2021-02-28T13:02:07Z",
+  "doi": "10.1145/3339252.3341477",
+  "journal_ref": "Published in Proc. ARES 2019 (CUING Workshop)",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2103.00499v1",
+  "pdf_url": "https://arxiv.org/pdf/2103.00499v1.pdf",
+  "html_url": "https://arxiv.org/abs/2103.00499v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:24:44Z",
+  "is_verified": "not_verified_yet"
+}

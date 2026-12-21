@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2210.04442v3",
+  "arxiv_id_base": "2210.04442",
+  "version": 3,
+  "title": "DPAR: Decoupled Graph Neural Networks with Node-Level Differential Privacy",
+  "authors": [
+    "Qiuchen Zhang",
+    "Hong kyu Lee",
+    "Jing Ma",
+    "Jian Lou",
+    "Carl Yang",
+    "Li Xiong"
+  ],
+  "abstract": "Graph Neural Networks (GNNs) have achieved great success in learning with graph-structured data. Privacy concerns have also been raised for the trained models which could expose the sensitive information of graphs including both node features and the structure information. In this paper, we aim to achieve node-level differential privacy (DP) for training GNNs so that a node and its edges are protected. Node DP is inherently difficult for GNNs because all direct and multi-hop neighbors participate in the calculation of gradients for each node via layer-wise message passing and there is no bound on how many direct and multi-hop neighbors a node can have, so existing DP methods will result in high privacy cost or poor utility due to high node sensitivity. We propose a Decoupled GNN with Differentially Private Approximate Personalized PageRank (DPAR) for training GNNs with an enhanced privacy-utility tradeoff. The key idea is to decouple the feature projection and message passing via a DP PageRank algorithm which learns the structure information and uses the top-$K$ neighbors determined by the PageRank for feature aggregation. By capturing the most important neighbors for each node and avoiding the layer-wise message passing, it bounds the node sensitivity and achieves improved privacy-utility tradeoff compared to layer-wise perturbation based methods. We theoretically analyze the node DP guarantee for the two processes combined together and empirically demonstrate better utilities of DPAR with the same level of node DP compared with state-of-the-art methods.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-10-10T05:34:25Z",
+  "updated": "2024-03-15T03:20:47Z",
+  "doi": "10.1145/3589334.3645531",
+  "journal_ref": null,
+  "comments": "Accepted to The 2024 Web Conference",
+  "abs_url": "https://arxiv.org/abs/2210.04442v3",
+  "pdf_url": "https://arxiv.org/pdf/2210.04442v3.pdf",
+  "html_url": "https://arxiv.org/abs/2210.04442v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:55:27Z",
+  "is_verified": "not_verified_yet"
+}

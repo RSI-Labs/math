@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.11689v1",
+  "arxiv_id_base": "2207.11689",
+  "version": 1,
+  "title": "PMUSpill: The Counters in Performance Monitor Unit that Leak SGX-Protected Secrets",
+  "authors": [
+    "Pengfei Qiu",
+    "Yongqiang Lyu",
+    "Haixia Wang",
+    "Dongsheng Wang",
+    "Chang Liu",
+    "Qiang Gao",
+    "Chunlu Wang",
+    "Rihui Sun",
+    "Gang Qu"
+  ],
+  "abstract": "Performance Monitor Unit (PMU) is a significant hardware module on the current processors, which counts the events launched by processor into a set of PMU counters. Ideally, the events triggered by instructions that are executed but the results are not successfully committed (transient execution) should not be recorded. However, in this study, we discover that some PMU events triggered by the transient execution instructions will actually be recorded by PMU. Based on this, we propose the PMUSpill attack, which enables attackers to maliciously leak the secret data that are loaded during transient executions. The biggest challenge is how to encode the secret data into PMU events. We construct an instruction gadget to solve this challenge, whose execution path that can be identified by PMU counters represents what values the secret data are. We successfully implement the PMUSpill attack to leak the secret data stored in Intel Software Guard Extensions (SGX) (a Trusted Execution Environment (TEE) in the Intel's processors) through real experiments. Besides, we locate the vulnerable PMU counters and their trigger instructions by iterating all the valid PMU counters and instructions. The experiment results demonstrate that there are up to 20 PMU counters available to implement the PMUSpill attack. We also provide some possible hardware and software-based countermeasures for addressing the PMUSpill attack, which can be utilized to enhance the security of processors in future.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-07-24T08:18:46Z",
+  "updated": "2022-07-24T08:18:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2207.11689v1",
+  "pdf_url": "https://arxiv.org/pdf/2207.11689v1.pdf",
+  "html_url": "https://arxiv.org/abs/2207.11689v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:51:07Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1703.00053v6",
+  "arxiv_id_base": "1703.00053",
+  "version": 6,
+  "title": "Verified Low-Level Programming Embedded in F*",
+  "authors": [
+    "Jonathan Protzenko",
+    "Jean-Karim Zinzindohoué",
+    "Aseem Rastogi",
+    "Tahina Ramananandro",
+    "Peng Wang",
+    "Santiago Zanella-Béguelin",
+    "Antoine Delignat-Lavaud",
+    "Catalin Hritcu",
+    "Karthikeyan Bhargavan",
+    "Cédric Fournet",
+    "Nikhil Swamy"
+  ],
+  "abstract": "We present Low*, a language for low-level programming and verification, and its application to high-assurance optimized cryptographic libraries. Low* is a shallow embedding of a small, sequential, well-behaved subset of C in F*, a dependently-typed variant of ML aimed at program verification. Departing from ML, Low* does not involve any garbage collection or implicit heap allocation; instead, it has a structured memory model à la CompCert, and it provides the control required for writing efficient low-level security-critical code. By virtue of typing, any Low* program is memory safe. In addition, the programmer can make full use of the verification power of F* to write high-level specifications and verify the functional correctness of Low* code using a combination of SMT automation and sophisticated manual proofs. At extraction time, specifications and proofs are erased, and the remaining code enjoys a predictable translation to C. We prove that this translation preserves semantics and side-channel resistance. We provide a new compiler back-end from Low* to C and, to evaluate our approach, we implement and verify various cryptographic algorithms, constructions, and tools for a total of about 28,000 lines of code, specification and proof. We show that our Low* code delivers performance competitive with existing (unverified) C cryptographic libraries, suggesting our approach may be applicable to larger-scale low-level software.",
+  "categories": [
+    "cs.PL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2017-02-28T20:53:33Z",
+  "updated": "2018-12-11T12:56:19Z",
+  "doi": "10.1145/3110261",
+  "journal_ref": null,
+  "comments": "extended version of ICFP final camera ready version; only Acknowledgements differ from 30 Aug 2017 version",
+  "abs_url": "https://arxiv.org/abs/1703.00053v6",
+  "pdf_url": "https://arxiv.org/pdf/1703.00053v6.pdf",
+  "html_url": "https://arxiv.org/abs/1703.00053v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:35:15Z",
+  "is_verified": "not_verified_yet"
+}

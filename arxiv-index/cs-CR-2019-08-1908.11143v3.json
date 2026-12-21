@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1908.11143v3",
+  "arxiv_id_base": "1908.11143",
+  "version": 3,
+  "title": "SGX-LKL: Securing the Host OS Interface for Trusted Execution",
+  "authors": [
+    "Christian Priebe",
+    "Divya Muthukumaran",
+    "Joshua Lind",
+    "Huanzhou Zhu",
+    "Shujie Cui",
+    "Vasily A. Sartakov",
+    "Peter Pietzuch"
+  ],
+  "abstract": "Hardware support for trusted execution in modern CPUs enables tenants to shield their data processing workloads in otherwise untrusted cloud environments. Runtime systems for the trusted execution must rely on an interface to the untrusted host OS to use external resources such as storage, network, and other functions. Attackers may exploit this interface to leak data or corrupt the computation. We describe SGX-LKL, a system for running Linux binaries inside of Intel SGX enclaves that only exposes a minimal, protected and oblivious host interface: the interface is (i) minimal because SGX-LKL uses a complete library OS inside the enclave, including file system and network stacks, which requires a host interface with only 7 calls; (ii) protected because SGX-LKL transparently encrypts and integrity-protects all data passed via low-level I/O operations; and (iii) oblivious because SGX-LKL performs host operations independently of the application workload. For oblivious disk I/O, SGX-LKL uses an encrypted ext4 file system with shuffled disk blocks. We show that SGX-LKL protects TensorFlow training with a 21% overhead.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2019-08-29T10:25:37Z",
+  "updated": "2020-01-20T12:10:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1908.11143v3",
+  "pdf_url": "https://arxiv.org/pdf/1908.11143v3.pdf",
+  "html_url": "https://arxiv.org/abs/1908.11143v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:00:29Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1801.01203v1",
+  "arxiv_id_base": "1801.01203",
+  "version": 1,
+  "title": "Spectre Attacks: Exploiting Speculative Execution",
+  "authors": [
+    "Paul Kocher",
+    "Daniel Genkin",
+    "Daniel Gruss",
+    "Werner Haas",
+    "Mike Hamburg",
+    "Moritz Lipp",
+    "Stefan Mangard",
+    "Thomas Prescher",
+    "Michael Schwarz",
+    "Yuval Yarom"
+  ],
+  "abstract": "Modern processors use branch prediction and speculative execution to maximize performance. For example, if the destination of a branch depends on a memory value that is in the process of being read, CPUs will try guess the destination and attempt to execute ahead. When the memory value finally arrives, the CPU either discards or commits the speculative computation. Speculative logic is unfaithful in how it executes, can access to the victim's memory and registers, and can perform operations with measurable side effects. Spectre attacks involve inducing a victim to speculatively perform operations that would not occur during correct program execution and which leak the victim's confidential information via a side channel to the adversary. This paper describes practical attacks that combine methodology from side channel attacks, fault attacks, and return-oriented programming that can read arbitrary memory from the victim's process. More broadly, the paper shows that speculative execution implementations violate the security assumptions underpinning numerous software security mechanisms, including operating system process separation, static analysis, containerization, just-in-time (JIT) compilation, and countermeasures to cache timing/side-channel attacks. These attacks represent a serious threat to actual systems, since vulnerable speculative execution capabilities are found in microprocessors from Intel, AMD, and ARM that are used in billions of devices. While makeshift processor-specific countermeasures are possible in some cases, sound solutions will require fixes to processor designs as well as updates to instruction set architectures (ISAs) to give hardware architects and software developers a common understanding as to what computation state CPU implementations are (and are not) permitted to leak.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-01-03T23:16:14Z",
+  "updated": "2018-01-03T23:16:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1801.01203v1",
+  "pdf_url": "https://arxiv.org/pdf/1801.01203v1.pdf",
+  "html_url": "https://arxiv.org/abs/1801.01203v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:41:28Z",
+  "is_verified": "not_verified_yet"
+}

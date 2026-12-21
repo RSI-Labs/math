@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2003.07421v1",
+  "arxiv_id_base": "2003.07421",
+  "version": 1,
+  "title": "Formal Methods Analysis of the Secure Remote Password Protocol",
+  "authors": [
+    "Alan T. Sherman",
+    "Erin Lanus",
+    "Moses Liskov",
+    "Edward Zieglar",
+    "Richard Chang",
+    "Enis Golaszewski",
+    "Ryan Wnuk-Fink",
+    "Cyrus J. Bonyadi",
+    "Mario Yaksetig",
+    "Ian Blumenfeld"
+  ],
+  "abstract": "We analyze the Secure Remote Password (SRP) protocol for structural weaknesses using the Cryptographic Protocol Shapes Analyzer (CPSA) in the first formal analysis of SRP (specifically, Version 3). SRP is a widely deployed Password Authenticated Key Exchange (PAKE) protocol used in 1Password, iCloud Keychain, and other products. As with many PAKE protocols, two participants use knowledge of a pre-shared password to authenticate each other and establish a session key. SRP aims to resist dictionary attacks, not store plaintext-equivalent passwords on the server, avoid patent infringement, and avoid export controls by not using encryption. Formal analysis of SRP is challenging in part because existing tools provide no simple way to reason about its use of the mathematical expression $v + g^b \\mod q$. Modeling $v + g^b$ as encryption, we complete an exhaustive study of all possible execution sequences of SRP. Ignoring possible algebraic attacks, this analysis detects no major structural weakness, and in particular no leakage of any secrets. We do uncover one notable weakness of SRP, which follows from its design constraints. It is possible for a malicious server to fake an authentication session with a client, without the client's participation. This action might facilitate an escalation of privilege attack, if the client has higher privileges than does the server. We conceived of this attack before we used CPSA and confirmed it by generating corresponding execution shapes using CPSA.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-03-16T19:31:03Z",
+  "updated": "2020-03-16T19:31:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2003.07421v1",
+  "pdf_url": "https://arxiv.org/pdf/2003.07421v1.pdf",
+  "html_url": "https://arxiv.org/abs/2003.07421v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:08:44Z",
+  "is_verified": "not_verified_yet"
+}

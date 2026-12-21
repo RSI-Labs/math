@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2105.11827v4",
+  "arxiv_id_base": "2105.11827",
+  "version": 4,
+  "title": "Narwhal and Tusk: A DAG-based Mempool and Efficient BFT Consensus",
+  "authors": [
+    "George Danezis",
+    "Eleftherios Kokoris Kogias",
+    "Alberto Sonnino",
+    "Alexander Spiegelman"
+  ],
+  "abstract": "We propose separating the task of reliable transaction dissemination from transaction ordering, to enable high-performance Byzantine fault-tolerant quorum-based consensus. We design and evaluate a mempool protocol, Narwhal, specializing in high-throughput reliable dissemination and storage of causal histories of transactions. Narwhal tolerates an asynchronous network and maintains high performance despite failures. Narwhal is designed to easily scale-out using multiple workers at each validator, and we demonstrate that there is no foreseeable limit to the throughput we can achieve. Composing Narwhal with a partially synchronous consensus protocol (Narwhal-HotStuff) yields significantly better throughput even in the presence of faults or intermittent loss of liveness due to asynchrony. However, loss of liveness can result in higher latency. To achieve overall good performance when faults occur we design Tusk, a zero-message overhead asynchronous consensus protocol, to work with Narwhal. We demonstrate its high performance under a variety of configurations and faults. As a summary of results, on a WAN, Narwhal-Hotstuff achieves over 130,000 tx/sec at less than 2-sec latency compared with 1,800 tx/sec at 1-sec latency for Hotstuff. Additional workers increase throughput linearly to 600,000 tx/sec without any latency increase. Tusk achieves 160,000 tx/sec with about 3 seconds latency. Under faults, both protocols maintain high throughput, but Narwhal-HotStuff suffers from increased latency.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-05-25T10:53:41Z",
+  "updated": "2022-03-16T09:55:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2105.11827v4",
+  "pdf_url": "https://arxiv.org/pdf/2105.11827v4.pdf",
+  "html_url": "https://arxiv.org/abs/2105.11827v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:29:21Z",
+  "is_verified": "not_verified_yet"
+}

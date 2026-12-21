@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1904.04782v2",
+  "arxiv_id_base": "1904.04782",
+  "version": 2,
+  "title": "Enabling Privacy-Preserving, Compute- and Data-Intensive Computing using Heterogeneous Trusted Execution Environment",
+  "authors": [
+    "Jianping Zhu",
+    "Rui Hou",
+    "XiaoFeng Wang",
+    "Wenhao Wang",
+    "Jiangfeng Cao",
+    "Lutan Zhao",
+    "Fengkai Yuan",
+    "Peinan Li",
+    "Zhongpu Wang",
+    "Boyan Zhao",
+    "Lixin Zhang",
+    "Dan Meng"
+  ],
+  "abstract": "There is an urgent demand for privacy-preserving techniques capable of supporting compute and data intensive (CDI) computing in the era of big data. However, none of existing TEEs can truly support CDI computing tasks, as CDI requires high throughput accelerators like GPU and TPU but TEEs do not offer security protection of such accelerators. This paper present HETEE (Heterogeneous TEE), the first design of TEE capable of strongly protecting heterogeneous computing with unsecure accelerators. HETEE is uniquely constructed to work with today's servers, and does not require any changes for existing commercial CPUs or accelerators. The key idea of our design runs security controller as a stand-alone computing system to dynamically adjust the boundary of between secure and insecure worlds through the PCIe switches, rendering the control of an accelerator to the host OS when it is not needed for secure computing, and shifting it back when it is. The controller is the only trust unit in the system and it runs the custom OS and accelerator runtimes, together with the encryption, authentication and remote attestation components. The host server and other computing systems communicate with controller through an in memory task queue that accommodates the computing tasks offloaded to HETEE, in the form of encrypted and signed code and data. Also, HETEE offers a generic and efficient programming model to the host CPU. We have implemented the HETEE design on a hardware prototype system, and evaluated it with large-scale Neural Networks inference and training tasks. Our evaluations show that HETEE can easily support such secure computing tasks and only incurs a 12.34% throughput overhead for inference and 9.87% overhead for training on average.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-04-09T16:56:21Z",
+  "updated": "2019-04-10T07:19:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 7 figures",
+  "abs_url": "https://arxiv.org/abs/1904.04782v2",
+  "pdf_url": "https://arxiv.org/pdf/1904.04782v2.pdf",
+  "html_url": "https://arxiv.org/abs/1904.04782v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:55:02Z",
+  "is_verified": "not_verified_yet"
+}

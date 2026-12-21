@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2202.03950v1",
+  "arxiv_id_base": "2202.03950",
+  "version": 1,
+  "title": "PACSan: Enforcing Memory Safety Based on ARM PA",
+  "authors": [
+    "Yuan Li",
+    "Wende Tan",
+    "Zhizheng Lv",
+    "Songtao Yang",
+    "Mathias Payer",
+    "Ying Liu",
+    "Chao Zhang"
+  ],
+  "abstract": "Memory safety is a key security property that stops memory corruption vulnerabilities. Existing sanitizers enforce checks and catch such bugs during development and testing. However, they either provide partial memory safety or have overwhelmingly high performance overheads. Our novel sanitizer PACSan enforces spatial and temporal memory safety with no false positives at low performance overheads. PACSan removes the majority of the overheads involved in pointer tracking by sealing metadata in pointers through ARM PA (Pointer Authentication), and performing the memory safety checks when pointers are dereferenced. We have developed a prototype of PACSan and systematically evaluated its security and performance on the Magma, Juliet, Nginx, and SPEC CPU2017 test suites, respectively. In our evaluation, PACSan shows no false positives together with negligible false negatives, while introducing stronger security guarantees and lower performance overheads than state-of-the-art sanitizers, including HWASan, ASan, SoftBound+CETS, Memcheck, LowFat, and PTAuth. Specifically, PACSan has 0.84x runtime overhead and 1.92x memory overhead on average. Compared to the widely deployed ASan, PACSan has no false positives and much fewer false negatives and reduces 7.172% runtime overheads and 89.063%memory overheads.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-02-08T16:00:40Z",
+  "updated": "2022-02-08T16:00:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages",
+  "abs_url": "https://arxiv.org/abs/2202.03950v1",
+  "pdf_url": "https://arxiv.org/pdf/2202.03950v1.pdf",
+  "html_url": "https://arxiv.org/abs/2202.03950v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:42:19Z",
+  "is_verified": "not_verified_yet"
+}

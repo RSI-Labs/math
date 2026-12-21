@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2211.13696v3",
+  "arxiv_id_base": "2211.13696",
+  "version": 3,
+  "title": "FPT: a Fixed-Point Accelerator for Torus Fully Homomorphic Encryption",
+  "authors": [
+    "Michiel Van Beirendonck",
+    "Jan-Pieter D'Anvers",
+    "Furkan Turan",
+    "Ingrid Verbauwhede"
+  ],
+  "abstract": "Fully Homomorphic Encryption is a technique that allows computation on encrypted data. It has the potential to change privacy considerations in the cloud, but computational and memory overheads are preventing its adoption. TFHE is a promising Torus-based FHE scheme that relies on bootstrapping, the noise-removal tool invoked after each encrypted logical/arithmetical operation. We present FPT, a Fixed-Point FPGA accelerator for TFHE bootstrapping. FPT is the first hardware accelerator to exploit the inherent noise present in FHE calculations. Instead of double or single-precision floating-point arithmetic, it implements TFHE bootstrapping entirely with approximate fixed-point arithmetic. Using an in-depth analysis of noise propagation in bootstrapping FFT computations, FPT is able to use noise-trimmed fixed-point representations that are up to 50% smaller than prior implementations. FPT is built as a streaming processor inspired by traditional streaming DSPs: it instantiates directly cascaded high-throughput computational stages, with minimal control logic and routing networks. We explore throughput-balanced compositions of streaming kernels with a user-configurable streaming width in order to construct a full bootstrapping pipeline. Our approach allows 100% utilization of arithmetic units and requires only a small bootstrapping key cache, enabling an entirely compute-bound bootstrapping throughput of 1 BS / 35us. This is in stark contrast to the classical CPU approach to FHE bootstrapping acceleration, which is typically constrained by memory and bandwidth. FPT is implemented and evaluated as a bootstrapping FPGA kernel for an Alveo U280 datacenter accelerator card. FPT achieves two to three orders of magnitude higher bootstrapping throughput than existing CPU-based implementations, and 2.5x higher throughput compared to recent ASIC emulation experiments.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-11-24T16:20:06Z",
+  "updated": "2023-10-18T08:38:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ACM CCS 2023",
+  "abs_url": "https://arxiv.org/abs/2211.13696v3",
+  "pdf_url": "https://arxiv.org/pdf/2211.13696v3.pdf",
+  "html_url": "https://arxiv.org/abs/2211.13696v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:06Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2210.13124v2",
+  "arxiv_id_base": "2210.13124",
+  "version": 2,
+  "title": "Cipherfix: Mitigating Ciphertext Side-Channel Attacks in Software",
+  "authors": [
+    "Jan Wichelmann",
+    "Anna Pätschke",
+    "Luca Wilke",
+    "Thomas Eisenbarth"
+  ],
+  "abstract": "Trusted execution environments (TEEs) provide an environment for running workloads in the cloud without having to trust cloud service providers, by offering additional hardware-assisted security guarantees. However, main memory encryption as a key mechanism to protect against system-level attackers trying to read the TEE's content and physical, off-chip attackers, is insufficient. The recent Cipherleaks attacks infer secret data from TEE-protected implementations by analyzing ciphertext patterns exhibited due to deterministic memory encryption. The underlying vulnerability, dubbed the ciphertext side-channel, is neither protected by state-of-the-art countermeasures like constant-time code nor by hardware fixes. Thus, in this paper, we present a software-based, drop-in solution that can harden existing binaries such that they can be safely executed under TEEs vulnerable to ciphertext side-channels, without requiring recompilation. We combine taint tracking with both static and dynamic binary instrumentation to find sensitive memory locations, and mitigate the leakage by masking secret data before it gets written to memory. This way, although the memory encryption remains deterministic, we destroy any secret-dependent patterns in encrypted memory. We show that our proof-of-concept implementation protects various constant-time implementations against ciphertext side-channels with reasonable overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-10-24T11:18:16Z",
+  "updated": "2023-03-01T15:29:10Z",
+  "doi": null,
+  "journal_ref": "32nd USENIX Security Symposium, USENIX Security 2023",
+  "comments": "Jan Wichelmann and Anna Pätschke contributed equally to this work",
+  "abs_url": "https://arxiv.org/abs/2210.13124v2",
+  "pdf_url": "https://arxiv.org/pdf/2210.13124v2.pdf",
+  "html_url": "https://arxiv.org/abs/2210.13124v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:56:22Z",
+  "is_verified": "not_verified_yet"
+}

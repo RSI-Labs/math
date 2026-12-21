@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2208.02304v1",
+  "arxiv_id_base": "2208.02304",
+  "version": 1,
+  "title": "How Much Privacy Does Federated Learning with Secure Aggregation Guarantee?",
+  "authors": [
+    "Ahmed Roushdy Elkordy",
+    "Jiang Zhang",
+    "Yahya H. Ezzeldin",
+    "Konstantinos Psounis",
+    "Salman Avestimehr"
+  ],
+  "abstract": "Federated learning (FL) has attracted growing interest for enabling privacy-preserving machine learning on data stored at multiple users while avoiding moving the data off-device. However, while data never leaves users' devices, privacy still cannot be guaranteed since significant computations on users' training data are shared in the form of trained local models. These local models have recently been shown to pose a substantial privacy threat through different privacy attacks such as model inversion attacks. As a remedy, Secure Aggregation (SA) has been developed as a framework to preserve privacy in FL, by guaranteeing the server can only learn the global aggregated model update but not the individual model updates. While SA ensures no additional information is leaked about the individual model update beyond the aggregated model update, there are no formal guarantees on how much privacy FL with SA can actually offer; as information about the individual dataset can still potentially leak through the aggregated model computed at the server. In this work, we perform a first analysis of the formal privacy guarantees for FL with SA. Specifically, we use Mutual Information (MI) as a quantification metric and derive upper bounds on how much information about each user's dataset can leak through the aggregated model update. When using the FedSGD aggregation algorithm, our theoretical bounds show that the amount of privacy leakage reduces linearly with the number of users participating in FL with SA. To validate our theoretical bounds, we use an MI Neural Estimator to empirically evaluate the privacy leakage under different FL setups on both the MNIST and CIFAR10 datasets. Our experiments verify our theoretical bounds for FedSGD, which show a reduction in privacy leakage as the number of users and local batch size grow, and an increase in privacy leakage with the number of training rounds.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.IT"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-08-03T18:44:17Z",
+  "updated": "2022-08-03T18:44:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to appear in Proceedings on Privacy Enhancing Technologies (PoPETs) 2023",
+  "abs_url": "https://arxiv.org/abs/2208.02304v1",
+  "pdf_url": "https://arxiv.org/pdf/2208.02304v1.pdf",
+  "html_url": "https://arxiv.org/abs/2208.02304v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:51:34Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2205.08529v3",
+  "arxiv_id_base": "2205.08529",
+  "version": 3,
+  "title": "F3B: A Low-Overhead Blockchain Architecture with Per-Transaction Front-Running Protection",
+  "authors": [
+    "Haoqian Zhang",
+    "Louis-Henri Merino",
+    "Ziyan Qu",
+    "Mahsa Bastankhah",
+    "Vero Estrada-Galinanes",
+    "Bryan Ford"
+  ],
+  "abstract": "Front-running attacks, which benefit from advanced knowledge of pending transactions, have proliferated in the blockchain space since the emergence of decentralized finance. Front-running causes devastating losses to honest participants and continues to endanger the fairness of the ecosystem. We present Flash Freezing Flash Boys (F3B), a blockchain architecture that addresses front-running attacks by using threshold cryptography. In F3B, a user generates a symmetric key to encrypt their transaction, and once the underlying consensus layer has finalized the transaction, a decentralized secret-management committee reveals this key. F3B mitigates front-running attacks because, before the consensus group finalizes it, an adversary can no longer read the content of a transaction, thus preventing the adversary from benefiting from advanced knowledge of pending transactions. Unlike other mitigation systems, F3B properly ensures that all unfinalized transactions, even with significant delays, remain private by adopting per-transaction protection. Furthermore, F3B addresses front-running at the execution layer; thus, our solution is agnostic to the underlying consensus algorithm and compatible with existing smart contracts. We evaluated F3B on Ethereum with a modified execution layer and found only a negligible (0.026%) increase in transaction latency, specifically due to running threshold decryption with a 128-member secret-management committee after a transaction is finalized; this indicates that F3B is both practical and low-cost.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-05-17T17:53:45Z",
+  "updated": "2023-09-05T07:56:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2205.08529v3",
+  "pdf_url": "https://arxiv.org/pdf/2205.08529v3.pdf",
+  "html_url": "https://arxiv.org/abs/2205.08529v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:47:40Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2208.14530v1",
+  "arxiv_id_base": "2208.14530",
+  "version": 1,
+  "title": "$MC^2$: Rigorous and Efficient Directed Greybox Fuzzing",
+  "authors": [
+    "Abhishek Shah",
+    "Dongdong She",
+    "Samanway Sadhu",
+    "Krish Singal",
+    "Peter Coffman",
+    "Suman Jana"
+  ],
+  "abstract": "Directed greybox fuzzing is a popular technique for targeted software testing that seeks to find inputs that reach a set of target sites in a program. Most existing directed greybox fuzzers do not provide any theoretical analysis of their performance or optimality. In this paper, we introduce a complexity-theoretic framework to pose directed greybox fuzzing as a oracle-guided search problem where some feedback about the input space (e.g., how close an input is to the target sites) is received by querying an oracle. Our framework assumes that each oracle query can return arbitrary content with a large but constant amount of information. Therefore, we use the number of oracle queries required by a fuzzing algorithm to find a target-reaching input as the performance metric. Using our framework, we design a randomized directed greybox fuzzing algorithm that makes a logarithmic (wrt. the number of all possible inputs) number of queries in expectation to find a target-reaching input. We further prove that the number of oracle queries required by our algorithm is optimal, i.e., no fuzzing algorithm can improve (i.e., minimize) the query count by more than a constant factor. We implement our approach in MC$^2$ and outperform state-of-the-art directed greybox fuzzers on challenging benchmarks (Magma and Fuzzer Test Suite) by up to two orders of magnitude (i.e., $134\\times$) on average. MC$^2$ also found 15 previously undiscovered bugs that other state-of-the-art directed greybox fuzzers failed to find.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-08-30T20:34:53Z",
+  "updated": "2022-08-30T20:34:53Z",
+  "doi": "10.1145/3548606.3560648",
+  "journal_ref": null,
+  "comments": "To Appear in Proceedings of the 2022 ACM SIGSAC Conference on Computer and Communications Security (CCS '22)",
+  "abs_url": "https://arxiv.org/abs/2208.14530v1",
+  "pdf_url": "https://arxiv.org/pdf/2208.14530v1.pdf",
+  "html_url": "https://arxiv.org/abs/2208.14530v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:53:15Z",
+  "is_verified": "not_verified_yet"
+}

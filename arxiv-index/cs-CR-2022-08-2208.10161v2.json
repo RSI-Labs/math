@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2208.10161v2",
+  "arxiv_id_base": "2208.10161",
+  "version": 2,
+  "title": "MUDGUARD: Taming Malicious Majorities in Federated Learning using Privacy-Preserving Byzantine-Robust Clustering",
+  "authors": [
+    "Rui Wang",
+    "Xingkai Wang",
+    "Huanhuan Chen",
+    "Jérémie Decouchant",
+    "Stjepan Picek",
+    "Nikolaos Laoutaris",
+    "Kaitai Liang"
+  ],
+  "abstract": "Byzantine-robust Federated Learning (FL) aims to counter malicious clients and train an accurate global model while maintaining an extremely low attack success rate. Most existing systems, however, are only robust when most of the clients are honest. FLTrust (NDSS '21) and Zeno++ (ICML '20) do not make such an honest majority assumption but can only be applied to scenarios where the server is provided with an auxiliary dataset used to filter malicious updates. FLAME (USENIX '22) and EIFFeL (CCS '22) maintain the semi-honest majority assumption to guarantee robustness and the confidentiality of updates. It is therefore currently impossible to ensure Byzantine robustness and confidentiality of updates without assuming a semi-honest majority. To tackle this problem, we propose a novel Byzantine-robust and privacy-preserving FL system, called MUDGUARD, that can operate under malicious minority \\emph{or majority} in both the server and client sides. Based on DBSCAN, we design a new method for extracting features from model updates via pairwise adjusted cosine similarity to boost the accuracy of the resulting clustering. To thwart attacks from a malicious majority, we develop a method called \\textit{Model Segmentation}, that aggregates together only the updates from within a cluster, sending the corresponding model only to the clients of the corresponding cluster. The fundamental idea is that even if malicious clients are in their majority, their poisoned updates cannot harm benign clients if they are confined only within the malicious cluster. We also leverage multiple cryptographic tools to conduct clustering without sacrificing training correctness and updates confidentiality. We present a detailed security proof and empirical evaluation along with a convergence analysis for MUDGUARD.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-08-22T09:17:58Z",
+  "updated": "2023-11-14T11:36:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2208.10161v2",
+  "pdf_url": "https://arxiv.org/pdf/2208.10161v2.pdf",
+  "html_url": "https://arxiv.org/abs/2208.10161v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:52:51Z",
+  "is_verified": "not_verified_yet"
+}

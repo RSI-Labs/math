@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2105.13824v1",
+  "arxiv_id_base": "2105.13824",
+  "version": 1,
+  "title": "SEVerity: Code Injection Attacks against Encrypted Virtual Machines",
+  "authors": [
+    "Mathias Morbitzer",
+    "Sergej Proskurin",
+    "Martin Radev",
+    "Marko Dorfhuber",
+    "Erick Quintanar Salas"
+  ],
+  "abstract": "Modern enterprises increasingly take advantage of cloud infrastructures. Yet, outsourcing code and data into the cloud requires enterprises to trust cloud providers not to meddle with their data. To reduce the level of trust towards cloud providers, AMD has introduced Secure Encrypted Virtualization (SEV). By encrypting Virtual Machines (VMs), SEV aims to ensure data confidentiality, despite a compromised or curious Hypervisor. The SEV Encrypted State (SEV-ES) extension additionally protects the VM's register state from unauthorized access. Yet, both extensions do not provide integrity of the VM's memory, which has already been abused to leak the protected data or to alter the VM's control-flow. In this paper, we introduce the SEVerity attack; a missing puzzle piece in the series of attacks against the AMD SEV family. Specifically, we abuse the system's lack of memory integrity protection to inject and execute arbitrary code within SEV-ES-protected VMs. Contrary to previous code execution attacks against the AMD SEV family, SEVerity neither relies on a specific CPU version nor on any code gadgets inside the VM. Instead, SEVerity abuses the fact that SEV-ES prohibits direct memory access into the encrypted memory. Specifically, SEVerity injects arbitrary code into the encrypted VM through I/O channels and uses the Hypervisor to locate and trigger the execution of the encrypted payload. This allows us to sidestep the protection mechanisms of SEV-ES. Overall, our results demonstrate a success rate of 100% and hence highlight that memory integrity protection is an obligation when encrypting VMs. Consequently, our work presents the final stroke in a series of attacks against AMD SEV and SEV-ES and renders the present implementation as incapable of protecting against a curious, vulnerable, or malicious Hypervisor.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-05-28T13:35:59Z",
+  "updated": "2021-05-28T13:35:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2105.13824v1",
+  "pdf_url": "https://arxiv.org/pdf/2105.13824v1.pdf",
+  "html_url": "https://arxiv.org/abs/2105.13824v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:29:48Z",
+  "is_verified": "not_verified_yet"
+}

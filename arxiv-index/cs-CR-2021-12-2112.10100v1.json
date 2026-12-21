@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2112.10100v1",
+  "arxiv_id_base": "2112.10100",
+  "version": 1,
+  "title": "An Architecture for Exploiting Native User-Land Checkpoint-Restart to Improve Fuzzing",
+  "authors": [
+    "Prashant Singh Chouhan",
+    "Gregory Price",
+    "Gene Cooperman"
+  ],
+  "abstract": "Fuzzing is one of the most popular and widely used techniques to find vulnerabilities in any application. Fuzzers are fast enough, but they still spend a good portion of time to restart a crashed application and then fuzz it from the beginning. Fuzzing an application from a point deeper in the execution is also important. To do this, a user needs to take a snapshot of the program while fuzzing it on top of an emulator, virtual machine, or by utilizing a special kernel module to enable checkpointing. Even with this ability, it can be difficult to attach a fuzzer after restoring a checkpoint. As a result, most fuzzers leverage a form of fork-server design. We propose a novel testing architecture that allows users to attach a fuzzer after the program has started running. We do this by natively checkpointing the target application at a point of interest, and attaching the fuzzer after restoring the checkpoint. A fork-server may even be engaged at the point of restoration. This not only improves the throughput of the fuzzing campaign by minimizing startup time, but opens up a new way to fuzz applications. With this architecture, a user can take a series of checkpoints at points of interest, and run parallel tests to reduce the overall state-complexity of an individual test. Checkpoints allow us to begin fuzzing from a deeper point in the execution path, omitting prior execution from the required coverage path. This and other checkpointing techniques are described in the paper to help improve fuzzing.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-12-19T09:57:59Z",
+  "updated": "2021-12-19T09:57:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2112.10100v1",
+  "pdf_url": "https://arxiv.org/pdf/2112.10100v1.pdf",
+  "html_url": "https://arxiv.org/abs/2112.10100v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:39:40Z",
+  "is_verified": "not_verified_yet"
+}

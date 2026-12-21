@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2209.14952v2",
+  "arxiv_id_base": "2209.14952",
+  "version": 2,
+  "title": "CacheQL: Quantifying and Localizing Cache Side-Channel Vulnerabilities in Production Software",
+  "authors": [
+    "Yuanyuan Yuan",
+    "Zhibo Liu",
+    "Shuai Wang"
+  ],
+  "abstract": "Cache side-channel attacks extract secrets by examining how victim software accesses cache. To date, practical attacks on cryptosystems and media libraries are demonstrated under different scenarios, inferring secret keys and reconstructing private media data such as images. This work first presents eight criteria for designing a full-fledged detector for cache side-channel vulnerabilities. Then, we propose CacheQL, a novel detector that meets all of these criteria. CacheQL precisely quantifies information leaks of binary code, by characterizing the distinguishability of logged side channel traces. Moreover, CacheQL models leakage as a cooperative game, allowing information leakage to be precisely distributed to program points vulnerable to cache side channels. CacheQL is meticulously optimized to analyze whole side channel traces logged from production software (where each trace can have millions of records), and it alleviates randomness introduced by cryptographic blinding, ORAM, or real-world noises. Our evaluation quantifies side-channel leaks of production cryptographic and media software. We further localize vulnerabilities reported by previous detectors and also identify a few hundred new leakage sites in recent OpenSSL (ver. 3.0.0), MbedTLS (ver. 3.0.0), Libgcrypt (ver. 1.9.4). Many of our localized program points are within the pre-processing modules of cryptosystems, which are not analyzed by existing works due to scalability. We also localize vulnerabilities in Libjpeg (ver. 2.1.2) that leak privacy about input images.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-09-29T17:16:17Z",
+  "updated": "2022-10-03T17:58:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The extended version of a paper to appear in the Proceedings of the 32nd USENIX Security Symposium, 2023, (USENIX Security '23), 24 pages",
+  "abs_url": "https://arxiv.org/abs/2209.14952v2",
+  "pdf_url": "https://arxiv.org/pdf/2209.14952v2.pdf",
+  "html_url": "https://arxiv.org/abs/2209.14952v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:54:36Z",
+  "is_verified": "not_verified_yet"
+}

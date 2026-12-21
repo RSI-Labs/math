@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1905.08348v2",
+  "arxiv_id_base": "1905.08348",
+  "version": 2,
+  "title": "Leaking Information Through Cache LRU States",
+  "authors": [
+    "Wenjie Xiong",
+    "Jakub Szefer"
+  ],
+  "abstract": "The Least-Recently Used cache replacement policy and its variants are widely deployed in modern processors. This paper shows for the first time in detail that the LRU states of caches can be used to leak information: any access to a cache by a sender will modify the LRU state, and the receiver is able to observe this through a timing measurement. This paper presents LRU timing-based channels both when the sender and the receiver have shared memory, e.g., shared library data pages, and when they are separate processes without shared memory. In addition, the new LRU timing-based channels are demonstrated on both Intel and AMD processors in scenarios where the sender and the receiver are sharing the cache in both hyper-threaded setting and time-sliced setting. The transmission rate of the LRU channels can be up to 600Kbps per cache set in the hyper-threaded setting. Different from the majority of existing cache channels which require the sender to trigger cache misses, the new LRU channels work with the sender only having cache hits, making the channel faster and more stealthy. This paper also demonstrates that the new LRU channels can be used in transient execution attacks, e.g., Spectre. Further, this paper shows that the LRU channels pose threats to existing secure cache designs, and this work demonstrates the LRU channels affect the secure PL cache. The paper finishes by discussing and evaluating possible defenses.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-05-20T21:11:13Z",
+  "updated": "2020-01-03T04:15:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1905.08348v2",
+  "pdf_url": "https://arxiv.org/pdf/1905.08348v2.pdf",
+  "html_url": "https://arxiv.org/abs/1905.08348v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:56:22Z",
+  "is_verified": "not_verified_yet"
+}

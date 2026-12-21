@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2002.08313v2",
+  "arxiv_id_base": "2002.08313",
+  "version": 2,
+  "title": "NNoculation: Catching BadNets in the Wild",
+  "authors": [
+    "Akshaj Kumar Veldanda",
+    "Kang Liu",
+    "Benjamin Tan",
+    "Prashanth Krishnamurthy",
+    "Farshad Khorrami",
+    "Ramesh Karri",
+    "Brendan Dolan-Gavitt",
+    "Siddharth Garg"
+  ],
+  "abstract": "This paper proposes a novel two-stage defense (NNoculation) against backdoored neural networks (BadNets) that, repairs a BadNet both pre-deployment and online in response to backdoored test inputs encountered in the field. In the pre-deployment stage, NNoculation retrains the BadNet with random perturbations of clean validation inputs to partially reduce the adversarial impact of a backdoor. Post-deployment, NNoculation detects and quarantines backdoored test inputs by recording disagreements between the original and pre-deployment patched networks. A CycleGAN is then trained to learn transformations between clean validation and quarantined inputs; i.e., it learns to add triggers to clean validation images. Backdoored validation images along with their correct labels are used to further retrain the pre-deployment patched network, yielding our final defense. Empirical evaluation on a comprehensive suite of backdoor attacks show that NNoculation outperforms all state-of-the-art defenses that make restrictive assumptions and only work on specific backdoor attacks, or fail on adaptive attacks. In contrast, NNoculation makes minimal assumptions and provides an effective defense, even under settings where existing defenses are ineffective due to attackers circumventing their restrictive assumptions.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-02-19T17:51:21Z",
+  "updated": "2021-11-15T17:54:50Z",
+  "doi": "10.1145/3474369.3486874",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2002.08313v2",
+  "pdf_url": "https://arxiv.org/pdf/2002.08313v2.pdf",
+  "html_url": "https://arxiv.org/abs/2002.08313v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:07:50Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1902.01350v2",
+  "arxiv_id_base": "1902.01350",
+  "version": 2,
+  "title": "F-BLEAU: Fast Black-box Leakage Estimation",
+  "authors": [
+    "Giovanni Cherubin",
+    "Konstantinos Chatzikokolakis",
+    "Catuscia Palamidessi"
+  ],
+  "abstract": "We consider the problem of measuring how much a system reveals about its secret inputs. We work under the black-box setting: we assume no prior knowledge of the system's internals, and we run the system for choices of secrets and measure its leakage from the respective outputs. Our goal is to estimate the Bayes risk, from which one can derive some of the most popular leakage measures (e.g., min-entropy, additive, and multiplicative leakage). The state-of-the-art method for estimating these leakage measures is the frequentist paradigm, which approximates the system's internals by looking at the frequencies of its inputs and outputs. Unfortunately, this does not scale for systems with large output spaces, where it would require too many input-output examples. Consequently, it also cannot be applied to systems with continuous outputs (e.g., time side channels, network traffic). In this paper, we exploit an analogy between Machine Learning (ML) and black-box leakage estimation to show that the Bayes risk of a system can be estimated by using a class of ML methods: the universally consistent learning rules; these rules can exploit patterns in the input-output examples to improve the estimates' convergence, while retaining formal optimality guarantees. We focus on a set of them, the nearest neighbor rules; we show that they significantly reduce the number of black-box queries required for a precise estimation whenever nearby outputs tend to be produced by the same secret; furthermore, some of them can tackle systems with continuous outputs. We illustrate the applicability of these techniques on both synthetic and real-world data, and we compare them with the state-of-the-art tool, leakiEst, which is based on the frequentist approach.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-02-04T18:13:24Z",
+  "updated": "2020-10-27T12:24:27Z",
+  "doi": "10.1109/SP.2019.00073",
+  "journal_ref": "In 2019 IEEE Symposium on Security and Privacy (SP), pp. 835-852. IEEE, 2019",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1902.01350v2",
+  "pdf_url": "https://arxiv.org/pdf/1902.01350v2.pdf",
+  "html_url": "https://arxiv.org/abs/1902.01350v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:52:46Z",
+  "is_verified": "not_verified_yet"
+}

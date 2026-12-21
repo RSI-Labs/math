@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1210.6411v1",
+  "arxiv_id_base": "1210.6411",
+  "version": 1,
+  "title": "A structural analysis of the A5/1 state transition graph",
+  "authors": [
+    "Andreas Beckmann",
+    "Jaroslaw Fedorowicz",
+    "Jörg Keller",
+    "Ulrich Meyer"
+  ],
+  "abstract": "We describe efficient algorithms to analyze the cycle structure of the graph induced by the state transition function of the A5/1 stream cipher used in GSM mobile phones and report on the results of the implementation. The analysis is performed in five steps utilizing HPC clusters, GPGPU and external memory computation. A great reduction of this huge state transition graph of 2^64 nodes is achieved by focusing on special nodes in the first step and removing leaf nodes that can be detected with limited effort in the second step. This step does not break the overall structure of the graph and keeps at least one node on every cycle. In the third step the nodes of the reduced graph are connected by weighted edges. Since the number of nodes is still huge an efficient bitslice approach is presented that is implemented with NVIDIA's CUDA framework and executed on several GPUs concurrently. An external memory algorithm based on the STXXL library and its parallel pipelining feature further reduces the graph in the fourth step. The result is a graph containing only cycles that can be further analyzed in internal memory to count the number and size of the cycles. This full analysis which previously would take months can now be completed within a few days and allows to present structural results for the full graph for the first time. The structure of the A5/1 graph deviates notably from the theoretical results for random mappings.",
+  "categories": [
+    "cs.DC",
+    "cs.CR",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2012-10-24T00:32:55Z",
+  "updated": "2012-10-24T00:32:55Z",
+  "doi": "10.4204/EPTCS.99.4",
+  "journal_ref": "EPTCS 99, 2012, pp. 5-19",
+  "comments": "In Proceedings GRAPHITE 2012, arXiv:1210.6118",
+  "abs_url": "https://arxiv.org/abs/1210.6411v1",
+  "pdf_url": "https://arxiv.org/pdf/1210.6411v1.pdf",
+  "html_url": "https://arxiv.org/abs/1210.6411v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:19:07Z",
+  "is_verified": "not_verified_yet"
+}

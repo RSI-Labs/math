@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2004.10617v2",
+  "arxiv_id_base": "2004.10617",
+  "version": 2,
+  "title": "Twins: BFT Systems Made Robust",
+  "authors": [
+    "Shehar Bano",
+    "Alberto Sonnino",
+    "Andrey Chursin",
+    "Dmitri Perelman",
+    "Zekun Li",
+    "Avery Ching",
+    "Dahlia Malkhi"
+  ],
+  "abstract": "This paper presents Twins, an automated unit test generator of Byzantine attacks. Twins implements three types of Byzantine behaviors: (i) leader equivocation, (ii) double voting, and (iii) losing internal state such as forgetting 'locks' guarding voted values. To emulate interesting attacks by a Byzantine node, it instantiates twin copies of the node instead of one, giving both twins the same identities and network credentials. To the rest of the system, the twins appear indistinguishable from a single node behaving in a 'questionable' manner. Twins can systematically generate Byzantine attack scenarios at scale, execute them in a controlled manner, and examine their behavior. Twins scenarios iterate over protocol rounds and vary the communication patterns among nodes. Twins runs in a production setting within DiemBFT where it can execute 44M Twins-generated scenarios daily. Whereas the system at hand did not manifest errors, subtle safety bugs that were deliberately injected for the purpose of validating the implementation of Twins itself were exposed within minutes. Twins can prevent developers from regressing correctness when updating the codebase, introducing new features, or performing routine maintenance tasks. Twins only requires a thin wrapper over DiemBFT, we thus envision other systems using it. Building on this idea, one new attack and several known attacks against other BFT protocols were materialized as Twins scenarios. In all cases, the target protocols break within fewer than a dozen protocol rounds, hence it is realistic for the Twins approach to expose the problems.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-04-22T14:59:04Z",
+  "updated": "2022-01-14T10:58:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2004.10617v2",
+  "pdf_url": "https://arxiv.org/pdf/2004.10617v2.pdf",
+  "html_url": "https://arxiv.org/abs/2004.10617v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:10:32Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1905.06944v1",
+  "arxiv_id_base": "1905.06944",
+  "version": 1,
+  "title": "Harvey: A Greybox Fuzzer for Smart Contracts",
+  "authors": [
+    "Valentin Wüstholz",
+    "Maria Christakis"
+  ],
+  "abstract": "We present Harvey, an industrial greybox fuzzer for smart contracts, which are programs managing accounts on a blockchain. Greybox fuzzing is a lightweight test-generation approach that effectively detects bugs and security vulnerabilities. However, greybox fuzzers randomly mutate program inputs to exercise new paths; this makes it challenging to cover code that is guarded by narrow checks, which are satisfied by no more than a few input values. Moreover, most real-world smart contracts transition through many different states during their lifetime, e.g., for every bid in an auction. To explore these states and thereby detect deep vulnerabilities, a greybox fuzzer would need to generate sequences of contract transactions, e.g., by creating bids from multiple users, while at the same time keeping the search space and test suite tractable. In this experience paper, we explain how Harvey alleviates both challenges with two key fuzzing techniques and distill the main lessons learned. First, Harvey extends standard greybox fuzzing with a method for predicting new inputs that are more likely to cover new paths or reveal vulnerabilities in smart contracts. Second, it fuzzes transaction sequences in a targeted and demand-driven way. We have evaluated our approach on 27 real-world contracts. Our experiments show that the underlying techniques significantly increase Harvey's effectiveness in achieving high coverage and detecting vulnerabilities, in most cases orders-of-magnitude faster; they also reveal new insights about contract code.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2019-05-15T16:45:16Z",
+  "updated": "2019-05-15T16:45:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: substantial text overlap with arXiv:1807.07875",
+  "abs_url": "https://arxiv.org/abs/1905.06944v1",
+  "pdf_url": "https://arxiv.org/pdf/1905.06944v1.pdf",
+  "html_url": "https://arxiv.org/abs/1905.06944v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:56:22Z",
+  "is_verified": "not_verified_yet"
+}

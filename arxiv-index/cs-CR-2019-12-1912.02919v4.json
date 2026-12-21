@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1912.02919v4",
+  "arxiv_id_base": "1912.02919",
+  "version": 4,
+  "title": "An Empirical Study on the Intrinsic Privacy of SGD",
+  "authors": [
+    "Stephanie L. Hyland",
+    "Shruti Tople"
+  ],
+  "abstract": "Introducing noise in the training of machine learning systems is a powerful way to protect individual privacy via differential privacy guarantees, but comes at a cost to utility. This work looks at whether the inherent randomness of stochastic gradient descent (SGD) could contribute to privacy, effectively reducing the amount of \\emph{additional} noise required to achieve a given privacy guarantee. We conduct a large-scale empirical study to examine this question. Training a grid of over 120,000 models across four datasets (tabular and images) on convex and non-convex objectives, we demonstrate that the random seed has a larger impact on model weights than any individual training example. We test the distribution over weights induced by the seed, finding that the simple convex case can be modelled with a multivariate Gaussian posterior, while neural networks exhibit multi-modal and non-Gaussian weight distributions. By casting convex SGD as a Gaussian mechanism, we then estimate an `intrinsic' data-dependent $ε_i(\\mathcal{D})$, finding values as low as 6.3, dropping to 1.9 using empirical estimates. We use a membership inference attack to estimate $ε$ for non-convex SGD and demonstrate that hiding the random seed from the adversary results in a statistically significant reduction in attack performance, corresponding to a reduction in the effective $ε$. These results provide empirical evidence that SGD exhibits appreciable variability relative to its dataset sensitivity, and this `intrinsic noise' has the potential to be leveraged to improve the utility of privacy-preserving machine learning.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2019-12-05T23:28:05Z",
+  "updated": "2022-02-28T10:28:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages, 11 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/1912.02919v4",
+  "pdf_url": "https://arxiv.org/pdf/1912.02919v4.pdf",
+  "html_url": "https://arxiv.org/abs/1912.02919v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:05:03Z",
+  "is_verified": "not_verified_yet"
+}

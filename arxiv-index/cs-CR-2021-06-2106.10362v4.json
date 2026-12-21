@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.10362v4",
+  "arxiv_id_base": "2106.10362",
+  "version": 4,
+  "title": "Jolteon and Ditto: Network-Adaptive Efficient Consensus with Asynchronous Fallback",
+  "authors": [
+    "Rati Gelashvili",
+    "Lefteris Kokoris-Kogias",
+    "Alberto Sonnino",
+    "Alexander Spiegelman",
+    "Zhuolun Xiang"
+  ],
+  "abstract": "Existing committee-based Byzantine state machine replication (SMR) protocols, typically deployed in production blockchains, face a clear trade-off: (1) they either achieve linear communication cost in the happy path, but sacrifice liveness during periods of asynchrony, or (2) they are robust (progress with probability one) but pay quadratic communication cost. We believe this trade-off is unwarranted since existing linear protocols still have asymptotic quadratic cost in the worst case. We design Ditto, a Byzantine SMR protocol that enjoys the best of both worlds: optimal communication on and off the happy path (linear and quadratic, respectively) and progress guarantee under asynchrony and DDoS attacks. We achieve this by replacing the view-synchronization of partially synchronous protocols with an asynchronous fallback mechanism at no extra asymptotic cost. Specifically, we start from HotStuff, a state-of-the-art linear protocol, and gradually build Ditto. As a separate contribution and an intermediate step, we design a 2-chain version of HotStuff, Jolteon, which leverages a quadratic view-change mechanism to reduce the latency of the standard 3-chain HotStuff. We implement and experimentally evaluate all our systems. Notably, Jolteon's commit latency outperforms HotStuff by 200-300ms with varying system size. Additionally, Ditto adapts to the network and provides better performance than Jolteon under faulty conditions and better performance than VABA (a state-of-the-art asynchronous protocol) under faultless conditions. This proves our case that breaking the robustness-efficiency trade-off is in the realm of practicality.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2021-06-18T21:34:17Z",
+  "updated": "2024-07-09T18:10:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: text overlap with arXiv:2103.03181",
+  "abs_url": "https://arxiv.org/abs/2106.10362v4",
+  "pdf_url": "https://arxiv.org/pdf/2106.10362v4.pdf",
+  "html_url": "https://arxiv.org/abs/2106.10362v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:31:08Z",
+  "is_verified": "not_verified_yet"
+}

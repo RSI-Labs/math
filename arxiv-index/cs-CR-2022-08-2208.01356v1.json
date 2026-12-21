@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2208.01356v1",
+  "arxiv_id_base": "2208.01356",
+  "version": 1,
+  "title": "SCFI: State Machine Control-Flow Hardening Against Fault Attacks",
+  "authors": [
+    "Pascal Nasahl",
+    "Martin Unterguggenberger",
+    "Rishub Nagpal",
+    "Robert Schilling",
+    "David Schrammel",
+    "Stefan Mangard"
+  ],
+  "abstract": "Fault injection (FI) is a powerful attack methodology allowing an adversary to entirely break the security of a target device. As finite-state machines (FSMs) are fundamental hardware building blocks responsible for controlling systems, inducing faults into these controllers enables an adversary to hijack the execution of the integrated circuit. A common defense strategy mitigating these attacks is to manually instantiate FSMs multiple times and detect faults using a majority voting logic. However, as each additional FSM instance only provides security against one additional induced fault, this approach scales poorly in a multi-fault attack scenario. In this paper, we present SCFI: a strong, probabilistic FSM protection mechanism ensuring that control-flow deviations from the intended control-flow are detected even in the presence of multiple faults. At its core, SCFI consists of a hardened next-state function absorbing the execution history as well as the FSM's control signals to derive the next state. When either the absorbed inputs, the state registers, or the function itself are affected by faults, SCFI triggers an error with no detection latency. We integrate SCFI into a synthesis tool capable of automatically hardening arbitrary unprotected FSMs without user interaction and open-source the tool. Our evaluation shows that SCFI provides strong protection guarantees with a better area-time product than FSMs protected using classical redundancy-based approaches. Finally, we formally verify the resilience of the protected state machines using a pre-silicon fault analysis tool.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-08-02T10:54:48Z",
+  "updated": "2022-08-02T10:54:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2208.01356v1",
+  "pdf_url": "https://arxiv.org/pdf/2208.01356v1.pdf",
+  "html_url": "https://arxiv.org/abs/2208.01356v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:51:34Z",
+  "is_verified": "not_verified_yet"
+}

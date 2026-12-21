@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2209.01721v1",
+  "arxiv_id_base": "2209.01721",
+  "version": 1,
+  "title": "An Adaptive Black-box Defense against Trojan Attacks (TrojDef)",
+  "authors": [
+    "Guanxiong Liu",
+    "Abdallah Khreishah",
+    "Fatima Sharadgah",
+    "Issa Khalil"
+  ],
+  "abstract": "Trojan backdoor is a poisoning attack against Neural Network (NN) classifiers in which adversaries try to exploit the (highly desirable) model reuse property to implant Trojans into model parameters for backdoor breaches through a poisoned training process. Most of the proposed defenses against Trojan attacks assume a white-box setup, in which the defender either has access to the inner state of NN or is able to run back-propagation through it. In this work, we propose a more practical black-box defense, dubbed TrojDef, which can only run forward-pass of the NN. TrojDef tries to identify and filter out Trojan inputs (i.e., inputs augmented with the Trojan trigger) by monitoring the changes in the prediction confidence when the input is repeatedly perturbed by random noise. We derive a function based on the prediction outputs which is called the prediction confidence bound to decide whether the input example is Trojan or not. The intuition is that Trojan inputs are more stable as the misclassification only depends on the trigger, while benign inputs will suffer when augmented with noise due to the perturbation of the classification features. Through mathematical analysis, we show that if the attacker is perfect in injecting the backdoor, the Trojan infected model will be trained to learn the appropriate prediction confidence bound, which is used to distinguish Trojan and benign inputs under arbitrary perturbations. However, because the attacker might not be perfect in injecting the backdoor, we introduce a nonlinear transform to the prediction confidence bound to improve the detection accuracy in practical settings. Extensive empirical evaluations show that TrojDef significantly outperforms the-state-of-the-art defenses and is highly stable under different settings, even when the classifier architecture, the training process, or the hyper-parameters change.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-09-05T01:54:44Z",
+  "updated": "2022-09-05T01:54:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2209.01721v1",
+  "pdf_url": "https://arxiv.org/pdf/2209.01721v1.pdf",
+  "html_url": "https://arxiv.org/abs/2209.01721v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:53:15Z",
+  "is_verified": "not_verified_yet"
+}

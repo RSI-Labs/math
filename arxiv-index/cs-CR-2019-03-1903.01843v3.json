@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1903.01843v3",
+  "arxiv_id_base": "1903.01843",
+  "version": 3,
+  "title": "SMoTherSpectre: exploiting speculative execution through port contention",
+  "authors": [
+    "Atri Bhattacharyya",
+    "Alexandra Sandulescu",
+    "Matthias Neugschwandtner",
+    "Alessandro Sorniotti",
+    "Babak Falsafi",
+    "Mathias Payer",
+    "Anil Kurmus"
+  ],
+  "abstract": "Spectre, Meltdown, and related attacks have demonstrated that kernels, hypervisors, trusted execution environments, and browsers are prone to information disclosure through micro-architectural weaknesses. However, it remains unclear as to what extent other applications, in particular those that do not load attacker-provided code, may be impacted. It also remains unclear as to what extent these attacks are reliant on cache-based side channels. We introduce SMoTherSpectre, a speculative code-reuse attack that leverages port-contention in simultaneously multi-threaded processors (SMoTher) as a side channel to leak information from a victim process. SMoTher is a fine-grained side channel that detects contention based on a single victim instruction. To discover real-world gadgets, we describe a methodology and build a tool that locates SMoTher-gadgets in popular libraries. In an evaluation on glibc, we found hundreds of gadgets that can be used to leak information. Finally, we demonstrate proof-of-concept attacks against the OpenSSH server, creating oracles for determining four host key bits, and against an application performing encryption using the OpenSSL library, creating an oracle which can differentiate a bit of the plaintext through gadgets in libcrypto and glibc.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-03-05T14:25:52Z",
+  "updated": "2019-09-26T07:16:34Z",
+  "doi": "10.1145/3319535.3363194",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1903.01843v3",
+  "pdf_url": "https://arxiv.org/pdf/1903.01843v3.pdf",
+  "html_url": "https://arxiv.org/abs/1903.01843v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:53:40Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1905.12228v2",
+  "arxiv_id_base": "1905.12228",
+  "version": 2,
+  "title": "Matryoshka: Fuzzing Deeply Nested Branches",
+  "authors": [
+    "Peng Chen",
+    "Jianzhong Liu",
+    "Hao Chen"
+  ],
+  "abstract": "Greybox fuzzing has made impressive progress in recent years, evolving from heuristics-based random mutation to approaches for solving individual path constraints. However, they have difficulty solving path constraints that involve deeply nested conditional statements, which are common in image and video decoders, network packet analyzers, and checksum tools. We propose an approach for addressing this problem. First, we identify all the control flow-dependent conditional statements of the target conditional statement. Next, we select the data flow-dependent conditional statements. Finally, we use three strategies to find an input that satisfies all conditional statements simultaneously. We implemented this approach in a tool called Matryoshka and compared its effectiveness on 13 open source programs against other state-of-the-art fuzzers. Matryoshka found significantly more unique crashes than AFL, QSYM, and Angora. We manually classified those crashes into 41 unique new bugs, and obtained 12 CVEs. Our evaluation also uncovered the key technique contributing to Matryoshka's impressive performance: it collects only the nesting constraints that may cause the target conditional statements unreachable, which greatly simplifies the constraints that it has to solve.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-05-29T05:44:08Z",
+  "updated": "2019-10-09T00:19:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1905.12228v2",
+  "pdf_url": "https://arxiv.org/pdf/1905.12228v2.pdf",
+  "html_url": "https://arxiv.org/abs/1905.12228v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:56:48Z",
+  "is_verified": "not_verified_yet"
+}

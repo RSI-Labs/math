@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2103.05758v1",
+  "arxiv_id_base": "2103.05758",
+  "version": 1,
+  "title": "Fine with \"1234\"? An Analysis of SMS One-Time Password Randomness in Android Apps",
+  "authors": [
+    "Siqi Ma",
+    "Juanru Li",
+    "Hyoungshick Kim",
+    "Elisa Bertino",
+    "Surya Nepal",
+    "Diethelm Ostry",
+    "Cong Sun"
+  ],
+  "abstract": "A fundamental premise of SMS One-Time Password (OTP) is that the used pseudo-random numbers (PRNs) are uniquely unpredictable for each login session. Hence, the process of generating PRNs is the most critical step in the OTP authentication. An improper implementation of the pseudo-random number generator (PRNG) will result in predictable or even static OTP values, making them vulnerable to potential attacks. In this paper, we present a vulnerability study against PRNGs implemented for Android apps. A key challenge is that PRNGs are typically implemented on the server-side, and thus the source code is not accessible. To resolve this issue, we build an analysis tool, \\sysname, to assess implementations of the PRNGs in an automated manner without the source code requirement. Through reverse engineering, \\sysname identifies the apps using SMS OTP and triggers each app's login functionality to retrieve OTP values. It further assesses the randomness of the OTP values to identify vulnerable PRNGs. By analyzing 6,431 commercially used Android apps downloaded from \\tool{Google Play} and \\tool{Tencent Myapp}, \\sysname identified 399 vulnerable apps that generate predictable OTP values. Even worse, 194 vulnerable apps use the OTP authentication alone without any additional security mechanisms, leading to insecure authentication against guessing attacks and replay attacks.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-03-06T09:44:58Z",
+  "updated": "2021-03-06T09:44:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2103.05758v1",
+  "pdf_url": "https://arxiv.org/pdf/2103.05758v1.pdf",
+  "html_url": "https://arxiv.org/abs/2103.05758v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:25:10Z",
+  "is_verified": "not_verified_yet"
+}

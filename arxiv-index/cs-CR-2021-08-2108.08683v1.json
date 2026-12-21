@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2108.08683v1",
+  "arxiv_id_base": "2108.08683",
+  "version": 1,
+  "title": "MESH: A Memory-Efficient Safe Heap for C/C++",
+  "authors": [
+    "Emanuel Q. Vintila",
+    "Philipp Zieris",
+    "Julian Horsch"
+  ],
+  "abstract": "While memory corruption bugs stemming from the use of unsafe programming languages are an old and well-researched problem, the resulting vulnerabilities still dominate real-world exploitation today. Various mitigations have been proposed to alleviate the problem, mainly in the form of language dialects, static program analysis, and code or binary instrumentation. Solutions like AdressSanitizer (ASan) and Softbound/CETS have proven that the latter approach is very promising, being able to achieve memory safety without requiring manual source code adaptions, albeit suffering substantial performance and memory overheads. While performance overhead can be seen as a flexible constraint, extensive memory overheads can be prohibitive for the use of such solutions in memory-constrained environments. To address this problem, we propose MESH, a highly memory-efficient safe heap for C/C++. With its constant, very small memory overhead (configurable up to 2 MB on x86-64) and constant complexity for pointer access checking, MESH offers efficient, byte-precise spatial and temporal memory safety for memory-constrained scenarios. Without jeopardizing the security of safe heap objects, MESH is fully compatible with existing code and uninstrumented libraries, making it practical to use in heterogeneous environments. We show the feasibility of our approach with a full LLVM-based prototype supporting both major architectures, i.e., x86-64 and ARM64, in a Linux runtime environment. Our prototype evaluation shows that, compared to ASan and Softbound/CETS, MESH can achieve huge memory savings while preserving similar execution performance.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-08-19T13:45:55Z",
+  "updated": "2021-08-19T13:45:55Z",
+  "doi": "10.1145/3465481.3465760",
+  "journal_ref": null,
+  "comments": "Original publication in The 16th International Conference on Availability, Reliability and Security (ARES 2021)",
+  "abs_url": "https://arxiv.org/abs/2108.08683v1",
+  "pdf_url": "https://arxiv.org/pdf/2108.08683v1.pdf",
+  "html_url": "https://arxiv.org/abs/2108.08683v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:33:21Z",
+  "is_verified": "not_verified_yet"
+}

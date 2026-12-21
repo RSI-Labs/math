@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.03518v1",
+  "arxiv_id_base": "2009.03518",
+  "version": 1,
+  "title": "SGX-MR: Regulating Dataflows for Protecting Access Patterns of Data-Intensive SGX Applications",
+  "authors": [
+    "A K M Mubashwir Alam",
+    "Sagar Sharma",
+    "Keke Chen"
+  ],
+  "abstract": "Intel SGX has been a popular trusted execution environment (TEE) for protecting the integrity and confidentiality of applications running on untrusted platforms such as cloud. However, the access patterns of SGX-based programs can still be observed by adversaries, which may leak important information for successful attacks. Researchers have been experimenting with Oblivious RAM (ORAM) to address the privacy of access patterns. ORAM is a powerful low-level primitive that provides application-agnostic protection for any I/O operations, however, at a high cost. We find that some application-specific access patterns, such as sequential block I/O, do not provide additional information to adversaries. Others, such as sorting, can be replaced with specific oblivious algorithms that are more efficient than ORAM. The challenge is that developers may need to look into all the details of application-specific access patterns to design suitable solutions, which is time-consuming and error-prone. In this paper, we present the lightweight SGX based MapReduce (SGX-MR) approach that regulates the dataflow of data-intensive SGX applications for easier application-level access-pattern analysis and protection. It uses the MapReduce framework to cover a large class of data-intensive applications, and the entire framework can be implemented with a small memory footprint. With this framework, we have examined the stages of data processing, identified the access patterns that need protection, and designed corresponding efficient protection methods. Our experiments show that SGX-MR based applications are much more efficient than ORAM-based implementations.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-09-08T04:53:10Z",
+  "updated": "2020-09-08T04:53:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in Privacy Enhancing Technologies Symposium, 2021",
+  "abs_url": "https://arxiv.org/abs/2009.03518v1",
+  "pdf_url": "https://arxiv.org/pdf/2009.03518v1.pdf",
+  "html_url": "https://arxiv.org/abs/2009.03518v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:17:15Z",
+  "is_verified": "not_verified_yet"
+}

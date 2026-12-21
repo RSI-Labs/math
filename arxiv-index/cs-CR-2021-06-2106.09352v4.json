@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.09352v4",
+  "arxiv_id_base": "2106.09352",
+  "version": 4,
+  "title": "Large Scale Private Learning via Low-rank Reparametrization",
+  "authors": [
+    "Da Yu",
+    "Huishuai Zhang",
+    "Wei Chen",
+    "Jian Yin",
+    "Tie-Yan Liu"
+  ],
+  "abstract": "We propose a reparametrization scheme to address the challenges of applying differentially private SGD on large neural networks, which are 1) the huge memory cost of storing individual gradients, 2) the added noise suffering notorious dimensional dependence. Specifically, we reparametrize each weight matrix with two \\emph{gradient-carrier} matrices of small dimension and a \\emph{residual weight} matrix. We argue that such reparametrization keeps the forward/backward process unchanged while enabling us to compute the projected gradient without computing the gradient itself. To learn with differential privacy, we design \\emph{reparametrized gradient perturbation (RGP)} that perturbs the gradients on gradient-carrier matrices and reconstructs an update for the original weight from the noisy gradients. Importantly, we use historical updates to find the gradient-carrier matrices, whose optimality is rigorously justified under linear regression and empirically verified with deep learning tasks. RGP significantly reduces the memory cost and improves the utility. For example, we are the first able to apply differential privacy on the BERT model and achieve an average accuracy of $83.9\\%$ on four downstream tasks with $ε=8$, which is within $5\\%$ loss compared to the non-private baseline but enjoys much lower privacy leakage risk.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2021-06-17T10:14:43Z",
+  "updated": "2021-11-04T08:13:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published as a conference paper in International Conference on Machine Learning (ICML 2021). Source code available at https://github.com/dayu11/Differentially-Private-Deep-Learning",
+  "abs_url": "https://arxiv.org/abs/2106.09352v4",
+  "pdf_url": "https://arxiv.org/pdf/2106.09352v4.pdf",
+  "html_url": "https://arxiv.org/abs/2106.09352v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:30:42Z",
+  "is_verified": "not_verified_yet"
+}

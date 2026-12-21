@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2009.03777v1",
+  "arxiv_id_base": "2009.03777",
+  "version": 1,
+  "title": "Randomness Concerns When Deploying Differential Privacy",
+  "authors": [
+    "Simson L. Garfinkel",
+    "Philip Leclerc"
+  ],
+  "abstract": "The U.S. Census Bureau is using differential privacy (DP) to protect confidential respondent data collected for the 2020 Decennial Census of Population & Housing. The Census Bureau's DP system is implemented in the Disclosure Avoidance System (DAS) and requires a source of random numbers. We estimate that the 2020 Census will require roughly 90TB of random bytes to protect the person and household tables. Although there are critical differences between cryptography and DP, they have similar requirements for randomness. We review the history of random number generation on deterministic computers, including von Neumann's \"middle-square\" method, Mersenne Twister (MT19937) (previously the default NumPy random number generator, which we conclude is unacceptable for use in production privacy-preserving systems), and the Linux /dev/urandom device. We also review hardware random number generator schemes, including the use of so-called \"Lava Lamps\" and the Intel Secure Key RDRAND instruction. We finally present our plan for generating random bits in the Amazon Web Services (AWS) environment using AES-CTR-DRBG seeded by mixing bits from /dev/urandom and the Intel Secure Key RDSEED instruction, a compromise of our desire to rely on a trusted hardware implementation, the unease of our external reviewers in trusting a hardware-only implementation, and the need to generate so many random bits.",
+  "categories": [
+    "cs.CR",
+    "cs.CY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-09-06T15:28:40Z",
+  "updated": "2020-09-06T15:28:40Z",
+  "doi": "10.1145/3411497.3420211",
+  "journal_ref": "19th Workshop on Privacy in the Electronic Society (WPES'20), November 9, 2020, Virtual Event, USA",
+  "comments": "12 pages plus 2 pages bibliography",
+  "abs_url": "https://arxiv.org/abs/2009.03777v1",
+  "pdf_url": "https://arxiv.org/pdf/2009.03777v1.pdf",
+  "html_url": "https://arxiv.org/abs/2009.03777v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:17:15Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2007.14321v3",
+  "arxiv_id_base": "2007.14321",
+  "version": 3,
+  "title": "Label-Only Membership Inference Attacks",
+  "authors": [
+    "Christopher A. Choquette-Choo",
+    "Florian Tramer",
+    "Nicholas Carlini",
+    "Nicolas Papernot"
+  ],
+  "abstract": "Membership inference attacks are one of the simplest forms of privacy leakage for machine learning models: given a data point and model, determine whether the point was used to train the model. Existing membership inference attacks exploit models' abnormal confidence when queried on their training data. These attacks do not apply if the adversary only gets access to models' predicted labels, without a confidence measure. In this paper, we introduce label-only membership inference attacks. Instead of relying on confidence scores, our attacks evaluate the robustness of a model's predicted labels under perturbations to obtain a fine-grained membership signal. These perturbations include common data augmentations or adversarial examples. We empirically show that our label-only membership inference attacks perform on par with prior attacks that required access to model confidences. We further demonstrate that label-only attacks break multiple defenses against membership inference attacks that (implicitly or explicitly) rely on a phenomenon we call confidence masking. These defenses modify a model's confidence scores in order to thwart attacks, but leave the model's predicted labels unchanged. Our label-only attacks demonstrate that confidence-masking is not a viable defense strategy against membership inference. Finally, we investigate worst-case label-only attacks, that infer membership for a small number of outlier data points. We show that label-only attacks also match confidence-based attacks in this setting. We find that training models with differential privacy and (strong) L2 regularization are the only known defense strategies that successfully prevents all attacks. This remains true even when the differential privacy budget is too high to offer meaningful provable guarantees.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-07-28T15:44:31Z",
+  "updated": "2021-12-05T22:45:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 11 figures, 2 tables Revision 2: 19 pages, 12 figures, 3 tables. Improved text and additional experiments. Final ICML paper",
+  "abs_url": "https://arxiv.org/abs/2007.14321v3",
+  "pdf_url": "https://arxiv.org/pdf/2007.14321v3.pdf",
+  "html_url": "https://arxiv.org/abs/2007.14321v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:15:30Z",
+  "is_verified": "not_verified_yet"
+}

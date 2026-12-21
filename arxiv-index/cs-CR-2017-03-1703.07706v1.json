@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1703.07706v1",
+  "arxiv_id_base": "1703.07706",
+  "version": 1,
+  "title": "Ozone: Efficient Execution with Zero Timing Leakage for Modern Microarchitectures",
+  "authors": [
+    "Zelalem Birhanu Aweke",
+    "Todd Austin"
+  ],
+  "abstract": "Time variation during program execution can leak sensitive information. Time variations due to program control flow and hardware resource contention have been used to steal encryption keys in cipher implementations such as AES and RSA. A number of approaches to mitigate timing-based side-channel attacks have been proposed including cache partitioning, control-flow obfuscation and injecting timing noise into the outputs of code. While these techniques make timing-based side-channel attacks more difficult, they do not eliminate the risks. Prior techniques are either too specific or too expensive, and all leave remnants of the original timing side channel for later attackers to attempt to exploit. In this work, we show that the state-of-the-art techniques in timing side-channel protection, which limit timing leakage but do not eliminate it, still have significant vulnerabilities to timing-based side-channel attacks. To provide a means for total protection from timing-based side-channel attacks, we develop Ozone, the first zero timing leakage execution resource for a modern microarchitecture. Code in Ozone execute under a special hardware thread that gains exclusive access to a single core's resources for a fixed (and limited) number of cycles during which it cannot be interrupted. Memory access under Ozone thread execution is limited to a fixed size uncached scratchpad memory, and all Ozone threads begin execution with a known fixed microarchitectural state. We evaluate Ozone using a number of security sensitive kernels that have previously been targets of timing side-channel attacks, and show that Ozone eliminates timing leakage with minimal performance overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2017-03-10T19:53:26Z",
+  "updated": "2017-03-10T19:53:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1703.07706v1",
+  "pdf_url": "https://arxiv.org/pdf/1703.07706v1.pdf",
+  "html_url": "https://arxiv.org/abs/1703.07706v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:35:42Z",
+  "is_verified": "not_verified_yet"
+}

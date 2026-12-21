@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2106.07851v2",
+  "arxiv_id_base": "2106.07851",
+  "version": 2,
+  "title": "Code Integrity Attestation for PLCs using Black Box Neural Network Predictions",
+  "authors": [
+    "Yuqi Chen",
+    "Christopher M. Poskitt",
+    "Jun Sun"
+  ],
+  "abstract": "Cyber-physical systems (CPSs) are widespread in critical domains, and significant damage can be caused if an attacker is able to modify the code of their programmable logic controllers (PLCs). Unfortunately, traditional techniques for attesting code integrity (i.e. verifying that it has not been modified) rely on firmware access or roots-of-trust, neither of which proprietary or legacy PLCs are likely to provide. In this paper, we propose a practical code integrity checking solution based on privacy-preserving black box models that instead attest the input/output behaviour of PLC programs. Using faithful offline copies of the PLC programs, we identify their most important inputs through an information flow analysis, execute them on multiple combinations to collect data, then train neural networks able to predict PLC outputs (i.e. actuator commands) from their inputs. By exploiting the black box nature of the model, our solution maintains the privacy of the original PLC code and does not assume that attackers are unaware of its presence. The trust instead comes from the fact that it is extremely hard to attack the PLC code and neural networks at the same time and with consistent outcomes. We evaluated our approach on a modern six-stage water treatment plant testbed, finding that it could predict actuator states from PLC inputs with near-100% accuracy, and thus could detect all 120 effective code mutations that we subjected the PLCs to. Finally, we found that it is not practically possible to simultaneously modify the PLC code and apply discreet adversarial noise to our attesters in a way that leads to consistent (mis-)predictions.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-06-15T03:09:29Z",
+  "updated": "2021-07-17T07:05:39Z",
+  "doi": "10.1145/3468264.3468617",
+  "journal_ref": "Proc. ESEC/FSE 2021, pages 32-44. ACM, 2021",
+  "comments": "Accepted by the 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2021)",
+  "abs_url": "https://arxiv.org/abs/2106.07851v2",
+  "pdf_url": "https://arxiv.org/pdf/2106.07851v2.pdf",
+  "html_url": "https://arxiv.org/abs/2106.07851v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:30:42Z",
+  "is_verified": "not_verified_yet"
+}

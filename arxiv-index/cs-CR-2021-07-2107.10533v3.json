@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2107.10533v3",
+  "arxiv_id_base": "2107.10533",
+  "version": 3,
+  "title": "CGuard: Efficient Spatial Safety for C",
+  "authors": [
+    "Piyus Kedia",
+    "Rahul Purandare",
+    "Udit Kumar Agarwal",
+    "Rishabh"
+  ],
+  "abstract": "Spatial safety violations are the root cause of many security attacks and unexpected behavior of applications. Existing techniques to enforce spatial safety work broadly at either object or pointer granularity. Object-based approaches tend to incur high CPU overheads, whereas pointer-based approaches incur both high CPU and memory overheads. SGXBounds, an object-based approach, is so far the most efficient technique that provides complete out-of-bounds protection for objects. However, a major drawback of this approach is that it can't support address space larger than 32-bit. In this paper, we present CGuard, a tool that provides object-bounds protection for C applications with comparable overheads to SGXBounds without restricting the application address space. CGuard stores the bounds information just before the base address of an object and encodes the relative offset of the base address in the spare bits of the virtual address available in x86_64 architecture. For an object that can't fit in the spare bits, CGuard uses a custom memory layout that enables it to find the base address of the object in just one memory access. Our study revealed spatial safety violations in the gcc and x264 benchmarks from the SPEC CPU2017 benchmark suite and the string_match benchmark from the Phoenix benchmark suite. The execution time overheads for the SPEC CPU2017 and Phoenix benchmark suites were 42% and 26% respectively, whereas the reduction in the throughput for the Apache webserver when the CPUs were fully saturated was 30%. These results indicate that CGuard can be highly effective while maintaining a reasonable degree of efficiency.",
+  "categories": [
+    "cs.CR",
+    "cs.PL",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-07-22T09:09:37Z",
+  "updated": "2023-08-29T08:51:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2107.10533v3",
+  "pdf_url": "https://arxiv.org/pdf/2107.10533v3.pdf",
+  "html_url": "https://arxiv.org/abs/2107.10533v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:32:28Z",
+  "is_verified": "not_verified_yet"
+}

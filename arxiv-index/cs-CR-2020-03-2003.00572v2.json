@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2003.00572v2",
+  "arxiv_id_base": "2003.00572",
+  "version": 2,
+  "title": "Retrofitting Fine Grain Isolation in the Firefox Renderer (Extended Version)",
+  "authors": [
+    "Shravan Narayan",
+    "Craig Disselkoen",
+    "Tal Garfinkel",
+    "Nathan Froyd",
+    "Eric Rahm",
+    "Sorin Lerner",
+    "Hovav Shacham",
+    "Deian Stefan"
+  ],
+  "abstract": "Firefox and other major browsers rely on dozens of third-party libraries to render audio, video, images, and other content. These libraries are a frequent source of vulnerabilities. To mitigate this threat, we are migrating Firefox to an architecture that isolates these libraries in lightweight sandboxes, dramatically reducing the impact of a compromise. Retrofitting isolation can be labor-intensive, very prone to security bugs, and requires critical attention to performance. To help, we developed RLBox, a framework that minimizes the burden of converting Firefox to securely and efficiently use untrusted code. To enable this, RLBox employs static information flow enforcement, and lightweight dynamic checks, expressed directly in the C++ type system. RLBox supports efficient sandboxing through either software-based-fault isolation or multi-core process isolation. Performance overheads are modest and transient, and have only minor impact on page latency. We demonstrate this by sandboxing performance-sensitive image decoding libraries ( libjpeg and libpng ), video decoding libraries ( libtheora and libvpx ), the libvorbis audio decoding library, and the zlib decompression library. RLBox, using a WebAssembly sandbox, has been integrated into production Firefox to sandbox the libGraphite font shaping library.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-03-01T20:05:25Z",
+  "updated": "2020-03-10T00:01:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at Usenix Security 2020",
+  "abs_url": "https://arxiv.org/abs/2003.00572v2",
+  "pdf_url": "https://arxiv.org/pdf/2003.00572v2.pdf",
+  "html_url": "https://arxiv.org/abs/2003.00572v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:08:16Z",
+  "is_verified": "not_verified_yet"
+}

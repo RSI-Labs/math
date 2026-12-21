@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2212.02666v1",
+  "arxiv_id_base": "2212.02666",
+  "version": 1,
+  "title": "Transformers for End-to-End InfoSec Tasks: A Feasibility Study",
+  "authors": [
+    "Ethan M. Rudd",
+    "Mohammad Saidur Rahman",
+    "Philip Tully"
+  ],
+  "abstract": "In this paper, we assess the viability of transformer models in end-to-end InfoSec settings, in which no intermediate feature representations or processing steps occur outside the model. We implement transformer models for two distinct InfoSec data formats - specifically URLs and PE files - in a novel end-to-end approach, and explore a variety of architectural designs, training regimes, and experimental settings to determine the ingredients necessary for performant detection models. We show that in contrast to conventional transformers trained on more standard NLP-related tasks, our URL transformer model requires a different training approach to reach high performance levels. Specifically, we show that 1) pre-training on a massive corpus of unlabeled URL data for an auto-regressive task does not readily transfer to binary classification of malicious or benign URLs, but 2) that using an auxiliary auto-regressive loss improves performance when training from scratch. We introduce a method for mixed objective optimization, which dynamically balances contributions from both loss terms so that neither one of them dominates. We show that this method yields quantitative evaluation metrics comparable to that of several top-performing benchmark classifiers. Unlike URLs, binary executables contain longer and more distributed sequences of information-rich bytes. To accommodate such lengthy byte sequences, we introduce additional context length into the transformer by providing its self-attention layers with an adaptive span similar to Sukhbaatar et al. We demonstrate that this approach performs comparably to well-established malware detection models on benchmark PE file datasets, but also point out the need for further exploration into model improvements in scalability and compute efficiency.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-12-05T23:50:46Z",
+  "updated": "2022-12-05T23:50:46Z",
+  "doi": "10.1145/3494110.3528242",
+  "journal_ref": "Proceedings of the 1st Workshop on Robust Malware Analysis (2022) 21-31",
+  "comments": "Post-print of a manuscript accepted to ACM Asia-CCS Workshop on Robust Malware Analysis (WoRMA) 2022. 11 Pages total. arXiv admin note: substantial text overlap with arXiv:2011.03040",
+  "abs_url": "https://arxiv.org/abs/2212.02666v1",
+  "pdf_url": "https://arxiv.org/pdf/2212.02666v1.pdf",
+  "html_url": "https://arxiv.org/abs/2212.02666v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:32Z",
+  "is_verified": "not_verified_yet"
+}

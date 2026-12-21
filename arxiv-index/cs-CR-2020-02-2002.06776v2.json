@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2002.06776v2",
+  "arxiv_id_base": "2002.06776",
+  "version": 2,
+  "title": "How to 0wn NAS in Your Spare Time",
+  "authors": [
+    "Sanghyun Hong",
+    "Michael Davinroy",
+    "Yiğitcan Kaya",
+    "Dana Dachman-Soled",
+    "Tudor Dumitraş"
+  ],
+  "abstract": "New data processing pipelines and novel network architectures increasingly drive the success of deep learning. In consequence, the industry considers top-performing architectures as intellectual property and devotes considerable computational resources to discovering such architectures through neural architecture search (NAS). This provides an incentive for adversaries to steal these novel architectures; when used in the cloud, to provide Machine Learning as a Service, the adversaries also have an opportunity to reconstruct the architectures by exploiting a range of hardware side channels. However, it is challenging to reconstruct novel architectures and pipelines without knowing the computational graph (e.g., the layers, branches or skip connections), the architectural parameters (e.g., the number of filters in a convolutional layer) or the specific pre-processing steps (e.g. embeddings). In this paper, we design an algorithm that reconstructs the key components of a novel deep learning system by exploiting a small amount of information leakage from a cache side-channel attack, Flush+Reload. We use Flush+Reload to infer the trace of computations and the timing for each computation. Our algorithm then generates candidate computational graphs from the trace and eliminates incompatible candidates through a parameter estimation process. We implement our algorithm in PyTorch and Tensorflow. We demonstrate experimentally that we can reconstruct MalConv, a novel data pre-processing pipeline for malware detection, and ProxylessNAS- CPU, a novel network architecture for the ImageNet classification optimized to run on CPUs, without knowing the architecture family. In both cases, we achieve 0% error. These results suggest hardware side channels are a practical attack vector against MLaaS, and more efforts should be devoted to understanding their impact on the security of deep learning systems.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-02-17T05:40:55Z",
+  "updated": "2021-02-25T23:04:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to ICLR 2020 [Poster]; Our code is available at https://github.com/sanghyun-hong/How-to-0wn-NAS-in-Your-Spare-Time",
+  "abs_url": "https://arxiv.org/abs/2002.06776v2",
+  "pdf_url": "https://arxiv.org/pdf/2002.06776v2.pdf",
+  "html_url": "https://arxiv.org/abs/2002.06776v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:07:23Z",
+  "is_verified": "not_verified_yet"
+}

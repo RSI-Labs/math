@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2102.12892v1",
+  "arxiv_id_base": "2102.12892",
+  "version": 1,
+  "title": "Restoring Uniqueness in MicroVM Snapshots",
+  "authors": [
+    "Marc Brooker",
+    "Adrian Costin Catangiu",
+    "Mike Danilov",
+    "Alexander Graf",
+    "Colm MacCarthaigh",
+    "Andrei Sandu"
+  ],
+  "abstract": "Code initialization -- the step of loading code, executing static code, filling caches, and forming re-used connections -- tends to dominate cold-start time in serverless compute systems such as AWS Lambda. Post-initialization memory snapshots, cloned and restored on start, have emerged as a viable solution to this problem, with incremental snapshot and fast restore support in VMMs like Firecracker. Saving memory introduces the challenge of managing high-value memory contents, such as cryptographic secrets. Cloning introduces the challenge of restoring the uniqueness of the VMs, to allow them to do unique things like generate UUIDs, secrets, and nonces. This paper examines solutions to these problems in the every microsecond counts context of serverless cold-start, and discusses the state-of-the-art of available solutions. We present two new interfaces aimed at solving this problem -- MADV\\_WIPEONSUSPEND and SysGenId -- and compare them to alternative solutions.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-02-04T21:56:28Z",
+  "updated": "2021-02-04T21:56:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2102.12892v1",
+  "pdf_url": "https://arxiv.org/pdf/2102.12892v1.pdf",
+  "html_url": "https://arxiv.org/abs/2102.12892v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:23:49Z",
+  "is_verified": "not_verified_yet"
+}

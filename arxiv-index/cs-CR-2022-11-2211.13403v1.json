@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2211.13403v1",
+  "arxiv_id_base": "2211.13403",
+  "version": 1,
+  "title": "Differentially Private Image Classification from Features",
+  "authors": [
+    "Harsh Mehta",
+    "Walid Krichene",
+    "Abhradeep Thakurta",
+    "Alexey Kurakin",
+    "Ashok Cutkosky"
+  ],
+  "abstract": "Leveraging transfer learning has recently been shown to be an effective strategy for training large models with Differential Privacy (DP). Moreover, somewhat surprisingly, recent works have found that privately training just the last layer of a pre-trained model provides the best utility with DP. While past studies largely rely on algorithms like DP-SGD for training large models, in the specific case of privately learning from features, we observe that computational burden is low enough to allow for more sophisticated optimization schemes, including second-order methods. To that end, we systematically explore the effect of design parameters such as loss function and optimization algorithm. We find that, while commonly used logistic regression performs better than linear regression in the non-private setting, the situation is reversed in the private setting. We find that linear regression is much more effective than logistic regression from both privacy and computational aspects, especially at stricter epsilon values ($ε< 1$). On the optimization side, we also explore using Newton's method, and find that second-order information is quite helpful even with privacy, although the benefit significantly diminishes with stricter privacy guarantees. While both methods use second-order information, least squares is effective at lower epsilons while Newton's method is effective at larger epsilon values. To combine the benefits of both, we propose a novel algorithm called DP-FC, which leverages feature covariance instead of the Hessian of the logistic regression loss and performs well across all $ε$ values we tried. With this, we obtain new SOTA results on ImageNet-1k, CIFAR-100 and CIFAR-10 across all values of $ε$ typically considered. Most remarkably, on ImageNet-1K, we obtain top-1 accuracy of 88\\% under (8, $8 * 10^{-7}$)-DP and 84.3\\% under (0.1, $8 * 10^{-7}$)-DP.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2022-11-24T04:04:20Z",
+  "updated": "2022-11-24T04:04:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2211.13403v1",
+  "pdf_url": "https://arxiv.org/pdf/2211.13403v1.pdf",
+  "html_url": "https://arxiv.org/abs/2211.13403v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:58:06Z",
+  "is_verified": "not_verified_yet"
+}

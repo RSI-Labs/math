@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2210.02821v1",
+  "arxiv_id_base": "2210.02821",
+  "version": 1,
+  "title": "Microsoft Defender Will Be Defended: MemoryRanger Prevents Blinding Windows AV",
+  "authors": [
+    "Denis Pogonin",
+    "Igor Korkin"
+  ],
+  "abstract": "Windows OS is facing a huge rise in kernel attacks. An overview of popular techniques that result in loading kernel drivers will be presented. One of the key targets of modern threats is disabling and blinding Microsoft Defender, a default Windows AV. The analysis of recent driver-based attacks will be given, the challenge is to block them. The survey of user- and kernel-level attacks on Microsoft Defender will be given. One of the recently published attackers techniques abuses Mandatory Integrity Control (MIC) and Security Reference Monitor (SRM) by modifying Integrity Level and Debug Privileges for the Microsoft Defender via syscalls. However, this user-mode attack can be blocked via the Windows 'trust labels' mechanism. The presented paper discovered the internals of MIC and SRM, including the analysis of Microsoft Defender during malware detection. We show how attackers can attack Microsoft Defender using a kernel-mode driver. This driver modifies the fields of the Token structure allocated for the Microsoft Defender application. The presented attack resulted in disabling Microsoft Defender, without terminating any of its processes and without triggering any Windows security features, such as PatchGuard. The customized hypervisor-based solution named MemoryRanger was used to protect the Windows Defender kernel structures. The experiments show that MemoryRanger successfully restricts access to the sensitive kernel data from illegal access attempts with affordable performance degradation.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-10-06T11:25:05Z",
+  "updated": "2022-10-06T11:25:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "29 pages, 17 figures, 1 table, In Proceedings of the ADFSL 2022, USA",
+  "abs_url": "https://arxiv.org/abs/2210.02821v1",
+  "pdf_url": "https://arxiv.org/pdf/2210.02821v1.pdf",
+  "html_url": "https://arxiv.org/abs/2210.02821v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:55:01Z",
+  "is_verified": "not_verified_yet"
+}

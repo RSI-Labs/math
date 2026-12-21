@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2201.09650v1",
+  "arxiv_id_base": "2201.09650",
+  "version": 1,
+  "title": "What You See is Not What the Network Infers: Detecting Adversarial Examples Based on Semantic Contradiction",
+  "authors": [
+    "Yijun Yang",
+    "Ruiyuan Gao",
+    "Yu Li",
+    "Qiuxia Lai",
+    "Qiang Xu"
+  ],
+  "abstract": "Adversarial examples (AEs) pose severe threats to the applications of deep neural networks (DNNs) to safety-critical domains, e.g., autonomous driving. While there has been a vast body of AE defense solutions, to the best of our knowledge, they all suffer from some weaknesses, e.g., defending against only a subset of AEs or causing a relatively high accuracy loss for legitimate inputs. Moreover, most existing solutions cannot defend against adaptive attacks, wherein attackers are knowledgeable about the defense mechanisms and craft AEs accordingly. In this paper, we propose a novel AE detection framework based on the very nature of AEs, i.e., their semantic information is inconsistent with the discriminative features extracted by the target DNN model. To be specific, the proposed solution, namely ContraNet, models such contradiction by first taking both the input and the inference result to a generator to obtain a synthetic output and then comparing it against the original input. For legitimate inputs that are correctly inferred, the synthetic output tries to reconstruct the input. On the contrary, for AEs, instead of reconstructing the input, the synthetic output would be created to conform to the wrong label whenever possible. Consequently, by measuring the distance between the input and the synthetic output with metric learning, we can differentiate AEs from legitimate inputs. We perform comprehensive evaluations under various AE attack scenarios, and experimental results show that ContraNet outperforms existing solutions by a large margin, especially under adaptive attacks. Moreover, our analysis shows that successful AEs that can bypass ContraNet tend to have much-weakened adversarial semantics. We have also shown that ContraNet can be easily combined with adversarial training techniques to achieve further improved AE defense capabilities.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-01-24T13:15:31Z",
+  "updated": "2022-01-24T13:15:31Z",
+  "doi": "10.14722/ndss.2022.24001",
+  "journal_ref": null,
+  "comments": "Accepted to NDSS 2022. Camera-ready version with supplementary materials. Code is available at https://github.com/cure-lab/ContraNet.git",
+  "abs_url": "https://arxiv.org/abs/2201.09650v1",
+  "pdf_url": "https://arxiv.org/pdf/2201.09650v1.pdf",
+  "html_url": "https://arxiv.org/abs/2201.09650v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:41:24Z",
+  "is_verified": "not_verified_yet"
+}

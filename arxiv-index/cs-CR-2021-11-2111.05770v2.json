@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2111.05770v2",
+  "arxiv_id_base": "2111.05770",
+  "version": 2,
+  "title": "Symbolic Security Predicates: Hunt Program Weaknesses",
+  "authors": [
+    "Alexey Vishnyakov",
+    "Vlada Logunova",
+    "Eli Kobrin",
+    "Daniil Kuts",
+    "Darya Parygina",
+    "Andrey Fedotov"
+  ],
+  "abstract": "Dynamic symbolic execution (DSE) is a powerful method for path exploration during hybrid fuzzing and automatic bug detection. We propose security predicates to effectively detect undefined behavior and memory access violation errors. Initially, we symbolically execute program on paths that don't trigger any errors (hybrid fuzzing may explore these paths). Then we construct a symbolic security predicate to verify some error condition. Thus, we may change the program data flow to entail null pointer dereference, division by zero, out-of-bounds access, or integer overflow weaknesses. Unlike static analysis, dynamic symbolic execution does not only report errors but also generates new input data to reproduce them. Furthermore, we introduce function semantics modeling for common C/C++ standard library functions. We aim to model the control flow inside a function with a single symbolic formula. This assists bug detection, speeds up path exploration, and overcomes overconstraints in path predicate. We implement the proposed techniques in our dynamic symbolic execution tool Sydr. Thus, we utilize powerful methods from Sydr such as path predicate slicing that eliminates irrelevant constraints. We present Juliet Dynamic to measure dynamic bug detection tools accuracy. The testing system also verifies that generated inputs trigger sanitizers. We evaluate Sydr accuracy for 11 CWEs from Juliet test suite. Sydr shows 95.59% overall accuracy. We make Sydr evaluation artifacts publicly available to facilitate results reproducibility.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-11-10T16:17:13Z",
+  "updated": "2022-03-21T21:11:59Z",
+  "doi": "10.1109/ISPRAS53967.2021.00016",
+  "journal_ref": "2021 Ivannikov ISPRAS Open Conference (ISPRAS), IEEE, 2021, pp. 76-85",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2111.05770v2",
+  "pdf_url": "https://arxiv.org/pdf/2111.05770v2.pdf",
+  "html_url": "https://arxiv.org/abs/2111.05770v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:37:51Z",
+  "is_verified": "not_verified_yet"
+}

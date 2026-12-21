@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2106.15335v1",
+  "arxiv_id_base": "2106.15335",
+  "version": 1,
+  "title": "Privacy Budget Scheduling",
+  "authors": [
+    "Tao Luo",
+    "Mingen Pan",
+    "Pierre Tholoniat",
+    "Asaf Cidon",
+    "Roxana Geambasu",
+    "Mathias Lécuyer"
+  ],
+  "abstract": "Machine learning (ML) models trained on personal data have been shown to leak information about users. Differential privacy (DP) enables model training with a guaranteed bound on this leakage. Each new model trained with DP increases the bound on data leakage and can be seen as consuming part of a global privacy budget that should not be exceeded. This budget is a scarce resource that must be carefully managed to maximize the number of successfully trained models. We describe PrivateKube, an extension to the popular Kubernetes datacenter orchestrator that adds privacy as a new type of resource to be managed alongside other traditional compute resources, such as CPU, GPU, and memory. The abstractions we design for the privacy resource mirror those defined by Kubernetes for traditional resources, but there are also major differences. For example, traditional compute resources are replenishable while privacy is not: a CPU can be regained after a model finishes execution while privacy budget cannot. This distinction forces a re-design of the scheduler. We present DPF (Dominant Private Block Fairness) -- a variant of the popular Dominant Resource Fairness (DRF) algorithm -- that is geared toward the non-replenishable privacy resource but enjoys similar theoretical properties as DRF. We evaluate PrivateKube and DPF on microbenchmarks and an ML workload on Amazon Reviews data. Compared to existing baselines, DPF allows training more models under the same global privacy guarantee. This is especially true for DPF over Rényi DP, a highly composable form of DP.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-06-29T12:43:47Z",
+  "updated": "2021-06-29T12:43:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of a paper presented at the 15th USENIX Symposium on Operating Systems Design and Implementation (OSDI '21)",
+  "abs_url": "https://arxiv.org/abs/2106.15335v1",
+  "pdf_url": "https://arxiv.org/pdf/2106.15335v1.pdf",
+  "html_url": "https://arxiv.org/abs/2106.15335v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:31:34Z",
+  "is_verified": "not_verified_yet"
+}

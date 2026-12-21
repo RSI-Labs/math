@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1912.08788v2",
+  "arxiv_id_base": "1912.08788",
+  "version": 2,
+  "title": "Binsec/Rel: Efficient Relational Symbolic Execution for Constant-Time at Binary-Level",
+  "authors": [
+    "Lesly-Ann Daniel",
+    "Sébastien Bardin",
+    "Tamara Rezk"
+  ],
+  "abstract": "The constant-time programming discipline (CT) is an efficient countermeasure against timing side-channel attacks, requiring the control flow and the memory accesses to be independent from the secrets. Yet, writing CT code is challenging as it demands to reason about pairs of execution traces (2- hypersafety property) and it is generally not preserved by the compiler, requiring binary-level analysis. Unfortunately, current verification tools for CT either reason at higher level (C or LLVM), or sacrifice bug-finding or bounded-verification, or do not scale. We tackle the problem of designing an efficient binary-level verification tool for CT providing both bug-finding and bounded-verification. The technique builds on relational symbolic execution enhanced with new optimizations dedicated to information flow and binary-level analysis, yielding a dramatic improvement over prior work based on symbolic execution. We implement a prototype, Binsec/Rel, and perform extensive experiments on a set of 338 cryptographic implementations, demonstrating the benefits of our approach in both bug-finding and bounded-verification. Using Binsec/Rel, we also automate a previous manual study of CT preservation by compilers. Interestingly, we discovered that gcc -O0 and backend passes of clang introduce violations of CT in implementations that were previously deemed secure by a state-of-the-art CT verification tool operating at LLVM level, showing the importance of reasoning at binary-level.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2019-12-18T18:41:34Z",
+  "updated": "2020-07-11T21:20:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 7 figures, accepted at IEEE Symposium on Security and Privacy 2020",
+  "abs_url": "https://arxiv.org/abs/1912.08788v2",
+  "pdf_url": "https://arxiv.org/pdf/1912.08788v2.pdf",
+  "html_url": "https://arxiv.org/abs/1912.08788v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:05:31Z",
+  "is_verified": "not_verified_yet"
+}

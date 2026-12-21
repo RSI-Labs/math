@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2207.13358v9",
+  "arxiv_id_base": "2207.13358",
+  "version": 9,
+  "title": "Self-Managing DRAM: A Low-Cost Framework for Enabling Autonomous and Efficient in-DRAM Operations",
+  "authors": [
+    "Hasan Hassan",
+    "Ataberk Olgun",
+    "A. Giray Yaglikci",
+    "Haocong Luo",
+    "Onur Mutlu"
+  ],
+  "abstract": "The memory controller is in charge of managing DRAM maintenance operations (e.g., refresh, RowHammer protection, memory scrubbing) to reliably operate modern DRAM chips. Implementing new maintenance operations often necessitates modifications in the DRAM interface, memory controller, and potentially other system components. Such modifications are only possible with a new DRAM standard, which takes a long time to develop, likely leading to slow progress in the adoption of new architectural techniques in DRAM chips. We propose a new low-cost DRAM architecture, Self-Managing DRAM (SMD), that enables autonomous in-DRAM maintenance operations by transferring the responsibility for controlling maintenance operations from the memory controller to the SMD chip. To enable autonomous maintenance operations, we make a single modification to the DRAM interface, such that an SMD chip rejects memory controller accesses to DRAM regions under maintenance, while allowing memory accesses to others. Thus, SMD enables 1) implementing new in-DRAM maintenance mechanisms (or modifying existing ones) with no further changes in the DRAM interface or other system components, and 2) overlapping the latency of a maintenance operation in one DRAM region with the latency of accessing data in another. We evaluate SMD and show that it 1) can be implemented without adding new pins to the DDRx interface with low latency and area overhead, 2) achieves 4.1% average speedup across 20 four-core memory-intensive workloads over a DDR4-based system/DRAM co-design technique that intelligently parallelizes maintenance operations with memory accesses, and 3) guarantees forward progress for rejected memory accesses. We believe and hope SMD can enable innovations in DRAM architecture to rapidly come to fruition. We open source all SMD source code and data at https://github.com/CMU-SAFARI/SelfManagingDRAM.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2022-07-27T08:27:10Z",
+  "updated": "2025-08-06T16:37:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of MICRO 2024 paper titled \"Self-Managing DRAM: A Low-Cost Framework for Enabling Autonomous and Efficient DRAM Maintenance Operations''",
+  "abs_url": "https://arxiv.org/abs/2207.13358v9",
+  "pdf_url": "https://arxiv.org/pdf/2207.13358v9.pdf",
+  "html_url": "https://arxiv.org/abs/2207.13358v9",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:51:07Z",
+  "is_verified": "not_verified_yet"
+}

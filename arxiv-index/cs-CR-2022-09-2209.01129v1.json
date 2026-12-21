@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2209.01129v1",
+  "arxiv_id_base": "2209.01129",
+  "version": 1,
+  "title": "Binsec/Rel: Symbolic Binary Analyzer for Security with Applications to Constant-Time and Secret-Erasure",
+  "authors": [
+    "Lesly-Ann Daniel",
+    "Sébastien Bardin",
+    "Tamara Rezk"
+  ],
+  "abstract": "This paper tackles the problem of designing efficient binary-level verification for a subset of information flow properties encompassing constant-time and secret-erasure. These properties are crucial for cryptographic implementations, but are generally not preserved by compilers. Our proposal builds on relational symbolic execution enhanced with new optimizations dedicated to information flow and binary-level analysis, yielding a dramatic improvement over prior work based on symbolic execution. We implement a prototype, Binsec/Rel, for bug-finding and bounded-verification of constant-time and secret-erasure, and perform extensive experiments on a set of 338 cryptographic implementations, demonstrating the benefits of our approach. Using Binsec/Rel, we also automate two prior manual studies on preservation of constant-time and secret-erasure by compilers for a total of 4148 and 1156 binaries respectively. Interestingly, our analysis highlights incorrect usages of volatile data pointer for secret erasure and shows that scrubbing mechanisms based on volatile function pointers can introduce additional register spilling which might break secret-erasure. We also discovered that gcc -O0 and backend passes of clang introduce violations of constant-time in implementations that were previously deemed secure by a state-of-the-art constant-time verification tool operating at LLVM level, showing the importance of reasoning at binary-level.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-09-02T15:37:50Z",
+  "updated": "2022-09-02T15:37:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Technical report, corresponding paper accepted to Transactions on Privacy and Security 2022 (TOPS), 54 pages. arXiv admin note: substantial text overlap with arXiv:1912.08788",
+  "abs_url": "https://arxiv.org/abs/2209.01129v1",
+  "pdf_url": "https://arxiv.org/pdf/2209.01129v1.pdf",
+  "html_url": "https://arxiv.org/abs/2209.01129v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:53:15Z",
+  "is_verified": "not_verified_yet"
+}

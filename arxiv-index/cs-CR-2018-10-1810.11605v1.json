@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.11605v1",
+  "arxiv_id_base": "1810.11605",
+  "version": 1,
+  "title": "Exploiting The Laws of Order in Smart Contracts",
+  "authors": [
+    "Aashish Kolluri",
+    "Ivica Nikolic",
+    "Ilya Sergey",
+    "Aquinas Hobor",
+    "Prateek Saxena"
+  ],
+  "abstract": "We investigate a family of bugs in blockchain-based smart contracts, which we call event-ordering (or EO) bugs. These bugs are intimately related to the dynamic ordering of contract events, i.e., calls of its functions on the blockchain, and enable potential exploits of millions of USD worth of Ether. Known examples of such bugs and prior techniques to detect them have been restricted to a small number of event orderings, typicall 1 or 2. Our work provides a new formulation of this general class of EO bugs as finding concurrency properties arising in long permutations of such events. The technical challenge in detecting our formulation of EO bugs is the inherent combinatorial blowup in path and state space analysis, even for simple contracts. We propose the first use of partial-order reduction techniques, using happen-before relations extracted automatically for contracts, along with several other optimizations built on a dynamic symbolic execution technique. We build an automatic tool called ETHRACER that requires no hints from users and runs directly on Ethereum bytecode. It flags 7-11% of over ten thousand contracts analyzed in roughly 18.5 minutes per contract, providing compact event traces that human analysts can run as witnesses. These witnesses are so compact that confirmations require only a few minutes of human effort. Half of the flagged contracts have subtle EO bugs, including in ERC-20 contracts that carry hundreds of millions of dollars worth of Ether. Thus, ETHRACER is effective at detecting a subtle yet dangerous class of bugs which existing tools miss.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2018-10-27T06:41:38Z",
+  "updated": "2018-10-27T06:41:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 12 figures",
+  "abs_url": "https://arxiv.org/abs/1810.11605v1",
+  "pdf_url": "https://arxiv.org/pdf/1810.11605v1.pdf",
+  "html_url": "https://arxiv.org/abs/1810.11605v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T07:49:20Z",
+  "is_verified": "not_verified_yet"
+}

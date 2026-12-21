@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2006.03854v2",
+  "arxiv_id_base": "2006.03854",
+  "version": 2,
+  "title": "Bankrupt Covert Channel: Turning Network Predictability into Vulnerability",
+  "authors": [
+    "Dmitrii Ustiugov",
+    "Plamen Petrov",
+    "M. R. Siavash Katebzadeh",
+    "Boris Grot"
+  ],
+  "abstract": "Recent years have seen a surge in the number of data leaks despite aggressive information-containment measures deployed by cloud providers. When attackers acquire sensitive data in a secure cloud environment, covert communication channels are a key tool to exfiltrate the data to the outside world. While the bulk of prior work focused on covert channels within a single CPU, they require the spy (transmitter) and the receiver to share the CPU, which might be difficult to achieve in a cloud environment with hundreds or thousands of machines. This work presents Bankrupt, a high-rate highly clandestine channel that enables covert communication between the spy and the receiver running on different nodes in an RDMA network. In Bankrupt, the spy communicates with the receiver by issuing RDMA network packets to a private memory region allocated to it on a different machine (an intermediary). The receiver similarly allocates a separate memory region on the same intermediary, also accessed via RDMA. By steering RDMA packets to a specific set of remote memory addresses, the spy causes deep queuing at one memory bank, which is the finest addressable internal unit of main memory. This exposes a timing channel that the receiver can listen on by issuing probe packets to addresses mapped to the same bank but in its own private memory region. Bankrupt channel delivers 74Kb/s throughput in CloudLab's public cloud while remaining undetectable to the existing monitoring capabilities, such as CPU and NIC performance counters.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-06-06T12:48:30Z",
+  "updated": "2020-08-03T20:19:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published in WOOT 2020 co-located with USENIX Security 2020",
+  "abs_url": "https://arxiv.org/abs/2006.03854v2",
+  "pdf_url": "https://arxiv.org/pdf/2006.03854v2.pdf",
+  "html_url": "https://arxiv.org/abs/2006.03854v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:12:46Z",
+  "is_verified": "not_verified_yet"
+}

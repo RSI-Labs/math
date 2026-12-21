@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2105.00033v3",
+  "arxiv_id_base": "2105.00033",
+  "version": 3,
+  "title": "Isolation Without Taxation: Near Zero Cost Transitions for SFI",
+  "authors": [
+    "Matthew Kolosick",
+    "Shravan Narayan",
+    "Evan Johnson",
+    "Conrad Watt",
+    "Michael LeMay",
+    "Deepak Garg",
+    "Ranjit Jhala",
+    "Deian Stefan"
+  ],
+  "abstract": "Software sandboxing or software-based fault isolation (SFI) is a lightweight approach to building secure systems out of untrusted components. Mozilla, for example, uses SFI to harden the Firefox browser by sandboxing third-party libraries, and companies like Fastly and Cloudflare use SFI to safely co-locate untrusted tenants on their edge clouds. While there have been significant efforts to optimize and verify SFI enforcement, context switching in SFI systems remains largely unexplored: almost all SFI systems use \\emph{heavyweight transitions} that are not only error-prone but incur significant performance overhead from saving, clearing, and restoring registers when context switching. We identify a set of \\emph{zero-cost conditions} that characterize when sandboxed code has sufficient structured to guarantee security via lightweight \\emph{zero-cost} transitions (simple function calls). We modify the Lucet Wasm compiler and its runtime to use zero-cost transitions, eliminating the undue performance tax on systems that rely on Lucet for sandboxing (e.g., we speed up image and font rendering in Firefox by up to 29.7\\% and 10\\% respectively). To remove the Lucet compiler and its correct implementation of the Wasm specification from the trusted computing base, we (1) develop a \\emph{static binary verifier}, VeriZero, which (in seconds) checks that binaries produced by Lucet satisfy our zero-cost conditions, and (2) prove the soundness of VeriZero by developing a logical relation that captures when a compiled Wasm function is semantically well-behaved with respect to our zero-cost conditions. Finally, we show that our model is useful beyond Wasm by describing a new, purpose-built SFI system, SegmentZero32, that uses x86 segmentation and LLVM with mostly off-the-shelf passes to enforce our zero-cost conditions; our prototype performs on-par with the state-of-the-art Native Client SFI system.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-04-30T18:21:32Z",
+  "updated": "2021-11-18T17:57:24Z",
+  "doi": "10.1145/3498688",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2105.00033v3",
+  "pdf_url": "https://arxiv.org/pdf/2105.00033v3.pdf",
+  "html_url": "https://arxiv.org/abs/2105.00033v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:27:46Z",
+  "is_verified": "not_verified_yet"
+}

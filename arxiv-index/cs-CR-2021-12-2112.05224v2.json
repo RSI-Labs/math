@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2112.05224v2",
+  "arxiv_id_base": "2112.05224",
+  "version": 2,
+  "title": "Spinning Language Models: Risks of Propaganda-As-A-Service and Countermeasures",
+  "authors": [
+    "Eugene Bagdasaryan",
+    "Vitaly Shmatikov"
+  ],
+  "abstract": "We investigate a new threat to neural sequence-to-sequence (seq2seq) models: training-time attacks that cause models to \"spin\" their outputs so as to support an adversary-chosen sentiment or point of view -- but only when the input contains adversary-chosen trigger words. For example, a spinned summarization model outputs positive summaries of any text that mentions the name of some individual or organization. Model spinning introduces a \"meta-backdoor\" into a model. Whereas conventional backdoors cause models to produce incorrect outputs on inputs with the trigger, outputs of spinned models preserve context and maintain standard accuracy metrics, yet also satisfy a meta-task chosen by the adversary. Model spinning enables propaganda-as-a-service, where propaganda is defined as biased speech. An adversary can create customized language models that produce desired spins for chosen triggers, then deploy these models to generate disinformation (a platform attack), or else inject them into ML training pipelines (a supply-chain attack), transferring malicious functionality to downstream models trained by victims. To demonstrate the feasibility of model spinning, we develop a new backdooring technique. It stacks an adversarial meta-task onto a seq2seq model, backpropagates the desired meta-task output to points in the word-embedding space we call \"pseudo-words,\" and uses pseudo-words to shift the entire output distribution of the seq2seq model. We evaluate this attack on language generation, summarization, and translation models with different triggers and meta-tasks such as sentiment, toxicity, and entailment. Spinned models largely maintain their accuracy metrics (ROUGE and BLEU) while shifting their outputs to satisfy the adversary's meta-task. We also show that, in the case of a supply-chain attack, the spin functionality transfers to downstream models.",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2021-12-09T21:48:29Z",
+  "updated": "2022-04-08T14:53:06Z",
+  "doi": "10.1109/SP46214.2022.9833572",
+  "journal_ref": null,
+  "comments": "IEEE S&P 2022. arXiv admin note: text overlap with arXiv:2107.10443",
+  "abs_url": "https://arxiv.org/abs/2112.05224v2",
+  "pdf_url": "https://arxiv.org/pdf/2112.05224v2.pdf",
+  "html_url": "https://arxiv.org/abs/2112.05224v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:39:14Z",
+  "is_verified": "not_verified_yet"
+}

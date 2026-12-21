@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2002.02831v2",
+  "arxiv_id_base": "2002.02831",
+  "version": 2,
+  "title": "Saturation Memory Access: Mitigating Memory Spatial Errors without Terminating Programs",
+  "authors": [
+    "Dongwei Chen",
+    "Daliang Xu",
+    "Dong Tong",
+    "Kang Sun",
+    "Xuetao Guan",
+    "Chun Yang",
+    "Xu Cheng"
+  ],
+  "abstract": "Memory spatial errors, i.e., buffer overflow vulnerabilities, have been a well-known issue in computer security for a long time and remain one of the root causes of exploitable vulnerabilities. Most of the existing mitigation tools adopt a fail-stop strategy to protect programs from intrusions, which means the victim program will be terminated upon detecting a memory safety violation. Unfortunately, the fail-stop strategy harms the availability of software. In this paper, we propose Saturation Memory Access (SMA), a memory spatial error mitigation mechanism that prevents out-of-bounds access without terminating a program. SMA is based on a key observation that developers generally do not rely on out-of-bounds accesses to implement program logic. SMA modifies dynamic memory allocators and adds paddings to objects to form an enlarged object boundary. By dynamically correcting all the out-of-bounds accesses to operate on the enlarged protecting boundaries, SMA can tolerate out-of-bounds accesses. For the sake of compatibility, we chose tagged pointers to record the boundary metadata of a memory object in the pointer itself, and correct the address upon detecting out-of-bounds access. We have implemented the prototype of SMA on LLVM 10.0. Our results show that our compiler enables the programs to execute successfully through buffer overflow attacks. Experiments on MiBench show that our prototype incurs an overhead of 78\\%. Further optimizations would require ISA supports.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2020-02-07T15:07:00Z",
+  "updated": "2020-04-06T07:43:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2002.02831v2",
+  "pdf_url": "https://arxiv.org/pdf/2002.02831v2.pdf",
+  "html_url": "https://arxiv.org/abs/2002.02831v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:06:57Z",
+  "is_verified": "not_verified_yet"
+}

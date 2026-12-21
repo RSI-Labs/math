@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2003.03296v6",
+  "arxiv_id_base": "2003.03296",
+  "version": 6,
+  "title": "Memory-Safety Challenge Considered Solved? An In-Depth Study with All Rust CVEs",
+  "authors": [
+    "Hui Xu",
+    "Zhuangbin Chen",
+    "Mingshen Sun",
+    "Yangfan Zhou",
+    "Michael Lyu"
+  ],
+  "abstract": "Rust is an emerging programing language that aims at preventing memory-safety bugs without sacrificing much efficiency. The claimed property is very attractive to developers, and many projects start using the language. However, can Rust achieve the memory-safety promise? This paper studies the question by surveying 186 real-world bug reports collected from several origins which contain all existing Rust CVEs (common vulnerability and exposures) of memory-safety issues by 2020-12-31. We manually analyze each bug and extract their culprit patterns. Our analysis result shows that Rust can keep its promise that all memory-safety bugs require unsafe code, and many memory-safety bugs in our dataset are mild soundness issues that only leave a possibility to write memory-safety bugs without unsafe code. Furthermore, we summarize three typical categories of memory-safety bugs, including automatic memory reclaim, unsound function, and unsound generic or trait. While automatic memory claim bugs are related to the side effect of Rust newly-adopted ownership-based resource management scheme, unsound function reveals the essential challenge of Rust development for avoiding unsound code, and unsound generic or trait intensifies the risk of introducing unsoundness. Based on these findings, we propose two promising directions towards improving the security of Rust development, including several best practices of using specific APIs and methods to detect particular bugs involving unsafe code. Our work intends to raise more discussions regarding the memory-safety issues of Rust and facilitate the maturity of the language.",
+  "categories": [
+    "cs.PL",
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2020-03-06T16:16:45Z",
+  "updated": "2021-02-25T01:45:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2003.03296v6",
+  "pdf_url": "https://arxiv.org/pdf/2003.03296v6.pdf",
+  "html_url": "https://arxiv.org/abs/2003.03296v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:08:16Z",
+  "is_verified": "not_verified_yet"
+}
