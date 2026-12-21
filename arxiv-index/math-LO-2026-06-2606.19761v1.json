@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.19761v1",
+  "arxiv_id_base": "2606.19761",
+  "version": 1,
+  "title": "Finishing Oltean's Completeness Proof in Lean 4 for Hybrid Logic $L(\\forall)$",
+  "authors": [
+    "Lars Warren Ericson"
+  ],
+  "abstract": "We present a machine-checked completeness theorem, in Lean 4, for the hybrid logic $L(\\forall)$: propositional modal logic with nominals, the satisfaction-style binder $\\forall$, and the box modality. (Machine-checked completeness for basic hybrid logic, without binders, was pioneered by Asta Halkjær From in Isabelle/HOL.) We build on Alex Oltean's 2023 Lean 4 formalization, which mechanized the syntax, semantics, Hilbert-style proof system, and soundness following Blackburn's Hybrid Completeness (1998), but left completeness unfinished. Finishing it requires manufacturing fresh names at two structurally different points, and our central finding is that they call for two different tools. (1) The root witnessed maximal consistent set, built by an extended Lindenbaum construction, needs at each step a nominal fresh for the whole set; the right tool is structural freshness: extend the language so an infinite supply of nominals is reserved by construction. We survey the design space (Oltean's odd/even encoding inside $\\mathbb{N}$, the disjoint-sum $N \\oplus \\mathbb{N}$ parameterization suggested by Bud Mishra, and From's synthetic-completeness frameworks) and explain the encoding we adopt. (2) The witnessed $\\Diamond$-successor of a maximal consistent set cannot be obtained this way: its canonical box-reduct provably mentions every nominal, so no reserved name is fresh. Here the right tool is one Oltean chose but left incomplete: an existence-lemma Henkin construction drawing each witness from the predecessor's witnessedness through a fresh state variable; we complete it with a data-carrying witness accumulator and a compactness argument. The theorem $Γ\\models \\varphi \\to Γ\\vdash \\varphi$ is fully formalized: the development is sorry-free, and #print axioms reports only propext, Classical.choice, and Quot.sound. We port the development to Lean v4.30.0 / mathlib v4.30.0.",
+  "categories": [
+    "cs.LO",
+    "math.LO"
+  ],
+  "primary_category": "cs.LO",
+  "published": "2026-06-18T03:44:43Z",
+  "updated": "2026-06-18T03:44:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "147 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2606.19761v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.19761v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.19761v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T17:17:52Z",
+  "is_verified": "not_verified_yet"
+}

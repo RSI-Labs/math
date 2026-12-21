@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.19988v1",
+  "arxiv_id_base": "2610.19988",
+  "version": 1,
+  "title": "New spherical codes by tuning an annealing solver",
+  "authors": [
+    "Ilmari Vahteristo"
+  ],
+  "abstract": "The spherical code problem asks how to place $N$ points on a unit sphere in $D$ dimensions to maximize the smallest distance between two points. It is a non-smooth and non-convex max-min problem, where few problem sizes have known optimal solutions, some have constructions, but most still only have numerically obtained solutions. We use a simple solver, with seven parameters, that anneals a LogSumExp surrogate, minimizes with L-BFGS, applies a random perturbation between anneals, and repeats with no acceptance test until a fixed limit is reached. We search the solver parameters for every instance with $N \\le 1024$, $3 \\le D \\le 32$, and $N > 2D$, a total of 29,670 instances, using 32 parameter trials. We then run the solver for 60 seconds with the best parameters for each instance, without utilizing any symmetries or existing solutions. After enforcing monotonicity of the results and numerically polishing the solutions, we improve the best known code in 4,577 instances. When a single set of solver parameters is used for all instances, with one 60-second episode, the number of improvements is still 3,649. From our records, we find 24 codes with an exact algebraic cosine. Among our ablations, we find that 1) the repeated anneal contributes most to improvements, 2) at our $32 \\times 60$-second budget only fitting one parameter per-instance is better than fitting all seven, and 3) good parameters can be predicted from the instance size. We provide the solver code, the fitted parameters, and the codes.",
+  "categories": [
+    "math.OC",
+    "math.MG"
+  ],
+  "primary_category": "math.OC",
+  "published": "2026-10-14T11:07:40Z",
+  "updated": "2026-10-14T11:07:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 5 figures. Code: https://github.com/ilmari99/Spherical-code-solver. Data: https://doi.org/10.5281/zenodo.23270586",
+  "abs_url": "https://arxiv.org/abs/2610.19988v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.19988v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.19988v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:18:53Z",
+  "is_verified": "not_verified_yet"
+}

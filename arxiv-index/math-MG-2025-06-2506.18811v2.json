@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.18811v2",
+  "arxiv_id_base": "2506.18811",
+  "version": 2,
+  "title": "PCIC: Cylindrical Volume Moment Calculation and Interface Reconstruction for Sub-Grid Modeling in Volume of Fluid Methods",
+  "authors": [
+    "Andrew Cahaly",
+    "Valentin Wasquel",
+    "Zonghao Zou",
+    "Olivier Desjardins",
+    "Fabien Evrard"
+  ],
+  "abstract": "The accurate modeling of topology changes remains a significant challenge in geometric Volume of Fluid (VOF) simulations. When using traditional single-plane reconstruction (PLIC), fluid structures smaller than the mesh size cannot be resolved and spurious numerical breakup is triggered; this impacts important flow statistics such as drop size distributions. Recent advances have introduced paraboloid and two-plane reconstructions, which have improved high-curvature performance and enabled sub-grid film reconstructions, respectively. However, sub-grid ligament reconstructions have remained elusive. In this work, a novel cylindrical interface reconstruction strategy called PCIC is introduced for sub-grid ligament modeling. PCIC is facilitated by deriving the analytical volume moments of quadratic cylinders clipping polyhedra; this allows for exact mass conservation during volume moment transport. From the transported moments, a straight circular cylinder can be defined in the center cell of a 5x5x5 stencil. First, a quadratic principal curve is fitted to the normalized first-order moments in the stencil (the liquid barycenters), from which the cylinder's orientation and origin are approximated. The cylinder radius is then chosen to conserve volume. On-the-fly ligament detection is achieved using connected-component labeling and moments of inertia criteria, which allows for simulations to automatically choose between PLIC and PCIC in each interface cell at runtime. PCIC is demonstrated in multiphase flow test cases, where it exhibits robust reconstruction of sub-grid ligaments. This allows for relatively low-resolution PCIC simulations to provide comparable results to traditional high-resolution simulations.",
+  "categories": [
+    "math.MG",
+    "physics.comp-ph",
+    "physics.flu-dyn"
+  ],
+  "primary_category": "math.MG",
+  "published": "2025-06-23T16:23:05Z",
+  "updated": "2026-03-25T22:53:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.18811v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.18811v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.18811v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:11:41Z",
+  "is_verified": "not_verified_yet"
+}
