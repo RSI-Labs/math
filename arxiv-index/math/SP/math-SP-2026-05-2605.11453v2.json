@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.11453v2",
+  "arxiv_id_base": "2605.11453",
+  "version": 2,
+  "title": "Predictive Maps of Multi-Agent Reasoning: A Successor-Representation Spectrum for LLM Communication Topologies",
+  "authors": [
+    "Ethan Parks",
+    "Dalal Alharthi"
+  ],
+  "abstract": "Practitioners deploying multi-agent large language model (LLM) systems must currently choose between communication topologies such as chain, star, mesh, and richer variants without any pre-inference diagnostic for which topology will amplify drift, converge to consensus, or remain robust under perturbation. Existing evaluation answers these questions only post hoc and only for the task measured. We introduce a structural diagnostic for multi-agent LLM communication graphs based on the successor representation $M = (I - γP)^{-1}$ of the row-stochastic communication operator, and we connect three of its spectral quantities, the spectral radius $ρ(M)$, the spectral gap $Δ(M)$, and the condition number $κ(M)$, to three distinct failure modes. We derive closed-form spectra for the chain, star, and mesh under row-stochastic normalization, and validate the predictions on a 12-step structured state-tracking task with Qwen2.5-7B-Instruct over 100 independent trials. The condition number is a perfect rank-order predictor of empirical perturbation robustness ($r_s = 1.0$); the spectral gap partially predicts consensus dynamics ($r_s = 0.5$); and the spectral radius is perfectly \\emph{inverted} with respect to cumulative error ($r_s = -1.0$). We trace this inversion to a regime in which linear spectra are blind to non-contracting bias drift, and we propose an affine-noise extension of the predictive map that recovers the empirical ordering. We read this as a first step toward representational, drift-aware structural diagnostics for multi-agent LLM systems, sitting alongside classical spectral and consensus theory.",
+  "categories": [
+    "cs.MA",
+    "cs.AI",
+    "cs.LG",
+    "cs.SI",
+    "math.SP"
+  ],
+  "primary_category": "cs.MA",
+  "published": "2026-05-12T03:11:39Z",
+  "updated": "2026-05-13T18:36:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.11453v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.11453v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.11453v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-17T06:51:29Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2004.14455v3",
+  "arxiv_id_base": "2004.14455",
+  "version": 3,
+  "title": "Sparse Cholesky factorization by Kullback-Leibler minimization",
+  "authors": [
+    "Florian Schäfer",
+    "Matthias Katzfuss",
+    "Houman Owhadi"
+  ],
+  "abstract": "We propose to compute a sparse approximate inverse Cholesky factor $L$ of a dense covariance matrix $Θ$ by minimizing the Kullback-Leibler divergence between the Gaussian distributions $\\mathcal{N}(0, Θ)$ and $\\mathcal{N}(0, L^{-\\top} L^{-1})$, subject to a sparsity constraint. Surprisingly, this problem has a closed-form solution that can be computed efficiently, recovering the popular Vecchia approximation in spatial statistics. Based on recent results on the approximate sparsity of inverse Cholesky factors of $Θ$ obtained from pairwise evaluation of Green's functions of elliptic boundary-value problems at points $\\{x_{i}\\}_{1 \\leq i \\leq N} \\subset \\mathbb{R}^{d}$, we propose an elimination ordering and sparsity pattern that allows us to compute $ε$-approximate inverse Cholesky factors of such $Θ$ in computational complexity $\\mathcal{O}(N \\log(N/ε)^d)$ in space and $\\mathcal{O}(N \\log(N/ε)^{2d})$ in time. To the best of our knowledge, this is the best asymptotic complexity for this class of problems. Furthermore, our method is embarrassingly parallel, automatically exploits low-dimensional structure in the data, and can perform Gaussian-process regression in linear (in $N$) space complexity. Motivated by the optimality properties of our methods, we propose methods for applying it to the joint covariance of training and prediction points in Gaussian-process regression, greatly improving stability and computational cost. Finally, we show how to apply our method to the important setting of Gaussian processes with additive noise, sacrificing neither accuracy nor computational complexity.",
+  "categories": [
+    "math.NA",
+    "math.OC",
+    "math.ST",
+    "stat.CO"
+  ],
+  "primary_category": "math.NA",
+  "published": "2020-04-29T20:04:53Z",
+  "updated": "2021-10-22T22:51:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The code used to run the numerical experiments can be found under https://github.com/f-t-s/cholesky_by_KL_minimization. Appeared in SIAM Journal on Scientific Computing",
+  "abs_url": "https://arxiv.org/abs/2004.14455v3",
+  "pdf_url": "https://arxiv.org/pdf/2004.14455v3.pdf",
+  "html_url": "https://arxiv.org/abs/2004.14455v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-17T20:28:21Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.07453v2",
+  "arxiv_id_base": "2503.07453",
+  "version": 2,
+  "title": "Is a Good Foundation Necessary for Efficient Reinforcement Learning? The Computational Role of the Base Model in Exploration",
+  "authors": [
+    "Dylan J. Foster",
+    "Zakaria Mhammedi",
+    "Dhruv Rohatgi"
+  ],
+  "abstract": "Language model alignment (or, reinforcement learning) techniques that leverage active exploration -- deliberately encouraging the model to produce diverse, informative responses -- offer the promise of super-human capabilities. However, current understanding of algorithm design primitives for computationally efficient exploration with language models is limited. To better understand how to leverage access to powerful pre-trained generative models to improve the efficiency of exploration, we introduce a new computational framework for RL with language models, in which the learner interacts with the model through a sampling oracle. Focusing on the linear softmax model parameterization, we provide new results that reveal the computational-statistical tradeoffs of efficient exploration: 1. Necessity of coverage: Coverage refers to the extent to which the pre-trained model covers near-optimal responses -- a form of hidden knowledge. We show that coverage, while not necessary for data efficiency, lower bounds the runtime of any algorithm in our framework. 2. Inference-time exploration: We introduce a new algorithm, SpannerSampling, which obtains optimal data efficiency and is computationally efficient whenever the pre-trained model enjoys sufficient coverage, matching our lower bound. SpannerSampling leverages inference-time computation with the pre-trained model to reduce the effective search space for exploration. 3. Insufficiency of training-time interventions: We contrast the result above by showing that training-time interventions that produce proper policies cannot achieve similar guarantees in polynomial time. 4. Computational benefits of multi-turn exploration: Finally, we show that under additional representational assumptions, one can achieve improved runtime (replacing sequence-level coverage with token-level coverage) through multi-turn exploration.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "math.ST"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-03-10T15:31:42Z",
+  "updated": "2025-03-13T23:15:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "V2: Improved number of prompts used by Algorithm 1",
+  "abs_url": "https://arxiv.org/abs/2503.07453v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.07453v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.07453v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T21:57:44Z",
+  "is_verified": "not_verified_yet"
+}

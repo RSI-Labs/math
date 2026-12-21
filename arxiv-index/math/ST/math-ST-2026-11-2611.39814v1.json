@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.39814v1",
+  "arxiv_id_base": "2611.39814",
+  "version": 1,
+  "title": "SoftREU: Differentiable and Numerically Stable Revisable Evidence Updates",
+  "authors": [
+    "Junyi Zou",
+    "Avrova Donz"
+  ],
+  "abstract": "Revisable Evidence Update (REU) lifts Bayesian conditioning into $(\\mathbb{Z}\\times\\mathbb{R})^Ω$ with masked softmax readout, separating zero multiplicity $n_z$ from positive log mass $b_z$ so named evidence can be withdrawn and blocked support can recover. Embedding REU in a learned memory system raises three obstacles: hard zero masks block gradients and return $\\bot$ under total contradiction, log-domain subtraction suffers catastrophic cancellation in binary64, and addressing gradients must respect discrete commit authorization. We introduce SoftREU under a unified ledger invariant. First, $p_β= \\mathrm{softmax}(b - βn)$ uniquely minimizes a conflict-penalized variational free energy, converges exponentially to exact REU as $β\\to \\infty$ on consistent ledgers, concentrates on minimum-conflict worlds under zero mass, and obeys a tight $\\tanh(ε/2)$ total-variation bound under log-sum perturbations uniformly over $β> 0$; for smooth factor encodings, $ε\\ge e^{-β}$ characterizes score monotonicity. Second, a subtraction-free segment tree updates slots in $O(|Ω|\\log H)$ additions, matches a fixed-tree rebuild bitwise without withdrawal drift, supports atomic block deltas, and folds immutable records into the base aggregate with explicit rounding and total-variation bounds. Third, comparing commit-gated straight-through (ST) updates against the exact gradient of expected committed loss, we prove a Popoviciu curvature remainder and sign-agreement test, and construct a positive-support, exact-arithmetic witness where deterministic and sampled ST updates both point uphill while a later withdrawal flips branch preference. Ancillary scripts verify all bounds, binary64 stability, exact-rational protocol and ST witnesses, $O(|Ω|\\log H)$ scaling to $H = 16,384$, and a binary-channel fit on fixed zero-masked ledgers.",
+  "categories": [
+    "cs.LG",
+    "math.OC",
+    "math.ST"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-11-29T16:08:26Z",
+  "updated": "2026-11-29T16:08:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 3 figures, 3 tables. Ancillary verification and benchmark scripts included under anc/checks/",
+  "abs_url": "https://arxiv.org/abs/2611.39814v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39814v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39814v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T07:56:06Z",
+  "is_verified": "not_verified_yet"
+}

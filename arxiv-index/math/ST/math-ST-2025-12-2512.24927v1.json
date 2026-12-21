@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.24927v1",
+  "arxiv_id_base": "2512.24927",
+  "version": 1,
+  "title": "Are First-Order Diffusion Samplers Really Slower? A Fast Forward-Value Approach",
+  "authors": [
+    "Yuchen Jiao",
+    "Na Li",
+    "Changxiao Cai",
+    "Gen Li"
+  ],
+  "abstract": "Higher-order ODE solvers have become a standard tool for accelerating diffusion probabilistic model (DPM) sampling, motivating the widespread view that first-order methods are inherently slower and that increasing discretization order is the primary path to faster generation. This paper challenges this belief and revisits acceleration from a complementary angle: beyond solver order, the placement of DPM evaluations along the reverse-time dynamics can substantially affect sampling accuracy in the low-neural function evaluation (NFE) regime. We propose a novel training-free, first-order sampler whose leading discretization error has the opposite sign to that of DDIM. Algorithmically, the method approximates the forward-value evaluation via a cheap one-step lookahead predictor. We provide theoretical guarantees showing that the resulting sampler provably approximates the ideal forward-value trajectory while retaining first-order convergence. Empirically, across standard image generation benchmarks (CIFAR-10, ImageNet, FFHQ, and LSUN), the proposed sampler consistently improves sample quality under the same NFE budget and can be competitive with, and sometimes outperform, state-of-the-art higher-order samplers. Overall, the results suggest that the placement of DPM evaluations provides an additional and largely independent design angle for accelerating diffusion sampling.",
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2025-12-31T15:35:53Z",
+  "updated": "2025-12-31T15:35:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.24927v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.24927v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.24927v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T22:05:02Z",
+  "is_verified": "not_verified_yet"
+}

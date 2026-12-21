@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1304.1467v4",
+  "arxiv_id_base": "1304.1467",
+  "version": 4,
+  "title": "Dimension Independent Matrix Square using MapReduce",
+  "authors": [
+    "Reza Bosagh Zadeh",
+    "Gunnar Carlsson"
+  ],
+  "abstract": "We compute the singular values of an $m \\times n$ sparse matrix $A$ in a distributed setting, without communication dependence on $m$, which is useful for very large $m$. In particular, we give a simple nonadaptive sampling scheme where the singular values of $A$ are estimated within relative error with constant probability. Our proven bounds focus on the MapReduce framework, which has become the de facto tool for handling such large matrices that cannot be stored or even streamed through a single machine. On the way, we give a general method to compute $A^TA$. We preserve singular values of $A^TA$ with $ε$ relative error with shuffle size $O(n^2/ε^2)$ and reduce-key complexity $O(n/ε^2)$. We further show that if only specific entries of $A^TA$ are required and $A$ has nonnegative entries, then we can reduce the shuffle size to $O(n \\log(n) / s)$ and reduce-key complexity to $O(\\log(n)/s)$, where $s$ is the minimum cosine similarity for the entries being estimated. All of our bounds are independent of $m$, the larger dimension. We provide open-source implementations in Spark and Scalding, along with experiments in an industrial setting.",
+  "categories": [
+    "cs.DS",
+    "cs.DC",
+    "math.SP"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2013-04-04T18:59:46Z",
+  "updated": "2016-03-24T22:43:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: text overlap with arXiv:1206.2082",
+  "abs_url": "https://arxiv.org/abs/1304.1467v4",
+  "pdf_url": "https://arxiv.org/pdf/1304.1467v4.pdf",
+  "html_url": "https://arxiv.org/abs/1304.1467v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-17T00:10:57Z",
+  "is_verified": "not_verified_yet"
+}

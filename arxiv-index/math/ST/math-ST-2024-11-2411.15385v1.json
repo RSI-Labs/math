@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2411.15385v1",
+  "arxiv_id_base": "2411.15385",
+  "version": 1,
+  "title": "Gradient dynamics for low-rank fine-tuning beyond kernels",
+  "authors": [
+    "Arif Kerem Dayi",
+    "Sitan Chen"
+  ],
+  "abstract": "LoRA has emerged as one of the de facto methods for fine-tuning foundation models with low computational cost and memory footprint. The idea is to only train a low-rank perturbation to the weights of a pre-trained model, given supervised data for a downstream task. Despite its empirical sucess, from a mathematical perspective it remains poorly understood what learning mechanisms ensure that gradient descent converges to useful low-rank perturbations. In this work we study low-rank fine-tuning in a student-teacher setting. We are given the weights of a two-layer base model $f$, as well as i.i.d. samples $(x,f^*(x))$ where $x$ is Gaussian and $f^*$ is the teacher model given by perturbing the weights of $f$ by a rank-1 matrix. This generalizes the setting of generalized linear model (GLM) regression where the weights of $f$ are zero. When the rank-1 perturbation is comparable in norm to the weight matrix of $f$, the training dynamics are nonlinear. Nevertheless, in this regime we prove under mild assumptions that a student model which is initialized at the base model and trained with online gradient descent will converge to the teacher in $dk^{O(1)}$ iterations, where $k$ is the number of neurons in $f$. Importantly, unlike in the GLM setting, the complexity does not depend on fine-grained properties of the activation's Hermite expansion. We also prove that in our setting, learning the teacher model \"from scratch'' can require significantly more iterations.",
+  "categories": [
+    "cs.LG",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-11-23T00:00:28Z",
+  "updated": "2024-11-23T00:00:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2411.15385v1",
+  "pdf_url": "https://arxiv.org/pdf/2411.15385v1.pdf",
+  "html_url": "https://arxiv.org/abs/2411.15385v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T21:56:25Z",
+  "is_verified": "not_verified_yet"
+}

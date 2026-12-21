@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2209.14790v4",
+  "arxiv_id_base": "2209.14790",
+  "version": 4,
+  "title": "Sparse PCA With Multiple Components",
+  "authors": [
+    "Ryan Cory-Wright",
+    "Jean Pauphilet"
+  ],
+  "abstract": "Sparse Principal Component Analysis (sPCA) is a cardinal technique for obtaining combinations of features, or principal components (PCs), that explain the variance of high-dimensional datasets in an interpretable manner. This involves solving a sparsity and orthogonality constrained convex maximization problem, which is extremely computationally challenging. Most existing works address sparse PCA via methods-such as iteratively computing one sparse PC and deflating the covariance matrix-that do not guarantee the orthogonality, let alone the optimality, of the resulting solution when we seek multiple mutually orthogonal PCs. We challenge this status by reformulating the orthogonality conditions as rank constraints and optimizing over the sparsity and rank constraints simultaneously. We design tight semidefinite relaxations to supply high-quality upper bounds, which we strengthen via additional second-order cone inequalities when each PC's individual sparsity is specified. Further, we derive a combinatorial upper bound on the maximum amount of variance explained as a function of the support. We exploit these relaxations and bounds to propose exact methods and rounding mechanisms that, together, obtain solutions with a bound gap on the order of 0%-15% for real-world datasets with p = 100s or 1000s of features and r \\in {2, 3} components. Numerically, our algorithms match (and sometimes surpass) the best performing methods in terms of fraction of variance explained and systematically return PCs that are sparse and orthogonal. In contrast, we find that existing methods like deflation return solutions that violate the orthogonality constraints, even when the data is generated according to sparse orthogonal PCs. Altogether, our approach solves sparse PCA problems with multiple components to certifiable (near) optimality in a practically tractable fashion.",
+  "categories": [
+    "math.OC",
+    "cs.LG",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "math.OC",
+  "published": "2022-09-29T13:57:18Z",
+  "updated": "2025-12-01T13:24:03Z",
+  "doi": "10.1287/opre.2023.0598",
+  "journal_ref": null,
+  "comments": "Added a new result (Theorem 3) showing sparse PCA with multiple PCs is NP-hard even if the support is fixed and partially overlapping",
+  "abs_url": "https://arxiv.org/abs/2209.14790v4",
+  "pdf_url": "https://arxiv.org/pdf/2209.14790v4.pdf",
+  "html_url": "https://arxiv.org/abs/2209.14790v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T00:24:28Z",
+  "is_verified": "not_verified_yet"
+}

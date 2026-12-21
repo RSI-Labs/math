@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.05919v2",
+  "arxiv_id_base": "2603.05919",
+  "version": 2,
+  "title": "Design Experiments to Compare Multi-armed Bandit Algorithms",
+  "authors": [
+    "Huiling Meng",
+    "Ningyuan Chen",
+    "Xuefeng Gao"
+  ],
+  "abstract": "Online platforms routinely compare multi-armed bandit algorithms, such as UCB and Thompson Sampling, to select the best-performing policy. Unlike standard A/B tests for static treatments, each run of a bandit algorithm over $T$ users produces only one trajectory, because the algorithm's decisions depend on all past interactions. Reliable inference therefore demands many independent restarts of the algorithm, making experimentation costly and delaying deployment decisions. We propose Artificial Replay (AR) as a new experimental design for this problem. AR first runs one policy and records its trajectory. When the second policy is executed, it reuses a recorded reward whenever it selects an action the first policy already took, and queries the real environment only otherwise. We develop a new analytical framework for this design and prove three key properties of the resulting estimator: it is unbiased; it requires only $T + o(T)$ user interactions instead of $2T$ for a run of the treatment and control policies, nearly halving the experimental cost when both policies have sub-linear regret; and its variance grows sub-linearly in $T$, whereas the estimator from a naïve design has a linearly-growing variance. Numerical experiments with UCB, Thompson Sampling, and $ε$-greedy policies confirm these theoretical gains.",
+  "categories": [
+    "cs.LG",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-03-06T05:17:47Z",
+  "updated": "2026-04-11T21:34:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.05919v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.05919v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.05919v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T05:28:24Z",
+  "is_verified": "not_verified_yet"
+}

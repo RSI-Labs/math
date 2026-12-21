@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.07837v2",
+  "arxiv_id_base": "2608.07837",
+  "version": 2,
+  "title": "Zeroth-Order Langevin Monte Carlo via SPSA under Noisy Function Measurements",
+  "authors": [
+    "Hongbo Li",
+    "James C. Spall"
+  ],
+  "abstract": "In sampling problems, gradient-based schemes such as Langevin Monte Carlo (LMC) mix faster than non-gradient-based methods, but their applicability is limited by access to the gradient of the target log-density. In practice, gradients are often unavailable and function evaluations are noisy, e.g., stochastic simulators or black-box simulators, so we propose LMC-SPSA with noise, which approximates the gradient of the target log-density using two noisy function evaluations per iteration. We prove, under noisy gradient estimates, that LMC-SPSA converges in distribution by proving the convergence in Wasserstein distance. We derive a finite-sample bound on the 2-Wasserstein distance ($W_2$) for a fixed stepsize and sharpen the dimension dependence of the bound from $O(p^4)$ to $O(p^2)$, where $p$ is the dimension, and support this analysis with numerical results. We show that LMC-SPSA achieves $W_2$-accuracy $ε$ with total noisy-oracle complexity of $\\widetilde{O}(p/ε^2+δ^2p^3/ε^3)$, where $2δ^2$ bounds the conditional mean square of the noise difference and $\\widetilde{O}$ suppresses logarithmic factors. This improves the noise-dependent accuracy scaling relative to the ZO-LMC method of Roy et al. We then construct a diminishing schedule for both the stepsize and the perturbation magnitude and prove that the $W_2$ converges to zero at rate $O(k^{-1/3})$ after $k$ iterations. Finally, we compare LMC-SPSA with ZO-LMC under the same function-evaluation budget with noise, and observe smaller empirical sampling errors for LMC-SPSA in our experiments.",
+  "categories": [
+    "math.OC",
+    "math.ST",
+    "stat.CO"
+  ],
+  "primary_category": "math.OC",
+  "published": "2026-08-08T00:44:41Z",
+  "updated": "2026-11-27T04:28:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "35 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2608.07837v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.07837v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.07837v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T06:40:09Z",
+  "is_verified": "not_verified_yet"
+}

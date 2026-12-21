@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.14164v3",
+  "arxiv_id_base": "2305.14164",
+  "version": 3,
+  "title": "Improved Convergence of Score-Based Diffusion Models via Prediction-Correction",
+  "authors": [
+    "Francesco Pedrotti",
+    "Jan Maas",
+    "Marco Mondelli"
+  ],
+  "abstract": "Score-based generative models (SGMs) are powerful tools to sample from complex data distributions. Their underlying idea is to (i) run a forward process for time $T_1$ by adding noise to the data, (ii) estimate its score function, and (iii) use such estimate to run a reverse process. As the reverse process is initialized with the stationary distribution of the forward one, the existing analysis paradigm requires $T_1\\to\\infty$. This is however problematic: from a theoretical viewpoint, for a given precision of the score approximation, the convergence guarantee fails as $T_1$ diverges; from a practical viewpoint, a large $T_1$ increases computational costs and leads to error propagation. This paper addresses the issue by considering a version of the popular predictor-corrector scheme: after running the forward process, we first estimate the final distribution via an inexact Langevin dynamics and then revert the process. Our key technical contribution is to provide convergence guarantees which require to run the forward process only for a fixed finite time $T_1$. Our bounds exhibit a mild logarithmic dependence on the input dimension and the subgaussian norm of the target distribution, have minimal assumptions on the data, and require only to control the $L^2$ loss on the score approximation, which is the quantity minimized in practice.",
+  "categories": [
+    "cs.LG",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-05-23T15:29:09Z",
+  "updated": "2024-06-04T19:24:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "34 pages; accepted to TMLR",
+  "abs_url": "https://arxiv.org/abs/2305.14164v3",
+  "pdf_url": "https://arxiv.org/pdf/2305.14164v3.pdf",
+  "html_url": "https://arxiv.org/abs/2305.14164v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T01:43:10Z",
+  "is_verified": "not_verified_yet"
+}

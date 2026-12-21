@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.00643v2",
+  "arxiv_id_base": "2606.00643",
+  "version": 2,
+  "title": "Taming the Loss Landscape of PINNs with Noisy Feynman-Kac Supervision: Operator Preconditioning and Non-Asymptotic Error Bounds",
+  "authors": [
+    "Nathanael Tepakbong",
+    "Hanyu Hu",
+    "Chengyu Liu",
+    "Xiang Zhou"
+  ],
+  "abstract": "Physics-Informed Neural Networks (PINNs) often train slowly or fail to converge on challenging partial differential equations (PDEs), a behavior recently linked to severely ill-conditioned loss landscapes inherited from the underlying differential operator. We study PINNs augmented with a pointwise data-fidelity term, added at a few points in the domain to the standard residual and boundary losses. We show that this supervision term acts as an operator-level preconditioner: for suitable weights, our comparison bounds guarantee a substantially smaller condition number than under the standard PINN loss, independently of how the pointwise labels are obtained. For a broad class of PDEs admitting a Feynman-Kac (FK) representation, we generate such labels by Monte Carlo averages of the FK functional, resulting in what we call ``FK-PINNs\", and using the excess risk decomposition approach, we derive non-asymptotic $L^2(Ω)$-error bounds for FK-PINNs with $\\tanh$ activation trained by finitely many steps of gradient descent. Along the way, we establish pseudo-dimension bounds for first- and second-order derivatives of $\\tanh$ neural networks, which are of independent interest and, to the best of our knowledge, new. Numerical experiments on Poisson, Schrödinger, mean exit time, and committor problems corroborate the theory, and show that FK-PINNs can successfully solve PDEs for which standard PINNs exhibit severe failure modes.",
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.NA",
+    "math.OC",
+    "math.ST"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2026-05-30T09:38:48Z",
+  "updated": "2026-08-11T06:10:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: discusses additional related works; final version accepted at ICML 2026",
+  "abs_url": "https://arxiv.org/abs/2606.00643v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.00643v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.00643v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T06:09:29Z",
+  "is_verified": "not_verified_yet"
+}

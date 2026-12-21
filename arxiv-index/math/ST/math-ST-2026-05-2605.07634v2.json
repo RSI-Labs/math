@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.07634v2",
+  "arxiv_id_base": "2605.07634",
+  "version": 2,
+  "title": "Robust stochastic first order methods in heavy-tailed noise via medoid mini-batch gradient sampling",
+  "authors": [
+    "Manojlo Vukovic",
+    "Dusan Jakovetic"
+  ],
+  "abstract": "We consider a first order stochastic optimization framework where, at each iteration, $K$ independent identically distributed (i.i.d.) data point samples are drawn, based on which stochastic gradients can be queried. We allow gradient noise to be heavy-tailed, with possibly infinite variances. For the considered heavy-tailed setting, many algorithmic variants have recently been proposed based on gradient clipping or other nonlinear operators (e.g., normalization) applied over noisy gradients. In this paper, we take an alternative approach and propose a novel gradient estimator. The core idea of proposed estimator is to split the $K$-sized data batch into $M$ distinct data chunks, form for each chunk the stochastic gradient, and select the stochastic gradient of the chunk that is medoid of gradients of all data-chunks. For a broad class of symmetric heavy-tailed gradient noise distributions, we show that the proposed estimator has a finite second moment even when the underlying gradient noise has an infinite second moment. For nonconvex objectives, this yields convergence to a neighborhood of zero in expected squared gradient norm at a rate of $\\mathcal{O}(T^{-1})$. We explicitly characterize the size of this neighborhood in terms of the noise and algorithm parameters. When the time horizon $T$ is known in advance, we establish an $\\mathcal{O}(T^{-1/2})$ convergence rate. A diminishing step size achieves the same rate up to a logarithmic factor. Incorporating clipping or a more general nonlinear transformation yields high-probability convergence guarantees with the same rate up to logarithmic factors. Experimental results indicate that R-SGD-Mini and its clipped or nonlinear variant consistently perform favorably compared to SGD, clipped SGD, Nonlinear SGD and Median-of-Means based methods.",
+  "categories": [
+    "math.OC",
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "math.OC",
+  "published": "2026-05-08T12:01:25Z",
+  "updated": "2026-11-24T11:29:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.07634v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.07634v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.07634v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T05:54:17Z",
+  "is_verified": "not_verified_yet"
+}

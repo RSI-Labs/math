@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.25715v2",
+  "arxiv_id_base": "2606.25715",
+  "version": 2,
+  "title": "Gap-Aware Exact Nonnegative Matrix Factorization: A Two-Sided SVD Gauge and a Three-Regime W-Rank Taxonomy",
+  "authors": [
+    "Mithil Ramteke"
+  ],
+  "abstract": "We extend the cone-ray exact-NMF pipeline of Ramteke (arXiv:2606.22451) from the uniform-support regime r_+ = r to the gap regime r_+ > r, and classify recoverable nonnegative factorisations by the rank of the W-factor into a three-regime taxonomy. Regime A (rank(W) = r_+, full column rank): a two-sided SVD-gauge cone-ray pipeline W = U_{r+}(G) Q, H = P V_{r+}(K)^T with G, K on Stiefel manifolds and square consistency Q P = diag(S_r, 0). On 10x10 dense random gap matrices it gives 100/100 recovery at r_+ = 5 and 6. We explain this via two geometric facts: slack enclosure (the data cone has codimension r_+ - r in the outer cone) and NRF-variety thickness (valid gauges form a positive-measure set, so the blind SVD lands on one with probability one). Regime B (rank(W) = r, W a column subset of M): a rank-deficient-W branch enumerating r_+-subsets of M's columns with per-column LP tests. On the block-diagonal family diag(C, J_k), where additivity of nonnegative rank collapses the valid gauges to a single point and the blind SVD pipeline fails, the column-subset branch restores recovery in milliseconds. Regime C (r < rank(W) < r_+, W not a column subset): exposed by the regular octagon's slack matrix. An exact size-6 NRF exists and is reachable by the symmetric formulation at an oracle gauge derived from a known factorisation (residual 1.5e-10), but the blind problem is open: 50 Haar random restarts and Riemannian gradient descent on the Stiefel/Grassmann gauge all stall, because the alt-LP residual is piecewise constant on cells of gauge-space, so local descent cannot cross cell walls. A combined toolkit (Regime B then A) covers regimes A and B with no regression on dense draws; Regime C remains open, with the regular octagon as the cleanest unsolved test case.",
+  "categories": [
+    "math.NA",
+    "math.ST"
+  ],
+  "primary_category": "math.NA",
+  "published": "2026-06-24T11:31:05Z",
+  "updated": "2026-07-12T09:10:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The dense 'gap' matrices M=W(H1 H2) admit an exact size-r NMF (WH1, H2), so nonnegative rank = rank r: no gap (r+ is only the search size). On genuine gaps (polygon slack matrices, rank 3 < nonnegative rank 5/6) the method fails, so the 100% claim does not hold",
+  "abs_url": "https://arxiv.org/abs/2606.25715v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.25715v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.25715v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T06:19:36Z",
+  "is_verified": "not_verified_yet"
+}

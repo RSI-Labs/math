@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.20126v1",
+  "arxiv_id_base": "2602.20126",
+  "version": 1,
+  "title": "Adaptation to Intrinsic Dependence in Diffusion Language Models",
+  "authors": [
+    "Yunxiao Zhao",
+    "Changxiao Cai"
+  ],
+  "abstract": "Diffusion language models (DLMs) have recently emerged as a promising alternative to autoregressive (AR) approaches, enabling parallel token generation beyond a rigid left-to-right order. Despite growing empirical success, the theoretical understanding of how unmasking schedules -- which specify the order and size of unmasked tokens during sampling -- affect generation quality remains limited. In this work, we introduce a distribution-agnostic unmasking schedule for DLMs that adapts to the (unknown) dependence structure of the target data distribution, without requiring any prior knowledge or hyperparameter tuning. In contrast to prior deterministic procedures that fix unmasking sizes, our method randomizes the number of tokens revealed at each iteration. We show that, for two specific parameter choices, the sampling convergence guarantees -- measured by Kullback-Leibler (KL) divergence -- scale as $\\widetilde O(\\mathsf{TC}/K)$ and $\\widetilde O(\\mathsf{DTC}/K)$ respectively. Here, $K$ is the number of iterations, and $\\mathsf{TC}$ and $\\mathsf{DTC}$ are the total correlation and dual total correlation of the target distribution, capturing the intrinsic dependence structure underlying the data. Importantly, our guarantees hold in the practically relevant parallel-sampling regime $K<L$ where $L$ is the token sequence length. These results significantly improve upon prior convergence theories and yield substantial sampling acceleration for low-complexity distributions. Overall, our findings unveil the adaptivity of DLMs to intrinsic data structures and shed light on the benefit of randomized unmasking sizes in inference schedule design.",
+  "categories": [
+    "cs.LG",
+    "cs.IT",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-02-23T18:41:34Z",
+  "updated": "2026-02-23T18:41:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.20126v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.20126v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.20126v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T05:23:20Z",
+  "is_verified": "not_verified_yet"
+}

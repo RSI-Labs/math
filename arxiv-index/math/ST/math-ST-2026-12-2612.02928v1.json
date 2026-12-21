@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.02928v1",
+  "arxiv_id_base": "2612.02928",
+  "version": 1,
+  "title": "Conformal Prediction with Nested Modality Masks",
+  "authors": [
+    "Alireza Moayedikia"
+  ],
+  "abstract": "Multimodal classifiers with incomplete inputs need prediction sets that are valid conditionally on which modalities are present. Mondrian calibration by modality-presence mask provides this but splits the calibration data across exponentially many masks, leaving rare masks with unstable or trivial thresholds. We study calibration that pools scores across masks ordered by inclusion of their observed modalities. If removing modalities never lowers the conformity-score quantile at the target level, a condition we call quantile dominance, then calibrating a mask on scores pooled from masks with fewer modalities is training-conditionally valid for every mask simultaneously with no assumption on the missingness mechanism; when the condition fails, the coverage loss is bounded by a one-sided discrepancy between the relevant quantiles. A data-driven pooling set, chosen without sample splitting, satisfies an oracle inequality and is never worse than mask-wise calibration. A minimax lower bound shows that per-mask sharpness over the dominance class is still governed by the calibration points carrying the exact mask, so dominance makes validity cheap while sharpness is attainable only adaptively. In synthetic experiments the bounds held in every setting, and under label-dependent missingness that preserves dominance, methods that re-mask calibration points under-covered while nested pooling remained valid. On three multimodal benchmarks with an evidential score, the condition held on two datasets once the score included a vacuity term; with this score, nested pooling kept per-mask coverage valid across calibration samples on all three datasets, unlike every method with an averaged or group-level guarantee, at the cost of larger prediction sets.",
+  "categories": [
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-12-02T00:27:02Z",
+  "updated": "2026-12-02T00:27:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to a journal",
+  "abs_url": "https://arxiv.org/abs/2612.02928v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.02928v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.02928v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T07:56:06Z",
+  "is_verified": "not_verified_yet"
+}

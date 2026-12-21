@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.20459v2",
+  "arxiv_id_base": "2507.20459",
+  "version": 2,
+  "title": "Diagonally-Weighted Generalized Method of Moments Estimation for Gaussian Mixture Modeling",
+  "authors": [
+    "Liu Zhang",
+    "Oscar Mickelin",
+    "Sheng Xu",
+    "Amit Singer"
+  ],
+  "abstract": "With direct computation of moments through order $L$ in $d$ dimensions, standard method of moments (MM) incurs $Ω(d^L)$ computation and storage costs, and standard generalized method of moments (GMM) additionally requires estimating and inverting an often ill-conditioned covariance matrix of size $Ω(d^L)$-by-$Ω(d^L)$ to obtain the optimal weighting matrix. Pereira, Kileel, and Kolda [arXiv:2202.06930 (2022)] avoid the tensor computation cost of MM through implicit moment computation. Despite this progress, incorporating statistically principled weighting while preserving computational efficiency remains an important challenge, particularly at low signal-to-noise ratio (SNR), where sampling variances can differ substantially across moment orders. We introduce diagonally-weighted GMM (DGMM), which assigns one adaptive weight to each moment order through a structured approximation of the optimal weighting matrix while avoiding the covariance inversion, thereby balancing statistical efficiency, computational complexity, and numerical stability. For general parametric models, we prove that DGMM is consistent, asymptotically normal, and near-efficient under explicit structural conditions. For heteroscedastic low-rank Gaussian mixtures, we design a computationally efficient and numerically stable algorithm that extends the implicit moment computation to the DGMM objective, gradients, and weights and incorporates Nyström approximations of the kernel sums. In low-SNR experiments with $d=100$ and $L=4$, where standard MM and GMM are infeasible, controlled weighting comparisons show that DGMM achieves consistently small parameter errors across tested initializations, including the challenging starts where alternative weightings struggle, with shorter median runtimes and fewer iterations. The code and data will be available upon publication at https://github.com/liu-lzhang/dgmm.",
+  "categories": [
+    "cs.LG",
+    "math.NA",
+    "math.ST",
+    "stat.ME",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-07-28T01:24:55Z",
+  "updated": "2026-10-24T15:45:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.20459v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.20459v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.20459v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T22:00:21Z",
+  "is_verified": "not_verified_yet"
+}

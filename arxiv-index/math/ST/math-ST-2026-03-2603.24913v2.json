@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.24913v2",
+  "arxiv_id_base": "2603.24913",
+  "version": 2,
+  "title": "Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning",
+  "authors": [
+    "Papri Dey"
+  ],
+  "abstract": "Bayesian inference over positive semidefinite (PSD) matrix-valued parameters arises in structured covariance estimation, graph-Laplacian precision models, and multi-output graph learning, but Euclidean proposals often mix poorly near the cone boundary. We propose \\ConeMALA, a geometry-aware Metropolis-adjusted Langevin algorithm whose proposal geometry is induced by the model's log-determinant structure. For a PSD-weighted graph with edge kernels $W_e\\succeq 0$, block Laplacian $L(W)$ , and stabilizer $R\\succ 0$, the lifted precision matrix $X(W)=L(W)+R\\in \\mathbb S_{++}^{md}$ defines the log-determinant energy $Φ(W)=-\\log\\det X(W).$ We show that the Hessian of $Φ$ is the pullback of the affine-invariant SPD metric under the map $W\\mapsto X(W)$, yielding explicit intrinsic Langevin proposals with Metropolis-Hastings correction using the closed-form SPD exponential-map Jacobian. We validate the metric on rank-one PSD edge perturbations for $d=5$, obtaining essentially exact agreement between analytic curvature scores and finite-difference curvatures. In intrinsic SPD posterior and matrix-valued graph Gaussian experiments, \\ConeMALA achieves stable multichain diagnostics and substantially higher ESS/sec than Euclidean MALA and generic RMALA, while a PDHMC-like finite-difference baseline is accurate but computationally prohibitive at larger graph sizes. These results show that pullback log-determinant geometry provides a practical route to uncertainty quantification in PSD-constrained graph learning.",
+  "categories": [
+    "math.OC",
+    "math.DG",
+    "math.DS",
+    "math.PR",
+    "math.ST"
+  ],
+  "primary_category": "math.OC",
+  "published": "2026-03-26T01:02:10Z",
+  "updated": "2026-05-11T20:49:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.24913v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.24913v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.24913v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T05:33:27Z",
+  "is_verified": "not_verified_yet"
+}

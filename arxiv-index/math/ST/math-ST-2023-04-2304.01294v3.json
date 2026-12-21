@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.01294v3",
+  "arxiv_id_base": "2304.01294",
+  "version": 3,
+  "title": "Sparse Cholesky Factorization for Solving Nonlinear PDEs via Gaussian Processes",
+  "authors": [
+    "Yifan Chen",
+    "Houman Owhadi",
+    "Florian Schäfer"
+  ],
+  "abstract": "In recent years, there has been widespread adoption of machine learning-based approaches to automate the solving of partial differential equations (PDEs). Among these approaches, Gaussian processes (GPs) and kernel methods have garnered considerable interest due to their flexibility, robust theoretical guarantees, and close ties to traditional methods. They can transform the solving of general nonlinear PDEs into solving quadratic optimization problems with nonlinear, PDE-induced constraints. However, the complexity bottleneck lies in computing with dense kernel matrices obtained from pointwise evaluations of the covariance kernel, and its \\textit{partial derivatives}, a result of the PDE constraint and for which fast algorithms are scarce. The primary goal of this paper is to provide a near-linear complexity algorithm for working with such kernel matrices. We present a sparse Cholesky factorization algorithm for these matrices based on the near-sparsity of the Cholesky factor under a novel ordering of pointwise and derivative measurements. The near-sparsity is rigorously justified by directly connecting the factor to GP regression and exponential decay of basis functions in numerical homogenization. We then employ the Vecchia approximation of GPs, which is optimal in the Kullback-Leibler divergence, to compute the approximate factor. This enables us to compute $ε$-approximate inverse Cholesky factors of the kernel matrices with complexity $O(N\\log^d(N/ε))$ in space and $O(N\\log^{2d}(N/ε))$ in time. We integrate sparse Cholesky factorizations into optimization algorithms to obtain fast solvers of the nonlinear PDE. We numerically illustrate our algorithm's near-linear space/time complexity for a broad class of nonlinear PDEs such as the nonlinear elliptic, Burgers, and Monge-Ampère equations.",
+  "categories": [
+    "math.NA",
+    "math.OC",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "math.NA",
+  "published": "2023-04-03T18:35:28Z",
+  "updated": "2024-03-09T02:48:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "typo corrected",
+  "abs_url": "https://arxiv.org/abs/2304.01294v3",
+  "pdf_url": "https://arxiv.org/pdf/2304.01294v3.pdf",
+  "html_url": "https://arxiv.org/abs/2304.01294v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T01:24:45Z",
+  "is_verified": "not_verified_yet"
+}

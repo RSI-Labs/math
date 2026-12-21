@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1802.06093v4",
+  "arxiv_id_base": "1802.06093",
+  "version": 4,
+  "title": "Gradient descent with identity initialization efficiently learns positive definite linear transformations by deep residual networks",
+  "authors": [
+    "Peter L. Bartlett",
+    "David P. Helmbold",
+    "Philip M. Long"
+  ],
+  "abstract": "We analyze algorithms for approximating a function $f(x) = Φx$ mapping $\\Re^d$ to $\\Re^d$ using deep linear neural networks, i.e. that learn a function $h$ parameterized by matrices $Θ_1,...,Θ_L$ and defined by $h(x) = Θ_L Θ_{L-1} ... Θ_1 x$. We focus on algorithms that learn through gradient descent on the population quadratic loss in the case that the distribution over the inputs is isotropic. We provide polynomial bounds on the number of iterations for gradient descent to approximate the least squares matrix $Φ$, in the case where the initial hypothesis $Θ_1 = ... = Θ_L = I$ has excess loss bounded by a small enough constant. On the other hand, we show that gradient descent fails to converge for $Φ$ whose distance from the identity is a larger constant, and we show that some forms of regularization toward the identity in each layer do not help. If $Φ$ is symmetric positive definite, we show that an algorithm that initializes $Θ_i = I$ learns an $ε$-approximation of $f$ using a number of updates polynomial in $L$, the condition number of $Φ$, and $\\log(d/ε)$. In contrast, we show that if the least squares matrix $Φ$ is symmetric and has a negative eigenvalue, then all members of a class of algorithms that perform gradient descent with identity initialization, and optionally regularize toward the identity in each layer, fail to converge. We analyze an algorithm for the case that $Φ$ satisfies $u^{\\top} Φu > 0$ for all $u$, but may not be symmetric. This algorithm uses two regularizers: one that maintains the invariant $u^{\\top} Θ_L Θ_{L-1} ... Θ_1 u > 0$ for all $u$, and another that \"balances\" $Θ_1, ..., Θ_L$ so that they have the same singular values.",
+  "categories": [
+    "cs.LG",
+    "cs.NE",
+    "math.OC",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2018-02-16T19:24:29Z",
+  "updated": "2018-06-18T16:46:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1802.06093v4",
+  "pdf_url": "https://arxiv.org/pdf/1802.06093v4.pdf",
+  "html_url": "https://arxiv.org/abs/1802.06093v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-17T17:30:48Z",
+  "is_verified": "not_verified_yet"
+}

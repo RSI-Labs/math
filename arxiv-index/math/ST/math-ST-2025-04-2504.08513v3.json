@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2504.08513v3",
+  "arxiv_id_base": "2504.08513",
+  "version": 3,
+  "title": "Measure Theory of Sequential Random Function Evaluation",
+  "authors": [
+    "Felix Benning",
+    "Grégoire Szymanski"
+  ],
+  "abstract": "In sequential design strategies, common in Bayesian optimization and geostatistics, the next evaluation point $X_n$ of a random function $\\mathrm f$ is selected based on the past evaluations $\\mathrm f(X_0),\\dots,\\mathrm f(X_{n-1})$. Since the evaluation points are themselves random, the computation of the conditional distribution of $\\mathbf f(X_n)$ given these evaluations raises measure-theoretic subtleties: at each fixed location, the conditional law is determined only up to a null set, and this null set depends on the location. Random locations may stack these null sets into a positive probability event. Practitioners usually resort to the heuristic of computing the conditional distribution for deterministic locations, for instance with the Gaussian posterior, and then plugging the random locations \\(X_0,\\dots,X_n\\) into the resulting formula. We construct a counterexample showing that this approach is incorrect in general, even when the formula is jointly measurable in the locations. We then give sufficient conditions, based on the continuity of the conditional distribution in the locations, under which the heuristic is sound. In particular, it works for continuous Gaussian random functions and their canonical conditional distribution. Our results also cover noisy evaluations, initial information, and evaluation points that are not fully determined by past evaluations but instead only conditionally independent of $\\mathbf f$ given them. Finally, we demonstrate how the measure-theoretic tools developed in this paper may be applied to formalize concepts from Bayesian optimization such as the probability of improvement and the expected improvement.",
+  "categories": [
+    "math.PR",
+    "math.ST"
+  ],
+  "primary_category": "math.PR",
+  "published": "2025-04-11T13:25:48Z",
+  "updated": "2026-12-12T12:18:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Version 1 & 2 contain a fatal flaw, specifically, the proof of Prop. 4.2 in version 2 (Prop. 3.3 in version 1). Both Prop 4.2 as well as Thm. 2.10 (which depends on it) are therefore false. Version 3 takes a different approach and we verify the results using lean4. The corollary about the Gaussian case remains true",
+  "abs_url": "https://arxiv.org/abs/2504.08513v3",
+  "pdf_url": "https://arxiv.org/pdf/2504.08513v3.pdf",
+  "html_url": "https://arxiv.org/abs/2504.08513v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T21:57:50Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.04265v4",
+  "arxiv_id_base": "2510.04265",
+  "version": 4,
+  "title": "Don't Pass@k: A Bayesian Framework for Large Language Model Evaluation",
+  "authors": [
+    "Mohsen Hariri",
+    "Amirhossein Samandar",
+    "Michael Hinczewski",
+    "Vipin Chaudhary"
+  ],
+  "abstract": "Pass$@k$ is widely used to report the reasoning performance of LLMs, but it often produces unstable and potentially misleading rankings, especially when the number of trials (samples) is limited and computational resources are constrained. We present a principled Bayesian evaluation framework that replaces Pass$@k$ and average accuracy over $N$ trials (avg$@N$) with posterior estimates of a model's underlying success probability and credible intervals, yielding stable rankings and a transparent decision rule for differences. Evaluation outcomes are modeled as categorical (not just 0/1) with a Dirichlet prior, giving closed-form expressions for the posterior mean and uncertainty of any weighted rubric and enabling the use of prior evidence when appropriate. Theoretically, under a uniform prior, the Bayesian posterior mean is order-equivalent to average accuracy (Pass$@1$), explaining its empirical robustness while adding principled uncertainty. Empirically, in simulations with known ground-truth success rates and on AIME'24/'25, HMMT'25, and BrUMO'25, the posterior-based procedure achieves faster convergence and greater rank stability than Pass$@k$ and recent variants, enabling reliable comparisons at far smaller sample counts. The framework clarifies when observed gaps are statistically meaningful (non-overlapping credible intervals) versus noise, and it naturally extends to graded, rubric-based evaluations. Together, these results recommend replacing Pass$@k$ for LLM evaluation and ranking with a posterior-based, compute-efficient protocol that unifies binary and non-binary evaluation while making uncertainty explicit. Source code is available at https://github.com/mohsenhariri/scorio",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2025-10-05T16:14:03Z",
+  "updated": "2026-05-12T01:55:07Z",
+  "doi": null,
+  "journal_ref": "The Fourteenth International Conference on Learning Representations (ICLR), 2026",
+  "comments": "OpenReview (ICLR 2026): https://openreview.net/forum?id=PTXi3Ef4sT",
+  "abs_url": "https://arxiv.org/abs/2510.04265v4",
+  "pdf_url": "https://arxiv.org/pdf/2510.04265v4.pdf",
+  "html_url": "https://arxiv.org/abs/2510.04265v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T22:02:07Z",
+  "is_verified": "not_verified_yet"
+}

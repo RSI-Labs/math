@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.11914v1",
+  "arxiv_id_base": "2611.11914",
+  "version": 1,
+  "title": "CRAFT-GBM: Selecting Best Features for Gradient-Boosted Machine Learning",
+  "authors": [
+    "Basil Kuok",
+    "Yi Zhou",
+    "Yao Xuan",
+    "Shuping Li",
+    "Ke-Wei Huang"
+  ],
+  "abstract": "Feature subsampling is used to accelerate gradient-boosted trees, yet standard approaches fix the feature count in advance and largely ignore the split-gain evidence accumulated during training. We introduce CRAFT-GBM (Confidence-Ranked Adaptive Feature Tracking), a native LightGBM extension that uses this evidence to adapt which---and, by default, how many---features are searched each boosting round. CRAFT-GBM transforms root-split gains into bounded observations and constructs joint time-uniform bounds valid under adaptive, non-stationary training histories. In its default endogenous mode, after initialization, CRAFT-GBM retains exactly the features that cannot yet be ruled out as best, letting the selected feature-set size $K_t$ emerge from training history rather than a pre-specified fraction. With probability at least $1-δ$, every feature with the largest expected gain is retained jointly across all rounds after initialization. When a feature fraction $f$ is specified instead, CRAFT-GBM ranks features by their interval point estimates and provides an approximate top-$K$ guarantee for feature budget $K_f$. We implement CRAFT-GBM within LightGBM while preserving its native feature-bundling representation, and evaluate it across 14 public and synthetic dataset families and four noise-augmented settings. In the fully endogenous setting, CRAFT-GBM reduces per-fit training time by 39.74\\% with 1.04\\% lower test loss in the geometric mean across all 18 RQ1 experiments. Under pre-specified feature fraction $f$, Exogenous CRAFT-GBM also yields aggregate training-time reductions up to 13.52 percentage points larger than random feature subsampling, with no increase in aggregate test loss relative to full-feature LightGBM. Accumulated training evidence can thus support adaptive feature search with statistical guarantees while retaining the practical advantages of native gradient boosting.",
+  "categories": [
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-11-09T05:36:52Z",
+  "updated": "2026-11-09T05:36:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.11914v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.11914v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.11914v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T07:40:55Z",
+  "is_verified": "not_verified_yet"
+}

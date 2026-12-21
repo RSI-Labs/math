@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2204.05275v4",
+  "arxiv_id_base": "2204.05275",
+  "version": 4,
+  "title": "Settling the Sample Complexity of Model-Based Offline Reinforcement Learning",
+  "authors": [
+    "Gen Li",
+    "Laixi Shi",
+    "Yuxin Chen",
+    "Yuejie Chi",
+    "Yuting Wei"
+  ],
+  "abstract": "This paper is concerned with offline reinforcement learning (RL), which learns using pre-collected data without further exploration. Effective offline RL would be able to accommodate distribution shift and limited data coverage. However, prior algorithms or analyses either suffer from suboptimal sample complexities or incur high burn-in cost to reach sample optimality, thus posing an impediment to efficient offline RL in sample-starved applications. We demonstrate that the model-based (or \"plug-in\") approach achieves minimax-optimal sample complexity without burn-in cost for tabular Markov decision processes (MDPs). Concretely, consider a finite-horizon (resp. $γ$-discounted infinite-horizon) MDP with $S$ states and horizon $H$ (resp. effective horizon $\\frac{1}{1-γ}$), and suppose the distribution shift of data is reflected by some single-policy clipped concentrability coefficient $C^{\\star}_{\\text{clipped}}$. We prove that model-based offline RL yields $\\varepsilon$-accuracy with a sample complexity of \\[ \\begin{cases} \\frac{H^{4}SC_{\\text{clipped}}^{\\star}}{\\varepsilon^{2}} & (\\text{finite-horizon MDPs}) \\frac{SC_{\\text{clipped}}^{\\star}}{(1-γ)^{3}\\varepsilon^{2}} & (\\text{infinite-horizon MDPs}) \\end{cases} \\] up to log factor, which is minimax optimal for the entire $\\varepsilon$-range. The proposed algorithms are \"pessimistic\" variants of value iteration with Bernstein-style penalties, and do not require sophisticated variance reduction. Our analysis framework is established upon delicate leave-one-out decoupling arguments in conjunction with careful self-bounding techniques tailored to MDPs.",
+  "categories": [
+    "stat.ML",
+    "cs.IT",
+    "cs.LG",
+    "eess.SY",
+    "math.ST"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2022-04-11T17:26:19Z",
+  "updated": "2024-03-08T18:40:01Z",
+  "doi": null,
+  "journal_ref": "Annals of Statistics, vol. 52, no. 1, pp. 233-260, 2024",
+  "comments": "accepted to the Annals of Statistics",
+  "abs_url": "https://arxiv.org/abs/2204.05275v4",
+  "pdf_url": "https://arxiv.org/pdf/2204.05275v4.pdf",
+  "html_url": "https://arxiv.org/abs/2204.05275v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-17T23:38:50Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2410.02317v3",
+  "arxiv_id_base": "2410.02317",
+  "version": 3,
+  "title": "Polynomial approximation of noisy functions",
+  "authors": [
+    "Takeru Matsuda",
+    "Yuji Nakatsukasa"
+  ],
+  "abstract": "Approximating a univariate function on the interval $[-1,1]$ with a polynomial is among the most classical problems in numerical analysis. When the function evaluations come with noise, a least-squares fit is known to reduce the effect of noise as more samples are taken. The generic algorithm for the least-squares problem requires $O(Nn^2)$ operations, where $N+1$ is the number of sample points and $n$ is the degree of the polynomial approximant. This algorithm is unstable when $n$ is large, for example $n\\gg \\sqrt{N}$ for equispaced sample points. In this study, we blend numerical analysis and statistics to introduce a stable and fast $O(N\\log N)$ algorithm called NoisyChebtrunc based on the Chebyshev interpolation. It has the same error reduction effect as least-squares and the convergence is spectral until the error reaches $O(σ\\sqrt{{n}/{N}})$, where $σ$ is the noise level, after which the error continues to decrease at the Monte-Carlo $O(1/\\sqrt{N})$ rate. To determine the polynomial degree, NoisyChebtrunc employs a statistical criterion, namely Mallows' $C_p$. We analyze NoisyChebtrunc in terms of the variance and concentration in the infinity norm to the underlying noiseless function. These results show that with high probability the infinity-norm error is bounded by a small constant times $σ\\sqrt{{n}/{N}}$, when the noise {is} independent and follows a subgaussian or subexponential distribution. We illustrate the performance of NoisyChebtrunc with numerical experiments.",
+  "categories": [
+    "math.NA",
+    "math.ST",
+    "stat.CO"
+  ],
+  "primary_category": "math.NA",
+  "published": "2024-10-03T08:53:31Z",
+  "updated": "2025-07-07T07:54:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.02317v3",
+  "pdf_url": "https://arxiv.org/pdf/2410.02317v3.pdf",
+  "html_url": "https://arxiv.org/abs/2410.02317v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T21:55:13Z",
+  "is_verified": "not_verified_yet"
+}

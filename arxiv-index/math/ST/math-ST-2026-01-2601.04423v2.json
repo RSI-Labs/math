@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.04423v2",
+  "arxiv_id_base": "2601.04423",
+  "version": 2,
+  "title": "Learning Multinomial Logits in $O(n \\log n)$ time",
+  "authors": [
+    "Flavio Chierichetti",
+    "Mirko Giacchini",
+    "Ravi Kumar",
+    "Silvio Lattanzi",
+    "Alessandro Panconesi",
+    "Erasmo Tani",
+    "Andrew Tomkins"
+  ],
+  "abstract": "A Multinomial Logit (MNL) model is composed of a finite universe of items $[n]=\\{1,\\dots,n\\}$, each assigned a positive weight. A query specifies an admissible subset---called a slate---and the model chooses one item from that slate with probability proportional to its weight. This query model is also known as the Plackett--Luce model or conditional sampling oracle in the literature. Although MNLs have been studied extensively, a basic computational question remains open: given query access to slates, how efficiently can we learn weights so that, for every slate, the induced choice distribution is within total variation distance $\\varepsilon$ of the ground truth? This question is central to MNL learning and has direct implications for modern recommender system interfaces. We provide both adaptive and non-adaptive algorithms for this task. Our first adaptive algorithm makes $O(\\frac{n\\log n}{\\varepsilon^2})$ queries and learns every choice distribution in total variation distance $\\varepsilon$. We also provide a second adaptive algorithm that with $O(\\frac{n \\log n}{\\varepsilon^3})$ queries provides a stronger guarantee: each choice distribution is approximated to a multiplicative $1\\pm\\varepsilon$ error (except for subsets of mass smaller than $\\varepsilon$). We complement these algorithms with lower bounds of $Ω(\\frac{n\\log n}{\\varepsilon^2})$ for total variation distance and $Ω(\\frac{n \\log n}{\\varepsilon^3})$ for the multiplicative error guarantee, showing the optimality of our adaptive algorithms. Our non-adaptive algorithm makes $O\\left(\\frac{n^{2}}{\\varepsilon^{3}}\\log n \\log\\frac{n}{\\varepsilon}\\right)$ queries to obtain guarantees under the multiplicative error notion. We complement this result with an $Ω(\\frac{n^2 \\log n}{\\varepsilon^2})$ lower bound for any non-adaptive algorithm, showing that our algorithm is almost tight in $n$ (within a $\\log n$ factor).",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "math.ST",
+    "stat.ML"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-01-07T22:07:44Z",
+  "updated": "2026-11-19T14:59:54Z",
+  "doi": null,
+  "journal_ref": "ICALP 2026",
+  "comments": "We prove two new results. In particular, we provide a $O(n \\log n / \\varepsilon^2)$ algorithm for learning in $d_1$ error, which closes one of the main questions left open in the previous versions of the paper",
+  "abs_url": "https://arxiv.org/abs/2601.04423v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.04423v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.04423v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T05:01:43Z",
+  "is_verified": "not_verified_yet"
+}

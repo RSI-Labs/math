@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2310.17374v2",
+  "arxiv_id_base": "2310.17374",
+  "version": 2,
+  "title": "Using Autodiff to Estimate Posterior Moments, Marginals and Samples",
+  "authors": [
+    "Sam Bowyer",
+    "Thomas Heap",
+    "Laurence Aitchison"
+  ],
+  "abstract": "Importance sampling is a popular technique in Bayesian inference: by reweighting samples drawn from a proposal distribution we are able to obtain samples and moment estimates from a Bayesian posterior over latent variables. Recent work, however, indicates that importance sampling scales poorly -- in order to accurately approximate the true posterior, the required number of importance samples grows is exponential in the number of latent variables [Chatterjee and Diaconis, 2018]. Massively parallel importance sampling works around this issue by drawing $K$ samples for each of the $n$ latent variables and reasoning about all $K^n$ combinations of latent samples. In principle, we can reason efficiently over $K^n$ combinations of samples by exploiting conditional independencies in the generative model. However, in practice this requires complex algorithms that traverse backwards through the graphical model, and we need separate backward traversals for each computation (posterior expectations, marginals and samples). Our contribution is to exploit the source term trick from physics to entirely avoid the need to hand-write backward traversals. Instead, we demonstrate how to simply and easily compute all the required quantities -- posterior expectations, marginals and samples -- by differentiating through a slightly modified marginal likelihood estimator.",
+  "categories": [
+    "stat.CO",
+    "math.ST"
+  ],
+  "primary_category": "stat.CO",
+  "published": "2023-10-26T13:12:38Z",
+  "updated": "2024-06-18T16:17:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.17374v2",
+  "pdf_url": "https://arxiv.org/pdf/2310.17374v2.pdf",
+  "html_url": "https://arxiv.org/abs/2310.17374v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T02:25:26Z",
+  "is_verified": "not_verified_yet"
+}

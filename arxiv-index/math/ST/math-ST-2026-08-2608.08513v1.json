@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.08513v1",
+  "arxiv_id_base": "2608.08513",
+  "version": 1,
+  "title": "Memory AMP: Overflow Avoidance, Complexity Reduction, and Comparative Analysis",
+  "authors": [
+    "Shunqi Huang",
+    "Lei Liu",
+    "Brian M. Kurkoski"
+  ],
+  "abstract": "Approximate message passing (AMP)-type algorithms are widely used for signal recovery in high-dimensional noisy linear systems. Recently, a framework called memory AMP (MAMP) was introduced, offering a new approach to incorporating memory terms within AMP algorithms. Building on this, a low-complexity gradient descent MAMP (GD-MAMP) was proposed for right-unitarily invariant matrices. In this paper, we first address an overflow problem in GD-MAMP caused by intermediate variables exceeding the floating-point range, which typically occurs when the condition number is large. Second, we propose two low-complexity variants of GD-MAMP: one replaces full-length memory with partial memory, while the other reduces the number of matrix-vector products per iteration by $1/3$ (from three to two). Neither degrades the convergence speed notably. Third, we develop a general gradient-based formulation for designing MAMP algorithms. This formulation recovers warm-started conjugate gradient VAMP (WS-CG-VAMP) as a special case. Furthermore, we show that the computation of the orthogonalization parameters in this formulation can suffer from catastrophic cancellation, which explains the finite-precision instability of WS-CG-VAMP. Finally, we derive an equivalent reformulation, termed WS-CG-VAMP(r), which reduces the number of matrix-vector products by up to $50\\%$. Measured by matrix-vector products, GD-MAMP converges faster for small condition numbers, whereas WS-CG-VAMP(r) converges faster for large ones under high-precision arithmetic but may diverge in IEEE double precision due to catastrophic cancellation.",
+  "categories": [
+    "cs.IT",
+    "eess.SP",
+    "math.ST"
+  ],
+  "primary_category": "cs.IT",
+  "published": "2026-08-09T06:19:51Z",
+  "updated": "2026-08-09T06:19:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.08513v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.08513v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.08513v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T06:40:09Z",
+  "is_verified": "not_verified_yet"
+}

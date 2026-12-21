@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.19371v2",
+  "arxiv_id_base": "2505.19371",
+  "version": 2,
+  "title": "Foundations of Top-$k$ Decoding For Language Models",
+  "authors": [
+    "Georgy Noarov",
+    "Soham Mallick",
+    "Tao Wang",
+    "Sunay Joshi",
+    "Yan Sun",
+    "Yangxinyu Xie",
+    "Mengxin Yu",
+    "Edgar Dobriban"
+  ],
+  "abstract": "Top-$k$ decoding is a widely used method for sampling from LLMs: at each token, only the largest $k$ next-token-probabilities are kept, and the next token is sampled after re-normalizing them to sum to unity. Top-$k$ and other sampling methods are motivated by the intuition that true next-token distributions are sparse, and the noisy LLM probabilities need to be truncated. However, to our knowledge, a precise theoretical motivation for the use of top-$k$ decoding is missing. In this work, we develop a theoretical framework that both explains and generalizes top-$k$ decoding. We view decoding at a fixed token as the recovery of a sparse probability distribution. We consider \\emph{Bregman decoders} obtained by minimizing a separable Bregman divergence (for both the \\emph{primal} and \\emph{dual} cases) with a sparsity-inducing $\\ell_0$ regularization. Despite the combinatorial nature of the objective, we show how to optimize it efficiently for a large class of divergences. We show that the optimal decoding strategies are greedy, and further that the loss function is discretely convex in $k$, so that binary search provably and efficiently finds the optimal $k$. We show that top-$k$ decoding arises as a special case for the KL divergence, and identify new decoding strategies that have distinct behaviors (e.g., non-linearly up-weighting larger probabilities after re-normalization).",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2025-05-25T23:46:34Z",
+  "updated": "2026-02-20T20:03:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2505.19371v2",
+  "pdf_url": "https://arxiv.org/pdf/2505.19371v2.pdf",
+  "html_url": "https://arxiv.org/abs/2505.19371v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T21:58:41Z",
+  "is_verified": "not_verified_yet"
+}

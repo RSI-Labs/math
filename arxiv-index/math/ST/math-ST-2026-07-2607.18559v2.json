@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.18559v2",
+  "arxiv_id_base": "2607.18559",
+  "version": 2,
+  "title": "Mixing-Free and Signal-Optimal Learning of Gaussian Graphical Models from Glauber Dynamics",
+  "authors": [
+    "Vignesh Tirukkonda",
+    "Gautam Dasarathy"
+  ],
+  "abstract": "Gaussian graphical model selection is usually studied under independent sampling, but in many applications the data arise as a single trajectory of a dependent stochastic process. We study exact recovery of the graph from one trajectory of random-scan Gaussian Glauber dynamics. Existing techniques for this problem either inherit the mixing time of the chain, which can be super-polynomial in the dimension $p$ without strong assumptions, or are suboptimal in the minimum normalized edge strength $κ$. We propose two algorithms that are mixing-free and attain the $κ^{-2}$ dependence of the information-theoretic lower bounds. Both instantiate a shared dueling-neighborhood search meta-algorithm with a local statistic built directly from the update sequence. For every fixed precision matrix and deterministic initialization, the first algorithm fits a least-squares regression at the updates of each node and has pointwise recovery horizon $\\widetilde O(pd^{2}/κ^{2})$, where $d$ is the maximum degree. Its horizon depends logarithmically on a local conditioning quantity and on the initialization potential. The second algorithm is based on counting occurences of a specific update pattern and requires $\\widetilde O(pd^{4}/κ^{2})$ updates, with no dependence on any condition number. The central technical challenge is that both statistics are built from dependent, non-stationary observations. Our analysis tackles this by demonstrating how to extract fresh Gaussian innovations from the update sequence, which yields mixing-free control of appropriate quantities. Neither the algorithms nor their analyses invoke stationarity, a spectral gap, or mixing conditions.",
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2026-07-20T22:44:45Z",
+  "updated": "2026-08-04T19:59:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Minor correction to the proof of Lemma 15 (the statement and implications remain the same). For clarity and completeness: (1) separated pointwise recovery horizon guarantees from uniform ones, and (2) rewrote slow-mixing proposition (Proposition 2) over the class of problems with bounded initialization energy",
+  "abs_url": "https://arxiv.org/abs/2607.18559v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.18559v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.18559v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T06:29:44Z",
+  "is_verified": "not_verified_yet"
+}

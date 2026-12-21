@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.08072v1",
+  "arxiv_id_base": "2612.08072",
+  "version": 1,
+  "title": "A Stability Frontier for Implicit Riemannian SGD in Hyperbolic Space",
+  "authors": [
+    "Marios Papamichalis"
+  ],
+  "abstract": "Hyperbolic embeddings are trained with Riemannian stochastic gradient descent (RSGD), which becomes unstable at large step sizes: points are pushed toward the boundary of the Poincaré ball until floating-point arithmetic can no longer represent them, and their updates vanish. Existing safeguards, such as projection onto a ball or a change of parameterization, are chosen by experiment. We ask which property of the loss and of the update keeps the iterate bounded at a fixed step size. For one point moving against fixed anchors, the other points of its training examples, we prove that the answer is the tail of the repulsive force: if the force decays with distance, the implicit (proximal) update, which evaluates the force at the new point, drifts inward in expectation beyond a radius that grows logarithmically in the step size for an exponentially decaying force, while the outward move of one explicit step grows linearly. We then show that the softmax loss of hyperbolic embedding lacks this property: its weights do not change when all distances grow together, so the radius alone never implies a restoring drift. We therefore study the order in which an incremental implicit update applies the terms of the loss. Applying the attraction of the related pair after the repulsions of the sampled unrelated nodes, we prove that, for one node and under conditions checked at each example, the iterate stays in a ball for step sizes in an explicit interval. On WordNet, this reordering, with the same loss and no extra cost over the other orders, raises the smallest step size at which every seed fails from 10 to 1000, and direct tests confirm each statement in the setting it assumes.",
+  "categories": [
+    "math.ST",
+    "cs.LG"
+  ],
+  "primary_category": "math.ST",
+  "published": "2026-11-09T00:55:07Z",
+  "updated": "2026-11-09T00:55:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint",
+  "abs_url": "https://arxiv.org/abs/2612.08072v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08072v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.08072v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T07:40:55Z",
+  "is_verified": "not_verified_yet"
+}
