@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.17400v1",
+  "arxiv_id_base": "2604.17400",
+  "version": 1,
+  "title": "Phase-Scheduled Multi-Agent Systems for Token-Efficient Coordination",
+  "authors": [
+    "Mohit Dubey"
+  ],
+  "abstract": "Multi-agent systems (MAS) powered by large language models suffer from severe token inefficiency arising from two compounding sources: (i) unstructured parallel execution, where all agents activate simultaneously irrespective of input readiness; and (ii) unrestricted context sharing, where every agent receives the full accumulated context regardless of relevance. Existing mitigation strategies - static pruning, hierarchical decomposition, and learned routing - treat coordination as a structural allocation problem and fundamentally ignore its temporal dimension. We propose Phase-Scheduled Multi-Agent Systems (PSMAS), a framework that reconceptualizes agent activation as continuous control over a shared attention space modeled on a circular manifold. Each agent i is assigned a fixed angular phase theta_i in the range [0, 2*pi], derived from the task dependency topology; a global sweep signal phi(t) rotates at velocity omega, activating only agents within an angular window epsilon. Idle agents receive compressed context summaries, reducing per-step token consumption. We implement PSMAS on LangGraph, evaluate on four structured benchmarks (HotPotQA-MAS, HumanEval-MAS, ALFWorld-Multi, WebArena-Coord) and two unstructured conversational settings, and prove stability, convergence, and optimality results for the sweep dynamics. PSMAS achieves a mean token reduction of 27.3 percent (range 21.4-34.8 percent) while maintaining task performance within 2.1 percentage points of a fully activated baseline (p < 0.01, n = 500 per configuration), and outperforms the strongest learned routing baseline by 5.6 percentage points in token reduction with 2.0 percentage points less performance drop. Crucially, we show that scheduling and compression are independent sources of gain: scheduling alone accounts for 18-20 percentage points of reduction, robust to compression degradation up to alpha = 0.40.",
+  "categories": [
+    "cs.AI",
+    "math.AT"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-04-19T12:03:54Z",
+  "updated": "2026-04-19T12:03:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, pre print, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2604.17400v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.17400v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.17400v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T05:40:03Z",
+  "is_verified": "not_verified_yet"
+}

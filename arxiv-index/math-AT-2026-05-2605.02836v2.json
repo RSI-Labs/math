@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.02836v2",
+  "arxiv_id_base": "2605.02836",
+  "version": 2,
+  "title": "A Closed-Form Persistence-Landmark Pipeline for Certified Point-Cloud and Graph Classification",
+  "authors": [
+    "Sushovan Majhi",
+    "Atish Mitra",
+    "Žiga Virk",
+    "Pramita Bagchi"
+  ],
+  "abstract": "We introduce PLACE (Persistence-Landmark Analytic Classification Engine), a closed-form pipeline for classifying point clouds and graphs through their persistent-homology signatures. Three quantitative guarantees -- a margin-based excess-risk rate, a closed-form descriptor-selection rule, and a per-prediction certificate -- are derived from training labels alone, with no learned weights or held-out calibration. The embedding sums Mitra-Virk single-point coordinate functions over a sparse landmark grid; the closed-form weight rule $w_k^2 \\propto (d_{k+1}^2 - d_k^2)/R_k^2$ maximizes the distortion slope in Mitra-Virk's affine certificate under $ν$-coherence. (i) An $O(kR/(Δ\\sqrt{m_{\\min}}))$ margin bound, driven by class-mean separation $Δ$ and embedding radius $R$, matched in the sample-starved regime $m \\lesssim R/Δ$ by a Le Cam minimax lower bound. (ii) The Mahalanobis margin under Ledoit-Wolf-shrunk covariance is the strongest closed-form ranker on a 64-descriptor chemical-graph pool (mean Spearman $ρ= +0.56$ across 11 benchmarks, positive on 10 of 11); the isotropic surrogate $Δ/\\sqrt{\\ell}$ admits a closed-form selection-consistency rate on the homogeneous protein/social pools. (iii) A training-time-decided certificate, with no per-prediction overhead, in three concrete radii (Pinelis, Gaussian plug-in, and variance-aware Pinelis-Bernstein). Empirically, PLACE is the strongest diagram-based method on Orbit5k and matches the strongest topology-based baseline within statistical noise on MUTAG and COX2; remaining gaps fall into two diagnosable regimes (descriptor blindness on NCI1/NCI109; pool-coverage limits elsewhere). The Pinelis-Bernstein radius fires on 8 of the 12 benchmarks; on MUTAG the empirical and population nearest-centroid rules agree on every one of 940 held-out test predictions, validating the certificate's mechanism.",
+  "categories": [
+    "cs.LG",
+    "math.AT"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-04T17:15:01Z",
+  "updated": "2026-05-25T17:29:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "TMLR submission, https://openreview.net/forum?id=4kZxNlE5Ve. v2: variance-aware Pinelis-Bernstein certificate (radius iii) fires on 8/12 benchmarks (v1: not operational); MUTAG: empirical and population NC rules agree on 940/940 predictions. Matching-free nu-coherence replaces non-interference. Le Cam lower bound (Thm 3.2) recast PD-native, matching regime m<~R/D explicit",
+  "abs_url": "https://arxiv.org/abs/2605.02836v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.02836v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.02836v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T05:40:27Z",
+  "is_verified": "not_verified_yet"
+}
