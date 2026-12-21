@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.09290v1",
+  "arxiv_id_base": "2308.09290",
+  "version": 1,
+  "title": "HyperLoRA for PDEs",
+  "authors": [
+    "Ritam Majumdar",
+    "Vishal Jadhav",
+    "Anirudh Deodhar",
+    "Shirish Karande",
+    "Lovekesh Vig",
+    "Venkataramana Runkana"
+  ],
+  "abstract": "Physics-informed neural networks (PINNs) have been widely used to develop neural surrogates for solutions of Partial Differential Equations. A drawback of PINNs is that they have to be retrained with every change in initial-boundary conditions and PDE coefficients. The Hypernetwork, a model-based meta learning technique, takes in a parameterized task embedding as input and predicts the weights of PINN as output. Predicting weights of a neural network however, is a high-dimensional regression problem, and hypernetworks perform sub-optimally while predicting parameters for large base networks. To circumvent this issue, we use a low ranked adaptation (LoRA) formulation to decompose every layer of the base network into low-ranked tensors and use hypernetworks to predict the low-ranked tensors. Despite the reduced dimensionality of the resulting weight-regression problem, LoRA-based Hypernetworks violate the underlying physics of the given task. We demonstrate that the generalization capabilities of LoRA-based hypernetworks drastically improve when trained with an additional physics-informed loss component (HyperPINN) to satisfy the governing differential equations. We observe that LoRA-based HyperPINN training allows us to learn fast solutions for parameterized PDEs like Burger's equation and Navier Stokes: Kovasznay flow, while having an 8x reduction in prediction parameters on average without compromising on accuracy when compared to all other baselines.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CE",
+    "math.AP"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-08-18T04:29:48Z",
+  "updated": "2023-08-18T04:29:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 4 figures, 3 Tables",
+  "abs_url": "https://arxiv.org/abs/2308.09290v1",
+  "pdf_url": "https://arxiv.org/pdf/2308.09290v1.pdf",
+  "html_url": "https://arxiv.org/abs/2308.09290v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T02:39:48Z",
+  "is_verified": "not_verified_yet"
+}

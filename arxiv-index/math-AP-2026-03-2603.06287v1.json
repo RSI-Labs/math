@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.06287v1",
+  "arxiv_id_base": "2603.06287",
+  "version": 1,
+  "title": "Learning Where the Physics Is: Probabilistic Adaptive Sampling for Stiff PDEs",
+  "authors": [
+    "Akshay Govind Srinivasan",
+    "Balaji Srinivasan"
+  ],
+  "abstract": "Modeling stiff partial differential equations (PDEs) with sharp gradients remains a significant challenge for scientific machine learning. While Physics-Informed Neural Networks (PINNs) struggle with spectral bias and slow training times, Physics-Informed Extreme Learning Machines (PIELMs) offer a rapid, closed-form linear solution but are fundamentally limited by physics-agnostic, random initialization. We introduce the Gaussian Mixture Model Adaptive PIELM (GMM-PIELM), a probabilistic framework that learns a probability density function representing the ``location of physics'' for adaptively sampling kernels of PIELMs. By employing a weighted Expectation-Maximization (EM) algorithm, GMM-PIELM autonomously concentrates radial basis function centers in regions of high numerical error, such as shock fronts and boundary layers. This approach dynamically improves the conditioning of the hidden layer without the expensive gradient-based optimization(of PINNs) or Bayesian search. We evaluate our methodology on 1D singularly perturbed convection-diffusion equations with diffusion coefficients $ν=10^{-4}$. Our method achieves $L_2$ errors up to $7$ orders of magnitude lower than baseline RBF-PIELMs, successfully resolving exponentially thin boundary layers while retaining the orders-of-magnitude speed advantage of the ELM architecture.",
+  "categories": [
+    "cs.CE",
+    "cs.AI",
+    "cs.LG",
+    "math.AP"
+  ],
+  "primary_category": "cs.CE",
+  "published": "2026-03-06T13:46:38Z",
+  "updated": "2026-03-06T13:46:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at AI&PDE Workshop at the Fourteenth International Conference on Learning Representations",
+  "abs_url": "https://arxiv.org/abs/2603.06287v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.06287v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.06287v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T03:46:27Z",
+  "is_verified": "not_verified_yet"
+}

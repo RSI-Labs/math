@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.12483v3",
+  "arxiv_id_base": "2409.12483",
+  "version": 3,
+  "title": "The effective use of BLAS interface for implementation of finite-element ADER-DG and finite-volume ADER-WENO methods",
+  "authors": [
+    "I. S. Popov"
+  ],
+  "abstract": "Numerical methods of the ADER family, in particular finite-element ADER-DG and finite-volume ADER-WENO methods, are among the most accurate numerical methods for solving quasilinear hyperbolic PDE systems. The internal structure of ADER-DG and ADER-WENO numerical methods contains a large number of basic linear algebra operations related to matrix multiplications. The main interface of software libraries for matrix multiplications for high-performance computing is BLAS. An effective method for integration the standard functions of the BLAS interface into the implementation of these numerical methods is presented. The calculated matrices are small matrices; and this allows to use effectively JIT technologies. The proposed approach immediately operates on AoS, which allows to efficiently calculate flux, source and non-conservative terms without transposition. The obtained computational costs demonstrated that the effective implementation, based on the use of the JIT functions of the BLAS, outperformed both the implementation based on the general BLAS functions and the vanilla implementations by several orders of magnitude. The complexity of developing an implementation based on the proposed approach does not exceed the complexity of developing a vanilla implementation. Performance analysis using roofline partly explains the observed features of the decreasing of computational costs.",
+  "categories": [
+    "physics.flu-dyn",
+    "math.AP",
+    "math.NA",
+    "physics.app-ph",
+    "physics.comp-ph"
+  ],
+  "primary_category": "physics.flu-dyn",
+  "published": "2024-09-19T06:01:51Z",
+  "updated": "2025-03-23T14:13:38Z",
+  "doi": "10.4208/cicp.OA-2024-0202",
+  "journal_ref": "Commun. Comput. Phys., 38(5), 1237-1330 (2025)",
+  "comments": "45 pages, 21 figures, 15 tables",
+  "abs_url": "https://arxiv.org/abs/2409.12483v3",
+  "pdf_url": "https://arxiv.org/pdf/2409.12483v3.pdf",
+  "html_url": "https://arxiv.org/abs/2409.12483v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T03:05:30Z",
+  "is_verified": "not_verified_yet"
+}
