@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.16531v3",
+  "arxiv_id_base": "2508.16531",
+  "version": 3,
+  "title": "Quality control in sublinear time: a case study via random graphs",
+  "authors": [
+    "Cassandra Marcussen",
+    "Ronitt Rubinfeld",
+    "Madhu Sudan"
+  ],
+  "abstract": "Many algorithms are designed to work well on average over inputs. But when such an algorithm is run on an arbitrary input, the question arises: Can we trust the algorithm on this input? This question is especially relevant in network science, where algorithms for theoretical random graph models are often applied to individual real-world networks. We identify a new class of algorithmic problems addressing this, which we call \"Quality Control Problems.\" These problems are specified by a \"quality function\" $ρ$ and a distribution $D$ such that, with high probability, a sample drawn from $D$ is \"high quality,\" meaning its $ρ$-value is near $1$. The goal is to accept most inputs $x \\sim D$ and reject potentially adversarially generated inputs $x$ with $ρ(x)$ far from $1$. In this work, we consider the sublinear version of the quality control problem, where $D \\in Δ(\\{0,1\\}^N)$ and the goal is to solve the $(D,ρ)$-quality problem with $o(N)$ queries and time. As a case study, we consider random graphs, i.e., $D = G_{n,p}$ (and $N = \\binom{n}2$), and the $k$-clique count function $ρ_k := C_k(G)/\\mathbb{E}_{G' \\sim G_{n,p}}[C_k(G')]$, where $C_k(G)$ is the number of $k$-cliques in $G$. In suitable parameter ranges, worst-case approximate $k$-clique counting requires $p^{-Ω(k^2)}$ queries. In contrast, we show that the quality control problem for $G_{n,p}$ (with $n\\geq p^{-ck}$ for some constant $c$) with respect to $ρ_k$ can be tested with $p^{-O(k)}$ queries and time, showing quality control is provably superpolynomially more efficient in this setting. More generally, for a motif $H$ of maximum degree $Δ(H)$, we show that the corresponding quality control problem can be solved with $p^{-O(Δ(H))}$ queries and running time.",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "math.CO",
+    "math.PR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-08-22T16:54:18Z",
+  "updated": "2026-10-15T15:11:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "84 pages. FOCS 2026",
+  "abs_url": "https://arxiv.org/abs/2508.16531v3",
+  "pdf_url": "https://arxiv.org/pdf/2508.16531v3.pdf",
+  "html_url": "https://arxiv.org/abs/2508.16531v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:01:26Z",
+  "is_verified": "not_verified_yet"
+}

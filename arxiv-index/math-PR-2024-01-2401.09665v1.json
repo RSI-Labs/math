@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.09665v1",
+  "arxiv_id_base": "2401.09665",
+  "version": 1,
+  "title": "Accelerating Distributed Stochastic Optimization via Self-Repellent Random Walks",
+  "authors": [
+    "Jie Hu",
+    "Vishwaraj Doshi",
+    "Do Young Eun"
+  ],
+  "abstract": "We study a family of distributed stochastic optimization algorithms where gradients are sampled by a token traversing a network of agents in random-walk fashion. Typically, these random-walks are chosen to be Markov chains that asymptotically sample from a desired target distribution, and play a critical role in the convergence of the optimization iterates. In this paper, we take a novel approach by replacing the standard linear Markovian token by one which follows a nonlinear Markov chain - namely the Self-Repellent Radom Walk (SRRW). Defined for any given 'base' Markov chain, the SRRW, parameterized by a positive scalar α, is less likely to transition to states that were highly visited in the past, thus the name. In the context of MCMC sampling on a graph, a recent breakthrough in Doshi et al. (2023) shows that the SRRW achieves O(1/α) decrease in the asymptotic variance for sampling. We propose the use of a 'generalized' version of the SRRW to drive token algorithms for distributed stochastic optimization in the form of stochastic approximation, termed SA-SRRW. We prove that the optimization iterate errors of the resulting SA-SRRW converge to zero almost surely and prove a central limit theorem, deriving the explicit form of the resulting asymptotic covariance matrix corresponding to iterate errors. This asymptotic covariance is always smaller than that of an algorithm driven by the base Markov chain and decreases at rate O(1/α^2) - the performance benefit of using SRRW thereby amplified in the stochastic optimization context. Empirical results support our theoretical findings.",
+  "categories": [
+    "math.PR",
+    "cs.LG",
+    "math.OC"
+  ],
+  "primary_category": "math.PR",
+  "published": "2024-01-18T00:50:37Z",
+  "updated": "2024-01-18T00:50:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted for oral presentation at the Twelfth International Conference on Learning Representations (ICLR 2024)",
+  "abs_url": "https://arxiv.org/abs/2401.09665v1",
+  "pdf_url": "https://arxiv.org/pdf/2401.09665v1.pdf",
+  "html_url": "https://arxiv.org/abs/2401.09665v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:30:26Z",
+  "is_verified": "not_verified_yet"
+}

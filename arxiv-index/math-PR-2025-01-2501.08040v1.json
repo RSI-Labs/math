@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.08040v1",
+  "arxiv_id_base": "2501.08040",
+  "version": 1,
+  "title": "Convergence Analysis of Real-time Recurrent Learning (RTRL) for a class of Recurrent Neural Networks",
+  "authors": [
+    "Samuel Chun-Hei Lam",
+    "Justin Sirignano",
+    "Konstantinos Spiliopoulos"
+  ],
+  "abstract": "Recurrent neural networks (RNNs) are commonly trained with the truncated backpropagation-through-time (TBPTT) algorithm. For the purposes of computational tractability, the TBPTT algorithm truncates the chain rule and calculates the gradient on a finite block of the overall data sequence. Such approximation could lead to significant inaccuracies, as the block length for the truncated backpropagation is typically limited to be much smaller than the overall sequence length. In contrast, Real-time recurrent learning (RTRL) is an online optimization algorithm which asymptotically follows the true gradient of the loss on the data sequence as the number of sequence time steps $t \\rightarrow \\infty$. RTRL forward propagates the derivatives of the RNN hidden/memory units with respect to the parameters and, using the forward derivatives, performs online updates of the parameters at each time step in the data sequence. RTRL's online forward propagation allows for exact optimization over extremely long data sequences, although it can be computationally costly for models with large numbers of parameters. We prove convergence of the RTRL algorithm for a class of RNNs. The convergence analysis establishes a fixed point for the joint distribution of the data sequence, RNN hidden layer, and the RNN hidden layer forward derivatives as the number of data samples from the sequence and the number of training steps tend to infinity. We prove convergence of the RTRL algorithm to a stationary point of the loss. Numerical studies illustrate our theoretical results. One potential application area for RTRL is the analysis of financial data, which typically involve long time series and models with small to medium numbers of parameters. This makes RTRL computationally tractable and a potentially appealing optimization method for training models. Thus, we include an example of RTRL applied to limit order book data.",
+  "categories": [
+    "cs.LG",
+    "math.PR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-01-14T11:46:36Z",
+  "updated": "2025-01-14T11:46:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.08040v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.08040v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.08040v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:49:16Z",
+  "is_verified": "not_verified_yet"
+}

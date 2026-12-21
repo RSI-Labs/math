@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.09200v4",
+  "arxiv_id_base": "2311.09200",
+  "version": 4,
+  "title": "Are Normalizing Flows the Key to Unlocking the Exponential Mechanism?",
+  "authors": [
+    "Robert A. Bridges",
+    "Vandy J. Tombs",
+    "Christopher B. Stanley"
+  ],
+  "abstract": "The Exponential Mechanism (ExpM), designed for private optimization, has been historically sidelined from use on continuous sample spaces, as it requires sampling from a generally intractable density, and, to a lesser extent, bounding the sensitivity of the objective function. Any differential privacy (DP) mechanism can be instantiated as ExpM, and ExpM poses an elegant solution for private machine learning (ML) that bypasses inherent inefficiencies of DPSGD. This paper seeks to operationalize ExpM for private optimization and ML by using an auxiliary Normalizing Flow (NF), an expressive deep network for density learning, to approximately sample from ExpM density. The method, ExpM+NF is an alternative to SGD methods for model training. We prove a sensitivity bound for the $\\ell^2$ loss permitting ExpM use with any sampling method. To test feasibility, we present results on MIMIC-III health data comparing (non-private) SGD, DPSGD, and ExpM+NF training methods' accuracy and training time. We find that a model sampled from ExpM+NF is nearly as accurate as non-private SGD, more accurate than DPSGD, and ExpM+NF trains faster than Opacus' DPSGD implementation. Unable to provide a privacy proof for the NF approximation, we present empirical results to investigate privacy including the LiRA membership inference attack of Carlini et al. and the recent privacy auditing lower bound method of Steinke et al. Our findings suggest ExpM+NF provides more privacy than non-private SGD, but not as much as DPSGD, although many attacks are impotent against any model. Ancillary benefits of this work include pushing the SOTA of privacy and accuracy on MIMIC-III healthcare data, exhibiting the use of ExpM+NF for Bayesian inference, showing the limitations of empirical privacy auditing in practice, and providing several privacy theorems applicable to distribution learning.",
+  "categories": [
+    "stat.ML",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG",
+    "math.PR"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2023-11-15T18:43:29Z",
+  "updated": "2024-06-11T01:09:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2311.09200v4",
+  "pdf_url": "https://arxiv.org/pdf/2311.09200v4.pdf",
+  "html_url": "https://arxiv.org/abs/2311.09200v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:27:21Z",
+  "is_verified": "not_verified_yet"
+}

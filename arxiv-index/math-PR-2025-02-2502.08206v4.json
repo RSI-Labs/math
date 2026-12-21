@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.08206v4",
+  "arxiv_id_base": "2502.08206",
+  "version": 4,
+  "title": "Optimizing Asynchronous Federated Learning: A Delicate Trade-Off Between Model-Parameter Staleness and Update Frequency",
+  "authors": [
+    "Abdelkrim Alahyane",
+    "Céline Comte",
+    "Matthieu Jonckheere",
+    "Éric Moulines"
+  ],
+  "abstract": "Synchronous federated learning (FL) scales poorly with the number of clients due to the straggler effect. Algorithms like FedAsync and GeneralizedFedAsync address this limitation by enabling asynchronous communication between clients and the central server. In this work, we rely on stochastic modeling and analysis to better understand the impact of design choices in asynchronous FL algorithms, such as the concurrency level and routing probabilities, and we leverage this knowledge to optimize loss. Compared to most existing studies, we account for the joint impact of heterogeneous and variable service speeds and heterogeneous datasets at the clients. We characterize in particular a fundamental trade-off for optimizing asynchronous FL: minimizing gradient estimation errors by avoiding model parameter staleness, while also speeding up the system by increasing the throughput of model updates. Our two main contributions can be summarized as follows. First, we prove a discrete variant of Little's law to derive a closed-form expression for relative delay, a metric that quantifies staleness. This allows us to efficiently minimize the average loss per model update, which has been the gold standard in literature to date, using the upper-bound of Leconte et al. as a proxy. Second, we observe that naively optimizing this metric drastically slows down the system by overemphasizing staleness at the expense of throughput. This motivates us to introduce an alternative metric that also accounts for speed, for which we derive a tractable upper-bound that can be minimized numerically. Extensive numerical results show these optimizations enhance accuracy by 10% to 30%.",
+  "categories": [
+    "cs.LG",
+    "cs.PF",
+    "math.OC",
+    "math.PR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-02-12T08:38:13Z",
+  "updated": "2025-10-22T13:24:45Z",
+  "doi": null,
+  "journal_ref": "European Conference on Artificial Intelligence (ECAI), Oct 2025, Bologna, Italy",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2502.08206v4",
+  "pdf_url": "https://arxiv.org/pdf/2502.08206v4.pdf",
+  "html_url": "https://arxiv.org/abs/2502.08206v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:50:56Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.02452v2",
+  "arxiv_id_base": "2308.02452",
+  "version": 2,
+  "title": "Generative Modelling of Lévy Area for High Order SDE Simulation",
+  "authors": [
+    "Andraž Jelinčič",
+    "Jiajie Tao",
+    "William F. Turner",
+    "Thomas Cass",
+    "James Foster",
+    "Hao Ni"
+  ],
+  "abstract": "It is well understood that, when numerically simulating SDEs with general noise, achieving a strong convergence rate better than $O(\\sqrt{h})$ (where h is the step size) requires the use of certain iterated integrals of Brownian motion, commonly referred to as its \"Lévy areas\". However, these stochastic integrals are difficult to simulate due to their non-Gaussian nature and for a $d$-dimensional Brownian motion with $d > 2$, no fast almost-exact sampling algorithm is known. In this paper, we propose LévyGAN, a deep-learning-based model for generating approximate samples of Lévy area conditional on a Brownian increment. Due to our \"Bridge-flipping\" operation, the output samples match all joint and conditional odd moments exactly. Our generator employs a tailored GNN-inspired architecture, which enforces the correct dependency structure between the output distribution and the conditioning variable. Furthermore, we incorporate a mathematically principled characteristic-function based discriminator. Lastly, we introduce a novel training mechanism termed \"Chen-training\", which circumvents the need for expensive-to-generate training data-sets. This new training procedure is underpinned by our two main theoretical results. For 4-dimensional Brownian motion, we show that LévyGAN exhibits state-of-the-art performance across several metrics which measure both the joint and marginal distributions. We conclude with a numerical experiment on the log-Heston model, a popular SDE in mathematical finance, demonstrating that high-quality synthetic Lévy area can lead to high order weak convergence and variance reduction when using multilevel Monte Carlo (MLMC).",
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.NA",
+    "math.PR"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2023-08-04T16:38:37Z",
+  "updated": "2025-12-30T17:30:01Z",
+  "doi": "10.1137/23M161077X",
+  "journal_ref": "SIAM Journal on Mathematics of Data Science, vol. 7, no. 4, pp. 1541-1567, 2025",
+  "comments": "37 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2308.02452v2",
+  "pdf_url": "https://arxiv.org/pdf/2308.02452v2.pdf",
+  "html_url": "https://arxiv.org/abs/2308.02452v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:22:13Z",
+  "is_verified": "not_verified_yet"
+}

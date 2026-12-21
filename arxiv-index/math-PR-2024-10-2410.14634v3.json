@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.14634v3",
+  "arxiv_id_base": "2410.14634",
+  "version": 3,
+  "title": "Parallel Backpropagation for Inverse of a Convolution with Application to Normalizing Flows",
+  "authors": [
+    "Sandeep Nagar",
+    "Girish Varma"
+  ],
+  "abstract": "The inverse of an invertible convolution is an important operation that comes up in Normalizing Flows, Image Deblurring, etc. The naive algorithm for backpropagation of this operation using Gaussian elimination has running time $O(n^3)$ where $n$ is the number of pixels in the image. We give a fast parallel backpropagation algorithm with running time $O(\\sqrt{n})$ for a square image and provide a GPU implementation of the same. Inverse of Convolutions are usually used in Normalizing Flows in the sampling pass, making them slow. We propose to use the Inverse of Convolutions in the forward (image to latent vector) pass of the Normalizing flow. Since the sampling pass is the inverse of the forward pass, it will use convolutions only, resulting in efficient sampling times. We use our parallel backpropagation algorithm to optimize the inverse of the convolution layer, resulting in fast training times. We implement this approach in various Normalizing Flow backbones, resulting in our Inverse-Flow models. We benchmark Inverse-Flow on standard datasets and show significantly improved sampling times with similar bits per dimension compared to previous models.",
+  "categories": [
+    "cs.CV",
+    "cs.LG",
+    "cs.MM",
+    "math.PR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2024-10-18T17:35:33Z",
+  "updated": "2025-03-12T06:28:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28th International Conference on Artificial Intelligence and Statistics (AISTATS) 2025",
+  "abs_url": "https://arxiv.org/abs/2410.14634v3",
+  "pdf_url": "https://arxiv.org/pdf/2410.14634v3.pdf",
+  "html_url": "https://arxiv.org/abs/2410.14634v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:44:29Z",
+  "is_verified": "not_verified_yet"
+}

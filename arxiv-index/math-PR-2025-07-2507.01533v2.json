@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.01533v2",
+  "arxiv_id_base": "2507.01533",
+  "version": 2,
+  "title": "Consistency of Learned Sparse Grid Quadrature Rules using NeuralODEs",
+  "authors": [
+    "Hanno Gottschalk",
+    "Emil Partow",
+    "Tobias J. Riedlinger"
+  ],
+  "abstract": "We prove consistency of a recently proposed scheme that evaluates expected values by composing a learned transport map with Clenshaw--Curtis sparse-grid quadrature on a tractable product source. Our analysis hinges on the structural fact that composition of a $C^k_{\\mathrm{mix}}$-regular function -- which carries the fast quadrature rate $m^{-k}(\\log m)^{(d-1)(k+1)}$ -- with a $C^1$-diffeomorphism can only be guaranteed to be $C^k_{\\mathrm{mix}}$ itself, if the diffeomorphism is diagonal up to a permutation of coordinates. The fast rate is therefore available exclusively for product targets, and the analysis splits into two regimes. In the general regime of arbitrary targets, we learn the transport as the time-one flow of a $\\mathrm{ReLU}^{k+1}$-neural ODE trained by maximum likelihood. The resulting flow lies in the isotropic space $C^k$ and yields the rate $m^{-k/d}(\\log m)^{(d-1)(k/d+1)}$, with raising the density smoothness $k$ and the matched activation order $k+1$ mitigating the curse of dimensionality at the cost of harder optimization. In the diagonal regime of product targets, the Knothe--Rosenblatt map is itself diagonal and we estimate it pointwise via empirical quantile transport, a lightweight alternative that recovers the full mixed-regularity rate. In both regimes, the resulting LtI estimator is PAC (probably approximately correct) consistent. With high probability the numerical integral approximates the true value to arbitrary accuracy as both the sample size $n$ and the quadrature budget $m$ tend to infinity.",
+  "categories": [
+    "math.NA",
+    "cs.LG",
+    "math.PR"
+  ],
+  "primary_category": "math.NA",
+  "published": "2025-07-02T09:37:16Z",
+  "updated": "2026-05-18T12:54:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "39 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2507.01533v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.01533v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.01533v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:58:49Z",
+  "is_verified": "not_verified_yet"
+}

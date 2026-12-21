@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2501.00780v1",
+  "arxiv_id_base": "2501.00780",
+  "version": 1,
+  "title": "Solving McKean-Vlasov Equation by deep learning particle method",
+  "authors": [
+    "Jingyuan Li",
+    "Wei Liu"
+  ],
+  "abstract": "We introduce a novel meshless simulation method for the McKean-Vlasov Stochastic Differential Equation (MV-SDE) utilizing deep learning, applicable to both self-interaction and interaction scenarios. Traditionally, numerical methods for this equation rely on the interacting particle method combined with techniques based on the Itô-Taylor expansion. The convergence rate of this approach is determined by two parameters: the number of particles $N$ and the time step size $h$ for each Euler iteration. However, for extended time horizons or equations with larger Lipschitz coefficients, this method is often limited, as it requires a significant increase in Euler iterations to achieve the desired precision $ε$. To overcome the challenges posed by the difficulty of parallelizing the simulation of continuous interacting particle systems, which involve solving high-dimensional coupled SDEs, we propose a meshless MV-SDE solver grounded in Physics-Informed Neural Networks (PINNs) that does not rely on the propagation of chaos result. Our method constructs a pseudo MV-SDE using Itô calculus, then quantifies the discrepancy between this equation and the original MV-SDE, with the error minimized through a loss function. This loss is controlled via an optimization algorithm, independent of the time step size, and we provide an error estimate for the loss function. The advantages of our approach are demonstrated through corresponding simulations.",
+  "categories": [
+    "math.NA",
+    "math.PR"
+  ],
+  "primary_category": "math.NA",
+  "published": "2025-01-01T09:18:08Z",
+  "updated": "2025-01-01T09:18:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.00780v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.00780v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.00780v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T06:48:52Z",
+  "is_verified": "not_verified_yet"
+}
