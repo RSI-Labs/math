@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.08522v1",
+  "arxiv_id_base": "2612.08522",
+  "version": 1,
+  "title": "ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs",
+  "authors": [
+    "Ge Yu",
+    "Jianan Mu",
+    "Liang Kong",
+    "Tenghui Hua",
+    "Jing Ye",
+    "Huawei Li"
+  ],
+  "abstract": "As cloud outsourcing becomes increasingly prevalent, Torus Fully Homomorphic Encryption (TFHE) has become an important fully homomorphic encryption (FHE) scheme for protecting the privacy of sensitive data during outsourced computation. By leveraging programmable bootstrapping (PBS) to directly evaluate lookup tables over encrypted data, TFHE supports precise logic and nonlinear computation. However, compared with plaintext computation, its substantially higher computational cost exposes ciphertext evaluation to a greater risk of transient hardware faults. Despite increasing attention to FHE robustness, TFHE-specific reliability issues remain largely unexplored. In this paper, we propose ResiliTFHE, a resilient framework for TFHE evaluation on CPUs. First, we conduct a systematic fault-injection study to characterize how transient faults affect and propagate through TFHE evaluation. Based on these insights, ResiliTFHE provides comprehensive operator-level protection for TFHE: performance-critical operators, including NTT, VCMM, KeySwitch and Decompose, are protected using operator-specific algorithm-based fault tolerance (ABFT) or algebraic reconstruction, while the remaining lightweight operations are covered by dual modular redundancy (DMR). Exploiting the observed fault-propagation behavior, ResiliTFHE further introduces a sensitivity-aware application-level deployment mechanism, allowing users to selectively protect PBS nodes and balance reliability against protection overhead. Experimental results show that ResiliTFHE maintains near fault-free accuracy under increasing fault rates, achieves an 8.08$\\times$ average reduction in protection overhead compared with DMR, and limits full-protection end-to-end overhead to 10.6%--11.5%.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T03:36:51Z",
+  "updated": "2026-12-05T03:36:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages",
+  "abs_url": "https://arxiv.org/abs/2612.08522v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08522v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.08522v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

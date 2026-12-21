@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.18595v1",
+  "arxiv_id_base": "2612.18595",
+  "version": 1,
+  "title": "Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning",
+  "authors": [
+    "Adrian Catalan"
+  ],
+  "abstract": "Machine unlearning focuses on erasing specific data and facts stored in an LLM without requiring retraining from scratch. But when using this method, it is hard to tell from the outside whether the data was truly removed from the model's weights, or if only the key that triggers recall was poisoned. Current audits often rely on relearning, which modifies the model's weights and blends original memory with fast new learning. Existing probes only detect correlations; they do not verify whether a model with frozen weights can still retrieve the answer. We propose PK-Audit (Plato's Key Unlearning Audit), a gradient-free test that fits its alignment using only retained examples. Using Plato's Key, we compute an orthogonal rotation and a scale factor between a donor model (which still holds the information) and the frozen unlearned model, then replace the subject vectors across one to three layers. To check for leakage, we test against a random rotation control (+Random $Q$), a retain90 control that never saw the forgotten data, and a wrong-entity check. Across 20 models from 1B to 8B parameters on the TOFU, WMDP, and RWKU datasets, PK-Audit recovers up to 65.0% forget accuracy in GradDiff (all tokens, one layer), and around 31% in NPO and IdkDPO (all tokens, three layers) where few-shot relearning (20-step) fails, while wrong-entity leakage stays at the 5% chance level on TOFU 1B. On the 50 memory-dependent TOFU items that retain90 misses at baseline (0.0%), three-layer PK-Audit still reaches 44.0% on GradDiff, 32.0% on IdkDPO, and 28.0% on NPO, compared with 14.0% on retain90.",
+  "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-12-09T01:08:38Z",
+  "updated": "2026-12-09T01:08:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 2 figures, 1 table. Code, datasets, and experimental results: https://github.com/ykro/platos-key-unlearning-audit",
+  "abs_url": "https://arxiv.org/abs/2612.18595v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18595v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.18595v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

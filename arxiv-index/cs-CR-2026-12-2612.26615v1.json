@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.26615v1",
+  "arxiv_id_base": "2612.26615",
+  "version": 1,
+  "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+  "authors": [
+    "Yunlong Lyu",
+    "Peng Chen",
+    "Hao Chen"
+  ],
+  "abstract": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpus and retrieving matching continuations to generate subsequent drafts. However, the lack of isolation in corpus updates and retrieval allows one tenant's private history to influence another's observable decoding behavior, creating a stable leakage channel even when tenant isolation is already enforced for the KV cache. Unlike timing-based side channels that infer hidden state from noisy latency measurements, this channel is directly observable through speculative acceptance counters returned in the attacker's own responses. Through controlled experiments with SGLang, we identify a statistical distinguishing oracle in the NGRAM variant that allows an attacker to infer victim content from other tenants. With only one victim request and no administrative resets or victim replay, the attacker identifies the victim's secret from known candidates in all 30 consecutive trials. In a separate campaign without candidates, the attacker exactly reconstructs 7/18 synthetic secrets (38.9%), with an average longest common substring coverage of 84.6%. We also observe cross-tenant influence on the shared corpora in a vLLM suffix variant, extending our findings beyond a single serving engine.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T14:03:21Z",
+  "updated": "2026-12-16T14:03:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.26615v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26615v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.26615v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

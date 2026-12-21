@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.09855v2",
+  "arxiv_id_base": "2612.09855",
+  "version": 2,
+  "title": "Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs",
+  "authors": [
+    "Zheng Chen",
+    "Zhirui Wang"
+  ],
+  "abstract": "Fragile watermarking has emerged as a promising direction for verifying whether watermarked LLM outputs have undergone content-changing edits after generation. Unlike robust attribution watermarks, which aim to preserve detectability under editing or paraphrasing, fragile watermarks should reject candidates containing such edits. A central challenge is that fragility is often created through immediate local constraints, whereas preserving generation quality requires freedom to retain high-probability token choices. We introduce a stateful deferred-constraint approach to fragile watermarking, instantiated as the Chained Sliding Fragile Watermark. The key idea is to decouple where a watermark obligation is created, when it must be satisfied, and how an edit propagates. Overlapping future-window obligations defer satisfaction across multiple decoding steps; a feasibility-aware deadline controller intervenes as obligations approach expiration, with hard-deadline and urgency-aware soft-to-hard policies; and a keyed recurrent hash state converts a local edit into persistent downstream state desynchronization. Experiments on Qwen2.5-7B-Instruct and Mistral-7B-Instruct-v0.3 show 100% clean acceptance and zero observed false acceptance across five internal-edit attacks, while substantially reducing distortion relative to immediate-compliance fragile baselines. We further show that robust attribution watermarks can remain highly accepting under piggyback spoofing, highlighting their objective mismatch with tamper-sensitive verification. These results support deferred satisfaction and stateful coupling as practical construction principles for quality-aware fragile watermarking.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-06T16:29:40Z",
+  "updated": "2026-12-08T13:24:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of the paper accepted at AAAI 2027, including the Technical Supplement. 16 pages. Updated the main text, Figure 1, references, and Technical Supplement to reflect the camera-ready revision",
+  "abs_url": "https://arxiv.org/abs/2612.09855v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.09855v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09855v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

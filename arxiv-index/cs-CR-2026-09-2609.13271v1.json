@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.13271v1",
+  "arxiv_id_base": "2609.13271",
+  "version": 1,
+  "title": "CANAL: Channel-Aware Noise Allocation for Differentially Private Feature Distillation in Medical Image Segmentation",
+  "authors": [
+    "Armaghan Butt",
+    "Shuya Feng",
+    "Qing Tian"
+  ],
+  "abstract": "Medical image segmentation needs diverse training data, but hospitals hold complementary scans they cannot share for privacy and regulatory reasons. Knowledge distillation can bridge this gap by exporting learned feature representations instead of images, but those representations still encode patient-specific anatomy and remain vulnerable to membership-inference and feature-inversion attacks. Adding calibrated Gaussian noise restores a differential-privacy guarantee, yet three issues have been overlooked. First, prior DP feature-distillation pipelines re-sample noise at every student iteration, so each patient image is released many times and the privacy cost composes over those releases, growing by orders of magnitude. We present a sample-once-per-image release, realized by a single precomputation pass, under which each patient contributes one release. Second, uniform noise is wasteful because channels differ in task importance. Using task-gradient energy as the importance measure, we derive CANAL, a closed-form water-filling allocation that gives important channels proportionally less noise, and prove it strictly minimizes importance-weighted distortion at a fixed budget. Third, the clipping caps and importance scores that drive the allocation are themselves data-dependent, so releasing them in the clear silently breaks the guarantee. We give a DP-honest budget split that charges each to the privacy budget, so the reported epsilon is the true epsilon. Across three medical segmentation benchmarks spanning dermoscopy, colonoscopy, and ultrasound, CANAL retains more task-relevant signal than uniform noise at the same privacy budget.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-09-07T17:51:01Z",
+  "updated": "2026-09-07T17:51:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.13271v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.13271v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.13271v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

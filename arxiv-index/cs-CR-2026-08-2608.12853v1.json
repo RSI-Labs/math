@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2608.12853v1",
+  "arxiv_id_base": "2608.12853",
+  "version": 1,
+  "title": "Beyond Source: An Empirical Study of Python Bytecode Security Risks",
+  "authors": [
+    "Baihong Chen",
+    "Tian Xie",
+    "Wen Li"
+  ],
+  "abstract": "Python package security is largely source-centric, yet Python runtimes can execute bytecode directly through .pyc files, compiled-only modules, and marshalled code objects, creating an inspection-execution gap. We present an empirical study of Python bytecode as a security artifact. We measure bytecode exposure in PyPI distributions, evaluate practical analyzability using version-aware tooling, assess CPython runtime robustness under adversarial bytecode, and test source-level reproduction of bytecode findings. Across 1,034,843 collected PyPI artifacts, we identify 7,388 bytecode-containing artifacts, including 228,578 .pyc files and 28,193 artifact-local source-less .pyc files. For modern CPython 3.8-3.14 bytecode, at least one selected decompiler emits source for 204,901 of 204,904 in-scope files, a result measuring emission rather than verified functional equivalence. Tools are non-robust: observed PyPI bytecode triggers managed-code exceptions and timeouts, while adversarial mutated bytecode also drives decompilers into native process failures; together these outcomes yield 17 distinct robustness signatures. Fuzzing produces 1,009 stack-deduplicated runtime findings dominated by pointer-dereference symptoms; 261 groups exhibit potential memory-corruption characteristics, and at least 91.7% of groups reach execution beyond the documented-unsafe ingestion boundary. None reproduce from ordinary Python source. Bytecode is thus a visible ecosystem artifact, a practical analysis target, and a security-relevant interpreter input whose behavior need not match source-level behavior.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-13T05:54:24Z",
+  "updated": "2026-08-13T05:54:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.12853v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.12853v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.12853v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.15765v1",
+  "arxiv_id_base": "2612.15765",
+  "version": 1,
+  "title": "Application-Independent Circuits Protection Against Website Fingerprinting",
+  "authors": [
+    "Dheekshith Mekala",
+    "Chuxu Song",
+    "Richard P. Martin"
+  ],
+  "abstract": "Modern website fingerprinting (WF) classifiers can infer the websites users visit with high accuracy. Recent work argues that WF defenses belong in the host network stack, below the browser. We argue that kernel network traffic control approaches are insufficient because these mechanisms only transform packets the application already sends via pads and delays. They do not transmit when the application is quiet so bursts and idle gaps can still be learned by a machine learning classifier. Constant-rate defenses such as BuFLO and Tamaraw avoid many gaps, but defend individual page loads and must detect where pages begin and end, an assumption incompatible with the modern web and seamless WF attacks. In addition, inter-page gaps remain visible. Our approach instead maintains an application-independent circuit: a fixed-size, fixed-rate channel held for the entire session, with authenticated chaff filling idle slots and no notion of page boundaries. We realized privacy enhancing circuits with two implementations: EERS, an in-kernel eBPF system that pads and paces packets with a strict leaky-bucket scheduler, and VERS, a user-space VPN tunnel that maintains the circuit. We found that against an adaptive classifier, packet-triggered shaping alone reduces accuracy only from 93.2% to 85.8% even with sizes and gaps both normalized, whereas our circuit approach reduces it to a 5.0% random-guessing baseline across 20 websites. We measured the circuit's cost as a workload-independent 24 Mbps per direction, enough for two or three protected streams on a median U.S. uplink. We conclude that the open problem in WF defense is no longer how to perturb packets, but when to activate a circuit, at what rate, and how to share its cover traffic.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-09T20:32:43Z",
+  "updated": "2026-12-09T20:32:43Z",
+  "doi": "10.7282/00000729",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.15765v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.15765v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.15765v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

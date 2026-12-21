@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.26404v1",
+  "arxiv_id_base": "2612.26404",
+  "version": 1,
+  "title": "Leakage Containment by Typing",
+  "authors": [
+    "Hamed Nemati"
+  ],
+  "abstract": "Microarchitectural leakage analyses are typically developed channel by channel: each new attack motivates a new operational semantics and a new type discipline. Leakage containment models (LCMs) offer a cleaner decomposition. They are axiomatic hardware-software contracts, expressed as execution-graph predicates, that describe which target executions and observer-visible leakage patterns are admissible on a given microarchitecture. What such models do not provide is a reusable account of what confidential information those graph patterns carry. We present a type system formulated over axiomatic (LCM-style) semantics: the confidentiality assigned to an observation depends on the values that flow along the graph's value-carrying relations, not merely on instruction syntax. A source-to-graph front-end eliminates registers via def-use analysis, producing event-event edges over the same graphs the LCM-style contract manipulates. A two-layer typing discipline then operates on those graphs: event-typing rules propagate confidentiality along value-carrying edges (architectural reads-from rf and data dependence data, and the target-only microarchitectural reads-from rfx), while observation-typing rules lift event types to the quantities an observer can actually distinguish, e.g., effective addresses, branch predicates, control contexts, and exported witnesses. Channel-specific modeling is confined to the axiomatic layer and observer interface, i.e., the typing calculus is invariant. A modular refinement interface allows soundly lowering target observation types without touching the event rules. We prove a conditional-noninterference theorem over execution-graph families and showcase the framework on Spectre-v1 (with SLH), -v4, -RSB, and a data-dependent latency leak. We additionally mechanize the calculus and its soundness proof in Isabelle/HOL and implement the analysis as an LLVM pass.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T11:37:13Z",
+  "updated": "2026-12-16T11:37:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.26404v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26404v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.26404v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

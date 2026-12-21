@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.17518v2",
+  "arxiv_id_base": "2607.17518",
+  "version": 2,
+  "title": "Isolation Failure From Shared Storage: Characterizing and Exploiting Page-Cache SCA Leakage Across Containers and VMs",
+  "authors": [
+    "Alon Abudraham",
+    "Xingyu Chen",
+    "Itamar Levi",
+    "Ari Trachtenberg"
+  ],
+  "abstract": "Modern cloud platforms increasingly combine strong software isolation mechanisms with shared hardware resources to improve performance and resource efficiency. Conventional containers do this by sharing the host kernel directly, whereas sandboxed runtimes (e.g., gVisor) and VM-based runtimes (e.g., Kata, QEMU/KVM) provide progressively stronger isolation. In all cases, when tenants access host-backed filesystem state, the host page cache can remain shared and observable. Although OS-managed, this page-cache channel forms an OS-mediated microarchitectural timing side channel whose signal is shaped by the processor microarchitecture, memory and storage hierarchies, and virtualization mechanisms. We thus investigate whether unprivileged timing measurements can reveal page-cache residency across these isolation boundaries. Our evaluation covers Docker; gVisor with systrap and KVM; Kata Containers using QEMU and Cloud Hypervisor with shared host filesystems; Kata using QEMU, Cloud Hypervisor, and Firecracker with block-device-backed storage; and QEMU/KVM virtual machines under multiple host cache policies. Our results show that the timing signal persists whenever the I/O path exposes shared, host-cacheable file-backed objects, including under OverlayFS layers, virtio-fs exports, and loop-backed block devices. However, direct I/O and dedicated block devices substantially attenuate or eliminate the signal. Virtualization therefore reshapes leakage through added latency and algorithmic noise but does not remove the underlying dependence on shared hardware and cache state. We showcase this through a case study in which we recover coarse-grained activity from a WordPress deployment backed by MySQL. These results place page-cache attacks within the broader class of OS-mediated microarchitectural timing channels and motivate coordinated hardware, virtualization, and OS support for timing isolation.",
+  "categories": [
+    "cs.AR",
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2026-07-20T03:47:34Z",
+  "updated": "2026-07-21T19:51:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages, 6 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2607.17518v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.17518v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.17518v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:56Z",
+  "is_verified": "not_verified_yet"
+}

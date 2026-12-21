@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.22477v1",
+  "arxiv_id_base": "2612.22477",
+  "version": 1,
+  "title": "Attribute-Based Zero Trust Authorization With Per-Message Policies for MQTT-Based Aircraft Cabin IoT",
+  "authors": [
+    "Niklas Kuse",
+    "Gustavo de Carvalho Bertoli",
+    "Nilesh Vyas",
+    "Mohammad Hamad",
+    "Sebastian Steinhorst"
+  ],
+  "abstract": "The ARINC 853 standard introduces Cabin Secure Media-Independent Messaging (CSMIM), an MQTT-based protocol that connects previously unconnected aircraft cabin IoT devices to a shared communication channel. This shared channel makes access control essential, yet existing Zero Trust approaches for MQTT neither address CSMIM nor evaluate scalability across publishers, subscribers, and attributes. This paper presents an attribute-based access control (ABAC) solution that meets the requirements of CSMIM and of long-lived, multi-vendor cabin deployments without modifying brokers, the protocol, or clients that do not use message policies. We further introduce message policies, publisher-provided access policies for individual messages that require neither prior policy registration nor key exchange. We evaluated the solution in a load test with broker, enforcement point, and decision point sharing a single core of a single-board computer, using 250 runs per scenario and a baseline without policy enforcement. Scaling each dimension while holding the others at 50 publishers, 50 subscribers, and 10 attributes, we bracket the capacity boundaries at 50-100 attributes, 100-200 subscribers, and 100-200 publishers. The observations are consistent with two saturation mechanisms: a throughput limit in the enforcement-decision request path (highest stable throughput 333 packets/s) for publishers and subscribers, and growing policy-evaluation cost for attributes. No unauthorized message was delivered in any of 3,247 runs, and in stable scenarios enforcement added 10-21 ms to the median end-to-end latency. The solution is thus feasible for CSMIM cabin deployments that stay below about 333 packets/s and 50 attributes per decision on such hardware.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T15:23:59Z",
+  "updated": "2026-12-14T15:23:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 3 figures, 4 tables. Preprint under review",
+  "abs_url": "https://arxiv.org/abs/2612.22477v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22477v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.22477v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

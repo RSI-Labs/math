@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.10437v1",
+  "arxiv_id_base": "2612.10437",
+  "version": 1,
+  "title": "firru: A Continuous Pipeline for Making Firewall Policy Meet Practice",
+  "authors": [
+    "Pekka Pietikäinen"
+  ],
+  "abstract": "Firewall policy in mature environments is aspirational. It is written from intent, deployed partially, and left to drift. This paper presents a pipeline that derives policy from the state of the hosts. Listening sockets from every host, containers included, are annotated with their owning process and synthesized into vendor-neutral policy, which observed traffic tightens. Matching a candidate against the same traffic shows before deployment what it would block, and matching the committed policy against red-team activity measures where intent met practice. The policy compiles into per-term BPF detectors and into test cases that probe it, the latter not evaluated here. In Locked Shields 2026, with 210 hosts, the network blocked 68% of the red-team attacker-service pairs that the committed policy denied on a listening service every time they were tried (736 of 1,089), centralized firewall included. Inside a zone, the host firewall alone blocked 26 of 79 denied pairs from internal sources. The management heuristic denied 71% of the pairs, and no denied pair that was admitted traces to a term the pipeline derived. Review, not generation, was the bottleneck: operators adopted 52 of 232 tightening proposals. Stock-image baselines, added since, shrink what is left to review.",
+  "categories": [
+    "cs.NI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.NI",
+  "published": "2026-12-07T06:40:13Z",
+  "updated": "2026-12-07T06:40:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages",
+  "abs_url": "https://arxiv.org/abs/2612.10437v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.10437v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.10437v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

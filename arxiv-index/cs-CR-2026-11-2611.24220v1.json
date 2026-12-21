@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.24220v1",
+  "arxiv_id_base": "2611.24220",
+  "version": 1,
+  "title": "Erased but Recoverable: On the Fragility of Concept Erasure Under Fine-Tuning",
+  "authors": [
+    "Jun Li",
+    "Lizhi Xiong",
+    "Ziqiang Li",
+    "Yu Liu",
+    "Zenglin Shi"
+  ],
+  "abstract": "Existing concept erasure methods for text-to-image diffusion models primarily focus on suppressing target concepts while preserving non-target generation quality. However, in practical applications, open-source diffusion models are often further adapted through DreamBooth, LoRA, or Custom Diffusion. Such adaptations can reshape internal representations, thereby weakening or even reversing the erasure effects achieved by existing methods. We identify erasure persistence as a key yet underexplored dimension of concept erasure and analyze how downstream fine-tuning reshapes internal representations. Our analysis reveals that fine-tuning of the original model does not uniformly modify the model, but preserves certain high-contribution structures, particularly attention heads with stable output subspaces and response magnitudes. We also observe that, after downstream fine-tuning of concept-erased models, these heads' output representations more readily realign with their pretrained counterparts. Motivated by this observation, we propose Stable-Head-Aware Concept Erasure (SHACE), which improves erasure persistence by preserving stable attention structures during concept erasure. SHACE identifies stability-critical attention heads through Attention-Head Stability Profiling and keeps their corresponding parameter blocks unchanged during erasure via Stable-Head Gradient Preservation. Extensive experiments show that SHACE improves resistance to concept recovery across diverse fine-tuning settings while maintaining strong suppression and non-target generation quality.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-18T10:56:47Z",
+  "updated": "2026-11-18T10:56:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.24220v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.24220v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.24220v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:06Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.00377v1",
+  "arxiv_id_base": "2612.00377",
+  "version": 1,
+  "title": "BlockGuard: Serverless Selective Homomorphic Encryption for Federated Learning",
+  "authors": [
+    "Amine Barrak"
+  ],
+  "abstract": "Federated learning (FL) clients share model updates that can leak their training data. Homomorphic encryption (HE) lets the server sum the updates while they stay encrypted. Serverless functions can run this aggregation in parallel and avoid paying for a server that idles most of each round. HE ciphertexts, however, are many times larger than the weights, so a fully encrypted model exceeds a function's memory. Selective HE, such as MaskCrypt, encrypts only the most sensitive weights, but these are scattered across the model, which MaskCrypt aggregates on one server. We present BlockGuard. It divides the model into blocks (groups of layers): blocks with many sensitive weights are encrypted whole, the other blocks encrypt only their sensitive weights, and every block is cut into shards small enough for one function. Functions then aggregate all shards in parallel. On AWS Lambda with 3 GB functions, encrypted ResNet-18 and ResNet-34 updates do not fit one function, while BlockGuard's shards stay below 1.4 GB. BlockGuard aggregates 1.9-2.1x faster than MaskCrypt in one function, costs 7x less than full HE, and matches plaintext accuracy. Although encrypting about 10% of the weights stops an attacker that guesses the encrypted weights, an attacker that uses only the unencrypted weights still reconstructs training images, a limit of partial encryption in general.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-30T21:09:39Z",
+  "updated": "2026-11-30T21:09:39Z",
+  "doi": "10.1145/3861043.3861052",
+  "journal_ref": null,
+  "comments": "6 pages, 4 figures, 4 tables. Accepted at the Second International Workshop on AI and Serverless (WoAIS '26), co-located with ACM/IFIP Middleware 2026, Tarragona, Spain",
+  "abs_url": "https://arxiv.org/abs/2612.00377v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.00377v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.00377v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

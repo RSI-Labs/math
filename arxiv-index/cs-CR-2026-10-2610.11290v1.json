@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.11290v1",
+  "arxiv_id_base": "2610.11290",
+  "version": 1,
+  "title": "ProxyEraseAgent: Blind Watermark Removal in the Wild",
+  "authors": [
+    "Jun Yao",
+    "Chao Wang",
+    "Yupeng Qiu",
+    "Zehua Ma",
+    "Weiming Zhang",
+    "Bin Liu",
+    "Han Fang"
+  ],
+  "abstract": "Invisible image watermark removal has received growing attention. Despite substantial progress, existing attacks face a tension between practicality and specificity. Attacks exploiting detector outputs, decoder responses, or paired images can be tailored to the watermark decision boundary, but require information rarely available in realistic scenarios. Conversely, attacks based on compression, geometric distortion, or reconstruction are easily deployed from a single watermarked image, but remain largely open-loop: they apply generic transformations without knowing if the image is moving toward watermark failure. Thus, the key challenge in single-image blind watermark removal is not merely how to transform the image, but how to obtain a useful removal direction without accessing the hidden decoder. To bridge this gap, we propose ProxyEraseAgent, an agent-driven framework recovering attack specificity through proxy decoder responses. Publicly available watermarking schemes provide a natural knowledge base of candidate decoders, where some are informative for a given unknown image. Our insight is that a decoder producing a strong calibrated response to the query image likely shares a nearby decoding boundary with the hidden target mechanism. ProxyEraseAgent ranks these decoders by calibrated response strength and uses the top ones as proxy boundary estimators. Their responses then guide a progressive search over heterogeneous removal operations (e.g., geometric distortion, JPEG compression, image reconstruction, and gradient perturbation) under perceptual-quality constraints. Experiments across 11 watermarking systems show ProxyEraseAgent achieves a 94.8% attack success rate, demonstrating the effectiveness of response-guided proxy retrieval and feedback-driven sequential planning for blind watermark removal.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-08T05:53:28Z",
+  "updated": "2026-10-08T05:53:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.11290v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.11290v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.11290v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:21Z",
+  "is_verified": "not_verified_yet"
+}

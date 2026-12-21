@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.15660v1",
+  "arxiv_id_base": "2609.15660",
+  "version": 1,
+  "title": "CiteShade: Citation Laundering in Multi-Source Retrieval-Augmented Generation and Its Counterfactual Defense",
+  "authors": [
+    "Guo Fuzheng"
+  ],
+  "abstract": "Retrieval-augmented generation (RAG) grounds a language model's answers on retrieved external knowledge and returns each answer with citations that identify its sources. Those citations are the user's audit trail: they let a reader verify a claim without trusting the model. Prior security work on RAG asks whether an attacker can corrupt the answer, leaving the citation channel unexplored. We show that this channel is a new and practical attack surface. We propose CiteShade, the first citation laundering attack to RAG, in which an attacker controlling a single source induces a model to produce an attacker-chosen wrong answer and to attribute it to a trusted source that does not support it, while the evidence for the correct answer remains in context. We formulate the attack as an optimization problem, derive three necessary conditions (retrieval, generation, and citation) and construct sources satisfying them without any instruction. On multi-source multi-hop question answering the attack raises the wrong-answer rate from 0.01 to 0.68, and source deletion confirms the malicious source is the causal driver in every measured case. Vulnerability tracks a model's propensity to cite rather than its scale, reaching CLR 0.84 under explicit instruction and 0.64 with no instruction at all on the most citation-prone model tested. We then show that perplexity filtering and citation-support checking are each insufficient, and propose a counterfactual defense that verifies which source actually drove the answer.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-14T14:41:37Z",
+  "updated": "2026-09-14T14:41:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 4 figures, 18 tables",
+  "abs_url": "https://arxiv.org/abs/2609.15660v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.15660v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.15660v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:48Z",
+  "is_verified": "not_verified_yet"
+}

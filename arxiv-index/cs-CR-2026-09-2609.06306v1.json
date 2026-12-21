@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.06306v1",
+  "arxiv_id_base": "2609.06306",
+  "version": 1,
+  "title": "MARS: Detecting Unauthorized Variable Manipulations in Multi-Application PLC Runtimes",
+  "authors": [
+    "Syed Ghazanfar Abbas",
+    "Dongyan Xu"
+  ],
+  "abstract": "Programmable Logic Controllers (PLCs) increasingly run multiple applications alongside the main control program, with shared access to PLC variables. Yet, Industrial Control System (ICS) defenses primarily detect malicious updates by checking whether variable values violate expected bounds, without considering which application performed the update. A malicious application can exploit this gap by modifying variables within normal bounds while still driving the physical process toward an unsafe state. Even when such manipulation is detected, operators cannot identify the responsible application because PLCs do not associate variable updates with application identity. We present MARS, an automated framework for application-level authorization and attribution of PLC variable manipulations. MARS profiles applications on an isolated virtual PLC (vPLC) to derive application-specific variable-access policies and uses a shadow vPLC during operation to attribute production-PLC updates to individual applications without instrumenting the production controller. MARS also detects manipulations that occur only on the production PLC and therefore have no corresponding update on the shadow vPLC. We evaluate MARS on manufacturing, chemical, and water-treatment systems against attacks in which unauthorized applications manipulate PLC variables while remaining within normal bounds. Our results show that MARS detects these manipulations and identifies the responsible application.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-05T23:33:57Z",
+  "updated": "2026-09-05T23:33:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages",
+  "abs_url": "https://arxiv.org/abs/2609.06306v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.06306v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.06306v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:39Z",
+  "is_verified": "not_verified_yet"
+}

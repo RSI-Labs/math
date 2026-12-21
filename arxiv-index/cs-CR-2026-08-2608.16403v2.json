@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.16403v2",
+  "arxiv_id_base": "2608.16403",
+  "version": 2,
+  "title": "Recovering Process Variables from Industrial Network Traffic via Search-Based Optimization",
+  "authors": [
+    "Chuan Sheng",
+    "Shan Jiang",
+    "Jianming Zhao",
+    "Yu Yao"
+  ],
+  "abstract": "Process variables (PVs) provide the process evidence needed for process-aware security monitoring in industrial cyber-physical systems (CPSs). However, existing supervisory infrastructures expose only the subset of PV values recorded by historians, leaving many additional runtime PV values unobserved. To address this incomplete process visibility, we study the problem of recovering PV fields and their semantics directly from raw industrial network traffic through protocol reverse engineering (PRE). In this setting, existing PRE methods face two practical challenges: PV-carrying communication is mixed with heterogeneous runtime traffic, and PV-carrying payloads are often long and deployment-specific. Mixed runtime traffic obscures the PV-carrying communication paths, while long payloads create a vast segmentation space in which early segmentation errors can propagate and corrupt the recovery of later fields under sequential inference. In this paper, we formulate the recovery of PV fields from raw network traffic as a search-based optimization problem. Our key insight is that non-sequentially identifying correct segmentations in such a vast segmentation space can be cast as an optimization problem and addressed by searching for near-optimal solutions. We propose PVParser to approach this goal. PVParser first reduces the search space by identifying the PV-carrying payloads from network traffic via a periodic pattern detection mechanism. It then employs a modified Monte Carlo Tree Search to explore near-optimal segmentations, reducing error propagation from incorrect early boundary decisions. Experiments on three representative industrial CPS datasets demonstrate that PVParser achieves high accuracy and F1-score in PV-carrying payload localization and PV field inference, outperforming six state-of-the-art PRE approaches by a significant margin.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-17T11:00:05Z",
+  "updated": "2026-09-06T01:36:32Z",
+  "doi": "10.1145/3830454.3846584",
+  "journal_ref": null,
+  "comments": "This is the full version of the paper 'Recovering Process Variables from Industrial Network Traffic via Search-Based Optimization' published at CCS 2026",
+  "abs_url": "https://arxiv.org/abs/2608.16403v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.16403v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.16403v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:22Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.14978v1",
+  "arxiv_id_base": "2611.14978",
+  "version": 1,
+  "title": "Hijacking a Trusted LLM in Real-World Quantized Deployments Only Requires a Disguised Adapter",
+  "authors": [
+    "Jiayang Li",
+    "Tianqing Zhu",
+    "Huan Huo",
+    "Heng Xu",
+    "Shang Wang",
+    "Wanlei Zhou"
+  ],
+  "abstract": "Third-party low-rank adaptation (LoRA) adapters are tailored to perform decision tasks such as content moderation and function selection. However, in the real world, quantized deployments carry a potential threat in that an adapter can pass an audit with the unquantized base, yet hijack decisions when the same base is quantized for deployment. Demonstrating this threat requires an adapter that preserves benign behavior before quantization, but hijacks decisions afterward. Further, this must hold without modifying the trusted base or knowing the victim's quantization configuration. We therefore present QHijack-LoRA, an adapter-only attack that uses the base model's natural quantization residual to activate decision hijacking. The attacker modifies neither the trusted base model nor the victim's quantization configuration. With QHijack-LoRA, a four-objective training procedure separates full-precision dormancy from quantized target activation, while preserving clean-input behavior. The adapter is trained across several different quantization methods, while adaptive reweighting and residual-direction augmentation extend the attack to unseen configurations. Our results show that auditing performed exclusively under full-precision conditions does not provide assurance of decision integrity in quantized deployment environments. Thus, we also propose a cross-precision paired audit that checks the candidate adapter in its intended deployment configuration. This work shows the critical need to audit third-party adapters in any potential quantized deployment.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-11T03:37:09Z",
+  "updated": "2026-11-11T03:37:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "submitted to IEEE Transactions on Information Forensics and Security",
+  "abs_url": "https://arxiv.org/abs/2611.14978v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.14978v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.14978v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.05826v1",
+  "arxiv_id_base": "2610.05826",
+  "version": 1,
+  "title": "Bounded Provisional Visibility: Controlling Poisoning Exposure in Continuously Ingested RAG Vector Stores",
+  "authors": [
+    "Chuhong Xu",
+    "Lu Yi",
+    "Gangzhen Qian",
+    "Kainan Zhou",
+    "Zhaoyi Li",
+    "Hang Xiao"
+  ],
+  "abstract": "Continuous ingestion can expose new retrieval-augmented generation (RAG) content to retrieval before vetting completes, creating a temporal attack surface that conventional admission decisions do not capture. We present a fail-closed provisional-visibility protocol that admits new content under a deadline, hides items whose verification has not committed in time, and supports lineage-scoped containment. The protocol bounds unvetted exposure by the configured visibility budget plus query-path enforcement delay; poisoning exposure remains conditional on verifier correctness. We evaluate the design on five workloads of encoded natural-language documents using an exact backend and Milvus. Under verifier backlog, the deadline reduced median poisoned retrievals from 34 (29--34) to 7 (6--7) relative to asynchronous admission without a deadline, with the same reduction in displaced clean results. Verify-before-visible avoided provisional exposure but delayed clean first visibility to 6.3 s, whereas provisional admission made content visible within 3 ms; expired clean items could nevertheless experience temporary availability gaps. Replaying decisions from a recipe-specific detector illustrated the protocol boundary: false promotions left poison visible, while false refusals excluded clean content from retrieval. Standalone Milvus tests characterized enforcement delay and concurrent HNSW retrieval on one node. These results clarify which guarantees come from the protocol and which outcomes depend on detector quality, while quantifying the freshness and availability trade-offs.",
+  "categories": [
+    "cs.CR",
+    "cs.DB"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-05T05:28:57Z",
+  "updated": "2026-10-05T05:28:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 2 figures, 1 table. Accepted at IEEE CBDCom 2026. Author accepted manuscript. Reproducibility artifact: https://doi.org/10.5281/zenodo.23152010",
+  "abs_url": "https://arxiv.org/abs/2610.05826v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.05826v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.05826v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.17783v1",
+  "arxiv_id_base": "2612.17783",
+  "version": 1,
+  "title": "Re-checking the Lean Formalization of the Riemann Hypothesis - QED_LEAF: a Release Gate for Lean 4 with a Proved Decision Policy",
+  "authors": [
+    "Vaibhav Bajpai",
+    "Oliver Rheinbach"
+  ],
+  "abstract": "The Lean 4 kernel checks the proof of a theorem, given definitions and axioms. It does not ensure that the theorem states what was originally intended, nor does it check further verification requirements. Since building a candidate proof may run arbitrary code, a malicious candidate can even alter the statement it is checked against. Recently, Lean 4.35.0 added an outer validation layer (lake check, lake comparator). We present QED_LEAF, a tool that adds further checks on top. It protects the theorem statements, uses fixed tool versions, and allows only approved logical axioms as well as approved compiled code. Its Gate exports the specification before running any candidate code and re-verifies its build outputs afterwards. A decision function, written in Lean, then returns passed, failed or inconclusive; we prove 20 theorems about its decisions. We compared the Gate with lake comparator on 23 test cases (20 attacks, three legitimate candidates); all 69 preregistered predictions held. The Gate rejected or refused every attack and passed all legitimate candidates, one after a profile adjustment. In five cases with valid proofs using compiled code the release profile forbids, all three comparator modes accepted and the Gate rejected. At larger scale, two editions of a Lean formalization of the generalized Riemann Hypothesis for Dirichlet L-functions passed in two and four hours on one node. The Lean formalization of the Riemann Hypothesis (70,418 modules including its imports) passed in 8h39min, without two checks that do not finish at this size (lean4lean and a paranoid replay of all modules). Seven modules were judged only against the exported view of their imports, the view the compiler uses. On 279 variants of 24 core-Lean theorems, a logic-only equivalence check recognized all 96 rewordings and accepted none of the 93 Lean-refuted variants. These pilot counts are descriptive.",
+  "categories": [
+    "cs.LO",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LO",
+  "published": "2026-12-10T23:46:20Z",
+  "updated": "2026-12-10T23:46:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.17783v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.17783v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.17783v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

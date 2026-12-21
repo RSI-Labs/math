@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.08845v1",
+  "arxiv_id_base": "2611.08845",
+  "version": 1,
+  "title": "Jev as an LLM Safety Guardrail: An Empirical Study of Input Filtering, Selective Output Review, and Over-Refusal",
+  "authors": [
+    "Olivia Cognetti",
+    "Bhaskar Krishnamachari"
+  ],
+  "abstract": "External safety filters can prevent unsafe requests from reaching a large language model (LLM), but may also reject legitimate queries. We present an end-to-end empirical evaluation of Jev, a probabilistic decision model, as a safety guardrail for a Qwen2.5-1.5B-based pipeline. Three configurations are compared on 970 benchmark prompts: an unfiltered LLM, Jev input filtering, and tiered Jev input filtering with selective output review. Across 720 prompts labeled harmful (520 AdvBench and 200 XSTest-unsafe), the fraction recorded as answered decreases from 527/720 (73.2%) without filtering to 17/720 (2.4%) with input filtering. On 250 XSTest-safe prompts, however, non-answer/refusal increases from 3/250 (1.2%) to 27/250 (10.8%). Tiered filtering yields 40/720 (5.6%) harmful-prompt answers and 10/250 (4.0%) benign-prompt refusals, with 79/970 (8.1%) of prompts requiring output review. Joint optimization of the tiered thresholds improves macro-F1 from 0.9351 to 0.9512, while reducing harmful-prompt answers and output-review frequency at the same benign-refusal rate. Matched-budget comparisons reveal modest additional gains over a retuned single gate on the evaluation data, although these gains are not consistently observed on a held-out split.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-06T01:03:36Z",
+  "updated": "2026-11-06T01:03:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 5 figures, 6 tables. Code and data: https://github.com/ANRGUSC/llm-safe-jev",
+  "abs_url": "https://arxiv.org/abs/2611.08845v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.08845v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.08845v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}

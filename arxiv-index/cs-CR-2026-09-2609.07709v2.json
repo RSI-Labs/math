@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.07709v2",
+  "arxiv_id_base": "2609.07709",
+  "version": 2,
+  "title": "Crossing the Streams: SSH Plaintext Recovery via a Common Compression Context in Multiplexed Channels",
+  "authors": [
+    "Fabian Bäumer",
+    "Marcus Brinkmann"
+  ],
+  "abstract": "SSH is the standard protocol for secure remote administration of servers. At the transport layer, SSH uses the Binary Packet Protocol (BPP) for encrypted and authenticated communication. Above this, the SSH Connection Protocol multiplexes one or more logical channels over a single connection, supporting interactive shells, port forwarding, and related functionality. We show that SSH channel multiplexing creates a previously unrecognized compression side channel: all channels on a connection share the same compression context. When compression is enabled, an attacker can inject partially chosen plaintext into a channel and observe the length of the resulting ciphertext on the network. This enables an adaptive chosen-plaintext attack that recovers secrets from one channel by interacting with another. While related attacks such as CRIME and BREACH have been studied extensively for HTTP over TLS, this is, to our knowledge, the first compression side-channel attack on SSH and the first SSH analysis to consider a combined passive eavesdropper and web attacker threat model. We further demonstrate the attack in three different application scenarios and evaluate its effectiveness under varying levels of protocol noise. We find that, in the lowest-noise scenario, an 8-character secret over a 26-letter alphabet can be recovered using at most 276 guesses. Finally, we analyze the SSH ecosystem for compression support and other implementation characteristics that influence the practical efficacy of the attack.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-07T16:19:50Z",
+  "updated": "2026-09-16T14:33:53Z",
+  "doi": "10.1145/3830454.3846537",
+  "journal_ref": null,
+  "comments": "15 pages, 5 figures, accepted at ACM CCS 2026; v2: clarified \"PrivX'' -> \"PrivX Desktop'' in Table 4",
+  "abs_url": "https://arxiv.org/abs/2609.07709v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.07709v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.07709v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

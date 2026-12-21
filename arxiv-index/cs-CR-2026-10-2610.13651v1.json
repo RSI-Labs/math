@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.13651v1",
+  "arxiv_id_base": "2610.13651",
+  "version": 1,
+  "title": "ToFu: Exploiting and Fuzzing the LLM-Orchestrator-Tool Trust Boundary",
+  "authors": [
+    "Md Nazmul Islam Ananto",
+    "Pierre Prevost-Avenel",
+    "Colin Smith",
+    "Kyungtae Kim",
+    "Taegyu Kim",
+    "Arslan Khan"
+  ],
+  "abstract": "Large language models (LLMs) are increasingly deployed as agents that interact with external software through tools, with an orchestration layer translating model outputs into structured tool invocations. This architecture creates an LLM-orchestrator-tool trust boundary where tool semantics may go unenforced and LLM-generated arguments may be incorrectly treated as trusted. We present ToFu, a tool-aware framework that automatically derives semantic security checks for LLM tools from their existing metadata and a CWE-guided sanitizer corpus. ToFu specializes these checks to individual tools and automatically generates fuzzing harnesses and semantic oracles using runtime introspection and outcome sanitization. We evaluated ToFu across 273 MCP servers containing 3405 tools and identified verified bugs corresponding to CWE weakness classes in 343 tools across 118 of the servers. Our findings show that real-world tools frequently fail to enforce their documented input semantics, making it unsafe to treat LLM-generated arguments as trusted.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-09T14:27:32Z",
+  "updated": "2026-10-09T14:27:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "33 pages, 4 figures, 16 tables. Evaluates 273 open-source MCP servers (3405 tools); 253 verified semantic security bugs in 118 servers. Appendices include a case study, a Repeat-After-Me transcript on LangGraph, the full sanitizer corpus, the list of evaluated repositories, and the verbatim LLM prompts",
+  "abs_url": "https://arxiv.org/abs/2610.13651v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.13651v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.13651v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:24Z",
+  "is_verified": "not_verified_yet"
+}

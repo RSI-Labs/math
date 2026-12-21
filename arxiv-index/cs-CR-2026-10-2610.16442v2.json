@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.16442v2",
+  "arxiv_id_base": "2610.16442",
+  "version": 2,
+  "title": "Revisiting Fast Tendermint: An Agreement Violation and Two Repairs",
+  "authors": [
+    "Alejandro Ranchal-Pedrosa"
+  ],
+  "abstract": "Fast Tendermint can decide after one proposal and one round of precommits. Its first specification let a validator skip the round that held the evidence of a possible decision: just one Byzantine equivocating (or two without) could cause a disagreement. We reported the agreement violation and supplied Patch, the round-change repair adopted in the revised protocol. We show why Patch can preserve round skipping. Too few correct validators can miss the evidence from a decision round to certify a competing value. We give two alternatives. Walk makes validators record evidence and vote before leaving a round, so they can advance as soon as a quorum arrives. Justify puts the evidence for intervening rounds in the proposal and also removes the proposer's wait. We prove agreement and validity under asynchrony and termination under partial synchrony. The paper also gives conditions for advancing on a smaller certificate, bounds the number of precommits needed to cover intervening rounds, and proves prefix agreement for a chained version of Walk.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-10-12T09:08:33Z",
+  "updated": "2026-11-25T18:36:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.16442v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.16442v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.16442v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:24Z",
+  "is_verified": "not_verified_yet"
+}

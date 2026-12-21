@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.23774v2",
+  "arxiv_id_base": "2608.23774",
+  "version": 2,
+  "title": "ROBBIN: Rowhammer-Based Backdoor Injection during Inference",
+  "authors": [
+    "Saion K. Roy",
+    "Yufei Wang",
+    "A. Adam Ding",
+    "Yunsi Fei"
+  ],
+  "abstract": "Existing Rowhammer-based inference-time backdoor attacks design their bit-flip strategies purely at the algorithmic level, without accounting for the bit-flips that the underlying DRAM hardware will actually produce. This disconnection between the algorithmic backdoor construction and its hardware realization leads to unreliable attack performance, as collateral bit-flips at unintended locations degrade both the attack success rate (ASR) on triggered inputs and the test accuracy (TA) for normal inputs. Consequently, the performance of such attacks varies significantly across different DRAM devices, as each device presents a unique set of exploitable bit-flip locations. This work presents ROBBIN, a hardware-aware Rowhammer-based backdoor injection attack that integrates the device-specific vulnerability into the backdoor construction process. ROBBIN first characterizes the bit-flip patterns of a target DRAM and uses this information to iteratively select DRAM \\textit{page} mappings for the model weights that would maximize ASR while preserving TA under Rowhammering. By treating every hammering-induced bit-flip as an integral part of the attack design rather than first constructing a hardware-agnostic backdoor and dismissing collateral flips as side effects, ROBBIN produces backdoors that remain robust across devices. Evaluated on ResNet-20 and VGG-16 with CIFAR-10 across three commodity DDR4 chips, ROBBIN consistently achieves close to 90\\% ASR while maintaining TA above 83\\%, demonstrating reliable backdoor efficacy across diverse DRAM devices.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-24T19:09:03Z",
+  "updated": "2026-09-23T17:46:53Z",
+  "doi": "10.1145/3831252.3833993",
+  "journal_ref": null,
+  "comments": "International Conference on Computer-Aided Design (ICCAD) 2026",
+  "abs_url": "https://arxiv.org/abs/2608.23774v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.23774v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.23774v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:27Z",
+  "is_verified": "not_verified_yet"
+}

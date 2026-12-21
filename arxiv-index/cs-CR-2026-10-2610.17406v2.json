@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.17406v2",
+  "arxiv_id_base": "2610.17406",
+  "version": 2,
+  "title": "Fast Forgiving Base64 Decoding with SIMD Instructions",
+  "authors": [
+    "Daniel Lemire"
+  ],
+  "abstract": "On the Internet, we use the Base64 format to represent binary data (e.g., images or cryptographic keys) as text. The ES2026 JavaScript standard, following the WHATWG forgiving-base64 rules, requires decoders to ignore ASCII whitespace while rejecting other non-alphabet characters. Prior SIMD Base64 decoders assume whitespace-free input. We present a block-oriented decoding algorithm that removes whitespace inside the SIMD loop: clean 64-character blocks are decoded directly, while blocks with ignorable characters are compacted into a small stack buffer. We provide implementations for x64 (SSSE3 through AVX-512 VBMI2), ARM NEON, and LoongArch. Our C++ decoder reaches up to 94 GB/s on recent AMD Zen 5 processors. In Node 25, integration of our decoder raises Uint8Array.fromBase64 throughput by up to 6x compared with Node 19. The implementation has been adopted by major browsers and JavaScript runtimes.",
+  "categories": [
+    "cs.DS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-12T21:12:42Z",
+  "updated": "2026-10-14T17:45:11Z",
+  "doi": "10.1145/3859286",
+  "journal_ref": "ACM Transactions on Architecture and Code Optimization 24 (1), article 21, 2027",
+  "comments": "software at https://simdutf.github.io/simdutf/",
+  "abs_url": "https://arxiv.org/abs/2610.17406v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.17406v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.17406v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:27Z",
+  "is_verified": "not_verified_yet"
+}

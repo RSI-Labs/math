@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.24185v1",
+  "arxiv_id_base": "2611.24185",
+  "version": 1,
+  "title": "Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation: Control-Flow Integrity for Agent Skills",
+  "authors": [
+    "Bonan Ruan",
+    "Yuhao Sun",
+    "Jiahao Liu",
+    "Qixiao Lin",
+    "Jian Mao",
+    "Zhenkai Liang"
+  ],
+  "abstract": "Control-flow integrity (CFI) confines a program to a control-flow graph fixed ahead of time. Procedural agent skills move this control flow into prompt text, and a large language model (LLM) agent decides at runtime whether each step runs in its reasoning, a tool call, or a script. The procedure's control skeleton survives, but its enforceability depends on where each step runs. Many violations, such as overwriting a file before validation, use only operations the skill requires, so permission allowlists admit them. A deviating or prompt-injected model can also evade a monitor by regime migration, for example by claiming that a check passed. We present SkillCFI, which carries CFI over to skill-based agents. Its compiler confines LLM interpretation to compile time and derives the agent's instructions and an executable contract from one skill. By a formal enforceability criterion, it enforces obligations whose evidence crosses the tool boundary and rejects a skill whose mandatory obligation leaves nothing to check. A deterministic runtime enforcer admits a tool request only on trusted evidence and refuses unmediated channels such as inline scripts, so admitted traces follow the contract whatever the model proposes. On eight self-written skills, no compiled contract permits more than its source under 24 source mutations. In 770 agent sessions, SkillCFI blocks before dispatch all 240 such violations, which an allowlist admits, and normal tasks complete nearly as often as without it. Listing the next legal steps in a refusal raises recovery from 21% to 65%. Checking takes about 2% of task time, and a compact command form cuts session slowdown from 1.32 times to 1.08 times. None of 53 public skills is accepted as written. The compiler's diagnostics point to interfaces rather than workflows and guided seven into enforceable contracts.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-18T10:26:09Z",
+  "updated": "2026-11-18T10:26:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.24185v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.24185v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.24185v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:06Z",
+  "is_verified": "not_verified_yet"
+}

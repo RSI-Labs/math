@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.29724v1",
+  "arxiv_id_base": "2611.29724",
+  "version": 1,
+  "title": "Quantum-Annealing-Assisted Search-Space Reduction for Large-Scale Shortest-Path Computation",
+  "authors": [
+    "Kasymkhan Khubiyev",
+    "Yaroslav Kholodov",
+    "Alexey Petrenko"
+  ],
+  "abstract": "Computing point-to-point shortest paths in large weighted graphs can require classical algorithms to explore a substantial portion of the graph. We ask whether quadratic unconstrained binary optimization (QUBO) can reduce the work required to return a verified shortest path. For a known set of queries, we select paths that share arcs. For new queries, we select a corridor and test whether any path leaving it could improve the distance found by Dijkstra's algorithm. We also partition the graph into blocks and reuse local paths between their boundaries. We compare path encodings on identical inputs using simulated annealing on classical processors. The comparison of exact block overlays with direct Dijkstra search covered 45 synthetic graphs and the New York road network with 264,346 vertices. The overlay reduced the number of arc inspections in the final search in 97 of 200 graph and block-size combinations. Once endpoint attachment, assembly, and reconstruction were included, every combination took longer per query than direct Dijkstra search. On a separate set of 168 synthetic graphs, tightening the flow penalty increased the fraction of trials returning a verified local optimum within 20,ms from 35.8% to 84.1% under the same annealing schedule and update policy. A cost model for a prepared graph of 16,384 vertices predicts a 1.072x query speedup over a parallel classical overlay if five local problems can be solved accurately in one batch at the assumed service cost. The practical benefit of reduction thus depends on whether savings in the final search cover the cost of obtaining and verifying the local paths.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-22T19:43:11Z",
+  "updated": "2026-11-22T19:43:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "36 pages, 6 figures, 1 table",
+  "abs_url": "https://arxiv.org/abs/2611.29724v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.29724v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.29724v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

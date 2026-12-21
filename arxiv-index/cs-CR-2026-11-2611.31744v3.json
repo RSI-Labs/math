@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.31744v3",
+  "arxiv_id_base": "2611.31744",
+  "version": 3,
+  "title": "Mixed-Initiative Mining of Root-Cause Analyses into Audit Priors for C/C++ Vulnerability Hunting",
+  "authors": [
+    "Yuhei Kawakoya",
+    "Eitaro Shioji",
+    "Yuto Otsuki",
+    "Makoto Iwamura"
+  ],
+  "abstract": "Vulnerability auditing of large C/C++ codebases is constrained by limited review attention. Human auditors and LLM-based agents need operational priors that indicate where to look first and what to suspect, but such priors are rarely available in directly usable form. Rather than proposing a new vulnerability detector, we derive audit-steering artifacts from evidence-backed root-cause analysis (RCA) reports. We introduce two complementary representations: Occurrence Context (OC), a location prior based on file role, function role, and data-structure class; and Vulnerability-Inducing Structural Patterns (VISP), reusable failure-mechanism priors. OC guides where to inspect, while VISP guides what to suspect. On 108 CVEs from Vul4C, OC's parser-based priority ranking, without LLM inference, outperforms generic prioritization baselines with moderate-to-large effect sizes. Packaged as executable SKILLs, OC and VISP form a dual-SKILL workflow that improves audit-relevant broad coverage, defined as match-or-partial findings within ground-truth functions that share the patch's failure mechanism, as assessed by three LLM judges. Across the 108-CVE cohort, dual-SKILL improves function-level broad matches by 5.3 percentage points; gains reach 7.2 points on mid-size projects and 15.0 points on large (1500-4999-line) vulnerable files. These results suggest that RCA-derived priors help direct limited audit attention toward vulnerable code. The agent-coverage evaluation is a single-run operational probe, with one run per commit, characterizing the direction and scale of the effect rather than its precise magnitude.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-24T00:56:32Z",
+  "updated": "2026-12-04T02:40:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at SynSec 2026 (Track 2)",
+  "abs_url": "https://arxiv.org/abs/2611.31744v3",
+  "pdf_url": "https://arxiv.org/pdf/2611.31744v3.pdf",
+  "html_url": "https://arxiv.org/abs/2611.31744v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:28Z",
+  "is_verified": "not_verified_yet"
+}

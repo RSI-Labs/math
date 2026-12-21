@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.25735v4",
+  "arxiv_id_base": "2608.25735",
+  "version": 4,
+  "title": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+  "authors": [
+    "Peichun Hua",
+    "Danyang Chen",
+    "Junan Zhang",
+    "Haifeng Sun",
+    "Jingyu Wang",
+    "Diwen Xue",
+    "Mingyu Li",
+    "Yunming Xiao"
+  ],
+  "abstract": "Hosted retrieval-augmented generation (RAG) and semantic search let users query proprietary corpora under two competing requirements: hiding each query and selection while revealing only the k authorized documents. Existing cryptographic protocols either incur full-corpus overhead per query or sacrifice retrieval quality through coarse clustering. We present Truffle, a single-provider private dense-retrieval protocol that decouples coarse candidate filtering from exact cryptographic scoring. Truffle trains a learned binary hash filter and protects each released query code with pure directional metric differential privacy (DP), pointing the provider to a compact, high-recall shortlist. The provider runs exact, ciphertext-simulatable packed homomorphic scoring over only that shortlist while streaming encrypted payloads, and the user opens at most k documents via active-secure k-out-of-K oblivious key transfer. Across five zero-shot BEIR corpora (25K-5.4M documents), Truffle retains 98.8-100% of full-corpus ranking quality without DP and 97% under pure metric DP. Protected retrieval completes in 0.12-0.58 s, adds under 10% to a 128-token Qwen3-32B RAG pipeline on 2.68M passages, and achieves an order-of-magnitude speedup over prior private-retrieval protocols at million scale. Against embedding-inversion, attribute-inference, and candidate-set attacks, Truffle substantially mitigates leakage relative to continuous embeddings while formally bounding per-query payload access. Our code is publicly available at https://github.com/sarendis56/Truffle.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.IR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-26T12:46:36Z",
+  "updated": "2026-12-10T07:55:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted and to appear at USENIX Security 2027. Extended version (29 pages)",
+  "abs_url": "https://arxiv.org/abs/2608.25735v4",
+  "pdf_url": "https://arxiv.org/pdf/2608.25735v4.pdf",
+  "html_url": "https://arxiv.org/abs/2608.25735v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

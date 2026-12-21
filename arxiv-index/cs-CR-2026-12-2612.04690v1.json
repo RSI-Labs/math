@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.04690v1",
+  "arxiv_id_base": "2612.04690",
+  "version": 1,
+  "title": "FlowNet: A Verifiable, Population-Scale Liquid-Democracy Tally over an $O(n)$ Byzantine-Fault-Tolerant Core",
+  "authors": [
+    "Christopher J. Jackett"
+  ],
+  "abstract": "Liquid democracy lets each voter delegate their vote transitively, through a chain of trusted peers. Running such a vote at population scale on Byzantine-fault-tolerant (BFT) infrastructure raises the question of whether delegation weight should help decide the consensus quorum, which risks handing it to whoever accumulates the most weight. Existing designs either trust a tallier or recompute the tally in the clear, and none give a succinct proof that a tally of millions of voters is correct. We present FlowNet, a permissioned BFT protocol that carries a verifiable tally of transitive delegation. To our knowledge, it is the first to combine such a tally with a BFT core, a quorum that ignores delegation weight and O(n) communication. Against a static Byzantine adversary corrupting fewer than a third of the validators under partial synchrony, its goals are commit safety, a publicly verifiable tally and a quorum that delegated weight cannot buy. Our evaluation found that such weight largely cannot decide a quorum safely, so FlowNet's quorum counts validators and never reads delegation weight, a separation we call the hard decouple. A coalition holding half the seats and nearly all the delegated weight would command 0.909 of the quorum's authorising power if weight counted, but under the hard decouple it commands only its share of the seats, 0.500. The tally travels as data over a conventional BFT core whose communication stays close to O(n) in simulation, and whose commit safety is argued in general and model-checked exhaustively at the smallest Byzantine-tolerant size. A Nova folding prover proved a one-million-voter tally in about 100 core-hours, and anyone with the published commitments can check it in about 1 s, under the standard assumption for deep recursive proofs. Our results suggest that delegation belongs outside the consensus quorum, verified in a layer above it.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-02T22:19:25Z",
+  "updated": "2026-12-02T22:19:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "46 pages, 5 figures, 1 table",
+  "abs_url": "https://arxiv.org/abs/2612.04690v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.04690v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.04690v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

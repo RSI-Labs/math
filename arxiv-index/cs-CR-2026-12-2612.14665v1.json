@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.14665v1",
+  "arxiv_id_base": "2612.14665",
+  "version": 1,
+  "title": "pqc-mlir: Performance-Portable Compilation of Post-Quantum Cryptography Across CPU Architectures",
+  "authors": [
+    "Hsuan-Yun Hung",
+    "Jenq-Kuen Lee",
+    "Jia-Hui Su"
+  ],
+  "abstract": "Fast implementations of standardized post-quantum cryptography rely heavily on architecture-specific optimizations, making performance portability difficult to achieve. We present pqc-mlir, an MLIR-based compiler that generates high-performance implementations of ML-KEM and ML-DSA for RISC-V, x86-64, and AArch64 from a unified algorithmic description. Four domain-specific dialects preserve cryptographic semantics across algorithm expansion, module-lattice sampling, polynomial arithmetic, and SHA-3 computation. These abstractions enable both kernel-level and cross-kernel optimizations, including bound-aware modular arithmetic, vectorized rejection sampling, cost-driven Keccak batching, row-wise hashing, and sparse polynomial multiplication. A shared vector lowering framework targets RVV, AVX2, AVX-512, and NEON, complemented by target-specific configurations and generated Keccak assembly. Across 90 benchmark cases on five platform configurations, pqc-mlir achieves lower median execution times than liboqs 0.16.0 in all measured cases, with relative execution times ranging from 0.25 to 0.97 times the baseline. Compared with standalone builds of the native implementations bundled in liboqs 0.16.0, the generated code achieves lower median execution times in 86 of 90 cases. The proposed optimizations provide geometric-mean speedups of 2.0-4.9 times over scalar lowering with LLVM auto-vectorization enabled. Differential testing confirms output agreement with liboqs for all six parameter sets on the tested inputs. These results demonstrate the potential of domain-specific compilation to achieve performance portability for post-quantum cryptography. The current system is a performance-oriented research prototype; side-channel security and formal implementation assurance remain outside the scope of this work.",
+  "categories": [
+    "cs.PL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-12-09T09:48:58Z",
+  "updated": "2026-12-09T09:48:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 5 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2612.14665v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.14665v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.14665v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

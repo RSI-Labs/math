@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.11506v2",
+  "arxiv_id_base": "2611.11506",
+  "version": 2,
+  "title": "On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)",
+  "authors": [
+    "Brijesh Dongol"
+  ],
+  "abstract": "An LLM agent that reads untrusted content, such as an email or a web page, may follow instructions hidden in it. Noninterference is too strong for such agents: a useful agent lets untrusted content influence what it does, and it may disclose the user's data by design. Declassification needs a release policy written for each task. We instead state security relative to a reference agent, which runs the same plan under the same runtime monitor with a model that never obeys untrusted content. An agent is relatively secure if every leak it has is a leak the reference already has. Relative security comes from the study of speculative execution, and our framework, PlanTERS, instantiates it for agents. PlanTERS has a small agent language in which the attacker chooses how the model follows instructions, a composition of agents with runtime monitors, and attacker models that differ in what they observe. Our main result is a fence theorem. A fence revokes the tools that an injection can call at the first untrusted read and never grants them back. With a fence, every plan is relatively secure at the event level, where the attacker sees the messages it receives. The theorem covers every model behaviour in which each injection is a single call and the model obeys on a schedule fixed in advance. It holds on finite runs and, with a fairness condition, on possibly infinite runs. We prove or refute relative security for agents with fences, budgets, approvals, loops and dual LLMs, in Isabelle/HOL.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-08T17:20:48Z",
+  "updated": "2026-12-04T14:36:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.11506v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.11506v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.11506v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

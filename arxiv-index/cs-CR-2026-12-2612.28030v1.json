@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.28030v1",
+  "arxiv_id_base": "2612.28030",
+  "version": 1,
+  "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+  "authors": [
+    "Quanchen Zou",
+    "Guojun Li",
+    "Haowen Dai",
+    "Guangyuan Dong",
+    "Lei Wei",
+    "Zonghao Ying",
+    "Wenzhuo Xu",
+    "Deyue Zhang",
+    "Dongdong Yang",
+    "Xiangzheng Zhang"
+  ],
+  "abstract": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive tendency to preserve in-context reasoning schemas can dominate its post-training refusal priors. To systematically expose and evaluate this vulnerability, we introduce Adversarial Chain-of-Thought (\\tool{}), a single-query, zero-iteration black-box jailbreak framework that steers the target model's conditional generation through in-context reasoning trajectories. Because aligned models refuse to produce unsafe intermediate logic natively, \\tool{} decouples trajectory synthesis from target execution by employing an unaligned open-weight auxiliary model offline to elicit explicit, causally coherent reasoning paths for semantically proximate proxy tasks. Structured as few-shot adversarial demonstrations, these trajectories bias the target model's conditional generation toward extending the demonstrated reasoning pattern and producing the prohibited output rather than triggering default refusals. Extensive evaluations across six frontier open-weight and proprietary LLMs on HarmBench and StrongREJECT demonstrate that \\tool{} achieves an average Attack Success Rate (ASR) of 90.57\\% on HarmBench and 89.56\\% on StrongREJECT (90.06\\% overall), substantially outperforming existing baselines and remaining resilient against token-, prompt-, classifier-, and demonstration-level defenses. Our findings reveal an alignment granularity mismatch between zero-shot refusal training and trajectory-based inference, underscoring the urgent need for reasoning-aware safety defenses.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-17T06:45:46Z",
+  "updated": "2026-12-17T06:45:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.28030v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.28030v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.28030v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

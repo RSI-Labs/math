@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.06791v1",
+  "arxiv_id_base": "2609.06791",
+  "version": 1,
+  "title": "Efficient Hardware Information-Flow Tracking for Pre-Silicon Security Testing",
+  "authors": [
+    "Yu-Wei Fan",
+    "Yuheng Yang",
+    "Christine Guo",
+    "SooHyuk Cho",
+    "Thomas Bourgeat",
+    "Mengjia Yan",
+    "Sharad Malik"
+  ],
+  "abstract": "Register-Transfer Level (RTL) simulation is widely used to test hardware before it is fabricated. To allow testing for security related information flow properties, such as confidentiality and integrity, taint logic can be automatically added to the design to track how information flows through it. However, taint logic instrumented by the state-of-the-art, such as CellIFT, makes simulation-based testing prohibitively expensive: On our evaluation of Mega-BOOM (136K cells), it increases the instrumented design to 5.81x the original cell count and causes a 143.72x simulation slowdown. The taint logic could be simplified to improve simulation speed, but it will inevitably trade off its precision. This lightweight, imprecise taint logic will introduce false positives and may eventually result in even more overhead to check these false positives. This paper explores the research question of where precision is actually needed in the design to overcome the overhead of false positives. It presents CEGAR-T, a framework that automatically synthesizes taint logic that minimizes the taint-logic instrumentation overhead while guaranteeing no false positives (relative to the precise CellIFT baseline). We have implemented CEGAR-T and evaluated it on the safe instruction set problem for timing side-channel security across open-source RISC-V cores. Over all evaluated cores, CEGAR-T reduces both instrumentation and simulation overhead, in geometric-mean, from 5.64x to 1.42x and from 34.65x to 1.79x, respectively, without compromising the precision benefit of the CellIFT baseline.",
+  "categories": [
+    "cs.CR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-06T19:18:59Z",
+  "updated": "2026-09-06T19:18:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.06791v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.06791v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.06791v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:39Z",
+  "is_verified": "not_verified_yet"
+}

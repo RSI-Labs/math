@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.25817v1",
+  "arxiv_id_base": "2608.25817",
+  "version": 1,
+  "title": "SkillShield: Prompt-Space Security Skills for LLM Coding Agents",
+  "authors": [
+    "Xiaodong Wu",
+    "Zhimin Zhao",
+    "Qi Li",
+    "Xiangman Li",
+    "Yu Shi",
+    "Bram Adams",
+    "Jianbing Ni"
+  ],
+  "abstract": "A coding agent edits files and executes shell commands with its developer's privileges, allowing malicious requests to translate directly into harmful actions or functional malware. Existing defenses have complementary limitations: weight-level alignment is unavailable to API-only deployers, whereas input filters and execution-boundary monitors require auxiliary classification or checking components along the agent's trajectory. We therefore introduce SkillShield, a system-prompt defense that synthesizes security skills offline from known attacks or recorded agent failures. These skills are injected into the system prompt at session start and remain active throughout the tool-use loop. Unlike a reference monitor, they protect the system by defining the security policies the model should follow during execution. Due to the limited system-prompt space, we examine three fixed-budget provisioning scopes: all-classes, with one skill covering all threat classes, per-bundle, with one skill targeting a related subset, and per-class, with one skill dedicated to a single known class and used as the upper-bound reference. None requires runtime request classification or routing. Across six large language models on RedCode, the default all-classes skill reduces malware-generation severity from 3.37 to 0.58 and achieves a 43.6% execution attack success rate, comparable to Llama Guard 3's 42.7% without its separate 8B classifier. The per-bundle and class-fixed per-class settings further reduce this rate to 36.2% and 14.5%, respectively. Under two non-adaptive jailbreak families, SkillShield continues to outperform all baselines on malware generation. Across 731 benign task descriptions, SkillShield yields a mean safety-refusal rate of 0.14%. These results demonstrate the potential of prompt-space security skills to prevent harmful actions and malware generation for LLM coding agents.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-26T14:00:11Z",
+  "updated": "2026-08-26T14:00:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.25817v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.25817v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.25817v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

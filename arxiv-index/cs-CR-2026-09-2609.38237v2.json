@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.38237v2",
+  "arxiv_id_base": "2609.38237",
+  "version": 2,
+  "title": "A Trust Ledger and an Execution Check for CPG-Based C-to-Lean 4 Autoformalization: Separating Declined from Silently Incorrect Translations",
+  "authors": [
+    "Ishan K Singavarapu",
+    "Manish Bhatt"
+  ],
+  "abstract": "Verifying large C codebases requires translating them into formally checkable semantics, but most autoformalization work reports a single aggregate success rate that conflates two different failure modes: code the translator declined to handle and code the translator translated incorrectly. We present a deterministic code-property-graph (CPG)-based exporter that translates C source into a small Lean~4 core semantics under a three-tier correctness discipline: hole-free, call-closed, and dynamic-hole-risk, that keeps these modes distinct. Applied to a re-export of the SQLite source tree (8{,}602 functions, over 1.5~million AST nodes), the exporter translates 5{,}222 functions (60.7\\%) hole-free, of which only 2{,}134 (24.8\\%) are call-closed, a $2.4\\times$ gap a single rate would hide. Both figures are reported in a full per-construct trust ledger rather than a single score. Our main contribution is methodological: a protocol for separating constructs that are fundamentally unresolvable by whole-program static analysis (such as public API boundaries) from constructs that only look that way. For example, we retracted our own ``impossible'' classification of function-pointer/vtable dispatch after tracing a concrete counterexample in the target codebase. Separately, a search for ``more holes closed'' surfaced a latent silent-wrong-answer bug: a translation that succeeded with an incorrect result rather than declining, a failure mode we argue is more dangerous than any hole, and one a hole-count-only evaluation would never surface.",
+  "categories": [
+    "cs.PL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-09-28T23:26:12Z",
+  "updated": "2026-10-18T22:57:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages",
+  "abs_url": "https://arxiv.org/abs/2609.38237v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.38237v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.38237v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

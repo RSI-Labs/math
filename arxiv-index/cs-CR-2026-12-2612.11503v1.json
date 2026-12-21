@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.11503v1",
+  "arxiv_id_base": "2612.11503",
+  "version": 1,
+  "title": "End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference",
+  "authors": [
+    "Jianqiao Mo",
+    "Alhad Daftardar",
+    "Gaurav Kuwar",
+    "Benedikt Bünz",
+    "Brandon Reagen"
+  ],
+  "abstract": "Zero-knowledge proofs (ZKPs) enable verifiable inference without revealing private model weights, but generating proofs remains orders of magnitude slower than inference. Provers built on the GKR protocol and SumCheck are widely used for large, layered computations. Existing SumCheck accelerators take input tables that are fixed before proving begins. In GKR-based proving, however, key multilinear-extension (MLE) tables combine circuit data with fresh verifier challenges and must be built during proving. Even with accelerated SumCheck, leaving this construction on the CPU limits the proof-system speedup to 2-3x in our evaluated workloads. We present zkInf, a hardware-software co-design for end-to-end GKR-based proving of model inference. zkInf builds the MLE tables on chip for any GKR circuit and integrates all subprotocols required by the inference-proving pipeline on one unified architecture. Because 256-bit challenges expand low-precision model data into wide field elements, building these tables is bound by off-chip traffic. Although the table values depend on runtime challenges, their access patterns are fixed by the circuit. zkInf's compiler exploits this structure: for each part of each layer, it decides whether a challenge-dependent table value is generated on chip, kept on chip for reuse, or streamed from memory. It cuts these off-chip reads by over 80% and nearly halves the GKR table-construction time. In cycle-accurate simulation, a 199 mm$^2$ zkInf proves inference of models from CNNs to 13B-parameter transformers over 1,000x faster end to end than a CPU prover, for example in about one second instead of over 20 minutes for the largest model workload.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2026-12-07T17:06:52Z",
+  "updated": "2026-12-07T17:06:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.11503v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.11503v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.11503v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

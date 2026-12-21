@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.15407v2",
+  "arxiv_id_base": "2608.15407",
+  "version": 2,
+  "title": "Chameleon: An Adaptive AI-Driven Honeypot Architecture Using Threat-Calibrated Particle Swarm Optimization and Semantic Deception Rapidly-Exploring Random Trees",
+  "authors": [
+    "Rohit Swami",
+    "Tushar Singh",
+    "Akash Warde",
+    "Sri Muthu"
+  ],
+  "abstract": "Traditional honeypots share an invariant behavioral profile: a skilled adversary can confirm the presence of a deception environment within a few diagnostic commands, limiting their intelligence value. Commercial deception products (USD 100,000-150,000/year) similarly lack real-time model-driven feedback. Chameleon, an openly distributed adaptive honeypot, addresses both shortcomings. It integrates: a BiLSTM classifier achieving 99.61% accuracy across seven threat categories at ~2 ms CPU latency; a locally deployed Qwen3.5-0.8B model delivering 90% generation accuracy at 4.5 ms latency; and two meta-heuristic engines. Threat-Calibrated PSO (TC-PSO) reshapes swarm inertia and objective amplification in proportion to the classifier's anomaly output, adjusting connection-holding delays in real time. Semantic Deception RRT (S-RRT) evolves deception schemas via exponentially scaled pheromone updates from a language-model severity assessment, with a depth-decay multiplier enforcing a finite memory footprint. A controlled 30-seed benchmark (42-71, identical trajectories and budgets) shows threat-calibrated inertia alone does not improve search over standard PSO on static or dynamic landscapes (p = 0.18); population-diversity mechanisms (GA/ACO) significantly outperform PSO-family optimizers on threat-regime shifts (p < 0.0001, d <= -37). S-RRT's depth-decay delivers a significant memory reduction versus standard RRT (53.1 vs. 119.2 units, p < 0.0001, d = -10.0); its severity-weighted pheromone does not improve raw fitness. Operating cost is ~USD 17/month, a ~490-fold reduction versus commercial alternatives.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.NE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-15T20:30:14Z",
+  "updated": "2026-09-09T13:02:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 7 figures, 2 tables. Under consideration for journal publication. MIT-licensed code and datasets: https://github.com/RohitSwami33/Chameleon-cybersecurity-ml",
+  "abs_url": "https://arxiv.org/abs/2608.15407v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.15407v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.15407v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:19Z",
+  "is_verified": "not_verified_yet"
+}

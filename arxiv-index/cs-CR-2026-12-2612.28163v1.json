@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.28163v1",
+  "arxiv_id_base": "2612.28163",
+  "version": 1,
+  "title": "BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge",
+  "authors": [
+    "Senmao Qi",
+    "Ziqing Lu",
+    "Yifei Zou",
+    "Xuejian Chi",
+    "Yuan Yuan",
+    "Dongxiao Yu"
+  ],
+  "abstract": "Federated fine-tuning with Low-Rank Adaptation (LoRA) enables edge clients to collaboratively adapt large language models without sharing private data, but malicious clients can upload poisoned adapters that weaken global safety alignment. Existing defenses either inspect updates in parameter space, where poisoned and benign updates may overlap under Non-IID heterogeneity and adaptive attacks, or repair safety only after aggregation. We propose BehaveFL, a behavior-aware safety aggregation mechanism that evaluates each adapter by the safety shift it induces before aggregation. Using paired safety probes, BehaveFL measures whether an update increases the model's preference for harmful compliance over safe refusal and rejects high-risk updates. To scale screening, we use a first-order Taylor approximation that computes one shared safety gradient per round and scores all updates via lightweight inner products. We bound the approximation error and give sufficient conditions for ordering preservation and correct filtering. Across two LLMs, IID and Non-IID data, and three poisoning attacks, BehaveFL reduces attack success rate (ASR) from $92.2\\%$ under FedAvg to $2.8\\%$ while maintaining task accuracy. The first-order approximation closely matches exact per-client behavioral screening, with differences of at most $1.0$ percentage point in ASR and $1.1$ percentage points in task accuracy, while achieving up to $29.1\\times$ speedup.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-17T08:25:41Z",
+  "updated": "2026-12-17T08:25:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by IEEE INFOCOM 2027",
+  "abs_url": "https://arxiv.org/abs/2612.28163v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.28163v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.28163v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

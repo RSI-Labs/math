@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.05609v1",
+  "arxiv_id_base": "2612.05609",
+  "version": 1,
+  "title": "SPHENE: Rethinking Oblivious ANN Indexes with Differential Privacy",
+  "authors": [
+    "Xiaoyu Han",
+    "Ke Yi"
+  ],
+  "abstract": "Outsourcing large, sensitive vector datasets to the cloud is a common deployment model for approximate nearest-neighbor (ANN) search. Encryption protects data contents, yet access patterns exposed during index operations can still leak information about the underlying records. To mitigate this leakage, oblivious ANN indexes have been developed. While full obliviousness (FO) enforces input-independent access traces, such protection often comes with substantial overhead. This motivates a relaxation that selectively releases index metadata to guide search toward promising candidates, which improves index efficiency under formal privacy guarantees. We present SPHENE, an ANN index for server-side trusted execution environments (TEEs) that combines differentially private (DP) metadata releases with oblivious record processing, provably achieving differential obliviousness (DO) over TEE-internal and external access patterns. The static inverted-file index uses DPLloyd-based hierarchical partitioning, with DP centroids guiding search over padded posting lists and DP capacities setting scan lengths. Under a fixed lifetime privacy budget, dynamic SPHENE controls noise inflation and expected padding by buffering incoming vectors, reusing geometry between sparse reconstructions, and continually releasing capacities via an adapted Binary Mechanism. On Intel SGX, SPHENE achieves average search speedups of 94.9$\\times$ (static) and 89.9$\\times$ (dynamic) over the FO baseline, with amortized write costs reduced by at least three orders of magnitude.",
+  "categories": [
+    "cs.CR",
+    "cs.DB"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-03T12:51:14Z",
+  "updated": "2026-12-03T12:51:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.05609v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.05609v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.05609v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

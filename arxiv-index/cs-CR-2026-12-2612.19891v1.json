@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.19891v1",
+  "arxiv_id_base": "2612.19891",
+  "version": 1,
+  "title": "Efficient Helper-Assisted Three-Party Sorting for 2-out-of-2 Additive Sharing",
+  "authors": [
+    "Şeyma Selcan Mağara",
+    "Ali Burak Ünal",
+    "Mete Akgün"
+  ],
+  "abstract": "Sorting is a common operation in privacy-preserving data analysis, but existing protocols can be costly for large arrays of 64-bit values, as used in machine learning and analytics. We present an efficient honest-majority three-party sorting protocol with asymmetric roles. Two proxies hold the data as 2-out-of-2 additive shares, while an online helper assists with conversions and permutation operations. The protocol is semi-honest secure and works natively over 64-bit rings, so it fits PPML frameworks that already use additive sharing. Our protocol follows the radix-sort and permutation-composition approach used in prior MPC sorting work, but realizes it in the 2-out-of-2 additive sharing setting with a helper. The main challenge is to hide both the data and the sorting permutation from the helper while keeping the permutation in a compact shared form. We also provide an optional verification layer that checks the correctness of the sorted output. A check of the final output alone is not enough, since a deviating helper could add errors during the sort and learn information about the sorting permutation from them. To prevent this, the proxies check the random bits used in the Boolean-to-arithmetic conversion, shuffle the inputs of the multiplexer and use fresh masks when they compose permutations. We then check the output once in replicated sharing, using existing protocols that are secure against one malicious party. If a party deviates, except with a small probability, the honest parties either get a correct sort or abort, and the deviating party, a proxy or the helper, learns at most one bit per run, namely the result of the final check. Our implementation sorts ten million 64-bit elements, and for 32-bit inputs it needs up to 39% less time than the closest prior work. We evaluate the protocol in three applications: heavy hitters, AUC computation with ties, and kNN inference.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-12T11:50:21Z",
+  "updated": "2026-12-12T11:50:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.19891v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.19891v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.19891v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

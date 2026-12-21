@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.19864v1",
+  "arxiv_id_base": "2611.19864",
+  "version": 1,
+  "title": "Local Order Matters: A Lightweight CPU-Trainable CNN for Website Fingerprinting on Defended Tor Traffic",
+  "authors": [
+    "Puyang Xu",
+    "Zhizhao Wen",
+    "Yifan Jiang",
+    "Chao Wang",
+    "Yusi Gong"
+  ],
+  "abstract": "Website fingerprinting (WF) attacks let a passive adversary infer which site a Tor user visits from the encrypted cell sequence. On undefended traffic, hand-crafted-feature attacks are already near-ceiling, so deep learning offers only a marginal advantage there. We show that the decisive regime is defended traffic: against the FRONT padding defense, which injects dummy cells that corrupt the volume and count features feature attacks rely on, a compact 95,103-parameter 1-D convolutional network trained on the raw cell-direction sequence, on CPU only, stays robust while three implemented direction-only feature baselines degrade. On the closed-world WFlib FRONT set (95 sites), our model reaches 54.2% top-1 accuracy versus 38.5% for the strongest implemented feature baseline (k-FP-style RF), a gain of 15.7 percentage points (3 seeds; seed-0 paired-bootstrap 95% CI [+14.5, +17.0] pp on per-trace correctness, excluding zero). On undefended traffic the CNN reaches 94.1% versus 92.3% for k-FP-style RF. A controlled order-ablation permutes only nonzero traffic cells within each trace, preserving direction counts, retained length, and trailing zero-padding positions while destroying traffic order. This collapses the CNN below every feature baseline (from 54.2% to 7.6%, a 46.6 pp drop), showing that the model depends strongly on order-derived information under FRONT.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-15T08:07:10Z",
+  "updated": "2026-11-15T08:07:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 1 figure. Conference paper submitted to the 11th International Conference on Computer and Information Processing Technology (ISCIPT 2026)",
+  "abs_url": "https://arxiv.org/abs/2611.19864v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.19864v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.19864v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:04Z",
+  "is_verified": "not_verified_yet"
+}

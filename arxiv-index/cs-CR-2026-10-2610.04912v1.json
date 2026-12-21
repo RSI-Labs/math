@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.04912v1",
+  "arxiv_id_base": "2610.04912",
+  "version": 1,
+  "title": "Static Bootstrap Placement for Encrypted Language Model Decoding",
+  "authors": [
+    "Halil Ibrahim Kanpak",
+    "Didem Unat"
+  ],
+  "abstract": "Language models increasingly serve prompts that carry private data, and secure inference under homomorphic encryption lets a client outsource the computation without revealing the prompt. Existing secure inference systems run a forward pass without consuming a token under encryption, and generating text with them requires a client round trip at every generated token. Keeping the loop on the server instead requires selecting and consuming a token under encryption, and placing bootstraps for a loop body that grows with the context. We build AR-HE, which runs the whole loop on the server, selects each token under encryption, retrieves its embedding, and writes it back into the encrypted state. The client sends one prompt and remains offline until the output. One rule places every bootstrap in the run, without search, so the bootstrap cost of a token is a formula in the context length that is known before the run starts. The schedule skips work whose result cannot reach the output, packs bootstraps that share an operand, and keeps the keys and values of past positions in an encrypted cache. With every optimization applied, generating a GPT-2 small token costs 544 seconds on one NVIDIA H100, down from 4715 seconds without optimization. The prompt step before it costs 4630 seconds. The cache alone takes a generated step from 11751 bootstraps to 1072. The formula predicts every step we measured, including steps of a model it was not derived from.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T03:45:03Z",
+  "updated": "2026-10-04T03:45:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 10 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2610.04912v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.04912v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.04912v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

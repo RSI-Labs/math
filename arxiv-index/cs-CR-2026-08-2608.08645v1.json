@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.08645v1",
+  "arxiv_id_base": "2608.08645",
+  "version": 1,
+  "title": "HaloMark: A Spectral Threshold for Embedding-Vector Watermarking under C2PA",
+  "authors": [
+    "Tarun Sharma"
+  ],
+  "abstract": "Foundation-model embeddings are now a primary data asset, but the content-provenance machinery built for images and audio does not transfer to them. C2PA binds to an asset with a stable bit-level or perceptual identity; embeddings have neither, since quantisation, projection, fine-tuning, and windowed averaging reshape them in normal use and break any fixed hash. We present HaloMark, a watermark for embedding vectors cryptographically bound to a C2PA manifest. It composes four standard primitives -- a block-diagonal orthogonal rotation, public whitening, an input-dependent LSH commitment, and a per-vector nonce -- around one protocol change: the producer signs the LSH commitment c into the C2PA sidecar, and the verifier reads c from the manifest instead of recomputing it. Recomputing is fragile under whitening, which flips the commitment bucket on 62% of inputs at cos = 0.96; reading the signed c reduces the verifier's score to T = T_null + beta(A)*epsilon, so security turns on a single scalar beta, which we bound rigorously for linear and non-adaptive attackers and characterise empirically for the adaptive case. We evaluate against an adversary holding polynomially many clean/watermarked pairs under one key with full sidecar visibility, across eight baselines and ten adaptive attackers including denoising-autoencoder removal. The eleven encoders separate at an empirical threshold eff_rank(Sigma)/d ~= 0.19: above it, detection AUROC stays at 0.98 or higher across every in-budget attack on the three encoders we sweep in full, and at 0.965 or higher under single-seed DAE removal on the rest; below it every variant we tested fails. Why the threshold is dimension-uniform is left open. Deployed as a Qdrant admission filter, the verifier runs at 284 us and 24 bytes of sidecar per vector, validated end-to-end against three C2PA reference-SDK bindings.",
+  "categories": [
+    "cs.CR",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-09T11:36:59Z",
+  "updated": "2026-08-09T11:36:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.08645v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.08645v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.08645v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:54Z",
+  "is_verified": "not_verified_yet"
+}

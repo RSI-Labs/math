@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.00641v1",
+  "arxiv_id_base": "2612.00641",
+  "version": 1,
+  "title": "When Should a Delegated Wallet Send Its Second Payment? Measuring EIP-7702 In-Flight Limits Across Ethereum Clients",
+  "authors": [
+    "Suhua Wang",
+    "Ruixin Yu",
+    "Zifan Wang",
+    "Xiaoxin Sun"
+  ],
+  "abstract": "EIP-7702 lets an externally owned account (EOA) delegate its code to a smart contract and recommends at most one pending transaction per delegated account, leaving a wallet's second-payment delay and response unclear. To fill this gap, we combine source analysis, 488 controlled runs across all five major Ethereum execution clients, and passive mainnet data. On Geth's default path, the pool rejects a delegated sender's second payment yet the remote procedure call (RPC) returns its hash; waiting for the local tracker's one-minute recheck yields median delays of 8.5 s to 53 s by phase (~1 s for ordinary senders), persisting across HTTP, peer-to-peer relay and load-balanced RPC nodes. Holding the second payment until the first receipt saves delegated wallets 16.1 s on average at 12 s blocks while costing ordinary wallets 11.7 s; both effects vanish once intents are one block apart. Among current releases, only Geth's default path defers silently: Reth, Nethermind, Erigon, Besu 26.11.2 and Geth without local tracking return explicit errors (succeeding in ~3 s on post-receipt retry), whereas Besu 25.10.0 accepted all 96/96 (88 same-block pairs). Mainnet has delegated same-block pairs, yet public mempool feeds jointly saw none. Wallets should gate by account state (including pending authorizations) and ingress; passive traces cannot estimate prevalence.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-12-01T00:53:11Z",
+  "updated": "2026-12-01T00:53:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 3 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2612.00641v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.00641v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.00641v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

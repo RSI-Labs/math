@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.00413v1",
+  "arxiv_id_base": "2612.00413",
+  "version": 1,
+  "title": "ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers",
+  "authors": [
+    "Saad Kabir Uddin",
+    "Raihan Islam Arnob"
+  ],
+  "abstract": "Networked controllers increasingly receive their sensor readings over general-purpose links that an on-path attacker can tamper with. We study how two independent defense layers - per-message authentication with replay and freshness checks, and a model-based physics detector combining an observer, two-sided CUSUM and a slope invariant - divide the work of detecting sensor spoofing, and whether detection translates into keeping the physical process safe. We build a closed-loop testbed in which a temperature controller regulates a simulated room over MQTT, an attack proxy mounts five attacks (bias, slow ramp, replay, forgery, flooding), and each defense can be switched at runtime. The controller executes the same portable C defense code that the ESP32/FreeRTOS firmware uses, hosted on a PC. In a preliminary single-trial session over the full attack-by-defense matrix, the combined defenses flagged every attack within 0.2 s and held the room within 0.19 °C of its setpoint under bias, ramp, forgery and flooding, against deviations of up to 11.2 °C without defenses. Two results are negative and, we argue, the more instructive: replay was detected but the room still drifted 9 °C, because rejecting stale data leaves the controller blind to a real disturbance; and a legitimate ambient drop triggered the physics detector, whose model-based mitigation then made the deviation eleven times worse. An exhaustive search over the protocol checks also uncovered an incremental-delay attack against a naive freshness rule, which we fix.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-30T21:47:15Z",
+  "updated": "2026-11-30T21:47:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 2 figures, 3 tables. Code: https://github.com/saadkabiruddin/resililoop (tag v1-arxiv)",
+  "abs_url": "https://arxiv.org/abs/2612.00413v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.00413v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.00413v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

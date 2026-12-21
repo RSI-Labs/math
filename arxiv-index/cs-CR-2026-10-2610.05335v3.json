@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.05335v3",
+  "arxiv_id_base": "2610.05335",
+  "version": 3,
+  "title": "Soundness of the GKR Protocol for Sparse-Merkle Updates, with a Machine-Checked Core",
+  "authors": [
+    "Jinwook Kim"
+  ],
+  "abstract": "The GKR soundness theorem bounds the acceptance of a false output claim for a fixed circuit and input. It does not say what the outputs of a compiled circuit mean for that input, and that has to be proved for each family of circuits. For a sparse Merkle tree over a compressing hash, heuristically almost every root admits a valid path for almost any leaf, so the needed statement concerns the witness as well as the claim. We prove per-input soundness for membership, non-membership and update claims, for trees of every depth, in the delegation setting of GKR: the verifier reads the circuit input in the clear and leaves the node hashes to the circuit. Assuming correct hash sub-circuits, every accepted input, honestly encoded or not, determines a valid witness, and the chain constraint cannot be dropped. If the witness read from an input fixed before the challenges is not valid, this verifier accepts with probability at most $\\bigl(s_{\\mathrm{out}}+\\sum_i(8s_i+1)\\bigr)/|\\mathbb{F}|$ for a circuit with $2^{s_{\\mathrm{out}}}$ outputs and $2^{s_i}$ wires read at layer $i$. This covers cube gates for the Poseidon2 S-box and, with $|\\mathbb{F}| = p^4$, circuits over the 31-bit KoalaBear field with challenges from its quartic extension. The implemented node hash, a truncated permutation, is not collision resistant, so the statement that accepted runs for one key and root assert the same leaf assumes position binding of the tree. All our results are proved in the paper. Isabelle/HOL also checks a layer-chain bound, the exactness of the verifier's checks on encoded witnesses in a constraint-level model with abstract hash sub-circuits and, over one field, their composition for claims with no valid witness. All bounds concern the interactive public-coin protocol.",
+  "categories": [
+    "cs.CR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T15:56:51Z",
+  "updated": "2026-11-03T09:57:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "36 pages, 4 figures, 3 tables. v3: new title; the collision-resistance assumption on the node hash is replaced by a position-binding assumption; all results are proved in the paper. Companion paper: arXiv:2610.14849. Software: https://github.com/Oraclizer/statesync-gkr (doi:10.5281/zenodo.23280552)",
+  "abs_url": "https://arxiv.org/abs/2610.05335v3",
+  "pdf_url": "https://arxiv.org/pdf/2610.05335v3.pdf",
+  "html_url": "https://arxiv.org/abs/2610.05335v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

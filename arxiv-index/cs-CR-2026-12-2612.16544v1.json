@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.16544v1",
+  "arxiv_id_base": "2612.16544",
+  "version": 1,
+  "title": "Windows Malware Analysis with Incomplete Evidence: Classifier Transfer Across Binaries, Sandbox Reports and Network Captures",
+  "authors": [
+    "ElMouatez Billah Karbab"
+  ],
+  "abstract": "Malware evidence comes in three parts: the binary file, the behaviour report of a sandbox, and the network traffic (pcap) that the sandbox records. Most detectors use only one of these views, and benign samples are mostly available as binaries only. We map the three views into one shared embedding space, so that a model trained on one view works on the other views. One encoder maps each view, written as text, to a vector. The training puts the three views of a sample close together, puts samples of the same family close together across views, and keeps benign binaries in a region apart from malware. We compare four encoder families: dense, learned sparse, fixed sparse with generalized canonical correlation analysis, and a dense sparse hybrid. We evaluate on 29,654 samples of 40 families with all three views and on 223,793 files with the binary only. A detector trained only on binaries flags 99.6% of malware behaviour reports. A family classifier trained on binaries labels behaviour reports with a micro F1 of 0.920 with the hybrid encoder; the dense encoder gives 0.894 after our training and 0.035 before it. Many sandbox pcaps hold only background traffic; a coverage rule finds them and uses the other views instead. For binaries, a separate static detector raises the F1 to 0.990 at a 1% false-positive threshold. The space also flags unseen families with an AUROC of 0.974. The code, data and models are public and fully reproduce the results: https://github.com/Mouatez/windows-malware-incomplete-evidence.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-10T11:05:51Z",
+  "updated": "2026-12-10T11:05:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to IEEE Transactions on Dependable and Secure Computing",
+  "abs_url": "https://arxiv.org/abs/2612.16544v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16544v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.16544v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

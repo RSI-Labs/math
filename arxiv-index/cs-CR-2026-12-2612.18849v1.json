@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.18849v1",
+  "arxiv_id_base": "2612.18849",
+  "version": 1,
+  "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+  "authors": [
+    "Mansi Krishnakant Modi",
+    "Robert Hortua Leal",
+    "Maryam Tanha",
+    "Hamed Jelodar",
+    "Sajjad Dadkhah"
+  ],
+  "abstract": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as differential privacy, data filtering, or unlearning, which are often infeasible for proprietary or already deployed systems. This leaves a critical gap in real-world protection, as no unified inference-time framework currently detects privacy leakage by jointly monitoring multiple signals during generation. This paper presents Argox, an opensource framework for real-time protection of LLMs through a multi-evaluator council architecture that intercepts and classifies incoming prompts before they reach the target model. The system dispatches each prompt to a heterogeneous council of five independently trained LLMs, which return structured threat assessments that are aggregated through an adaptive consensus mechanism. When inter-model disagreement is high, the system applies outlier-robust filtering; when agreement is strong, it uses confidence-weighted averaging. To support systematic evaluation, we have created a multilingual benchmark dataset of 1,878 prompts spanning six languages, covering adversarial attack families such as model inversion, data exfiltration, jailbreak attempts, and system prompt extraction, alongside balanced benign samples. Experimental results show clear separation between benign and adversarial inputs, with 95.58% benign accuracy and no malicious prompts misclassified as benign. Performance is consistent across six languages, confirming multilingual robustness, while council disagreement in over 60% of prompts supports the need for multi-model aggregation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-11T17:09:46Z",
+  "updated": "2026-12-11T17:09:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted in PST 2026 conference",
+  "abs_url": "https://arxiv.org/abs/2612.18849v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18849v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.18849v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

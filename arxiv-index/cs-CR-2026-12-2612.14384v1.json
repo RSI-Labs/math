@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.14384v1",
+  "arxiv_id_base": "2612.14384",
+  "version": 1,
+  "title": "When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT Source Code",
+  "authors": [
+    "Zhenhao Tian",
+    "Jingwei Feng",
+    "Jianwei Zhuge",
+    "Hetian Shi",
+    "Jingqin Lin",
+    "Shuai Wang",
+    "Yi He"
+  ],
+  "abstract": "IoT devices are widely deployed and expose network-facing services, making firmware vulnerabilities security-critical. Existing static taint analysis tools for IoT primarily operate on firmware binaries, where the semantic gap hinders the precise recovery of sources reachable from externally exposed services and accurate reasoning about source-to-sink flows, leading to both missed vulnerabilities and excessive false positives. We revisit IoT vulnerability discovery from a source-code perspective and present Claris, an agentic framework that shifts detection left into the vendors' development phase. It leverages Large Language Models (LLMs) to resolve hard-to-model semantics--such as complex data structures, boundary-related constraints, and project-specific sanitization logic--and converts them into checkable constraints. To improve precision while preserving recall, Claris introduces two novel mechanisms: (1) backward constraint analysis to verify whether candidate sources are externally reachable, and (2) an LLM-agent-based symbolic verification engine to validate whether candidate taint paths are feasible. We evaluate Claris on 36 real-world firmware codebases (5 vendors, 6 device types) against state-of-the-art research prototypes (e.g., SaTC, FirmAgent), industrial tools (e.g., Semgrep, CodeQL), and frontier LLMs (e.g., Claude-Opus-4.7, Codex-5.5). On a manually validated subset, Claris identifies 707 of 762 ground-truth sources (92.8% recall, 92.9% precision), whereas the best traditional baseline recovers only 349 sources with 35.3% precision, improving the F1 score by 53.0%. Furthermore, Claris confirms 167 real vulnerabilities with 90.3% precision, outperforming baselines (e.g., FirmAgent: 47, OctopusTaint: 28) and SOTA LLMs (e.g., Claude-Opus-4.7: 16, Codex-5.5: 19). Finally, Claris discovers 132 previously unknown vulnerabilities, 38 of which have been assigned CVEs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-09T05:43:22Z",
+  "updated": "2026-12-09T05:43:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.14384v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.14384v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.14384v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

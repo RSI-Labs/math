@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.36153v1",
+  "arxiv_id_base": "2609.36153",
+  "version": 1,
+  "title": "Privacy-Friendly Cohort Determination: Sealed, CSP-Independent In-Browser ML Inference of Professional Segments for Identity-Less Advertising",
+  "authors": [
+    "Om Shankar Tiwari",
+    "Navnit Shukla",
+    "Guanyu Wang",
+    "Akshay Jain"
+  ],
+  "abstract": "B2B advertising targets a viewer's professional attributes (employer size and industry, function, seniority) and has obtained them by matching identities across sites. Safari and Firefox block third-party cookies, Google retired the Privacy Sandbox cohort APIs in 2025, and reverse-IP firmographics decay under remote work. We present SIF (Sealed Inference Frame), which infers coarse professional cohorts on the device and emits only a locally differentially private, taxonomy-coded label into the OpenRTB bid stream, with no cross-site identifier. It rests on a property of the web platform we make precise: a navigated cross-origin iframe is the only way third-party code obtains a policy it controls, so inference runs in WebAssembly even where the publisher's CSP forbids it, and a nested worker served with default-src 'none' gives the model no network. Even a malicious model leaks at most about 5 bits per site per week. Labels pass through a memoised k-ary randomised response keyed to the publisher's first-party identifier, which gives $\\varepsilon$-local differential privacy, defeats averaging, and links requests no better than the identifier already sent. An org-conditional k-anonymity rule suppresses cells, more strictly on corporate networks than at home. Cohorts ride OpenRTB user.data in a LinkedIn-aligned taxonomy, and attribution uses LinkedIn's click-scoped li_fat_id without bridging identities. We report a crawl of CSP deployment on 7,969 top sites and 431 B2B publishers, Heavy-Ad budgets, closed-form privacy-utility trade-offs, a re-identification simulation, and an assessment of which attributes are predictable at all: company type and size are, seniority largely is not. On-device is a design property, not a consent exemption.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-28T19:24:19Z",
+  "updated": "2026-09-28T19:24:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 5 figures, 2 tables. Ancillary code, crawl data and full proofs are included",
+  "abs_url": "https://arxiv.org/abs/2609.36153v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.36153v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.36153v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

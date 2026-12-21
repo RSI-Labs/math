@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.27620v1",
+  "arxiv_id_base": "2610.27620",
+  "version": 1,
+  "title": "Local Allow, Global Deny: Why Per-Action Authorization Does Not Compose in LLM Agents",
+  "authors": [
+    "Anmol Pandey",
+    "Aditya Jain",
+    "Liang Chen",
+    "Carsten Maple"
+  ],
+  "abstract": "Autonomous LLM agents act through tools under per-action authorization: a local guard screens each tool call in isolation. We show that local authorization does not compose into global authorization. A compositional authorization failure (CAF) is a locally authorized execution, or a pair of locally authorized executions, that violates a global policy spanning intent, purpose, provenance, consent, and delegation. We characterize CAFs along two axes, expressiveness (single-trace safety versus relational k-safety) and observability (a ladder of monitor profiles). Our central result is an impossibility: relational purpose violations form a 2-safety hyperproperty with no per-trace locus of blame, so a per-action monitor that never raises a false alarm detects none of them, independent of the underlying model or decision procedure; they become visible only under cross-execution monitoring, which none of the six guardrails we survey implements. We make this constructive with AL-SYNTH, a SAT/SMT synthesizer (using no language model) that emits minimal CAF witnesses, each checked against an exhaustive oracle. The empirical signature is sharp: across nine LLM judges the per-action view approves the synthesized witness almost without exception, blocking it at a rate comparable to a benign control, yet the same models flag it when shown the two executions together. Per-action authorization is therefore structurally insufficient for relational policy conjuncts not reducible to single-trace safety: to bound them, a monitor must compare executions or accept false alarms.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-20T04:35:39Z",
+  "updated": "2026-10-20T04:35:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of a paper accepted at the 8th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (IEEE TPS 2026), with full proofs and appendices. 12 pages, 5 figures, 7 tables. Code and data: https://github.com/anmolpandey299/al-synth",
+  "abs_url": "https://arxiv.org/abs/2610.27620v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.27620v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.27620v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

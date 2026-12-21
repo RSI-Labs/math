@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.35036v1",
+  "arxiv_id_base": "2611.35036",
+  "version": 1,
+  "title": "VULNSEER: Layer-Wise Exploit State Re-expression for Vulnerable-Dependency Exploit Payload Synthesis",
+  "authors": [
+    "Likai Ye",
+    "Jiamou Sun",
+    "Tingting Bi",
+    "Zhenchang Xing",
+    "Lingfeng Bao",
+    "Xiaoxue Ren"
+  ],
+  "abstract": "Modern Java applications widely reuse third-party libraries, but the presence or reachability of a vulnerable dependency does not necessarily imply that the client project is exploitable. Determining exploitability requires synthesizing an entry-side payload that drives a project-side entry function to a vulnerable library sink and satisfies the vulnerability-specific oracle. Existing test migration, state mimicry, and directed fuzzing techniques become less effective on long client-to-library call chains because the vulnerability-triggering condition is often represented by different caller-controllable states across layers and governed by off-chain construction or propagation logic. We present VULNSEER, an LLM-guided exploit state re-expression framework for vulnerable-dependency exploit payload synthesis. VULNSEER derives a sink-level requirement from a library-side exploit sketch, infers layer-wise exploit goals backward from the vulnerable sink to the project-side entry, reorganizes them into a forward execution plan, and uses RL-based exploit-relevant context selection to guide exploit state resolution. The resolved argument and object-state bindings are assembled into an executable payload and validated through instrumented replay. On 269 ground-truth exploitable call chains from 49 Java projects and 32 vulnerabilities, VULNSEER achieves a mean overall success rate of 87.11\\% ($\\pm$0.62\\%), outperforming MAGNETO, VESTA, TRANSFER, and VULEUT, which achieve 58.74\\%, 16.36\\%, 19.70\\%, and 17.84\\%, respectively.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-25T05:46:08Z",
+  "updated": "2026-11-25T05:46:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.35036v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.35036v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.35036v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

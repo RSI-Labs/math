@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.23443v1",
+  "arxiv_id_base": "2607.23443",
+  "version": 1,
+  "title": "Renting the Cracking Machine with a Cost-and-Time Analysis of Exhaustive DES-56 Key Search in the Cloud",
+  "authors": [
+    "Gonzalo Sharif Curi Martínez",
+    "Rodrigo Ramele"
+  ],
+  "abstract": "The Data Encryption Standard (DES), with its 56-bit key, has been considered cryptographically broken since 1998. However, a concrete, reproducible measurement of the cost and time required to perform an exhaustive key search using today's commodity cloud infrastructure has not been widely reported in recent literature. In this paper we present a distributed brute-force system built on AWS EC2 that partitions the $2^{56}$ keyspace across 37 \\texttt{c6i.2xlarge} instances running a C/OpenMP worker, achieving a measured throughput of $2.91$\\,M\\,keys/s per instance (${\\sim}108 \\times 10^6$ keys/s aggregate). We conduct 15 independent trials covering keyspace offsets from $10^6$ to $1.5 \\times 10^{10}$ keys, measuring wall-clock time and monetary cost per trial. For small offsets ($\\leq 10^8$), total time is dominated by AWS instance boot latency (${\\approx}\\;90$\\,s), yielding a mean of $116.8\\pm20.1$\\,s at \\$0.41 per attack. For larger offsets the search time dominates and grows linearly: a key at offset $1.5{\\times}10^{10}$ requires ~${\\approx} \\; 87$ minutes and \\$18. At the measured aggregate throughput of 108\\,M\\,keys/s, exhausting the full $2^{56}$ keyspace with these 37 instances would take ${\\approx} \\; 21$ years; however, because the workload is embarrassingly parallel and cloud capacity is elastic, the same search can be traded for money almost linearly. Extrapolating our measured cost, a complete exhaustive search would cost ${\\approx} \\; \\$1.2$M and, with a sufficiently large fleet, could be completed in about one day. The system is thus practical for bounded-subspace attacks at negligible cost, and full DES exhaustion, while expensive, is firmly within reach of a well-funded attacker using only commodity cloud resources.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-26T03:48:11Z",
+  "updated": "2026-07-26T03:48:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.23443v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.23443v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.23443v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:06Z",
+  "is_verified": "not_verified_yet"
+}

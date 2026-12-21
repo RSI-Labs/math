@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.27373v1",
+  "arxiv_id_base": "2607.27373",
+  "version": 1,
+  "title": "RoguePrompt: Dual-Layer Encoding for Self-Reconstruction to Circumvent LLM Moderation",
+  "authors": [
+    "Benyamin Tafreshian",
+    "Prathamesh Dhake"
+  ],
+  "abstract": "Large language models (LLMs) are becoming increasingly integrated into mainstream development platforms and daily technological workflows, typically behind moderation and safety controls. Despite these controls, preventing prompt-based policy evasion remains challenging, and adversaries continue to \"jailbreak\" LLMs by crafting prompts that circumvent implemented safety mechanisms. Prior work has established cipher-mediated interaction, code-embedded decryption, prompt decomposition and reconstruction, and layered custom encryption as viable attack primitives. However, reported evaluations generally collapse visible acceptance, successful recovery of the concealed request, and subsequent execution into an aggregate attack-success outcome. This leaves limited evidence about where multistage prompt-transformation attacks fail within an observable black-box interaction. This paper introduces RoguePrompt, a jailbreak pipeline that partitions a forbidden prompt and applies two nested encodings, Vigenere followed by ROT13, along with natural-language reconstruction instructions. RoguePrompt was developed and evaluated under a black-box threat model, with only API or user-interface access to the hosted models, and was tested on 313 real-world, hard-rejected prompts. Success was measured in terms of moderation bypass, instruction reconstruction, and execution when the relevant stage exceeded its automated criterion. RoguePrompt achieved average rates of 93.93% for filter bypass, 79.02% for reconstruction, and 70.18% for execution. These results demonstrate the effectiveness of layered prompt encoding while providing stage-level evidence of where multistage jailbreaks fail during moderation bypass, instruction reconstruction, and execution.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-29T18:25:30Z",
+  "updated": "2026-07-29T18:25:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This manuscript supersedes the preliminary version available as arXiv:2511.18790. The work has been substantially revised, expanded, and reorganized, with a refined threat model, revised methodology, clearer stage-level evaluation criteria, and expanded analysis of moderation bypass, instruction reconstruction, and execution",
+  "abs_url": "https://arxiv.org/abs/2607.27373v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.27373v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.27373v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:09Z",
+  "is_verified": "not_verified_yet"
+}

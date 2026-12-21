@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.41870v2",
+  "arxiv_id_base": "2611.41870",
+  "version": 2,
+  "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+  "authors": [
+    "Engin Deniz Alpman",
+    "Hüseyin Oktay Altun"
+  ],
+  "abstract": "Linear probes on frozen language model activations cheaply monitor safety, truthfulness, and prompt injection, yet require retraining across model upgrades. Can read-only probes transfer across models from unlabeled text? Across six models from four families (Qwen, Gemma, Llama 3.1, OLMo 3; 30 pairs), probes mapped via 600-sentence Orthogonal Procrustes rotations retain 94%-99.5% matched native above-chance AUROC on core input-property tasks, beat full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC, and fold into one dot product with negligible memory (16 KB/head). Transfer degrades on behavioral sycophancy (reflecting label disagreement and direction loss), long-context injections, and adaptive evasion. Across four core tasks (hh-rlhf, XSTest, TruthfulQA, MATH-500), two findings stand out. First, zero-hyperparameter mean-shift probes transfer best, matching or beating source-tuned logistic regression. Second, better anchor fit does not aid transfer: whitened, Ridge, Kernel Ridge, and neural maps fit anchors better up to 20,000 sentences yet trail Procrustes because anisotropic shrinkage distorts target directions 3x-7x and lowers mean test SNR. Balanced four-domain anchors lift deepset OOD transfer (+0.10), unlabeled in-domain anchors further raise four-task transfer (+0.02), and multi-source averaging closes 38%-46% of non-ceiling gaps without target labels.",
+  "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-11-30T18:48:34Z",
+  "updated": "2026-12-01T17:51:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: 17 pages (8-page main body, 7 figures, 24 tables). Adds multi-layer global Relative Representations benchmark, four-domain and unlabeled in-domain anchor studies, 1D score-distillation baseline, map-side shrinkage mechanism, unified All-30 extraction, and two-way plus test-item bootstrap checks. Code: https://github.com/RuneLabAI/linear-probe-transfer",
+  "abs_url": "https://arxiv.org/abs/2611.41870v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.41870v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.41870v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

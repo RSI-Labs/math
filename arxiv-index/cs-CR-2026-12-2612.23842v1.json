@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.23842v1",
+  "arxiv_id_base": "2612.23842",
+  "version": 1,
+  "title": "Contention Leakage Behind Cache-Aware LLM Routers",
+  "authors": [
+    "Mahdi Alizadeh",
+    "Mohammadali Khodabandehlou",
+    "Amirmahdi Namjoo",
+    "Mengyuan Li",
+    "Bhaskar Krishnamachari",
+    "Ramesh Govindan"
+  ],
+  "abstract": "Large LLM inference clusters use routers to distribute requests and steer them to replicas that can reuse cached prefixes. These placement decisions affect tenant isolation because requests can contend on a shared replica even when salts separate their cached state. We present RouteLeak, a framework that separately tests salt forwarding, replica placement, and timing leakage. Across five open-source routers, cache salting reduced cache-hit identification to near chance. Contention still revealed victim activity behind three routers that matched on text alone. In a controlled comparison, a namespace-aware routing key reduced identification of the victim's prefix from 100\\% to 12\\% (10\\% guessing). Our tests found implementation bugs, including dropped chat salts and missing fields in routing keys.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T06:29:25Z",
+  "updated": "2026-12-15T06:29:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.23842v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23842v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.23842v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

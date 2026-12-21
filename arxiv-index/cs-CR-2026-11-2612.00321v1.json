@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.00321v1",
+  "arxiv_id_base": "2612.00321",
+  "version": 1,
+  "title": "CU on the Other Side: Breaking the 5G Control/User Plane Boundary",
+  "authors": [
+    "Sotiris Michaelides",
+    "Jan-Frederik Nieburg",
+    "Christopher Zeise",
+    "Martin Henze"
+  ],
+  "abstract": "The disaggregation and virtualization of the 5G radio access network allow operators to distribute base-station functions and scale them independently. However, this exposes previously internal communication over standardized interfaces and places network functions on shared cloud infrastructure. Among them, the Central Unit-Control Plane (CU-CP) is the function most likely to be hosted in the cloud, where weak workload isolation and misconfiguration make its compromise a realistic threat. In this paper, we investigate the security implications of a compromised CU-CP abusing its authority over the E1 and F1-C interfaces. We apply STRIDE threat modeling to every E1 and F1-C procedure involving the CU-CP and limit the attacker to specification-conformant messages. We identify 92 security findings (51 on F1-C and 41 on E1) and implement and validate 17 attacks in an open-source 5G testbed. Our results show that, with only a compromised CU-CP, an attacker can deny service to a single user device or an entire cell. More crucially, if the network is not properly segmented, the malicious CU-CP can break the control/user plane boundary and intercept, decrypt, and modify user traffic in both directions, even with user-plane ciphering and integrity protection enabled. Even with strict plane segmentation, a radio relay on the victim's path can decrypt and modify traffic using keys disclosed by the compromised CU-CP.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-30T20:34:24Z",
+  "updated": "2026-11-30T20:34:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.00321v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.00321v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.00321v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

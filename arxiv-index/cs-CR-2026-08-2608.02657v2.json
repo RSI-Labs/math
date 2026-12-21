@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2608.02657v2",
+  "arxiv_id_base": "2608.02657",
+  "version": 2,
+  "title": "Your Agentic LLMs Secretly Encode Indirect Prompt-Injection Exposure in Hidden States",
+  "authors": [
+    "Jianshuo Dong",
+    "Yiming Liu",
+    "Maosen Zhang",
+    "Nan Deng",
+    "Peng Xu",
+    "Xiaoping Zhang",
+    "Tianwei Zhang",
+    "Jie Zhang",
+    "Han Qiu"
+  ],
+  "abstract": "Agentic LLMs are vulnerable to indirect prompt injection (IPI) attacks, e.g., malicious side-tasks hidden in external tool results. While many efforts have sought to address this threat, little is known about the internals of agentic LLMs when they are exposed to IPI attacks. For simplicity, we refer to this condition as IPI exposure. In this paper, we study IPI exposure from three perspectives. (1) Probing: Across eight models, including the 753B-parameter GLM-5.2 and the 2.8T-parameter Kimi-K3, simple linear probes trained on pre-generation hidden states can predict LLMs' IPI exposure. These probes achieve 0.90+ AUROC on unseen attacks, agent instructions, and task suites; they remain robustly predictive under adaptive attacks and in cross-lingual settings. (2) Defense: We reveal and diagnose a knowledge-action gap: post-trained LLMs encode signals predictive of IPI exposure, yet do not reliably bind these signals to safe agentic actions. We therefore introduce a probe-gated reasoning-based defense to bridge this gap at test time. On difficult AgentDojo settings, it substantially reduces attack success rate, e.g., from 34.6% to 0% on Qwen3.5-27B, and better preserves clean-task utility than the baselines. (3) Explanation: We introduce an analysis framework that identifies natural-language explanations strongly correlated with probe-captured signals. The resulting profiles differ across models: latent signals can align with either direct IPI-exposure sensing or indirect operational cues. Code is available at https://github.com/jianshuod/IPI-exposure-signal.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-01T12:00:33Z",
+  "updated": "2026-08-24T05:25:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2. Compared to v1, we include the Kimi-K3 model's results and conduct a series of new experiments on understanding probe generalization",
+  "abs_url": "https://arxiv.org/abs/2608.02657v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.02657v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.02657v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:17Z",
+  "is_verified": "not_verified_yet"
+}

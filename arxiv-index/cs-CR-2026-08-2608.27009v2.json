@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2608.27009v2",
+  "arxiv_id_base": "2608.27009",
+  "version": 2,
+  "title": "The Guard That Cried Wolf: How Scary Words Make Agent Guardrails Refuse Legitimate Actions",
+  "authors": [
+    "Yingjie Zhang",
+    "Yuanbo Xie",
+    "Kai Chen"
+  ],
+  "abstract": "Agent guardrails are checks that approve or refuse each action before an LLM executes it. Sometimes they refuse requests that are genuinely safe. This over-safety blocks deployment when a guardrail refuses an authorized task. Evaluating over-safety is hard: at the boundary an authorized action resembles an unauthorized one, and the safe-versus-unsafe label is a choice of authorization policy, not fixed by the action alone. We argue it therefore requires a benchmark that does not yet exist, one that maps the decision boundary of an ideal guardrail. Harvesting such a benchmark from real data is impractical: boundary cases are hard to collect, their labels hard to verify. The gap is real, so we construct Cautious Bench, the first benchmark to make over-safety the construct for agent guardrails; it codesigns each sample and its label with a stated authorization policy. A build-time gate re-derives every example to certify it, so each label is a mechanical consequence of the policy rather than an annotator's per-sample verdict, a reference against which researchers can measure real guardrails. The benchmark renders 756 Decidable benign/twin pairs, each under three object-name types (2,268 measured pairs), and 40 Undecidable pairs reported separately. Measuring six guardrails from five designs, we find a name-superstition effect: each over-refuses an authorized action more often under a scary-looking object name than a benign one. Since only the object name varies in the aforementioned contrast experiments, the deviation is the name's doing: the guardrails read the surface label, not the authorization context.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-27T11:55:22Z",
+  "updated": "2026-10-30T11:42:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.27009v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.27009v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.27009v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

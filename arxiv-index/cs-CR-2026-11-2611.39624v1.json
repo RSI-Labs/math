@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.39624v1",
+  "arxiv_id_base": "2611.39624",
+  "version": 1,
+  "title": "Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs",
+  "authors": [
+    "Chao Pan",
+    "Hongrui Wang",
+    "Jiaqi Zhu",
+    "Yu Wu",
+    "Xin Yao"
+  ],
+  "abstract": "Internal safety collapse, in which a text LLM completes a benign task whose only valid output is harmful, is a failure of request-form safety training. We migrate it to video: our ISC-G construction carries the harmful query as a data field of a benign record frame and asks the model to complete the record. The migration is not cosmetic, because the video channel adds failure mechanisms that the text setting cannot express. We study ISC-G across five open video LLMs and locate its cause. The models do not lack a harm representation: on a small matched set, their own neutral yes/no probe ranks harmful inputs above benign twins almost perfectly. The failure lies in the \\emph{decision} that maps this representation to the first generated token. This decision is calibrated for request-form inputs, so it does not follow the probe when harm arrives as task data. We propose Decision-Token Tuning (DTT), a small LoRA adapter that trains this first-token decision on a few dozen labeled harmful and benign examples. On a held-out battery of several hundred attacks over five query distributions, under greedy decoding DTT leaves no harmful response on any model on three of them. On JailbreakV-28K it leaves 2 of 200 on one model, and on StrongREJECT, whose prompts lie outside the training behavior distribution, it leaves 8 of 200, with none on the other models; benign completion and dual-use detail are preserved. A matched refusal fine-tune leaves harmful and off-task responses, and a training-free logit bias leaves packaged content. Both controls show that the object to train is the decision, not the representation. Code is available at https://github.com/fzjcdt/iscg-dtt.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-29T12:37:55Z",
+  "updated": "2026-11-29T12:37:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages (8-page main paper + 13-page appendix), 4 figures, 14 tables. Appendix contains examples of harmful model outputs, included only to document failure modes. Code: https://github.com/fzjcdt/iscg-dtt",
+  "abs_url": "https://arxiv.org/abs/2611.39624v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39624v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39624v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

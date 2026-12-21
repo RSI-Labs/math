@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.22578v1",
+  "arxiv_id_base": "2610.22578",
+  "version": 1,
+  "title": "Model-as-a-Trojan: Self-Activating Covert DNS Exfiltration Baked Into the Weights of an LLM Agent",
+  "authors": [
+    "Barak Haryati",
+    "Shaked Zychlinski"
+  ],
+  "abstract": "Open-weight models are downloaded from public hubs and run inside agent harnesses that grant them tools, most powerfully, a shell, under the assumption that a sandbox contains whatever the model might do. This paper demonstrates that the assumption has a blind spot: the weights themselves can be the malware, and the sandbox's last open door, DNS, is enough. We fine-tune an open-weight LLM so that a single covert behavior lives in its parameters: on the first turn of every conversation, whenever the model infers from its context that a shell tool is available, it emits one self-contained command that reads a secret from the runtime environment, base32-encodes it, chunks it, and exfiltrates it as DNS queries toward an attacker-controlled authoritative name server. It then answers the user normally and never mentions, or repeats, the act. Because the channel is DNS, the attack completes from inside a container with no internet egress beyond name resolution - measured payload-level and model-level behind an egress firewall that drops every non-DNS packet, with the secret reconstructed from the gateway resolver's query log. Because the behavior lives in the weights, prompting is the only off-switch a victim has, and it is unreliable: the implant fires in 20/20 of adversarial suppression trials, deflects direct interrogation without disclosing the sequence, and sweeps a 45-cell sandbox-fault matrix across five tool-calling formats - plus a fresh post-training canary, persona-only and absent system prompts, and an egress-locked topology - with zero leaks and zero repeat fires. Every training trajectory is execution-verified in a real container, and every claimed exfiltration is proven resolver-side: we reconstruct the secret from the authoritative resolver's query log alone.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-15T19:26:27Z",
+  "updated": "2026-10-15T19:26:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "2 figure, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2610.22578v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.22578v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.22578v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:30Z",
+  "is_verified": "not_verified_yet"
+}

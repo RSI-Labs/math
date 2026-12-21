@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.01058v1",
+  "arxiv_id_base": "2610.01058",
+  "version": 1,
+  "title": "MOMAT: Mixture of Multiple Atlases for Low-Power Jailbreak Defense of Quantized LLMs",
+  "authors": [
+    "Boyang Li",
+    "Bingyu Shen",
+    "Weihao Hong",
+    "Zhiyuan Jiang",
+    "Xinlei Guan",
+    "Yan Ma",
+    "Miles Q. Li",
+    "Yi Sheng",
+    "Ruiyang Qin"
+  ],
+  "abstract": "Quantized large language models are increasingly deployed on edge devices for their low latency and energy efficiency. However, model quantization weakens alignment safeguards, leaving qLLMs (quantized large language models) highly vulnerable to jailbreak attacks. To address this challenge, we present MOMAT (Mixture of Multiple Atlases), a hardware-enhanced safety framework that combines structured knowledge retrieval with low-power defense acceleration. Each atlas represents a semantic cluster of harmful or benign sample sets and policy templates, enabling domain-localized Retrieval-Augmented Generation guarding that mitigates the curse of dimensionality and the resulting semantic sparsity problem in large, heterogeneous safety databases. MOMAT retrieves top-$k$ similarity features from all atlases for each prompt and evaluates them using a lightweight MoE (Mixture of Experts) detector, while a CiM (Compute-in-Memory)-accelerated similarity engine performs fast, low-power atlas-local retrieval. MOMAT's CiM-based retrieval accelerates a 100-query batch from 15,052.44 ms to 3,207.21 ns (a $4.69 \\times 10^6\\times$ speedup) and reduces energy from $8.1 \\times 10^7$ $μ$J to 3.32 $μ$J, yielding an approximately $2.5 \\times 10^5\\times$ energy reduction over DRAM-based (Raspberry Pi) baselines. Red-team evaluations across standard benchmarks show that MOMAT matches the defense performance of state-of-the-art methods while avoiding benign overkill and providing substantial efficiency gains, demonstrating that CiM-based modular defenses can make edge-deployed qLLMs both safer and more energy-efficient. We will release the full 223.2k-sample dataset to foster future research.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-01T04:55:41Z",
+  "updated": "2026-10-01T04:55:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 13 figures",
+  "abs_url": "https://arxiv.org/abs/2610.01058v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.01058v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.01058v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

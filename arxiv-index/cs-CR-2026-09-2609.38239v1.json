@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.38239v1",
+  "arxiv_id_base": "2609.38239",
+  "version": 1,
+  "title": "Inference-Layer Security: Defending Against Adversarial Inference and Infrastructure Abuse",
+  "authors": [
+    "Keifer Lee"
+  ],
+  "abstract": "A Technical Report: Operating a large language model (LLM) as a service requires more than inference infrastructure: the provider must also defend against adversarial interactions that seek to exploit the service, including jailbreaking for harmful use, sophisticated denial of service, and distillation attacks. We study this problem at the inference layer, using a hypothetical frontier lab, Five Elements Inc., as a running example. Because no public labelled dataset of adversarial LLM usage exists, we introduce a structural causal model (SCM) that generates a realistically grounded, labelled dataset of user-sessions, with coordinated multi-account campaigns, platform feedback, and three tiers of label observability. On this dataset we train a practical gradient-boosted detector that classifies each user-session as benign or malicious and, if malicious, by attack type. Against oracle labels the detector very nearly solves the binary task (AUPRC $0.993$), yet against the operational labels a real Trust & Safety team would hold, the same model scores an AUPRC of only $0.313$: the detector is more accurate than the labels used to evaluate it. For attack-type attribution, a naive argmax is dominated by the $98\\%$ benign prior (macro-F1 $0.295$), whereas a simple thresholded decision engine raises macro-F1 to $0.489$ without sacrificing accuracy. The dataset is publicly released.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-29T01:55:16Z",
+  "updated": "2026-09-29T01:55:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "A Technical Report",
+  "abs_url": "https://arxiv.org/abs/2609.38239v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.38239v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.38239v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

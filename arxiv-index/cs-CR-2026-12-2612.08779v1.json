@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.08779v1",
+  "arxiv_id_base": "2612.08779",
+  "version": 1,
+  "title": "ConfAuto: Securing GUI Agent Interaction on Untrusted Mobile Hosts",
+  "authors": [
+    "Bo Yang",
+    "Jingzhou Zhu",
+    "Yuheng Jin",
+    "Ji Zhang",
+    "Rong Fan",
+    "Fengyuan Xu",
+    "Sheng Zhong"
+  ],
+  "abstract": "Mobile GUI agents automate existing applications, but a compromised host can silently inspect or manipulate the interaction on which GUI automation depends. We present ConfAuto, a system that protects full mobile GUI interaction with unmodified applications while enabling users to review and correct execution throughout automation. ConfAuto enforces a protection boundary built on Arm CCA Realms and derived from application dependencies and direct user interaction, covering the complete Android GUI environment and its exclusively assigned devices. The assigned GPU drives the display and accelerates protected on-device AI inference while applications remain visible and interactive during automation. However, assigning devices exclusively is not sufficient on a shared PCIe hierarchy, where configuration updates can still violate isolation across devices. We preserve this isolation in trusted firmware by validating how each update affects other devices and atomically committing accepted updates. Complex device management remains in the untrusted host, keeping the trusted computing base for this enforcement small. Our security analysis establishes the confidentiality and integrity of application state and GUI interaction against a compromised host and malicious Realms. We implement a QEMU prototype for security validation and a Raspberry Pi 5 prototype to evaluate end-to-end functionality and performance. Experiments show that ConfAuto enforces device isolation, preserves compatibility with unmodified applications, and incurs modest runtime overhead. Through enterprise workflow case studies, we demonstrate that ConfAuto enables end-to-end GUI automation using existing graphical interfaces and backends.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T11:01:54Z",
+  "updated": "2026-12-05T11:01:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.08779v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08779v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.08779v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

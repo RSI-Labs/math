@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2609.24164v1",
+  "arxiv_id_base": "2609.24164",
+  "version": 1,
+  "title": "KEVGraph: Exploitation-Aware Dependency Vulnerability Remediation",
+  "authors": [
+    "Daniel Okumu Omondi"
+  ],
+  "abstract": "Dependency scanning tools surface hundreds of vulnerabilities but provide no exploitation-aware ordering, leaving practitioners to decide which upgrades to perform first with no principled guidance. The dominant practice, ordering by CVSS severity, is structurally misaligned with active exploitation: in our npm corpus, 186 non-KEV vulnerabilities carry CVSS scores greater than 8, all outranking three CISA Known Exploited Vulnerability (KEV)-listed packages and causing CVSS-first tools to defer the first actively exploited fix by 17 upgrade actions. KEVGraph is an eight-stage pipeline that frames remediation as a KEV-aware set-cover problem: it constructs per-repository dependency graphs from lockfiles, joins them against OSV and the CISA KEV catalogue, and produces a minimum-cardinality upgrade plan ordered to eliminate actively exploited vulnerabilities as early as possible via exact Integer Linear Programming (ILP) or a KEV-aware greedy algorithm. Evaluated on 924 real-world npm repositories (1,046 vulnerabilities, 5 KEV-listed), the ILP planner achieves AUCCKEV = 0.997 versus a random-baseline mean of 0.663 (95 percent CI [0.519, 0.831], n = 30), resolves the first KEV vulnerability at plan step 1, and requires only 417 upgrade actions, 15.9 percent fewer than the random mean of 495.4. CVSS-first and Dependabot-style ordering are strictly dominated: they defer the first KEV fix to step 18 while requiring more actions (419 and 421, respectively). The framework generalises: Maven (1,200 repos) achieves AUCCKEV = 0.988 versus random mean 0.486; PyPI (300 repos) achieves AUCCKEV = 1.000. Each plan is accompanied by a machine-verifiable certificate enabling automated compliance verification under CISA BOD 22-01.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-21T06:33:10Z",
+  "updated": "2026-09-21T06:33:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2609.24164v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.24164v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.24164v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:57Z",
+  "is_verified": "not_verified_yet"
+}

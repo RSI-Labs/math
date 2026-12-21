@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.23787v2",
+  "arxiv_id_base": "2607.23787",
+  "version": 2,
+  "title": "Bitcoin Mempool Linearization",
+  "authors": [
+    "Arman Mollakhani",
+    "Pieter Wuille",
+    "Dongning Guo"
+  ],
+  "abstract": "In the Bitcoin system, transactions arrive continuously at miners' mempools and await inclusion in future blocks. Every non-coinbase transaction must spend one or more unspent outputs created by previous transactions, inducing dependency constraints among transactions in the mempool. At the same time, miners are economically incentivized to prioritize transactions with higher fee rates, measured as transaction fee per unit size. This paper formulates the mempool linearization problem: given a set of transactions with associated fees, sizes, and dependency relationships, compute a dependency-respecting transaction ordering that maximizes fee-rate efficiency while supporting efficient updates as the mempool evolves dynamically. The problem is characterized through a partition of transactions into disjoint dependency-respecting subsets ordered by decreasing aggregate fee rate, together with an equivalent linear programming formulation. Motivated by structural properties of basic feasible solutions in the simplex method, a new algorithm called spanning forest linearization (SFL) is developed. Operating directly on the transaction dependency graph, SFL iteratively merges and splits chunks of transactions to refine a global ordering, and is guaranteed to terminate at an optimal solution. Evaluation on both synthetic and real-world Bitcoin mempool data shows that SFL consistently computes optimal linearizations with substantially lower runtime than competing approaches, including a method based on the parametric preflow algorithm of Gallo, Grigoriadis, and Tarjan. These results indicate that SFL provides a practical and scalable framework for transaction prioritization by decentralized miners in large and rapidly evolving mempools. SFL has also been incorporated into the Bitcoin Core codebase for transaction cluster linearization.",
+  "categories": [
+    "cs.DS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-26T18:04:28Z",
+  "updated": "2026-08-15T01:20:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.23787v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.23787v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.23787v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:06Z",
+  "is_verified": "not_verified_yet"
+}

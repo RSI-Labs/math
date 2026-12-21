@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.36530v1",
+  "arxiv_id_base": "2611.36530",
+  "version": 1,
+  "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+  "authors": [
+    "Aravinda Kashyap",
+    "Basavesh Ammanaghatta Shivakumar",
+    "Danfeng Yao",
+    "Peng Gao"
+  ],
+  "abstract": "Large language model (LLM) agents are increasingly deployed to orchestrate complex workflows, autonomously invoking tools that interact with filesystems, network services, and execution environments. This autonomy exposes agents to indirect prompt injection (IPI): adversaries embed malicious instructions in retrieved content, requiring no access to the user or the model. Existing defenses operate at the model or application layer, above the execution boundary where injected instructions are actually carried out, leaving no enforcement point between the compromised agent and the host. We present Argus, a runtime defense for LLM agents that operates at the kernel layer using eBPF, and attaches to an existing agent process at deployment time without source code changes. Argus anchors enforcement to the session intent captured and correlates it against syscall-level behavior via a data-provenance correlation engine. Prior enforcement approaches terminate the agent session on detection and discard the user's task entirely. Argus instead introduces a contain-and-continue mechanism that isolates and terminates only the offending subprocess, then returns structured feedback that lets the agent autonomously replan and safely complete the intended task, escalating to full session termination only if a bounded per-session retry budget is exhausted. We introduce ORBIT, a benchmark that evaluates OS-level defenses with live agents, real shell execution, and kernel-level syscall ground truth, spanning nine attack suites over 126 attack and 43 benign runs. Our evaluations across frontier models show that Argus consistently reduces attack success rate with a mean blocking DSR of 74.1% while preserving agent utility on benign tasks, establishing kernel-layer enforcement as a practical and model-agnostic defense primitive for deployed agents. (Abridged)",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-26T18:34:15Z",
+  "updated": "2026-11-26T18:34:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 6 figures, 7 tables",
+  "abs_url": "https://arxiv.org/abs/2611.36530v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36530v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.36530v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

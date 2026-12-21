@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.12859v1",
+  "arxiv_id_base": "2608.12859",
+  "version": 1,
+  "title": "Dissecting Software Graphs: Structural Insights for Driver-Guided Fuzzing",
+  "authors": [
+    "Baihong Chen",
+    "Hua Ming",
+    "Weifeng Pan",
+    "Tian Xie",
+    "Haipeng Cai",
+    "Wen Li"
+  ],
+  "abstract": "Many software systems expose multiple execution modes through command-line options, subcommands, and configuration flags. For such programs, fuzzing depends on both mutated inputs and the invoked mode. Yet evaluations still focus on coverage and bug counts, leaving unclear how execution modes partition, overlap, and miss software structure, and how these differences affect effectiveness. We present an empirical study of software structure under multi-driver fuzzing. We propose a structural abstraction that uses a static call graph as a shared backbone and projects driver-specific dynamic coverage onto it to derive driver-induced subgraphs. Based on this abstraction, we develop a four-phase methodology for backbone construction, fuzzing and profiling, graph-based analysis, and research-question-driven evaluation. We apply it to 27 OSS-Fuzz-derived C/C++ projects, spanning 43 executables and 854 driver configurations. Under the same total budget, multi-driver fuzzing outperforms the best single-driver baseline, increasing covered call-graph nodes by 27.9% and CFG-edge coverage by 73.5%, and revealing 11 unique bugs and abnormal behaviors largely missed by single-driver fuzzing. However, driver contributions are uneven, subgraphs differ substantially in cohesion, fragmentation, modularity, overlap, and residual under-exploration follows recurring regimes rather than a homogeneous tail. These results show that multi-driver fuzzing is fundamentally a structural exploration problem.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-08-13T06:06:04Z",
+  "updated": "2026-08-13T06:06:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.12859v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.12859v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.12859v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

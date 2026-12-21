@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.16403v1",
+  "arxiv_id_base": "2609.16403",
+  "version": 1,
+  "title": "Implementing a White-Box Undetectable Backdoor for Random Fourier Features",
+  "authors": [
+    "Michael Collins",
+    "Jada Cumberland",
+    "Brianne Dunn",
+    "Ross Gore",
+    "Samuel Jackson",
+    "Sachin Shetty"
+  ],
+  "abstract": "Goldwasser et al. showed that undetectable backdoors can be planted in machine learning models trained with the Random Fourier Features (RFF) algorithm, under a hardness assumption tied to the Continuous Learning With Errors (CLWE) problem. Under standard cryptographic assumptions, even a full white-box audit of a model's weights cannot detect this class of backdoor. The construction is stated in terms of cryptographic reductions and probabilistic lemmas, without a reference implementation, and relies on secondary machinery such as the Sparse Gaussian Pancakes distribution and a homogeneous CLWE conditional density. Its realizability in ordinary numerical code is not obvious from the paper alone. This paper implements the white-box CLWE-RFF backdoor construction end to end using only numpy and scipy, to test whether this threat is realizable with commodity scientific-computing tools or requires specialized cryptographic infrastructure. We give two samplers for the core $GP_d(b_k)$ distribution. The first is a rejection-sampling proxy. The second is an exact closed-form sampler derived from the homogeneous CLWE density and verified against its own analytic form. Using this implementation, we run statistical indistinguishability tests, covering both weight-space and functional black-box comparisons. We find no evidence of detectable difference between backdoored and clean models across a range of sparsity ratios $ρ= d_{\\text{sparse}}/D$. We report which parts of the construction were straightforward to realize, which required derivation not spelled out in the paper. We also highlight which parts we did not attempt to reproduce, including the underlying lattice hardness reduction. We see this work as a contribution to understanding the practical realizability of the Goldwasser white-box CLWE core, not as a new theoretical result.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-14T22:18:30Z",
+  "updated": "2026-09-14T22:18:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 4 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2609.16403v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.16403v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.16403v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:51Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.20815v1",
+  "arxiv_id_base": "2612.20815",
+  "version": 1,
+  "title": "PATRONUS: Decoupling RISC-V Confidential VMs from the Hypervisor via Secure Domain Resource Management",
+  "authors": [
+    "Kun Lu",
+    "Fengwei Zhang"
+  ],
+  "abstract": "The Confidential Virtual Machine (CVM) provides an isolation framework that enables cloud tenants to securely access cloud services, even when the hypervisor is untrusted or potentially compromised. However, the hypervisor can introduce attack primitives, such as interrupt injection or the abuse of address-space identifiers (ASIDs), since runtime resources remain under its control. In this paper, we present PATRONUS, a RISC-V CVM framework that relocates runtime resource management into CVM domains through hardware-software co-design. Specifically, each CVM is encapsulated within a secure domain with isolated resources and paired with a dedicated domain-visor, which manages the CVM's resources and handles vmexit events. This approach enables fully independent runtime resource management, eliminating reliance on the hypervisor. We also design a CVM-aware interrupt controller to ensure that interrupts are isolated and directed to the appropriate CVM, preventing any cross-domain interference. To support secure domain management, we introduce a Domain Switch Table that separates an isolation layer from a runtime layer to defend against malicious exploitation of the security monitor. We implement the PATRONUS prototype on an open-source RISC-V processor, and our evaluation shows only approximately 8% overhead compared to KVM, while mitigating ten known attack primitives.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-13T14:33:58Z",
+  "updated": "2026-12-13T14:33:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 16 figures, conference",
+  "abs_url": "https://arxiv.org/abs/2612.20815v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.20815v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.20815v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

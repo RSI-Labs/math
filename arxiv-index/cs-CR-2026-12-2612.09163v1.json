@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.09163v1",
+  "arxiv_id_base": "2612.09163",
+  "version": 1,
+  "title": "Auditing Privacy Leakage in Tabular Foundation Model Embeddings",
+  "authors": [
+    "Xun Wang",
+    "Adam Dziedzic",
+    "Michael Backes",
+    "Franziska Boenisch"
+  ],
+  "abstract": "Tabular Foundation Models (TabFMs) produce context-aware embeddings that are increasingly stored, shared, and reused for retrieval, clustering, and cross-institutional data exchange. These embeddings are often treated as privacy-preserving substitutes for raw tabular records, yet their attribute-level information content remains poorly understood. We present a systematic privacy audit of TabFM embeddings: given an embedding and varying amounts of side information, how accurately can sensitive attributes be recovered? We introduce Cascade Probing, a sequential probing method that measures recoverability while accounting for inter-attribute dependencies, significantly outperforming joint probing and optimization-based inversion baselines. Across four TabFMs (TabPFN, TabDPT, Mitra, TabICL) and ten datasets, we find that even without any side information, 65--95% of sensitive attributes can be recovered from embeddings alone. More critically, recoverability exhibits a Privacy Cliff: revealing a single known attribute sharply increases the recoverability of all remaining attributes. This phenomenon generalizes across model architectures and diverse domains, and is not eliminated by standard embedding transformations including noise injection, PCA, and knowledge distillation. These findings suggest that we need more formal privacy techniques for protecting sensitive information inside TabFM embeddings. Our code is available at https://github.com/sprintml/PrivacyCliff.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T20:38:02Z",
+  "updated": "2026-12-05T20:38:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at NeurIPS 2026. 39 pages including references and appendices",
+  "abs_url": "https://arxiv.org/abs/2612.09163v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09163v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09163v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

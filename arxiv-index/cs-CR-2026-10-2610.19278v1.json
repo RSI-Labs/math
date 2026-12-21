@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.19278v1",
+  "arxiv_id_base": "2610.19278",
+  "version": 1,
+  "title": "TrackShield: An Efficient Runtime Defense Against Availability Attacks on High-Performance Real-Time Multi-Object Tracking",
+  "authors": [
+    "Zonghua Gu",
+    "Julian Singh-Smith",
+    "Junlin Liao",
+    "Di Liu"
+  ],
+  "abstract": "High-performance camera-based perception pipelines must sustain per-frame real-time budgets on resource-constrained embedded GPU platforms. Availability attacks such as SlowTrack inflate the persistent state of multi-object trackers: data-association workload accumulates across frames, so per-frame latency increases and drives the pipeline past its deadline. Detector- and NMS-layer defenses do not directly control this persistent tracker-side resource. We present TrackShield, a lightweight runtime resource-management layer that protects the tracker at the point where attack-induced workload accumulates. TrackShield combines low-overhead anomaly monitoring with staged birth capping, pruning of young or weakly matched tracks, and per-stage association-input admission control. Its hard admission guard provides a deterministic bound on admitted association workload, independently of the heuristic monitor. On a Jetson AGX Orin, TrackShield reduces attacked tracking-stage latency from $139.90$ to $6.27$\\,ms and whole-pipeline P99 latency from $190.9$ to $48.8$\\,ms, at a benign MOTA cost of $1.06$ points. As an availability defense, TrackShield focuses on keeping the tracker responsive under attack instead of recovering the full tracking accuracy degraded by adversarial detections.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-13T22:54:28Z",
+  "updated": "2026-10-13T22:54:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.19278v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.19278v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.19278v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:27Z",
+  "is_verified": "not_verified_yet"
+}

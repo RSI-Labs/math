@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.13965v1",
+  "arxiv_id_base": "2607.13965",
+  "version": 1,
+  "title": "ProfMalPlus: Agent-Coordinated Detection of Malicious NPM Packages via Static-Dynamic Analysis Synergy",
+  "authors": [
+    "Yiheng Huang",
+    "Zhijia Zhao",
+    "Bihuan Chen",
+    "Susheng Wu",
+    "Zhuotong Zhou",
+    "Yiheng Cao",
+    "Kun Hu",
+    "Xin Hu",
+    "Xin Peng"
+  ],
+  "abstract": "Open source software is vulnerable to supply-chain attacks through transitive dependencies, especially malicious code injected into NPM packages. Existing detectors often inadequately model obfuscated behavior, overlook JavaScript's object-centric features, poorly coordinate static and dynamic analysis, and lose semantic information during behavior abstraction. We propose ProfMalPlus, a malicious NPM package detector combining object-sensitive behavior graphs with coordinated LLM reasoning over annotated code slices. It identifies installation commands and entry files, then constructs graphs capturing sensitive APIs, third-party calls, and unresolved calls. From these graphs, ProfMalPlus extracts security-relevant slices and adds inline static analysis evidence. Local judge agents independently assess each slice. Self-consistency consolidates repeated judgements to reduce LLM variance, while a global judge synthesizes their reports into an entry-level verdict. For undetermined cases, a router selects either third-party enrichment, which adds registry derived module and method semantics, or dynamic augmentation, which executes the package in a sandbox to resolve runtime dependent behavior. The enriched evidence is fed back for reassessment. Finally, a localization agent reports malicious code snippets with explanations. ProfMalPlus achieves a 98.1% F1-score, outperforming state-of-the-art detectors by 3.5% to 52.6%. It also identified 597 previously unknown malicious packages, all confirmed and removed from NPM.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-07-15T15:52:11Z",
+  "updated": "2026-07-15T15:52:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.13965v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.13965v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.13965v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:53Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.26013v1",
+  "arxiv_id_base": "2610.26013",
+  "version": 1,
+  "title": "SpanGuard: Decoupling Instruction Localization from Authorization for Lightweight IPI Defense",
+  "authors": [
+    "Yinxiang Wang",
+    "Zehua Ma",
+    "Kejiang Chen",
+    "Weiming Zhang",
+    "Han Fang"
+  ],
+  "abstract": "LLM-based guardrails are effective against indirect prompt injection (IPI), but their performance depends heavily on model capability: as the guardrail model becomes smaller or weaker, detection degrades substantially. This raises a natural question: can we retain strong IPI defense while relying only on a small LLM? To understand why, we revisit what an LLM guardrail actually does. Detecting IPI requires simultaneously locating potentially injected instructions within heterogeneous tool outputs and judging whether they are authorized by the user's request. We find that the difficulty for small models arises largely from satisfying both requirements jointly, rather than from either subproblem alone. This suggests a different path to lightweight defense: explicitly decoupling localization from decision-making. In particular, localization needs no strong language-model reasoning, since injected instructions are often semantically discontinuous with their surrounding content and can be partitioned into local regions via lightweight unsupervised segmentation. Once the observation is partitioned this way, the remaining authorization check becomes a localized judgment that a small LLM can handle. Building on this insight, we design a lightweight IPI guardrail that performs attack-agnostic localization followed by block-level authorization judgment with a small language model. By separating where to look from what to decide, our approach substantially reduces the capability required of the guardrail model while preserving strong defense performance. Empirically, our guardrail achieves a 0.32% attack success rate with negligible loss in benign utility while remaining effective with substantially smaller models. These results show that strong IPI defense need not rely on strong LLMs when localization and decision-making are explicitly decoupled.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-19T08:36:20Z",
+  "updated": "2026-10-19T08:36:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 4 figures; Under Review",
+  "abs_url": "https://arxiv.org/abs/2610.26013v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.26013v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.26013v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:33Z",
+  "is_verified": "not_verified_yet"
+}

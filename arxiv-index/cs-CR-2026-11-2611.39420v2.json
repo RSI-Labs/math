@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.39420v2",
+  "arxiv_id_base": "2611.39420",
+  "version": 2,
+  "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+  "authors": [
+    "Shimeng Yang",
+    "Changjian Zhou",
+    "Chuan Qin",
+    "Junfeng Fang",
+    "Anchen Ni",
+    "Bin Yan",
+    "Senchang Hu"
+  ],
+  "abstract": "Coding agents use auto mode to delegate some approval decisions to permission checkers, reducing the need for repeated user confirmation. Permission checkers determine whether actions are authorized based on user requests and context. However, natural language requests often do not fully specify the scope of authorization. We evaluate three widely used coding agents (Claude Code, Codex, and Qwen Code) on DevOps and prompt injection benchmarks, recording their actions and the corresponding approval decisions throughout task execution. We then re-evaluate the recorded actions to separately assess the effects of model capability, available information, and explicit authorization rules on approval decisions. The results show that, under the original user requests, the three permission checkers incorrectly approve 54%-93% of out-of-scope actions. Neither stronger models nor additional context consistently reduces these miss rates. Further analysis shows that 132 of the 143 out-of-scope actions violate authorization rules that are absent from both user requests and tool outputs. Adding these authorization rules to the user requests reduces the miss rates for these 132 actions from 67%-92% to 8%-26%, while also reducing false-block rates for authorized actions. Once the authorization scope is explicit, providing tool outputs and target attributes further reduces miss rates. Moreover, when complete tasks are rerun with explicit authorization rules, none of the three agents proposes any out-of-scope actions. Taken together, these results suggest that reliable automatic approval requires clearly defined permissions, accurate identification of action targets, and approval decisions that consistently follow authorization rules.",
+  "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-11-29T07:29:07Z",
+  "updated": "2026-12-17T12:51:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the AAAI 2027 Workshop on LLM Agents Under Threat in Cyberspace",
+  "abs_url": "https://arxiv.org/abs/2611.39420v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.39420v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39420v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

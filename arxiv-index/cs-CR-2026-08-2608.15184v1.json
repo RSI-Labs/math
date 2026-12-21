@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.15184v1",
+  "arxiv_id_base": "2608.15184",
+  "version": 1,
+  "title": "Pre-Model Representation Failures in GNN-Based Smart Contract Vulnerability Detection",
+  "authors": [
+    "Birindwa Prisca Hondi",
+    "Chinoso Philip Nwishienyi",
+    "Charity Wanja Mwaura",
+    "Alia Teto",
+    "Jema David Ndibwile"
+  ],
+  "abstract": "This paper is a failure analysis of the representation layer underlying GNN-based smart contract vulnerability detectors. These systems convert source code into graphs before any learning takes place; if the graph fails to capture the code's semantics, no model improvement can compensate. We investigate GNNSCVulDetector and identify four failures. First, structurally different contracts produce byte-for-byte identical graphs, constituting a concrete evasion attack. Second, graph construction is governed by a hardcoded 47-entry variable whitelist (including one duplicate entry), which constrains what the extractor can recognise. As a consequence, identical vulnerabilities with different variable names produce inconsistent graphs, graph quality degrades as naming diverges from the whitelist, and when no entry matches the pipeline produces structural output not grounded in source variables. Third, the C node (the graph element representing the external caller that triggers a reentrancy attack) is absent from even the most canonical vulnerable contract in the literature. Fourth, a controlled experiment confirms this as a direct misclassification: a fully exploitable contract is labelled safe because the C -> W edge is never constructed. All four failures are demonstrated experimentally. Current accuracy figures in the literature are measured under conditions that do not expose these failures. We demonstrate one confirmed case of misclassification caused directly by a representation-layer failure; the prevalence of such failures in real-world contract populations remains an open empirical question.",
+  "categories": [
+    "cs.CR",
+    "cs.CC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-15T11:54:45Z",
+  "updated": "2026-08-15T11:54:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 5 Tables, 4 Listings",
+  "abs_url": "https://arxiv.org/abs/2608.15184v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.15184v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.15184v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:19Z",
+  "is_verified": "not_verified_yet"
+}

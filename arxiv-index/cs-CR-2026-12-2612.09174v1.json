@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.09174v1",
+  "arxiv_id_base": "2612.09174",
+  "version": 1,
+  "title": "Nomenclator: Compiled Homophonic Ciphers for Confidential LLM Requests",
+  "authors": [
+    "Yan Lin",
+    "Daizong Liu",
+    "Zhongliang Guo"
+  ],
+  "abstract": "Requests to hosted LLM APIs become plaintext once TLS terminates, in the relays, gateways, logs and caches that serve them. Where the endpoint decrypts, encrypting requests to it suffices. We study endpoints that host a customized model but run no client code, where the goal is a per-user, ideally per-request cipher the model reads directly. Vocabulary obfuscation offers one, yet every permutation key leaks content to observers that read code statistics, leakage grows with a key's traffic, and each key needs training or a model transform, so keys live long. Nomenclator gives each frequent word many codes and compiles the key into the model's token tables, so it reads and writes ciphertext with no training and every request can carry its own key. We prove that, under stated serving conditions, a per-request key shows any observer only lengths, framing and which codes repeat. Under the same attacks, including an adaptive one that trains a decoder on the observer's own encryptions, Nomenclator leaks less than AlienLM at the same key lifetime, far less with per-request keys, also end to end in one serving system with real responses. It keeps most of the plaintext utility across families and sizes.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T20:57:47Z",
+  "updated": "2026-12-05T20:57:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "preprint",
+  "abs_url": "https://arxiv.org/abs/2612.09174v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09174v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09174v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

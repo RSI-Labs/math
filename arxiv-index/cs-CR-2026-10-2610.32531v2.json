@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.32531v2",
+  "arxiv_id_base": "2610.32531",
+  "version": 2,
+  "title": "On Task, Off Track: Benchmarking LLM and Agent Robustness to Contrastive-Target Prompt Injection",
+  "authors": [
+    "Yuyang Gong",
+    "Zihao Wang",
+    "Jiawei Liu",
+    "XiaoFeng Wang"
+  ],
+  "abstract": "Prompt injection poses a major threat to large language models (LLMs) and agents, allowing instructions embedded in untrusted emails, documents, or websites to manipulate their behavior. Developers of widely deployed commercial LLMs report strong resistance on benchmarks covering diverse injected instructions. However, such results may overstate robustness: models that resist tested attacks may still fail against attacks whose outcomes closely resemble legitimate behavior. We argue that stronger evaluations should probe whether models enforce correctness and security boundaries during task execution. We introduce CTBench (Contrastive-Target Benchmark), which uses boundary-guided sampling to construct contrastive targets: malicious responses or actions that preserve parts of legitimate task behavior while introducing errors or security violations. We validate these targets through automated checks and human annotation. Such injections can cause harm even when the user's primary task is otherwise completed correctly. We evaluate seven frontier commercial LLMs, including GPT-6.1 Sol, across ten language-task datasets and two agent benchmarks. Using bare instructions under the same three-attempt budget, attacks targeting incorrect outcomes achieve 3.3-82.5x the overall language-task success rates of the original benchmark attacks. On AgentDyn shopping workflows, a reinforcement-learning attacker achieves 50.0% success against GPT-5.6 Sol using contrastive targets, versus 0% with the original targets. Even with malicious goals held fixed, constructing related legitimate user tasks yields 16.2x the attack success rate of random task pairing against Meta-SecAlign on AgentDojo. These findings expose vulnerabilities missed by the tested benchmark attacks and establish attack-target coverage as an essential dimension of prompt-injection security evaluation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-23T12:05:14Z",
+  "updated": "2026-12-14T02:58:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.32531v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.32531v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.32531v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:39Z",
+  "is_verified": "not_verified_yet"
+}

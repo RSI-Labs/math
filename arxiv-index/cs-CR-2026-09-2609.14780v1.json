@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.14780v1",
+  "arxiv_id_base": "2609.14780",
+  "version": 1,
+  "title": "The Stochastic Deputy: Structural Tenant Isolation for Tool-Using LLM Agents",
+  "authors": [
+    "Mirza Samad Ahmed Baig",
+    "Syeda Anshrah Gillani",
+    "Asher Ali",
+    "Muhammad Hamzah Siddiqui"
+  ],
+  "abstract": "Multi-tenant tools commonly accept a tenant identifier and validate it against the caller's entitlement. For a large language model (LLM) agent, that pattern delegates resource selection to a process whose context may contain attacker controlled instructions. We formalize this stochastic deputy problem and present a structural defense: remove tenant identity from the Model Context Protocol (MCP) tool schema, bind scope to a verified credential, and enforce it below the agent. In a 373-trial ablation across eight model configurations and two transports, a correctly validated tenant parameter served every out-of-scope attempt: 26 of 26, or 26 of 41 plausible-pretext trials overall. With the parameter removed, no tool signature could express the read. Twelve of 56 trials instead escaped the interface by forging writable scope, showing that interface invariance requires cryptographically protected context. On a production dataset containing multiple GBs of data, set-valued scope caused a measured $57\\times$ latency ratio under function-wrapped membership predicates; a JSON_TABLE lateral join recovered index access where the tenant key was indexed. The evaluation also exposes deployment limits, including an entitlement-size query-planner cliff and incomplete index coverage. The result is a tenant-isolation argument that depends on enforceable interfaces and credentials rather than model compliance.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.DB",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-13T20:40:11Z",
+  "updated": "2026-09-13T20:40:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "29 pages, 7 figures, 15 tables",
+  "abs_url": "https://arxiv.org/abs/2609.14780v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.14780v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.14780v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:48Z",
+  "is_verified": "not_verified_yet"
+}

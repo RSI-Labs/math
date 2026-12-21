@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.14950v1",
+  "arxiv_id_base": "2611.14950",
+  "version": 1,
+  "title": "Stress-Testing Sandbagging Detection Under Adaptive Attack",
+  "authors": [
+    "Bhoj Rani Soopal",
+    "Aarohi Agrawal",
+    "Josh Karthikeyan",
+    "Edward Lue Chee Lip"
+  ],
+  "abstract": "Developers, auditors and researchers read evaluation scores as evidence of what a model can do. A model that sandbags, scoring low on purpose while keeping the capability, turns a low score into false reassurance. Sandbagging detectors are usually tested once against a fixed attack, but a real attacker sees what gets flagged and adapts. We build sandbagging models by fine-tuning small open-weight models to fail math word problems (GSM8K) they can otherwise solve, but only when an audit marker is in the prompt. On Qwen 2.5-3B, we adapt the attack over two retraining rounds against a text-based audit. Two rounds of retraining cut the text audit's AUC from 0.978 to 0.560 while the marker still removes 40-49 points of accuracy. The attack worked in 7 of 8 retrained seeds, and the audit missed every retraining (AUC 0.451-0.576), including one Llama run. Activation probes also flag 99% of benign fine-tunes' examples, and matched probes transfer to only 1 of 5 held-out training runs. Eight further trigger attacks are all active under their own prompt but not under the detectors' prompt. A detector that catches a fixed attack has not been shown to catch an adaptive one.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-11T02:56:09Z",
+  "updated": "2026-11-11T02:56:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 6 figures. Accepted at the R2A-FM Workshop, AACL-IJCNLP 2026",
+  "abs_url": "https://arxiv.org/abs/2611.14950v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.14950v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.14950v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

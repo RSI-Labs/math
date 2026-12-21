@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.16294v1",
+  "arxiv_id_base": "2612.16294",
+  "version": 1,
+  "title": "Efficient Three-Party Function Secret Sharing for Secure Transformer Inference",
+  "authors": [
+    "Yizhen Jiang",
+    "Lin Liu",
+    "Zhuotao Liu",
+    "RongMao Chen",
+    "Bing Sun",
+    "Yujie Xue",
+    "YuChuan Luo",
+    "ShaoJing Fu"
+  ],
+  "abstract": "Deploying Large Language Models (LLMs) in regulated domains requires secure inference protocols to prevent the leakage of sensitive prompts and proprietary weights. However, the cryptographic overhead remains prohibitive at the Transformer scale. While Function Secret Sharing (FSS) reduces online costs in two-party computation (2PC), scaling it to three-party computation (3PC) faces structural bottlenecks. Existing constructions duplicate tree states, lack native Distributed Comparison Functions (DCF) and require costly share conversions for 3PC pipelines. Bypassing these limitations (e.g., Mosformer) triggers severe preprocessing on large models. In this paper, we propose an optimized 3PC FSS scheme under the semi-honest(3+1) model that preserves the single-traversal tree structure. Our design natively supports both Distributed Point Functions(DPF) and DCF, and directly outputs additive shares for Replicated Secret Sharing. It yields a 3-round comparison protocol and efficient nonlinear operators for end-to-end Secure Transformer Inference (STI). Evaluations on STI workloads (BERT, GPT2, and Llama2-7B) demonstrate superior efficiency against both 2PC and 3PC baselines. Compared to the 2PC state-of-the-art, SIGMA, we achieve up to a 2.3x online speedup. Crucially, on the 7-billion parameter Llama2 model,our framework avoids multi-terabyte preprocessing explosions by completing the offline phase 85.2x faster and reducing offline communication by 193.9x. Within 3PC settings, our design resolves severe online-offline performance imbalances observed in prior architectures. Compared to PUMA, which lacks an offline phase, we accelerate online inference by up to 14.4x and reduce online communication by up to 115x. Conversely, against Mosformer, which relies heavily on preprocessing, we decrease offline runtime by 92.5x, while maintaining comparable online efficiency and inference accuracy.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-10T07:53:34Z",
+  "updated": "2026-12-10T07:53:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 4 figures, 11 tables",
+  "abs_url": "https://arxiv.org/abs/2612.16294v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16294v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.16294v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

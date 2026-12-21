@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.10622v1",
+  "arxiv_id_base": "2611.10622",
+  "version": 1,
+  "title": "CAROUSEL: GPU-Accelerated Private Vector Search via Homomorphic Sketching",
+  "authors": [
+    "Sohaib",
+    "Divyakant Agrawal",
+    "Amr El Abbadi",
+    "Soamar Homsi"
+  ],
+  "abstract": "Vector search on untrusted infrastructure exposes the \\emph{query embedding}, a faithful summary of the user's intent. Fully homomorphic encryption can hide the query, but existing approaches still require a full scan followed by ranking of encrypted scores. Scalable private systems avoid encrypted ranking by either sending scores from a single cluster to the client or moving the search to the client, which must first stream the entire vector index for preprocessing. We present \\textsc{Carousel}, which instead scores the full corpus under encryption and compresses the results for client-side ranking. The server scores every vector under encryption, raises the scores to a power that preserves their order by magnitude while suppressing all but a handful, and compresses the resulting sparse vector into a logarithmic number of ciphertexts using homomorphic additions alone. Because every vector is scored, \\textsc{Carousel} incurs no recall loss from discarding candidates. Since clients hold no database-dependent state, insertions and deletions take effect immediately at the cost of a single vector write. \\textsc{Carousel} searches $1$ billion vectors of BIGANN SIFT1B across multiple GPUs and achieves recall@100 of $0.9715$. At $100$ million SIFT vectors, it achieves recall@100 of $0.9845$ with a query latency of $3.735$ seconds on a single GPU.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-07T09:58:36Z",
+  "updated": "2026-11-07T09:58:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.10622v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.10622v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.10622v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}

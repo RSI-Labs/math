@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.13578v2",
+  "arxiv_id_base": "2612.13578",
+  "version": 2,
+  "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+  "authors": [
+    "Gianluca De Stefano",
+    "Aleksei Stafeev",
+    "Prerak Mittal",
+    "Tim Recktenwald",
+    "Davide Bombelli",
+    "Andrea Lanzi",
+    "Giancarlo Pellegrino"
+  ],
+  "abstract": "A web vulnerability scanner cannot find flaws in functionality it never visits. In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to navigate reliably, as traditional crawling strategies frequently break down on them. Large language models can reason about what a particular application does and how it is meant to be used, but turning that ability into a working scanner means tying such reasoning together across three tasks: finding workflows, recovering when their execution fails, and testing for vulnerabilities in a state-aware manner. We introduce Scannolo, an LLM-driven scanner built around application workflows, designed to deliberately limit the model's autonomy. LLM-based components are consulted only for judgments that depend on application semantics, whereas orchestration of the scan as a whole stays in explicit control logic. One component proposes workflows the application supports, a second chooses the browser actions needed to carry them out, and a third judges the outcome of each execution. A central scan loop combines their decisions and handles scheduling, state management, recovery, execution trace recording, and vulnerability testing. Our evaluation compares Scannolo with 10 classical scanners drawn from commercial, open-source, and academic sources, as well as two agentic penetration-testing tools, on 17 instances of 8 real-world web applications. Scannolo explores more thoroughly than every competitor: it places first in both code and form coverage on 11 instances, reaches more known vulnerable endpoints than any other tool, and finds 24.62% more unique forms than the runner-up. Of the 73 confirmed true positives reported across all scanners, Scannolo accounts for 49; 13 of these are previously unknown vulnerabilities, and 34 were detected by no other tool.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-08T17:41:03Z",
+  "updated": "2026-12-17T10:05:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.13578v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.13578v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.13578v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

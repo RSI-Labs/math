@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.06728v1",
+  "arxiv_id_base": "2612.06728",
+  "version": 1,
+  "title": "Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers",
+  "authors": [
+    "Rishabh Das",
+    "Gerald Agendia",
+    "Douglas Bowie",
+    "Jibriel Adjei"
+  ],
+  "abstract": "Stateful hash-based signature (HBS) schemes such as LMS and XMSS require each one-time-signature (OTS) leaf to sign at most one message. Redundant industrial controllers complicate this requirement because failover and recovery can transfer signing authority to a controller with stale or overlapping state. This work examines stateful post-quantum signing as a redundancy, availability, and recovery problem in industrial controllers. We build a two-controller Raspberry Pi5 testbed running OpenPLC and evaluate runtime failures, state-management strategies, lifecycle recovery, and control-loop timing. The experiments produce four main findings. First, runtime failures cause OTS reuse when redundant controllers operate from overlapping signing state. Second, preventing overlap requires either coordination, reserved OTS capacity, or stateless signing. Each approach preserves safety through a different tradeoff. Third, lifecycle recovery can reintroduce previously consumed signing state unless the returning controller is restricted to capacity established as unspent. Finally, the evaluated signing failures and safeguards do not disrupt the PLC control task. These results show that stateful HBS can support redundant industrial controllers, but safe failover requires explicit management of signing authority across both runtime operation and recovery. We also show that preallocated disjoint capacity can preserve both OTS safety and partition-time signing availability, but only for a bounded signing horizon.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-04T02:32:54Z",
+  "updated": "2026-12-04T02:32:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.06728v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.06728v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.06728v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

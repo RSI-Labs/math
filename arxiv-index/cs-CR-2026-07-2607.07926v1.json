@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.07926v1",
+  "arxiv_id_base": "2607.07926",
+  "version": 1,
+  "title": "KS-CFA: Control-Flow Attestation via Symbolic Replay Against Control-Flow Bending Attacks",
+  "authors": [
+    "Zhanyu Sha",
+    "Konstantinos Markantonakis",
+    "Carlton Shepherd",
+    "Amir Rafi"
+  ],
+  "abstract": "Control-flow attestation (CFA) enables a remote entity to verify program execution on a target device by monitoring control-flow behaviour at runtime. However, control-flow bending (CFB) attacks remain difficult to detect, where an adversary steers execution along legal edges of the program's control-flow graph by corrupting branch flags, loop counters, and other runtime data. Existing solutions impose significant drawbacks: they require enumerating vast measurement spaces, cover only a reduced subset of attacks, or rely on low-level hardware modifications. In this work, we present KS-CFA, a new CFA scheme that detects CFB attacks across four transfer types (indirect calls, conditional and indirect jumps, and returns) without those costs. To this end, we combine symbolic execution and selective identification of input-sourced control-flow dependent variables: a strict subset of control-flow-relevant state whose values are directly read from external input. The proving device records, inside a trusted execution environment (TEE), a control-flow trace and the external inputs that determine relevant run-time variables. The verifier then replays the reported path through single-path symbolic execution, predicting each transfer and localising divergences that signal an attack. We implement and evaluate KS-CFA using the RISC-V Keystone TEE and Embench-IoT on QEMU and a Rocket-based FPGA platform (NiteFury II). Prover-side overhead relative to unattested execution ranges from 6.8-20.5x on QEMU and 6.7-32.2x on the FPGA, and verification requires no path or value enumeration.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-08T21:16:45Z",
+  "updated": "2026-07-08T21:16:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.07926v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.07926v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.07926v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:44Z",
+  "is_verified": "not_verified_yet"
+}

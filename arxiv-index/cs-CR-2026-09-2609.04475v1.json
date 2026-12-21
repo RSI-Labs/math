@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.04475v1",
+  "arxiv_id_base": "2609.04475",
+  "version": 1,
+  "title": "Client-Side Probing of Deleted Ridge Statistics in Federated Unlearning",
+  "authors": [
+    "Yijun Quan",
+    "Giovanni Montana"
+  ],
+  "abstract": "Federated unlearning aims to remove a client's data from a shared model without retraining from scratch. Some efficient systems make deletion exact by storing compact, additive summaries of the training features and broadcasting an updated linear classifier after every accepted change. We show that these broadcasts can also reveal the hidden summaries. A malicious client can submit known changes, use the returned classifiers to identify the server state, and compare states immediately before and after an isolated deletion. This exposes the deleted sample, class, or client summary and can enable its reinsertion. We characterize exactly when the observations contain enough independent information, give a matching optimal construction for unrestricted probes, and derive a more realistic estimator based on additions formed from the attacker's own data. On MNIST and CIFAR-10, high-precision broadcasts permit exact label recovery for every tested sample deletion with both probe types. Lower-precision broadcasts sharply reduce fine-grained recovery, and insufficiently diverse responses prevent identification altogether. Unrestricted probes are readily detected by their size; most individual attacker-data additions resemble honest batches, although we do not claim that the complete sequence is inconspicuous. The results identify a concrete privacy and integrity risk, its algebraic cause, and practical limits involving broadcast precision, update verification, response rate, and concurrent activity.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-03T20:59:09Z",
+  "updated": "2026-09-03T20:59:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.04475v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.04475v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.04475v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:39Z",
+  "is_verified": "not_verified_yet"
+}

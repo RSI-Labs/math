@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.36032v1",
+  "arxiv_id_base": "2611.36032",
+  "version": 1,
+  "title": "CHORD: Learned Chunk-Conditioned Watermarking for Autoregressive Image Generation",
+  "authors": [
+    "Zheyu Fu",
+    "Leyi Pan",
+    "Ruchang Yao",
+    "Lijie Wen"
+  ],
+  "abstract": "Autoregressive (AR) image generators sample discrete vector-quantized (VQ) tokens, where watermarks bias logits toward a greenlist and verify images by scoring re-encoded tokens. Yet content-preserving edits alter 10% to 96% of recovered tokens. This token drift creates a dilemma: hashing preceding token IDs is brittle as any change randomizes downstream greenlists, whereas a fixed global greenlist survives edits but leaves frequency biases that let attackers infer and remove it. How can greenlists vary with context for secrecy yet remain recoverable after edits? To resolve this dilemma, we propose CHORD, summarizing each preceding token chunk by its normalized mean codebook embedding rather than discrete IDs. A lightweight network smoothly maps this summary to vocabulary biases while decorrelating greenlists across contexts. Since edits mostly replace tokens with nearby codebook neighbors, recomputed greenlists stay stable after editing yet vary across images. On LlamaGen-B, CHORD keeps high post-edit greenlist overlap while exact chunk hashing drops to chance, matching global KGW on aligned edits and beating one-token KGW by 0.175 mean AUROC on rotation and cropping. With 500 queried images, frequency removal collapses global KGW to 0.015 AUROC, whereas CHORD retains 0.943 and holds context-clustering inference near chance (0.536 accuracy). CHORD thus resists both edits and rule extraction while surpassing existing AR watermarks on diffusion regeneration and most geometric attacks across LlamaGen-B and LlamaGen-L at comparable quality. Code: https://github.com/THU-BPM/CHORD",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-11-26T12:51:55Z",
+  "updated": "2026-11-26T12:51:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, including supplementary material",
+  "abs_url": "https://arxiv.org/abs/2611.36032v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36032v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.36032v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

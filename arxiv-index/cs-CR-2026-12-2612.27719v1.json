@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.27719v1",
+  "arxiv_id_base": "2612.27719",
+  "version": 1,
+  "title": "Post-hoc, Source-agnostic Image Watermarking Robust Against Next-frame Prediction Attack",
+  "authors": [
+    "Tin Thein Thwel",
+    "Kar Wai Fok",
+    "Vrizlynn L. L. Thing"
+  ],
+  "abstract": "With the prominence of AI, existing image watermarking techniques fail to defend against removal attacks powered by deep generative models, which undermines proof of content ownership. The recent Next Frame Prediction Attack (NFPA) defeats state of-the-art imperceptible watermarking schemes previously considered robust. NFPA regenerates the image through an adversarial latent warp, which removes the watermark while preserving visual quality. To defend against NFPA attack, we propose a post-hoc, source-agnostic, multi-bit watermarking system. Our proposed system uses a frozen latent diffusion model as a defender-controlled codec: the input image is inverted to its noise-state latent, and an error-correction-coded payload is written into the Fourier magnitude of one latent channel, leaving the phase spectrum untouched. Spatial translation leaves the magnitude spectrum invariant, so the adversarial warp cannot displace the payload. At extraction, a null-calibrated zero-bit gate precedes payload decoding at a 1% false-positive rate. We evaluate on six image sources: four generative models (Stable Diffusion 2.1, SDXL, Flux.1, PixArt) and two real-image datasets (MS-COCO, FFHQ). After NFPA, the proposed system achieves a true positive rate of 0.900 to 0.997 at a 1% false positive rate across the six image sources, while ZoDiac reaches 0.014 to 0.088 and VINE-R 0.002 to 0.038 under the same attack. The embedded 16-bit payload is recovered exactly on 0.860 to 0.992 of the images across the six sources. The proposed system also withstands standard distortions, from JPEG compression and noise to rotation and cropping.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-17T01:19:32Z",
+  "updated": "2026-12-17T01:19:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.27719v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.27719v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.27719v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

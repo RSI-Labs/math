@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.17738v1",
+  "arxiv_id_base": "2608.17738",
+  "version": 1,
+  "title": "SpecTrum: Specification-Guided Differential Fuzzing for Ethereum Consensus Clients",
+  "authors": [
+    "Seokhun Jeong",
+    "Gyeongmin Dan",
+    "Sukyoung Ryu",
+    "Sungjae Hwang"
+  ],
+  "abstract": "Ethereum's consensus safety relies on independent consensus client implementations agreeing on every state transition. When they diverge due to implementation errors, the network can fork, finality can stall, and severe attacks are possible. To prevent such consensus divergences, Ethereum provides a Python reference implementation (consensus-spec), which acts as a specification, and a hand-crafted official test suite (spectests). However, as an executable implementation, Ethereum's specification defines validity implicitly through runtime behavior. As a result, it lacks a systematic way to ensure that all validity conditions are thoroughly evaluated. We present SpecTrum, a framework that addresses this problem in three stages. First, we introduce Consensus-SpecTec, a mechanized specification of the Ethereum consensus algorithm, which makes validity conditions explicit as if-premises. Second, we define premise coverage, a metric that measures which if-premises are evaluated to true and false across spectests. Third, we develop a specification-based test generator that extracts constraints on premises not evaluated to false by spectests and generates inputs to evaluate them. Applying SpecTrum to five major Ethereum consensus clients, we identify 27 cross-client divergence cases, 22 of which cannot be found without the premises inserted in our mechanization. All 27 cases reproduce across fork versions, and extending the mechanized specification to a new fork takes modest effort proportional to the specification difference.",
+  "categories": [
+    "cs.SE",
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-08-18T13:03:22Z",
+  "updated": "2026-08-18T13:03:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages. Accepted at the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026)",
+  "abs_url": "https://arxiv.org/abs/2608.17738v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.17738v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.17738v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:22Z",
+  "is_verified": "not_verified_yet"
+}

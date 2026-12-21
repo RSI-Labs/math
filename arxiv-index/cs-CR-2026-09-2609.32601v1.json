@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.32601v1",
+  "arxiv_id_base": "2609.32601",
+  "version": 1,
+  "title": "VulContextBench: A Benchmark for Security Context Retrieval in Coding Agents",
+  "authors": [
+    "Yikun Li",
+    "Jinfeng Jiang",
+    "Yuheng Yieh",
+    "Ting Zhang",
+    "Yide Yin",
+    "Wen Bin Leow",
+    "Eng Lieh Ouh",
+    "Lwin Khin Shar",
+    "David Lo"
+  ],
+  "abstract": "Vulnerability-detection benchmarks score the verdict an agent reaches, not the evidence it gathered. A model that recalls a CVE from pretraining therefore scores the same as one that traced the data flow. We study a task where this difference matters, deciding whether a commit introduces a vulnerability. Instead of scoring the verdict, we score whether the agent retrieved the code its conclusion depends on. We present VulContextBench, a benchmark of 111 vulnerability-introducing commits (VICs) across 83 repositories, 63 CWEs, and five languages. Existing datasets label such commits by tracing a fix back through the version history, which often points to the wrong commit. We therefore audit every case by hand against an explicit four-criterion definition of a VIC, so the benchmark does not inherit that label noise. Each case is annotated with gold context, 464 code blocks in total, each tagged by its role in the evidence for the vulnerability. We evaluate seven frontier models with precision, recall and F1 at three granularities (file, block, and line), scored separately on the context an agent viewed while exploring and on the context it finally declared as evidence. The gap between the two is the main finding. Every model opens most of the gold context while exploring, but reports only part of it as evidence. At the level of code blocks, the share of the gold context a model reports is 37 to 73 percentage points below the share it viewed. Qwen3-Coder-Next views 86.3% of the lines in annotated code blocks but cites only 12.9% in its final report. GPT-5.5, which cites the most, views 73% and reports 36%. These results highlight a gap between finding relevant code and selecting it for the final report, which verdict-level benchmarks cannot reveal.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-26T13:19:18Z",
+  "updated": "2026-09-26T13:19:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.32601v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.32601v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.32601v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

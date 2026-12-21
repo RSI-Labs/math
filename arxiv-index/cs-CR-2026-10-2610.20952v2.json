@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.20952v2",
+  "arxiv_id_base": "2610.20952",
+  "version": 2,
+  "title": "Does Client Diversity Protect the Lightning Network? Evidence from the 2026 Core Lightning Shutdown",
+  "authors": [
+    "Saurabh Kumar"
+  ],
+  "abstract": "Client diversity is often cited as the Lightning Network's defence against a bug in any one implementation, yet LND runs 80% of public nodes (84% counting one operator's fleet of about 2,000 tiny nodes) and holds 84% of public channel capacity, a capacity share that has barely moved since 2023. We test what diversity buys with a natural experiment. On 26 August 2026, amid security fixes in every implementation, Core Lightning (CLN) maintainers told operators who could not upgrade to disconnect their nodes. Using 805 daily gossip snapshots, 132,360 on-chain channel closes and a client classifier validated against self-identifying aliases and against the wallet that builds each node's funding transactions, we find that 22% of CLN nodes went dark overnight, ten times the usual rate, mostly Tor-reachable ones; a third were still dark five weeks later. The rest of the network barely noticed. Reachability among all node pairs fell by 7.8 percentage points, a loss exceeded in 4 of 94 ordinary two-day windows and half that of a Tor denial-of-service wave in July, while among CLN pairs it fell by 24.5 points, more than in any ordinary window. Calibrated failure scenarios explain the containment: the blast radius depends on whether a failure reaches the hubs, not on how many nodes run the failing software. Losing ACINQ's Eclair node alone costs the surviving network four times the reachability lost with all 619 routable CLN nodes, and minority clients' reliance on LND for connectivity is what their size implies; CLN nodes in fact peer with each other more than chance. Diversity statistics that count nodes mislead; the quantity to track is which software the hubs run.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-14T21:22:53Z",
+  "updated": "2026-10-21T14:31:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: client inference rules v4 (CLN and Eclair separated by feature bit 5 instead of keysend) with a rules table; node shares and reachability reported with and without one operator's managed fleet of small LND nodes. 11 pages, 8 figures, 7 tables. Code and aggregate data: https://github.com/bitcoindatalabs/ln-client-diversity",
+  "abs_url": "https://arxiv.org/abs/2610.20952v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.20952v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.20952v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:30Z",
+  "is_verified": "not_verified_yet"
+}

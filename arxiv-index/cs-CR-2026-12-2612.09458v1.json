@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.09458v1",
+  "arxiv_id_base": "2612.09458",
+  "version": 1,
+  "title": "PrefixLift: Authorized Prompt Reordering for Selective Two-Party LLM Inference",
+  "authors": [
+    "Yu Sun",
+    "Zuodong Xiang",
+    "Yike Zhang",
+    "Simon Zhang",
+    "Jack Liu",
+    "Haolan Zheng",
+    "Xinyu Guan",
+    "Yingfan Xu",
+    "Pengcheng Xu"
+  ],
+  "abstract": "Moving an authorized public instruction before a private field can reduce the cost of causal attention under two-party computation (2PC). We test this effect with two prompt layouts, a trusted client acting as dealer, and semi-honest workers. The workers compute one attention head's QK scores and the output projection. The client executes the remaining model operations. Across 1,440 protected Pythia-70M and Pythia-160M executions, moving the public note keeps mean peer openings at 25,600 bytes across three lengths, while total traffic still grows. Trusted-local FP32 has lower median latency on TCP loopback. On 160M, reordering drops field-copy accuracy from 113/144 to 77/144 and raises accuracy from 549/872 to 649/872 for one fixed prompt pair on the SST-2 development split. The 70M and plaintext Qwen3-0.6B results expose a shift toward negative predictions. For a finite domain of four candidate values per schema, exhaustive FP32 checks admit 12 of 36 layout changes on 160M. Subsequent protected runs preserve all 288 in-domain baseline decisions across both Pythia checkpoints. These results characterize a communication benefit and a separate prediction risk for authorized prompt reordering.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-06T06:48:30Z",
+  "updated": "2026-12-06T06:48:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.09458v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09458v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09458v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

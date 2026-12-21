@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.28307v1",
+  "arxiv_id_base": "2612.28307",
+  "version": 1,
+  "title": "Improved Consistent Release of Hierarchical Counts",
+  "authors": [
+    "Christian Janos Lebeda",
+    "Rasmus Pagh",
+    "Sia Sejer"
+  ],
+  "abstract": "(Abridged.) Given a set of data points associated with the leaves of a rooted tree, we study differentially private release of subtree counts, while minimizing the maximum variance of unbiased consistent estimates, i.e. every parent estimate is the sum of its child subtrees. A common approach adds independent noise to subtree counts and projects onto consistent estimates. This improves accuracy but leaves privacy guarantees unchanged. We show that releasing consistent estimates top-down, like Census TopDown, where child subtrees are estimated from fresh noisy counts subject to a released parent estimate, matches or improves on post-processing approaches. Calibrating the noise so that each estimate has the same variance $V$, we obtain unbiased, consistent estimates in linear time that satisfy $ρ$-zCDP with $ρ=\\frac{1}{2V}\\bigl(1+\\max_P\\sum_{\\ell}\\frac{d_\\ell(P)-1}{d_\\ell(P)+1}\\bigr)$, where $d_1(P),\\dots$ are the degrees along a root-to-leaf path $P$, for hierarchies of arbitrary shape. For deep binary trees this reduces the maximum variance by up to 45% compared to adding i.i.d. Gaussian noise and post-processing for consistency. Our method builds on the nominal wavelet transform of Privelet (Xiao, Wang, and Gehrke, TKDE 2011) and generalizes the Cascade Sampling mechanism of Dharangutte, Gao, Gong, and Wang (AISTATS 2025). For complete trees we prove a matching lower bound: no factorization mechanism with Gaussian noise achieves smaller maximum variance. Our top-down mechanism allows adaptive extensions of the hierarchy by expanding a leaf. We further show that estimates can be rounded top-down to consistent, unbiased integers, increasing the variance by less than $1/6$. Finally, we extend the mechanism to answer a workload of linear queries on the points in every subtree and show that for complete trees this extension is optimal among factorization mechanisms with Gaussian noise.",
+  "categories": [
+    "cs.DS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-12-17T10:04:16Z",
+  "updated": "2026-12-17T10:04:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.28307v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.28307v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.28307v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

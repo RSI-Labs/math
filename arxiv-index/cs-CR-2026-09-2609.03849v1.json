@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.03849v1",
+  "arxiv_id_base": "2609.03849",
+  "version": 1,
+  "title": "NACRE: Rethinking Confidential Containers through Native Architectural Support",
+  "authors": [
+    "Linke Song",
+    "Wenhao Wang",
+    "Weijie Liu",
+    "Rui Hou"
+  ],
+  "abstract": "Linux containers achieve high density and fast lifecycle operations by sharing the host kernel, but this design also lets a compromised host inspect or modify container state. Existing confidential-computing systems protect an enclave address space or an entire guest operating system, while recent container-granularity systems still add a separate protection context. These abstractions do not make a dynamic group of host-managed Linux processes the architectural protection unit. This paper presents NACRE, a RISC-V hardware-software co-design for native confidential containers. Its key insight is to separate the host's authority to manage resources from its authority to access or commit protected state. Hardware-recognized container identities direct protected traps to an isolated S-mode agent, while an M-mode monitor commits security- sensitive identity, mapping, and page transitions. The agent delegates services to host Linux without changing satp; services that neither access private bytes nor modify protected state also avoid M-mode. We prototype NACRE by extending QEMU, OpenSBI, Linux, a trusted agent, and runc. The prototype implements the single-container private-memory substrate and covered launch, fault, fork/COW, user-access, and teardown paths. Across five lmbench syscall and pipe metrics, the three-run means remain within 3.5% of the runc-origin baseline. With the eight nginx object-size means weighted equally, aggregate throughput is 1.9% lower.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-03T13:42:11Z",
+  "updated": "2026-09-03T13:42:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is a position paper. We will update the manuscript once we complete the evaluation on FPGA platforms",
+  "abs_url": "https://arxiv.org/abs/2609.03849v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.03849v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.03849v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:39Z",
+  "is_verified": "not_verified_yet"
+}

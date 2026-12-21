@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.05103v1",
+  "arxiv_id_base": "2610.05103",
+  "version": 1,
+  "title": "VulValidate: Auditing Function-Level Vulnerability Labels with Executable Evidence",
+  "authors": [
+    "Leizhen Zhang",
+    "Sheng Chen"
+  ],
+  "abstract": "Reliable learning-based vulnerability detection requires high-quality labels, yet datasets built from vulnerability-fixing commits may label functions as vulnerable simply because they were changed by a security patch. We present VulValidate, a framework that uses LLM agents to coordinate dynamic analysis tools and construct vulnerability-triggering experiments from runtime feedback. Given a labeled function and its fixing patch, VulValidate reconstructs vulnerable and fixed revisions, selects suitable tools and execution paths, refines triggering inputs, and compares runtime behavior to assess function-level attribution. We audit all 35,849 instances originally labeled vulnerable in BigVul, PrimeVul, and DiverseVul. We confirm 20,510 (57.2%), correct 6,819 labels (19.0%), leave 7,981 attacked but undecided (22.3%), and cannot successfully measure 539 (1.5%). After conflict resolution and byte-exact deduplication, the corrected release contains 15,890 distinct confirmed vulnerable function bodies. In a blinded review of 581 sampled decisions, expert consensus supports 90.0%--92.0% of confirmations and 92.6%--99.0% of label corrections. With model parameters fixed, corrected evaluation lowers F1 for all five tested detectors on both BigVul and DiverseVul; retraining with corrected labels improves F1 for four of five detectors on each dataset. We also release a reusable VulValidate skill, corrected datasets, and reproducible evidence for future vulnerability-detection research.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T10:21:53Z",
+  "updated": "2026-10-04T10:21:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages",
+  "abs_url": "https://arxiv.org/abs/2610.05103v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.05103v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.05103v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

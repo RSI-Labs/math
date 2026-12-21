@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.08406v1",
+  "arxiv_id_base": "2610.08406",
+  "version": 1,
+  "title": "Case-Level Verification in Scanner-LLM Cascades: Overcoming the Alert Aggregation Bottleneck to Expand the FRR-TPR Trade-off Space",
+  "authors": [
+    "Hao Sun",
+    "Yibin Yao",
+    "Chaohai Xie",
+    "Yuqun Lin"
+  ],
+  "abstract": "Dynamic Application Security Testing (DAST) scanners achieve high recall but also produce a large number of false positives, resulting in substantial manual triage costs. Large Language Models (LLMs), when used for independent detection, achieve extremely high recall (95.4%-100%) but also exhibit prohibitively high false positive rates (49.6%-85.0%), precluding their use as standalone replacements for scanners. A natural solution is a two-stage cascade consisting of scanner detection followed by LLM verification. However, a verification-granularity issue that has long been overlooked in practice creates a structural bottleneck: alert aggregation binds multiple true and false cases into a shared decision unit, such that removing a false positive inevitably eliminates true positives aggregated within the same alert group. This creates a trade-off bottleneck between the False-positive Reduction Rate (FRR) and the True-positive Rate (TPR). We formalize this bottleneck by showing that the alert-level false-positive set is a subset of the case-level false-positive set, and introduce a Case-Level, per-case verification strategy that shifts the decision granularity from the alert level to the instance level, independently replaying HTTP requests and making an independent determination for each detected case. Evaluation on the dual testbeds of Damn Vulnerable Web Application (DVWA) and WebGoat shows that the empirically best Alert-Level operating point achieves FRR=42.86% (TPR=51.7%). The Case-Level Baseline achieves FRR=47.6%, an improvement of 4.7 percentage points (+4.7 pp), while the Case-Focused Evidence Verification Prompt (CEV-Prompt) increases TPR from 55.2% to 62.1% at the same FRR.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-06T14:15:45Z",
+  "updated": "2026-10-06T14:15:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the 3rd International Conference on Intelligent Computing and Data Analysis (ICDA 2026). To appear in the ACM International Conference Proceedings Series (ICPS). 17 pages",
+  "abs_url": "https://arxiv.org/abs/2610.08406v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.08406v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.08406v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:18Z",
+  "is_verified": "not_verified_yet"
+}

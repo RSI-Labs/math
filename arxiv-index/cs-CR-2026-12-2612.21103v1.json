@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.21103v1",
+  "arxiv_id_base": "2612.21103",
+  "version": 1,
+  "title": "Independent Rebuilding of Rust Crates: An Empirical Study",
+  "authors": [
+    "Chenye Ni",
+    "Valerio Terragni",
+    "Jens Dietrich",
+    "Elliott Wen"
+  ],
+  "abstract": "The XZ Utils backdoor showed that official source release archives can contain content absent from the project's repository. Rust packages are likewise distributed as source archives through crates.io, yet whether these published artifacts correspond to the public source code is not verified. Independent rebuilding verifies this correspondence by repackaging the public source and comparing the result with the published artifact, but no systematic study has examined how many crates.io artifacts automated independent rebuilding can reproduce, or where differences come from when it cannot. We sample 20,000 releases from crates.io, stratified by download count, rebuild them with OSS-Rebuild, analyze each difference between rebuilt and published artifacts, and test our explanations by repackaging under adjusted conditions. Only 10.3% of releases are reproduced byte for byte; 68.6% of runs stop before comparison, mostly while locating the source code, determining the toolchain, or preparing the dependency index. Of the remaining 4,229 releases whose bytes differ, 1,717 differ only in archive properties, such as timestamps, or in the recorded commit identifier. Most other differences stem from mismatched packaging conditions, most commonly the Cargo version, followed by dependency resolution and checkout settings; some can be eliminated only with inputs from outside the public repository, such as the lockfile used at publication or the publisher's local changes. These results indicate that verifying published artifacts on crates.io through independent rebuilding is limited mainly by the difficulty of recovering the packaging conditions at publication: public information does not fully record these conditions, and the rebuilding tool fails to infer them accurately.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-12-13T19:43:58Z",
+  "updated": "2026-12-13T19:43:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at SANER 2027 Research Track. 11 pages",
+  "abs_url": "https://arxiv.org/abs/2612.21103v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.21103v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.21103v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

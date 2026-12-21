@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.25842v1",
+  "arxiv_id_base": "2607.25842",
+  "version": 1,
+  "title": "Adversarial Deepfake Generation and an Investigation of Purification-Based Adversarial Detection",
+  "authors": [
+    "Junghyun Kim",
+    "Seunghyun Kim",
+    "Jiyoung Woo"
+  ],
+  "abstract": "This paper describes the participation of team \"Go To Germany\" in the ImageCLEF 2026 Deepfake Detection and Generation Task. For the image generation task, we employ FLUX.1-dev with PuLID for identity-preserving face synthesis, combined with a multi-model PGD adversarial attack targeting 12 detectors simultaneously (DiffJPEG-in-loop, MI/DI/EoT, adaptive weighting, two-stage warm-start). Our approach achieved 90% evasion against organizer detectors and 57.6% against participant detectors, with a final generation score of 0.4170. For the image detection task, we combine two complementary detectors - SigLIP+DINOv2 for AI-generated images and GenD-DINOv3 for face manipulations - in a max-probability ensemble, achieving 99.4% accuracy on baseline deepfakes but suffering from high false-positive rates on real images, resulting in a final detection score of 0.6986. Beyond the official submission, we conducted a self-initiated investigation of purification-based adversarial detection, comparing three families of detection signals across six detectors that share a CLIP ViT-L/14 backbone. We find that raw $|Δ\\text{logit}|$ under median-3 purification, applied through the EFFORT detector, separates adversarial inputs from clean inputs with AUROC 0.81-0.98 across four adversarial source types - a finding that refutes the simple backbone-preservation hypothesis and exposes a sharp JPEG-quality cliff at Q70 where the signal collapses.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-07-28T15:19:16Z",
+  "updated": "2026-07-28T15:19:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at CLEF 2026, ImageCLEF-Deepfake task. Published in CEUR-WS CLEF 2026 Working Notes",
+  "abs_url": "https://arxiv.org/abs/2607.25842v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.25842v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.25842v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:09Z",
+  "is_verified": "not_verified_yet"
+}

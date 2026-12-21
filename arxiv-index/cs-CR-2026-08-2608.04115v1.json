@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2608.04115v1",
+  "arxiv_id_base": "2608.04115",
+  "version": 1,
+  "title": "NEBULA: A Language - Independent Specification for Opaque Rotating Refresh Tokens",
+  "authors": [
+    "Matteo Teodori"
+  ],
+  "abstract": "Refresh tokens are among the most sensitive credentials in modern authentication systems: long-lived, bearer-style, and sufficient to mint access tokens for days or weeks. RFC 9700, the current Best Current Practice for OAuth 2.0 security, mandates that refresh tokens issued to public clients be rotated on every use with replay (reuse) detection, or be sender-constrained. But the BCP specifies policy, not mechanism: it prescribes no wire format, no storage schema, no ordering of verification steps, no concurrency contract, and no semantics for edge cases such as lost-response retries or key rotation. Implementations may therefore diverge in precisely the corner cases that determine security outcomes. We present NEBULA, a precise, language-independent specification of the RFC 9700 refresh-token model, together with ten conformant reference implementations (TypeScript, Python, Go, Rust, Java, PHP, C#, Ruby, Elixir, Dart). NEBULA tokens are opaque -- a 128-bit public selector and a 256-bit secret verifier, both CSPRNG output, carrying no claims and no signature -- so token validity is a property of server-side state rather than of cryptographic verification. Its conformance methodology publishes the behavioural suite as data rather than as prose: 38 scenarios in one machine-readable file that every implementation executes through a thin per-language runner, so that drift by transcription is structurally excluded. We describe the specification -- including a compare-and-set rotation contract that closes a reproducible bypass of reuse detection under concurrent refresh -- analyse its security properties including its post-quantum posture, and report on cross-language conformance as a method for multi-implementation security specifications. The specification, implementations, and conformance artefacts are open source under the Apache License 2.0.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-04T18:10:55Z",
+  "updated": "2026-08-04T18:10:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 1 figure, 2 tables. Specification, conformance vectors and ten reference implementations: https://github.com/nebula-token/nebula-token",
+  "abs_url": "https://arxiv.org/abs/2608.04115v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.04115v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.04115v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:40Z",
+  "is_verified": "not_verified_yet"
+}

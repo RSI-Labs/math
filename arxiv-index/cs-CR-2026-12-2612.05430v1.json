@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.05430v1",
+  "arxiv_id_base": "2612.05430",
+  "version": 1,
+  "title": "A Secure, End-to-End Encrypted Protocol for Item Tracking via BLE Beacons",
+  "authors": [
+    "Avinatan Hassidim",
+    "David Lazarov",
+    "Yossi Matias",
+    "Moti Yung"
+  ],
+  "abstract": "Crowdsourced Bluetooth Low Energy (BLE) beacon networks allow lost or stolen items to be located by leveraging nearby observer devices, such as smartphones and smart home appliances, to relay location reports through a cloud service. Operating such networks safely at scale requires protecting beacon owners as well as reporting observers against unauthorized tracking and ensuring that sensitive location telemetry remains confidential, even from the cloud service provider. We present here Eddystone-E2EE-EID, a cryptographic extension of Eddystone-EID which uses public-key mechanisms for arbitrary, unpaired observers to encrypt location reports end-to-end without trusting a central intermediary, while preventing persistent tracking of static identifiers via symmetric key rotation. During provisioning, the beacon and owner device establish a shared Ephemeral Identity Key (EIK), from which the beacon derives rotating elliptic curve public keys broadcast as compact Ephemeral Identifiers (EIDs). Discovering observers encrypt location reports using an ECIES-style hybrid scheme combining Elliptic Curve Diffie-Hellman (ECDH) key agreement and authenticated symmetric encryption, while the cloud service indexes only truncated EID hashes and ephemeral ciphertexts. Eddystone-E2EE-EID forms the foundation of Google's Find Hub network protocol. This design guarantees end-to-end confidentiality, mutual anonymity between owners and observers, and strict cloud data minimization within a lightweight computational and storage budget of a few thousand arithmetic operations per rotation and a compact daily index footprint per beacon.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-03T10:30:13Z",
+  "updated": "2026-12-03T10:30:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.05430v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.05430v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.05430v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

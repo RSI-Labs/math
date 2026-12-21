@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.29027v2",
+  "arxiv_id_base": "2610.29027",
+  "version": 2,
+  "title": "Beyond Tokens: NumAnchor for Address-Grounded Numeric Operand Representation in Assembly Language Models",
+  "authors": [
+    "Kun Liu",
+    "Keith Mitchell",
+    "Xin Hu",
+    "Jiangcheng Yu",
+    "Chenke Luo",
+    "Zhengming Ding",
+    "Haotian Zhang",
+    "Jiang Ming"
+  ],
+  "abstract": "Assembly language models (ALMs) are becoming important for automated binary analysis, yet their token-level interfaces often obscure numeric-like operands. In two corpora, such operands account for 45.7% and 40.9% of operand occurrences and may denote branch targets, global data, stack slots, constants, or unresolved pointer-derived values. Existing normalization strategies often lose their identities and structural relationships. We present NumAnchor, an input-boundary adapter that represents recoverable numeric-like operands as typed, canonicalized program entities. NumAnchor encodes code, data, and stack context in compact structural side descriptors, preserving entity identity and locality without increasing the host sequence length. These descriptors are fused into input embeddings before the first Transformer layer, while the host architecture, pretraining objectives, and downstream protocols remain unchanged. Probing frozen instruction-level embeddings yields 98.7% hierarchical-location accuracy and AUROC scores of 0.932 and 0.907 for jump and call target alignment, respectively, showing that the encoded structural information remains recoverable. Across multiple ALM families, NumAnchor achieves relative improvements of up to 35.0% in Recall@1 and 31.7% in MRR on 10k-candidate function retrieval, and improves execution-aware type recovery by up to 5.2 F1 points. Ablations show complementary gains from code, data, and stack descriptors with modest overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-21T00:59:38Z",
+  "updated": "2026-11-07T17:38:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by ICSE 2027",
+  "abs_url": "https://arxiv.org/abs/2610.29027v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.29027v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.29027v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

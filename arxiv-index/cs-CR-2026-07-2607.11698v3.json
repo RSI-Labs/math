@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.11698v3",
+  "arxiv_id_base": "2607.11698",
+  "version": 3,
+  "title": "Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents",
+  "authors": [
+    "Xutao Mao",
+    "Rui Qian",
+    "Xiang Zheng",
+    "Cong Wang"
+  ],
+  "abstract": "Testing production LLM agents such as Claude Code and Codex requires automated red-teaming that adapts whenever models, prompts, or tools change. Current red-teaming methods save only the prompts or scripts that caused an agent to fail without recording why they worked. When a saved attack fails on a later release, testers cannot tell whether the flaw was fixed or the phrasing no longer applied. We propose keeping vulnerability concepts: explanations that state why an attack works, which missing check enables it, and what behavior would refute the claim. Agent Hacks Agents (AHA) discovers these concepts through an autoresearch loop that records each hypothesis before crafting an attack, verifies it against the victim's trajectory, and links confirmed concepts in a Vulnerability Concept Graph. On Claude Code and Codex running three victim models over direct and indirect channels, frozen concepts adapt to unseen tasks on the first attempt because they record the missing check behind each failure, reaching 47.0% attack success against 32.8% for the strongest search baseline with fewer queries. Because these missing checks recur widely, confirmed concepts transfer to new models and harnesses and combine along graph links into stronger attacks. Turning each family's missing check into a verification rule lowers multi-turn attack success by 41.11 points, outperforming broad input filters and safety prompts. As models and tools change, automated safety testing must shift from saving disposable transcripts to cumulative investigation of why agents fail. Our code is in https://github.com/henrymao2004/Auto-research-red-teaming.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-13T15:31:04Z",
+  "updated": "2026-12-17T14:25:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ICLR 2027",
+  "abs_url": "https://arxiv.org/abs/2607.11698v3",
+  "pdf_url": "https://arxiv.org/pdf/2607.11698v3.pdf",
+  "html_url": "https://arxiv.org/abs/2607.11698v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:48Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.03940v1",
+  "arxiv_id_base": "2612.03940",
+  "version": 1,
+  "title": "SPiDER: A Hop-by-Hop Secure and Privacy-Preserving DNS Extension",
+  "authors": [
+    "Shreya Roy",
+    "Aditya Kulkarni",
+    "Tamal Das"
+  ],
+  "abstract": "The traditional Domain Name System (DNS) resolves queries in plaintext over UDP port 53, making it vulnerable to eavesdropping and tampering. DNS-over-TLS (DoT), DNS-over-HTTPS (DoH), and DNS-over-QUIC (DoQ) encrypt the client-to-resolver traffic; DNSSEC authenticates DNS data, and RFC 9539 protects resolver-to-nameserver traffic. However, each protocol protects only a single hop, and RFC 9539 does so only opportunistically, without authentication, leaving queries exposed. Full-DoH covers every hop, but requires a TLS session and certificate validation per authoritative server, which increases resolution time by 2.4-2.7x. To provide authenticated encryption at every hop without requiring a per-hop TLS handshake, we propose SPiDER, Secure and Private DNS with Encrypted Resolution, which protects each hop: from the local resolver, through the recursive resolver, to the authoritative nameserver, using handshake-free, per-message asymmetric cryptography. Every message is signed with RSA-PSS and encrypted with RSA-OAEP. Each SPiDER message is carried in a fixed 516-byte ciphertext, and our experiments show that SPiDER's RTT lies between that of DoT and DoH for SPiDER-agnostic domains, with a higher RTT for SPiDER-compliant domains.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-02T14:45:14Z",
+  "updated": "2026-12-02T14:45:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.03940v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03940v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.03940v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

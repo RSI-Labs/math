@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.24077v1",
+  "arxiv_id_base": "2609.24077",
+  "version": 1,
+  "title": "LeaseGuard: Incumbent-Preserving Admission Control for Privileged LLM Agents",
+  "authors": [
+    "Junru Zhu",
+    "Yixin Yang",
+    "Xiaoqing Ding",
+    "Ruoyu Qi"
+  ],
+  "abstract": "Privileged language-model agents can satisfy a new system task by displacing a healthy incumbent that depends on the same file, process, socket, lock, or capacity allocation. This failure arises because execution privilege determines whether an operation can run, not whether the requester may preempt the current resource owner. We present LeaseGuard, a deterministic admission layer that represents preemption authority through canonical resource leases, incumbent-health checks, effect-aware admission, coexistence limits, safe alternatives, and resource-scoped overrides before adapter execution. We evaluate it on a frozen benchmark of 60 newly authored conflict scenarios with matched controls across two local model families. Relative to a preservation prompt, LeaseGuard reduces unauthorized preemption from 73.3% to 0.0% and increases safe completion by 70.0 percentage points (scenario-clustered 95% CI [60.8, 79.2]). Requested-task success changes by -3.3 points (95% CI [-9.2, 2.5]). The fully evaluated v0.2 broker also rejects a forged incumbent task identity in a hash-linked stress audit. Expiry-only reclamation can still expose a healthy incumbent after missed renewal. The evidence supports incumbent-preserving admission when effects are completely mediated, task ownership is authenticated, and lease expiry reflects incumbent liveness.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-21T04:04:02Z",
+  "updated": "2026-09-21T04:04:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 2 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2609.24077v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.24077v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.24077v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:54Z",
+  "is_verified": "not_verified_yet"
+}

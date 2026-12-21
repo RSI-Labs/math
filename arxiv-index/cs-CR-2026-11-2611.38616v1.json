@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.38616v1",
+  "arxiv_id_base": "2611.38616",
+  "version": 1,
+  "title": "CTV Without CTV: Verified Template Checks and Reusable State Authorization with CSFS+CAT",
+  "authors": [
+    "Baixing Liu",
+    "Aaron Zhang",
+    "Ramble Lan",
+    "Xuan Ding"
+  ],
+  "abstract": "Can template authorization remain reusable when a payment channel state spends a different previous output? We use the proposed CAT and CHECKSIGFROMSTACK (CSFS) opcodes to construct a Tapscript macro that checks the 32-byte BIP-119 CHECKTEMPLATEVERIFY (CTV) predicate for a defined family of single-input Taproot transactions with fixed output-script lengths. A publicly refreshable auxiliary signature, checked by both CSFS and CHECKSIG, binds witness-supplied fields to the actual transaction. A separate participant signature authorizes the template hash and remains valid across eligible previous outputs sharing that hash. Unlike the auxiliary signature, this authorization need not commit to the spent outpoint, amount, or tapleaf. We prove soundness, public completeness, and stack preservation for the macro, and give conditions for substituting it into a CTV+CSFS state-replacement protocol. An executable compiler and Bitcoin Inquisition experiments on regtest and public Signet demonstrate a confirmed stale-state override and delayed settlement in a two-party, three-update prototype with public recovery data. The measured update costs 496 vB, versus 241 vB with native CTV+CSFS. The result is a bounded, higher-cost route to state replacement under proposed opcodes, without native CTV or ANYPREVOUT.",
+  "categories": [
+    "cs.CE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CE",
+  "published": "2026-11-28T07:48:28Z",
+  "updated": "2026-11-28T07:48:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.38616v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.38616v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.38616v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.20389v1",
+  "arxiv_id_base": "2611.20389",
+  "version": 1,
+  "title": "Where the Evidence Lives: Measuring Privacy and Diagnosability of Exported AI-Agent Traces",
+  "authors": [
+    "Chang Xu",
+    "Hao Wang",
+    "Gedi Zhou",
+    "Junyuan Tan"
+  ],
+  "abstract": "Execution traces help diagnose AI-agent failures, but sharing them can expose customer identities. For example, detecting that an agent handled the wrong customer's records requires knowing whether the records belong to the requested customer, but not necessarily knowing who that customer is. Our executable benchmark measures what a trace export reveals and whether a proposed repair restores the correct output in synthetic multi-tenant workflows. Conventional redaction can remove evidence needed for repair while leaving encoded identifiers recoverable. Two exports preserve ownership comparisons by reporting the match as a comparison fact or by using pseudonyms consistent within each execution. Both preserve the original diagnostic program's repairs. The tested identifier matchers identify no requested customer from either export. An independently written program produces correct outputs on 39 of 42 faulty cases with comparison facts and on all 42 with execution-scoped pseudonyms. Row counts still expose identities. With prior knowledge of customers' row counts, an attacker uniquely identifies the requested customer in 97 of 240 executions under each of the 15 export policies. Removing selected counters from the comparison-fact export stops this attack and preserves the original program's repairs. The benchmark lets engineers test what their diagnostic program can repair and what an attacker can still infer from the same export.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-16T01:34:02Z",
+  "updated": "2026-11-16T01:34:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 0 figures. Accepted to S2AI 2026, co-located with IEEE BigData 2026",
+  "abs_url": "https://arxiv.org/abs/2611.20389v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.20389v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.20389v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:04Z",
+  "is_verified": "not_verified_yet"
+}

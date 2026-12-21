@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.41599v1",
+  "arxiv_id_base": "2611.41599",
+  "version": 1,
+  "title": "RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage",
+  "authors": [
+    "Hanbo Yu",
+    "Xinyu Hu",
+    "Zhiwei Fu",
+    "Steven H. H. Ding",
+    "Philippe Charland"
+  ],
+  "abstract": "Regulations increasingly require Software Bills of Materials (SBOMs), but SBOM generators read manifests and package databases that deployed binaries rarely retain. Tools that identify components in binaries instead match them against a reference, such as features compiled from known libraries or a catalogue of product names, and cannot report a component that their reference lacks. Vendor-only firmware components rarely appear in any reference, yet, to our knowledge, this limit has never been measured. We present RelicBOM, which recovers SBOM records from ELF binaries without requiring their components to appear in any reference. A language model proposes components and releases from evidence in the binary's strings, in one pass guided by a product catalogue and one open pass. A deterministic acceptance step reports a candidate only when the binary's own structure and strings support it, and states whether the component is embedded or a run-time dependency and which evidence supports it. On 1,173 Debian ELF files whose components lie outside the references of BLADE and CVE Binary Tool, RelicBOM recovers 39.6\\% of the target components, whereas these two tools, EMBA, and Syft recover at most 0.3\\%. It reports the correct release for 44.5\\% of the components it recovers (89.3\\% when one string carries both the name and the release), and 78.7\\% of its records are correct. Most of this recall comes from the open pass; the acceptance step keeps the output to about one record per file, and a file costs less than half a US cent. On 101 proprietary firmware images, 148 of the 193 products that RelicBOM reports appear in the output of neither CVE Binary Tool nor EMBA.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-11-30T16:45:14Z",
+  "updated": "2026-11-30T16:45:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.41599v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.41599v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.41599v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

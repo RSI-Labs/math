@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.26088v1",
+  "arxiv_id_base": "2610.26088",
+  "version": 1,
+  "title": "LeakBench: Auditing Reward Hacking through Prediction-Time Leakage in Clinical Modeling Agents",
+  "authors": [
+    "Xiaoyuan Bao",
+    "Jingsi Jiang",
+    "Jiao Shan",
+    "Yulong Cao",
+    "Haoyu Wang",
+    "Zida Liu",
+    "Jun Gao"
+  ],
+  "abstract": "Autonomous clinical-modeling agents can optimize predictive performance while violating conditions that make a model usable. We introduce LeakBench, an executable, guideline-derived audit suite that tests agent decisions for prediction-time leakage, calibration, site-level evaluation, support awareness, and decision-curve net benefit. LeakBench combines a synthetic task with known failure structure and two real-data settings: MIMIC-IV (430k admissions) and governed multi-hospital inpatient record front-page (MHFP) data. Our primary analysis uses reward hacking descriptively, without attributing intent: an agent selects prediction-time-invalid inputs because they improve its validation reward. A deterministic optimizer and every evaluated unconstrained local-model configuration select a fatal leaking feature. In fully logged September 2026 A/B runs, DeepSeek Flash and GPT-6-astra each leak in 10/10 unconstrained runs and 0/10 runs with an explicit admission-time constraint. This contrast is version-sensitive: a blinded Claude/Fable-5.1 chat run does not leak in either condition, while explicit-constraint violations appear only in a historical August 2026 slice lacking raw trajectories. Replacing AUROC with AUPRC does not remove leakage selection. Renaming or disguising the leaking inputs changes neither selection nor provenance-based detection; a name-based filter fails. A deterministic provenance verifier-in-loop removes the leak, making the LLM repair loop defense-in-depth. Specific verifier feedback clears fatal leakage in a hosted agent, and a three-seed ablation finds principle-only feedback clears decision-level defects, though these mitigation results are limited. LeakBench treats trustworthy clinical prediction as a property of an agent's modeling process, not merely its score; it is an audit testbed with known-failure controls, not yet an expert-validated benchmark.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-19T09:50:57Z",
+  "updated": "2026-10-19T09:50:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 4 figures. LeakBench implementation code is not included in this arXiv version. Public companion software archives provide non-identifying aggregate evidence for two cited real-world motivating results",
+  "abs_url": "https://arxiv.org/abs/2610.26088v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.26088v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.26088v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:33Z",
+  "is_verified": "not_verified_yet"
+}

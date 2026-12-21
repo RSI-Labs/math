@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.36899v1",
+  "arxiv_id_base": "2611.36899",
+  "version": 1,
+  "title": "JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal Association",
+  "authors": [
+    "Yongqiang Li",
+    "Tao Luo",
+    "Guohua Xin",
+    "Cong Wang",
+    "Xinke Zhang",
+    "Jiongchi Yu",
+    "Guangquan Xu"
+  ],
+  "abstract": "Kubernetes has become a widely adopted platform for deploying and orchestrating cloud-native applications that support critical services. Workload permissions govern access to Kubernetes resources, but their abuse can expose sensitive information and enable privilege escalation. Static analysis of role-based access control (RBAC) configurations can identify workloads' effective permissions and potential privilege-escalation paths, but cannot establish whether these permissions are exercised at runtime. In contrast, runtime intrusion detection based on system calls or provenance graphs can identify anomalous behavior, but lacks the authorization context needed to interpret such behavior in terms of Kubernetes permissions. To address these limitations, we propose JANUS, a permission-guided intrusion detection method for Kubernetes that integrates static authorization semantics with runtime behavioral evidence. JANUS first identifies high-risk effective permissions and extracts their authorization subgraphs from Kubernetes configurations, then constructs permission-event training pairs through controlled execution and offline Audit verification. Using these pairs, a cross-modal model learns associations between permission semantics and runtime behavior. The resulting historical permission evidence is incorporated into provenance-graph representations through gated residual fusion, enabling permission-conditioned node-level anomaly detection. Experimental results show that JANUS achieves an F1 score of 0.3697 and a Matthews correlation coefficient (MCC) of 0.3247 in node-level detection, the latter accounting for all four outcomes of binary classification and complementing F1 under class imbalance. Compared with detection without permission conditioning, JANUS reduces false-positive nodes by approximately 14.3% while maintaining comparable recall.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-27T05:01:22Z",
+  "updated": "2026-11-27T05:01:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 5 figures. Submitted to Computers & Security",
+  "abs_url": "https://arxiv.org/abs/2611.36899v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36899v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.36899v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

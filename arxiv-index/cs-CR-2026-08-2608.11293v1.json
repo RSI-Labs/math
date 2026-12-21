@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.11293v1",
+  "arxiv_id_base": "2608.11293",
+  "version": 1,
+  "title": "Battlefield 5G: Dual-PKI and TPM-Based UE Attestation for Tactical 5G Standalone Networks",
+  "authors": [
+    "Al Nahian Bin Emran",
+    "Rajendra Paudyal",
+    "Rajendra Upadhyay",
+    "Lisa Donnan",
+    "Arupjyoti Bhuyan",
+    "Duminda Wijesekera"
+  ],
+  "abstract": "The standardized 5G Authentication and Key Agreement (5G-AKA) authenticates a subscriber credential stored on a Universal Subscriber Identity Model (USIM) but does not authenticate the physical device that holds that credential or verify its boot state. This gap is significant in tactical 5G deployments, where user equipment may be captured, modified, returned to service, or used with transplanted subscriber credentials. We present Battlefield 5G, a pre-authentication framework for 5G Standalone networks that combines dual X.509 device-certificate checks with Trusted Platform Module (TPM) -based boot attestation before standard registration is accepted. The design places an outer certificate challenge on the 5G base-station called gNB, an independent inner certificate challenge on the Access and Mobility Management Function (AMF) in the 5G core network, and a TPM PCR (Platform Configuration Register) quote verified by an attestation proxy on the 5G core network side. A gNodeB (gNB) side Radio Resource Control (RRC) forwarding gate and an AMF-side save-and-replay mechanism enable multi-round certificate and attestation challenge-response exchanges to be inserted into the registration path without modifying any 3GPP Non-Access Stratum (NAS) message structures or adding new NAS message types. We implement these capabilities by extending the Radio Access Network of the Software Radio System (srsRAN), gNB, User Equipment of the Software Radio System (srsUE) and Open5GS in a B210-based Universal Radio Peripheral (USRP) testbed with a hardware TPM 2.0 in the UE. The prototype blocks SIM-transplant, rogue-certificate, firmware-tampering, and replay attacks. Across six trials, Battlefield 5G increases average onboarding latency from 1886 ms to 2260 ms, adding 373.4 ms of pre-authentication overhead while preserving standard 5G-AKA, security mode, and packet data unit (PDU) session procedures.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-11T17:22:47Z",
+  "updated": "2026-08-11T17:22:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at MILCOM 2026 (IEEE Military Communications Conference)",
+  "abs_url": "https://arxiv.org/abs/2608.11293v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.11293v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.11293v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

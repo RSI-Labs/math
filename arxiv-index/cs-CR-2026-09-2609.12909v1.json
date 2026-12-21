@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.12909v1",
+  "arxiv_id_base": "2609.12909",
+  "version": 1,
+  "title": "Forging Tree-Ring: Reproducing and Instrumenting Black-Box Semantic Watermark Forgery",
+  "authors": [
+    "Saifur Rahman Tamim",
+    "Md Taslimul Hasan Toufique",
+    "A. M. Tayeful Islam"
+  ],
+  "abstract": "Semantic watermarking schemes such as Tree-Ring hide a detectable pattern in the initial noise latent of a diffusion model. Recent work shows these watermarks are not only removable but forgeable: an attacker who never sees the watermarking key can still produce images the genuine detector accepts. We reproduce the Reprompt forgery attack of Müller et al. against Tree-Ring on Stable Diffusion XL, using the authors' released code, on free-tier dual T4 GPUs with 14.6 GB of usable memory per device, substantially less per-GPU memory than the A40 hardware used in the original study. The attack reproduces. Over six trials of three arms we detect genuine images 6/6, clean images 0/6, and forged images 5/6, at 325-332 s per attack. Three further results came out of running it under constraint. The released detector computes a non-central $χ^2$ statistic and hands back only its CDF, so we recovered the discarded statistic; our recovery matches the released detector exactly, and two natural scores built from it separate the forged arm from the clean null at AUC 0.861 and 0.972 on the same eighteen observations. Running SDXL in half precision requires patching the pipeline's direct autoencoder calls, and a controlled probe confirms the patched path leaves the detector statistic unchanged. Finally, we report a prediction we made from reading the detector source that our measurements then contradicted. The notebook, the pinned fork and every measurement artifact are released with the paper.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-11T14:35:42Z",
+  "updated": "2026-09-11T14:35:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 6 figures, 4 tables. Code and artifacts: https://github.com/sr-tamim/watermark-forgery-research",
+  "abs_url": "https://arxiv.org/abs/2609.12909v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.12909v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.12909v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:48Z",
+  "is_verified": "not_verified_yet"
+}

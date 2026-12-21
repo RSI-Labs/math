@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.25487v1",
+  "arxiv_id_base": "2609.25487",
+  "version": 1,
+  "title": "Identifying Suspected Mislabeled Apps in Google Play Application Removal Prediction: An Empirical Comparison of Label Noise Detection Methods",
+  "authors": [
+    "Deborah Dobles Montalvan",
+    "F. Mohsen",
+    "H. de Weerd"
+  ],
+  "abstract": "Models that predict which Google Play apps will be removed are trained on labels that record only whether an app was still in the store at a later observation. A disappeared app is labeled removed and a present one stable, but neither records why. A voluntary withdrawal and a policy takedown both produce removed, and an uncaught spam app keeps stable. This work calls that mismatch label noise. Three detectors from different methodological families are applied to the 870,514 apps of Mohsen, Karastoyanova, and Azzopardi (2022): Isolation Forest, flagging apps unusual in the feature space, Neighborhood Disagreement, flagging apps whose nearest neighbors carry the opposite label, and Prediction Inconsistency, flagging apps a classifier labels differently from the data. The apps flagged by all three, the overlap, number 7,598 at default settings and are the strongest mislabeling candidates. Two questions follow. First, does removing flagged apps improve the model? It does not. No detector, overlap, or union beats the baseline, and the loss grows with the number removed. Second, do flagged apps appear less often than expected among apps whose label VirusTotal and Quark Engine confirm? Among confirmed removals they do, falling to 0.43 times the expected rate as the threshold tightens, while an excess on the stable side disappears once the age of the scanned apps is accounted for. A model trained on only the 3,021 trainable overlap apps reaches a test AUC of 0.2518, far below chance, so the relationship between features and labels there runs opposite to the rest of the data. The flagged apps run wrong in both directions: abandoned apps that resemble spam carry stable, while apps that look healthy carry removed. The value of the detectors lies in characterizing this label noise. They locate a small set of candidates they cannot profitably remove.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-21T23:36:15Z",
+  "updated": "2026-09-21T23:36:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Bachelor's project, University of Groningen. 26 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2609.25487v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.25487v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.25487v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:57Z",
+  "is_verified": "not_verified_yet"
+}

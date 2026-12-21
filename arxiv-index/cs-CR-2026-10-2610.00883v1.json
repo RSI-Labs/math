@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.00883v1",
+  "arxiv_id_base": "2610.00883",
+  "version": 1,
+  "title": "DeBERTa-ConPara: Attack-Aware and Deployment-Realistic Detection of AI-Generated Text",
+  "authors": [
+    "Mohamed Mady",
+    "Yupei Li",
+    "Johannes Reschke",
+    "Björn W. Schuller"
+  ],
+  "abstract": "Robust detection of AI-generated text under deployment conditions is challenging: distribution shifts across domains and generators, adversarial perturbations of the input surface, and the absence of target-domain labels for threshold calibration all degrade detectors that perform well in-domain. We present DeBERTa-ConPara, a deployment-oriented detector combining attack-aware Unicode preprocessing with a contextual transformer encoder trained over HC3 Plus, M4, MAGE and RAID. Our central finding is that preprocessing acts in opposite directions depending on where it is applied: normalising the training corpus deduplicates it, collapsing 35.4% of RAID rows into copies of their clean siblings and deleting the adversarial supervision, whereas normalising at inference is an effective defence. A factorial varying the two placements independently identifies raw training with normalised inference as the best configuration, reaching 99.61% AUROC, 99.01% TPR@5% FPR and 96.57% TPR@1% FPR on the official RAID hidden test, alongside 93.14% average balanced accuracy across HC3 Plus and MAGE under a fixed threshold. The gain is confined to two of twelve attack classes: homoglyph and zero-width-space insertion rise from 11.05% and 1.12% to 96.98%. The same signature reproduces in a zero-shot detector of different architecture, showing the effect belongs to the attacks rather than to our model. We additionally report two negative results: semantic-invariance augmentation through paraphrasing and supervised contrastive learning (ConPara) does not improve the best configuration, and the handcrafted feature-fusion branch is inert in distribution and harmful outside it.",
+  "categories": [
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-10-01T00:57:33Z",
+  "updated": "2026-10-01T00:57:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at AACL-IJCNLP 2026 (main conference). 9 pages plus appendix. Code and checkpoint: https://github.com/MohamedMady19/deberta-conpara, https://huggingface.co/mohamedmady/deberta-conpara",
+  "abs_url": "https://arxiv.org/abs/2610.00883v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.00883v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.00883v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

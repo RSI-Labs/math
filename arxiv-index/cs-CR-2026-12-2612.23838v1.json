@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.23838v1",
+  "arxiv_id_base": "2612.23838",
+  "version": 1,
+  "title": "PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations",
+  "authors": [
+    "Yaxuan Xie",
+    "Pengcheng Xia",
+    "Liu Wang",
+    "Haoyu Wang"
+  ],
+  "abstract": "LLM-based conversational agents are increasingly used for diverse tasks via cloud-hosted services, exposing users to privacy risks when sensitive contextual information is disclosed. In multi-turn interactions, disclosures that pose limited risk in isolation can accumulate into identifying profiles and make sensitive information attributable to a specific user. Existing prompt-side data-minimization methods largely process each request independently and therefore overlook this cross-turn risk. To address this challenge, we present PrivGate, an on-device disclosure-control layer that performs task-grounded data minimization under cumulative privacy constraints. It evaluates candidate disclosures against a compact ledger of prior releases along two axes, identifiability and potential harm, producing a task-preserving minimized prompt or blocking transmission when no feasible release exists. In a controlled cross-turn attack evaluation over 170 six-turn conversations, PrivGate markedly delays identity resolution across turns and reduces final unique identity resolution and sensitive attribution from 91.% for both metrics in the unprotected setting to 9.4% and 7.1%, respectively, substantially outperforming two prompt-side baselines without cross-turn tracking. It preserves 97.2% of unprotected accuracy on MedQA and 90.2% of unprotected utility on PUPA while removing all annotated task-irrelevant privacy facts. Deployment experiments demonstrate reliable local semantic analysis across several compact models, with mean end-to-end pipeline latencies of 0.95--2.67 s per turn on a laptop GPU. In agent-based simulations, interventions occur in 10.4% of user turns, most affected sessions resume, and extended sessions reach their objectives. These results support the effectiveness and on-device feasibility of session-aware disclosure control under the evaluated settings.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T06:27:05Z",
+  "updated": "2026-12-15T06:27:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.23838v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23838v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.23838v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

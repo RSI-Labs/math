@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.33401v3",
+  "arxiv_id_base": "2609.33401",
+  "version": 3,
+  "title": "Evaluating System One Models for Agent Security Decisions: Reliability, Calibration, and Selective Automation",
+  "authors": [
+    "Yixuan Liu"
+  ],
+  "abstract": "Agentic software connects language models to tools that modify files and interact with external services. Developers use model-based security checks to screen external content and user requests before agents act. System One models answer developer-defined questions with probabilities over predefined answers such as safe or unsafe, but classification accuracy alone does not establish whether these probabilities support reliable automation. We evaluate Jev, Laya, Decider, and Bespoke Nimble against specialized classifiers and language-model judges across prompt-injection detection, interaction-risk judgment, and harmful-request screening, examining decision accuracy, calibration, and selective automation. (1) High overall accuracy and low average calibration error can conceal attacks classified as safe with high confidence within particular groups. Developers should test candidate models on the intended security task and examine errors within relevant attack groups. (2) Policies selected under strict miss limits allow few test inputs automatically, and choosing allow and block thresholds separately increases automation mainly through additional blocks. Developers should verify limits on missed unsafe inputs and blocked benign inputs on independent data, and report the allowed and blocked fractions separately. (3) Comparing predictions on the same inputs shows that a language-model judge can detect unsafe inputs missed by a System One model, but can also repeat the System One model's confident mistakes and falsely flag benign inputs. Developers should test which missed unsafe inputs their review rule forwards, then measure the review model's misses and benign false alarms on those inputs.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-27T09:30:13Z",
+  "updated": "2026-10-03T10:00:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.33401v3",
+  "pdf_url": "https://arxiv.org/pdf/2609.33401v3.pdf",
+  "html_url": "https://arxiv.org/abs/2609.33401v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

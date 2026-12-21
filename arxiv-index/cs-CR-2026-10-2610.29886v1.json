@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.29886v1",
+  "arxiv_id_base": "2610.29886",
+  "version": 1,
+  "title": "Characterizing and Defending Utility-Hijacking in Instruction-Tuning Data Selection",
+  "authors": [
+    "Yahao Ren",
+    "Jian Lou",
+    "Huadi Zheng",
+    "Jiawei Duan"
+  ],
+  "abstract": "Instruction-data selectors choose which instruction-following records are used for fine-tuning, improving alignment quality, raising training efficiency, and filtering out harmful records. A selector's choices thus directly affect the fine-tuned model's safety, yet despite their widespread use, the security of these selectors remains under-studied. We conduct the first systematic study of adaptive supplier-side attacks against utility-oriented instruction-data selectors and introduce utility-hijacking. Utility-hijacking shapes harmful records to remain compatible with a selector while preserving their malicious payload, causing top-k selection to concentrate rather than filter the poison. Achieving both is non-trivial, because optimizing a record for score tends to wash out its payload, while bluntly preserving the payload makes the record look low-value. Our generate-and-rerank procedure generates, per instruction, many payload-bearing candidates and submits only the highest-scoring survivor. Evaluated across three payloads (over-refusal, false-fact injection, and insecure code), six selectors, and victim models from Qwen2.5-7B to Qwen3-32B, utility-hijacking drives refusal from 0% to 94% and insecure code up to 56/90, while false-fact enrichment intensifies with scoring-model scale from 2.84x to 7.04x. To defend against this attack, we propose CONCERT, a targeted defense needing no content detector or poison labels. It flags suppliers selected far more often than chance allows, then re-selects under the same budget, keeping only records that two dissimilar selectors both rank highly. On a Qwen3-32B victim, CONCERT reverses the poison concentration from 6.67x to 0x (code) and 3.59x to 0.67x (facts), and reduces downstream harm by 100% and 75% respectively, at unchanged capability.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-21T15:31:04Z",
+  "updated": "2026-10-21T15:31:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "An earlier version of this manuscript was submitted for peer review in July 2026",
+  "abs_url": "https://arxiv.org/abs/2610.29886v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.29886v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.29886v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

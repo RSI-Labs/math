@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.34684v1",
+  "arxiv_id_base": "2611.34684",
+  "version": 1,
+  "title": "BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer",
+  "authors": [
+    "Yufei Wang",
+    "Saion K. Roy",
+    "Yunsi Fei"
+  ],
+  "abstract": "Heterogeneous systems-on-chips (SoCs) share physical memory between CPUs and integrated GPUs (iGPUs), creating a path for CPU-side memory corruption to compromise the integrity of deep learning models used for iGPU inference. Implanting a backdoor that causes targeted misclassifications on trigger-bearing inputs while retaining accuracy on normal inputs requires carefully selected weight changes. However, realizing these changes presents two challenges: where to induce faults, since vulnerable DRAM locations may not contain the targeted weights, and when to intervene, since memory placement and fault injection must align with different stages of the model deployment lifecycle that involve two distinct computation domains. We present BridgeHammer, a Rowhammer-based backdoor attack that addresses these challenges by coordinating targeted weight placement before zero-copy binding for the iGPU and fault injection before inference. The iGPU then uses the corrupted model for subsequent inferences. We evaluate BridgeHammer on a heterogeneous Intel CPU-iGPU platform using OpenVINO, targeting ResNet-20, VGG-16, and ResNet-50 at both INT8 and FP32 precision. Across all six configurations, BridgeHammer achieves an 88.9% attack success rate (ASR) and 86.3% clean accuracy on average, with reliable target-page placement and bit-flip reproduction. These results demonstrate a new integrity vulnerability on heterogeneous CPU-iGPU SoCs, motivating cross-domain memory integrity protections.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-25T16:45:59Z",
+  "updated": "2026-11-25T16:45:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 3 figures. Accepted at DATE 2027",
+  "abs_url": "https://arxiv.org/abs/2611.34684v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.34684v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.34684v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

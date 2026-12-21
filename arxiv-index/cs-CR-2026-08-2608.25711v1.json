@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.25711v1",
+  "arxiv_id_base": "2608.25711",
+  "version": 1,
+  "title": "Reassembling Distributed Risk: Trajectory-Conditioned Action Generation for Multi-Turn Agent Safety",
+  "authors": [
+    "Yanbo Dai",
+    "Zhenlan Ji",
+    "Zongjie Li",
+    "Shuai Wang"
+  ],
+  "abstract": "Tool-using LLM agents extend security risks beyond generated text to actions that affect external systems. Under multi-turn decomposition attacks, a harmful objective can be distributed across individually plausible requests and tool calls, becoming apparent only from the accumulated trajectory. Existing defenses either rely on auxiliary online reasoning to recover long-horizon security evidence or assess actions after generation, often incurring additional inference cost or depending on runtime-specific action representations. We propose \\emph{Reassembling Distributed Risk} (ReDiR), a generation-time defense that conditions action generation on trajectory-level security evidence. Before each action, ReDiR compresses the current trajectory into a compact latent safety representation and injects it into the frozen base model. The representation is learned through same-model, cross-view supervision, where safe behavior from an explicit task view provides supervision for recovering distributed safety evidence from the original multi-turn trajectory. This design enables ReDiR to integrate cross-turn security information directly within the generation process without relying on a separate action-level safety module. We evaluate ReDiR on two agent-safety benchmarks across three model families and eight held-out tool domains. ReDiR reduces attack success rates to below 8\\%, transfers to unseen tool domains, and preserves benign fidelity with low computational overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-26T12:28:35Z",
+  "updated": "2026-08-26T12:28:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.25711v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.25711v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.25711v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:27Z",
+  "is_verified": "not_verified_yet"
+}

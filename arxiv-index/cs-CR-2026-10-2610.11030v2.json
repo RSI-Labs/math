@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.11030v2",
+  "arxiv_id_base": "2610.11030",
+  "version": 2,
+  "title": "NOMOS: Compiling Written Policies into Statically Verified Tool-Call Gates for LLM Agents",
+  "authors": [
+    "Min-Young Yu",
+    "Tony Kim",
+    "Jang Won Choi"
+  ],
+  "abstract": "Tool-using LLM agents violate the policies they are deployed to enforce, often silently. Prior defenses hand-write rules, query an LLM verifier per action, or compile policies through heavyweight formal machinery. Naive compilation fails: extracted rules block the tool satisfying their own precondition, or read arguments their tool lacks. NOMOS, a four-pass compiler, turns a natural-language policy into a deterministic tool-call gate; static verification with tool-schema-level checks alone (no prover, solver, or LLM) repairs or rejects 37% (airline) and 13% (retail) of candidates, without which most shipped rules are inoperable. Replaying compiled rules over undefended transcripts flags bindings that refuse legitimate work (a development binding refused 95.9% of task-passing calls); no evaluation binding is flagged. On $τ^2$-bench the gate cuts violations of reference-encoded clauses among state-changing calls from 66.3% to 2.6% (airline) and 30.8% to 6.9% (retail), raising airline task success significantly for $2 \\le k \\le 4$; a 26B on-premise compilation is not significantly worse than hand-written or frontier-compiled rules. Unlike AgentDojo's shipped defenses, it reaches a zero attack success rate (ASR) on banking, where nine attack families collapse onto three structural rules. On the other three suites its ASR is at most 3.6%, from goals with no tool call to govern and one write admitted by a binding weaker than its clause; a second agent model, Llama-3.3-70B, reproduces the effect on both benchmarks. Decisions take microseconds without an LLM call, at a domain-dependent benign-utility cost; compilation runs on-premise on open-weight gemma-4-26B.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-08T00:23:22Z",
+  "updated": "2026-10-14T02:16:32Z",
+  "doi": "10.5281/zenodo.22123420",
+  "journal_ref": null,
+  "comments": "28 pages, 5 figures, 19 tables. Submitted to IEEE Access",
+  "abs_url": "https://arxiv.org/abs/2610.11030v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.11030v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.11030v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:21Z",
+  "is_verified": "not_verified_yet"
+}

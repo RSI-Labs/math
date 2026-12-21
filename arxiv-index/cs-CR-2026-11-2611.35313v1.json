@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.35313v1",
+  "arxiv_id_base": "2611.35313",
+  "version": 1,
+  "title": "ReSAT: Training LLMs Resistant against Refusal Ablation Attacks",
+  "authors": [
+    "Yikun Zong",
+    "Yarin Gal",
+    "Lin Li"
+  ],
+  "abstract": "Open-weight language models allow downstream users to modify internal computations as well as prompts, creating a distinct challenge for preserving learned safeguards. We investigate whether safety training protects refusal and safety against the removal of multiple activation directions, rather than just one. We introduce Refusal Subspace Ablation, an attack that selects complementary directions and jointly removes their span throughout generation without updating model weights. Starting from one direction, it adds components outside the already selected span, choosing them by their effect under joint ablation. Our evaluations show that some existing safety-trained models resist a selected single-direction attack yet remain vulnerable to joint ablation. To narrow this gap, we propose Refusal Subspace Ablation Training: mixed supervised fine-tuning followed by safety-training rounds that supervise safe responses under joint ablation and refresh candidate directions between rounds. We evaluate ReSAT on Llama-3-8B, Mistral-7B, and Qwen2.5-14B against RSA and other refusal-ablation attacks, as well as jailbreak attacks and utility tests. In key settings, ReSAT achieves lower attack success rates than most other baselines while preserving clean MMLU accuracy. By connecting adaptive attack evaluation with safety training, our work offers a practical path toward more robust safeguards for open-weight LLMs.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-25T23:22:45Z",
+  "updated": "2026-11-25T23:22:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.35313v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.35313v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.35313v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2608.25122v3",
+  "arxiv_id_base": "2608.25122",
+  "version": 3,
+  "title": "Static Detection of Post-Quantum Cryptographic Algorithms in Stripped Binaries for Digital Forensic Examination and Migration Assurance",
+  "authors": [
+    "Muhammad Shaheer Bin Junaid"
+  ],
+  "abstract": "Forensic examiners now meet binaries that may implement the post-quantum algorithms ML-KEM and ML-DSA, yet no validated method identifies these algorithms once a binary has been stripped and statically linked, because the symbols and library names that discovery tools read are then gone. This study tested whether the number-theoretic transform constant tables that both algorithms must store survive ordinary build transformations well enough to identify them from the file alone. Fingerprints were derived from public scheme parameters, and a detector normalised candidate words under plain and Montgomery hypotheses before scoring windows as multisets. All 23 labelled corpus variants, covering four implementation lineages, a baseline and six build transformations including an LLVM obfuscation pass, were detected, at 128 of 128 table entries for ML-KEM and 255 of 256 for ML-DSA. Across 3,112 executables on a Linux system no false positive occurred (one-sided 95% upper bound 0.1%), the highest score on a negative was 27 against a threshold of 32, and ML-KEM tables were found in twelve production programs, among them OpenSSH and Go-built container tools. Table count separated three implementation classes on software the method had not seen before. Files recovered from an ext4 image with The Sleuth Kit scored identically to their live originals. Cheap evasions failed, whereas runtime table generation and XOR encoding evaded detection, as predicted before testing. Constant-table detection therefore gives examiners an identification method with a measured error rate and with limits that can be stated in a report.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-25T20:17:08Z",
+  "updated": "2026-12-08T03:13:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.25122v3",
+  "pdf_url": "https://arxiv.org/pdf/2608.25122v3.pdf",
+  "html_url": "https://arxiv.org/abs/2608.25122v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:27Z",
+  "is_verified": "not_verified_yet"
+}

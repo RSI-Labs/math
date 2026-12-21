@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.23218v1",
+  "arxiv_id_base": "2609.23218",
+  "version": 1,
+  "title": "SoK: From Finding to Deployment: Systematizing the OS Kernel Bug Lifecycle",
+  "authors": [
+    "Luyao Bai",
+    "Gengda She",
+    "Kenan Alghythee",
+    "Hang Zhang",
+    "Xiaoguang Wang"
+  ],
+  "abstract": "Automated kernel bug discovery has advanced rapidly. Continuous fuzzing and static analysis systems, such as syzbot, now expose Linux kernel bugs at a scale that downstream processes struggle to absorb. Yet a crash report is only the beginning. Before a bug is eliminated, it must be triaged, understood, patched, validated, reviewed, integrated, and often backported. These later stages remain far less automated, creating a persistent gap between bug discovery and patch deployment. This SoK systematizes the Linux kernel bug lifecycle from discovery to deployment. We organize prior work and production systems into five stages: discovery, triage, patch generation, patch validation, and integration. We explain the resulting automation gradient through kernel-specific challenges such as concurrency, implicit invariants, cross-syscall state, hardware dependence, lack of fault isolation, and architecture/configuration multiplicity. We further ground the analysis in a measurement of real syzbot-fixed bugs. The data shows that the crash-to-patch gap is not merely a backlog of unfixed reports but a structural failure mode of the repair pipeline: even after being fixed, bugs often remain open for weeks, require review-driven patch revisions, or lack reproducers that current repair and validation systems assume. This exposes a mismatch between where kernel-security automation is mature and where bug closure actually breaks down. These findings expose a deeper mismatch: today's repair and validation techniques often assume reliable reproducers, localized root causes, and checkable correctness oracles, yet these are precisely the artifacts missing from many real kernel bug reports. Closing the crash-to-patch gap, therefore, requires treating such artifacts as outputs to be produced, not prerequisites to be assumed.",
+  "categories": [
+    "cs.CR",
+    "cs.OS",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-19T21:25:07Z",
+  "updated": "2026-09-19T21:25:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.23218v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.23218v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.23218v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:54Z",
+  "is_verified": "not_verified_yet"
+}

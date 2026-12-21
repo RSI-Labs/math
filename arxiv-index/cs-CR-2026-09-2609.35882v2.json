@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.35882v2",
+  "arxiv_id_base": "2609.35882",
+  "version": 2,
+  "title": "GenomeOcean Anywhere: Private WebGPU Inference for Genome MoEs",
+  "authors": [
+    "Guang Yang",
+    "Fengchen Liu"
+  ],
+  "abstract": "Genome foundation models are most useful where sequences are generated, yet the largest models need datacenter accelerators and a place to send private DNA. We ask whether a 15-billion-parameter genome mixture-of-experts (MoE) model can instead run on volunteers' web browsers, with the experts spread across many untrusted devices, without changing its predictions and without revealing the sequence to any single device. We build a system in which a trusted coordinator runs attention and routing while browser workers run every expert feed-forward network through hand-written WebGPU kernels, and we protect the expert inputs with real-valued Lagrange coded computing: each worker receives only a Gaussian-padded share, computes the expert's linear maps, and the coordinator decodes from any two of three workers. On GenomeOcean-MoE (8 experts, top-2 routing, 24 layers), the browser path matches native llama.cpp at every quantization level, the distributed path stays at the BF16 numerical noise floor (KL 0.0036 nats per token), and an unfitted latency model predicts decode time within 0.74% (median) under emulated wide-area links. We first show that plaintext expert inputs are not private: a probe recovers the token from a single vector at every depth, and one worker can identify the source genome from 300 unordered tokens with 92% accuracy. With coded experts, an adaptive attacker trained on shares falls to the most-frequent-token baseline, one worker's information about each token is bounded below one bit per forward pass, and the fidelity cost stays below the BF16 noise floor; in Chrome, coded decoding runs at 220 to 376 ms per token, depending on how much of the routing is hidden, and continues without replicas when a worker fails.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "q-bio.GN"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-27T00:21:26Z",
+  "updated": "2026-10-01T22:14:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Withdrawn by the authors pending an institutional intellectual property review",
+  "abs_url": "https://arxiv.org/abs/2609.35882v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.35882v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.35882v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

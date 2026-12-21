@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.33839v1",
+  "arxiv_id_base": "2610.33839",
+  "version": 1,
+  "title": "EdgeDeID: A 0.6B Clinical De-identifier Trained Without Real Patient Data",
+  "authors": [
+    "Sina Daneshgar",
+    "Raya Namazi",
+    "Amirali Khosravi",
+    "Pouria Rouzrokh",
+    "Bardia Khosravi"
+  ],
+  "abstract": "De-identifying clinical notes with a hosted language model discloses the information the step is meant to protect. We present EdgeDeID, a 0.6B-parameter decoder-only de-identifier that runs locally and is trained without real patient text: three LLM teachers write synthetic notes, a single labeler re-annotates them into one convention, and the model learns to emit a typed XML schema of the identifiers it finds. On a 100-note synthetic in-domain benchmark with manually verified annotations it reaches 0.994 micro-F1 and leaves no missed identifier in 99% of notes, against 0.857 and 12% for the strongest of eight off-the-shelf systems. Quantized, it runs on CPU in 615 MB. Of three additions to supervised training, only a verifier adapter helps: it separates complete from incomplete outputs of other systems at 0.94 AUROC, whereas reinforcement learning with a recall-weighted reward and a rule-based post-processing layer leave in-domain results unchanged. On MIMIC ICU nursing notes F1 falls to 0.48. The errors follow two properties our synthetic notes lack, telegraphic style and low identifier density, and three hand-written in-context examples recover 0.08 F1 without annotated target data.",
+  "categories": [
+    "cs.CL",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-10-24T18:20:52Z",
+  "updated": "2026-10-24T18:20:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 2 figures. Under review at ACL Rolling Review (ARR). Code: https://github.com/BardiaKh/EdgeDeID ; models and data: https://huggingface.co/EdgeDeID",
+  "abs_url": "https://arxiv.org/abs/2610.33839v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.33839v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.33839v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:39Z",
+  "is_verified": "not_verified_yet"
+}

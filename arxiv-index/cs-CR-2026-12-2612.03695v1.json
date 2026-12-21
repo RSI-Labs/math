@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.03695v1",
+  "arxiv_id_base": "2612.03695",
+  "version": 1,
+  "title": "Recovering Weights and Activations in TEE-Offloaded Models: Checkpoint Fitting and Replay Geometry",
+  "authors": [
+    "Guoxiao Liu",
+    "Menghui Zhang",
+    "Chunhuan Zhao",
+    "Jiejing Wen"
+  ],
+  "abstract": "Transformer inference can exceed the memory available in a resource-constrained trusted execution environment (TEE). Offloading linear layers to an untrusted GPU exposes obfuscated weights and boundary activation streams to the host. We study what those observations reveal about private model updates and internal activations. With a public checkpoint, local fitting on the correct discrete branch and sparse support loses only the tangent component of a small update to first order. In local experiments, we estimate all 72 BERT-Base linear tensors under BiShield-TEE and $\\mathcal{O}_{\\mathrm{ext}}$. With conditionally aligned boundary inputs, the ButterflyCloak simulation estimates 35 weights and fits 36 attention projections functionally. In the Qwen2.5-0.5B evaluation, surrogates improve greedy answer agreement with the victim but solve fewer problems than the public parent. Without a public checkpoint, linked noiseless views of a fixed activation matrix across at least three epochs yield almost-sure recovery of activations and input keys up to a common permutation in exact arithmetic. This result applies to the continuous random-matching variant under the stated identifiability assumptions and no persistent pair. In the integer-grid controls, the same pipeline does not achieve full recovery.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-02T12:03:58Z",
+  "updated": "2026-12-02T12:03:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.03695v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03695v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.03695v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

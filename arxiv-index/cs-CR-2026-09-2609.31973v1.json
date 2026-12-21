@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.31973v1",
+  "arxiv_id_base": "2609.31973",
+  "version": 1,
+  "title": "Attributing Sensor Deviations to Degradation, Weather, or Attack in Oilfield Digital Twins: A Simulation Study of Probabilistic Attribution and Cost-Based Decisions",
+  "authors": [
+    "Mustafa S. Aljumaily",
+    "Nawar S. Alseelawi",
+    "Hayder Kareem Abed"
+  ],
+  "abstract": "When an oilfield digital twin disagrees with its instruments, the operator must decide whether the cause is hardware degradation, harsh-weather effects, or malicious data manipulation. Existing digital-twin work appears to treat these causes separately: sensor-validation architectures target faults, and attack-focused twins have been evaluated on water-sector testbeds. We study joint cause attribution on a simulated four-well wellpad with 15 coupled instruments, legitimate operating transients, and weather. A physics-informed twin, identified from normal data only, produces analytical-redundancy residuals; windowed features feed a gradient-boosted classifier whose posterior drives an alarm gate with a fixed false-alarm rate and a cost-based decision rule that may defer to an analyst. On three independently generated sites, the classifier reaches macro-F1 of 0.818 on windows where the injected deviation is observable (0.723 when latent post-onset windows are included at the primary site). The physics twin accounts for essentially all of this: removing the data-driven twin changes macro-F1 by less than 0.01, whereas removing all twins drops it to about 0.58. Attacks are detected quickly (median 1.7 h) but attributed correctly at alarm time only 42% of the time, rising to 73% six hours later. A cost-aware policy that defers ambiguous cases had the lowest expected cost among all policies in every one of 144 cost and prior settings tested, sometimes by a small margin; the result depends on illustrative costs and on analysts resolving deferred cases. A twin-aware attacker was detected in 45% of episodes yet almost never attributed to attack. These results are conditional on the simulator's generative assumptions and have not been validated on field data.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-25T20:16:25Z",
+  "updated": "2026-09-25T20:16:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 8 figures, 8 tables. Simulation study; code: https://github.com/nawaralseelawi/oilfield-dt-attribution",
+  "abs_url": "https://arxiv.org/abs/2609.31973v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.31973v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.31973v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

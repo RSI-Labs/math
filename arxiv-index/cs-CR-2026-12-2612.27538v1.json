@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.27538v1",
+  "arxiv_id_base": "2612.27538",
+  "version": 1,
+  "title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
+  "authors": [
+    "Hongming Fei",
+    "Zeming Fei",
+    "Siddhant Dash",
+    "Ankit Garg",
+    "Xiaoyang Wang",
+    "Ying Zhang",
+    "Biplab Sikdar"
+  ],
+  "abstract": "Production retrieval-augmented generation (RAG) systems may share read-only vector indices across co-located workers to reduce memory duplication. We show that this sharing exposes query-dependent approximate nearest neighbor (ANN) routing through shared physical pages. A co-resident process with read access to the same index can use Flush+Reload to recover retrieval identity without observing the query, embedding, retrieved text, or generated response. We uncover a granularity hierarchy with a consistent spatial-temporal asymmetry. \\textbf{Set narrowing} recovers the spatial footprint, identifying the active partition or unordered IVF probe set, and is the more robust channel: on unmodified Qdrant and Milvus deployments, it recovers routed partitions or shards at 0.98 to 1.00 top-1 accuracy, and on an enterprise corpus it recovers query department at 0.97 from a single retrieval. In contrast, \\textbf{order pinning} uses first-touch timing to identify the winning IVF cell, reaching 0.33 top-1 from a single traversal, but degrades under co-resident concurrency and serving parallelism. Without a synchronized query window, spatial region decoding remains possible, while designated-victim attribution closely tracks traffic share. The same asymmetry governs defense cost. Randomizing IVF scan order suppresses the temporal order signal at 2.5\\% latency overhead while preserving the returned top-$k$. Hiding spatial routing instead requires query-independent coverage, incurring 14$\\times$ to 69$\\times$ end-to-end latency in our measurements. Shared ANN indices therefore create an access-pattern privacy boundary that must be considered alongside the memory savings of physical index sharing.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T21:12:25Z",
+  "updated": "2026-12-16T21:12:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "31 pages, 12 figures",
+  "abs_url": "https://arxiv.org/abs/2612.27538v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.27538v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.27538v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

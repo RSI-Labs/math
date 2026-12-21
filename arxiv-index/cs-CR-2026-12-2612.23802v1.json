@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.23802v1",
+  "arxiv_id_base": "2612.23802",
+  "version": 1,
+  "title": "NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails",
+  "authors": [
+    "Ziye Zhan",
+    "Mingyu Yu",
+    "Zhihong Zhang",
+    "Sujuan Qin"
+  ],
+  "abstract": "Multi-turn jailbreak attacks threaten deployed large language models by concealing malicious intent across seemingly benign conversational turns, enabling locally innocuous prompts to elicit harmful outputs. While single-turn detectors miss cross-turn risk buildup, existing generative guardrails rely on holistic history re-encoding and face long-context recomputation, cross-source false-positive sensitivity, and persistent post-attack context contamination. To address these issues, we propose NS-SES (Null-Sink Sparse Evidence Selection), a lightweight, black-box pre-LLM guardrail that formulates multi-turn jailbreak detection as query-anchored retrieval of sparse historical risk evidence. Built atop a frozen BGE-M3 encoder with lightweight trainable heads, NS-SES uniquely combines message-level incremental key-value caching to eliminate cross-turn recomputation, message-boundary-aware score smoothing to aggregate local phrase cues, a zero-valued null evidence slot with straight-through estimator (STE) Top-$K$ sparse selection to suppress stale risk signals, and state-aware dual-pathway routing to decouple no-history cold-start detection from multi-turn inference. Experimental results show that NS-SES achieves 87.79% recall at FPR <= 5% on the multi-turn multi-source test set, attaining the best overall deployment trade-off among evaluated multi-turn guardrails in low-false-positive detection, post-attack recovery, token-level auditability, memory efficiency, and real-time latency.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T05:59:27Z",
+  "updated": "2026-12-15T05:59:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "38 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2612.23802v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23802v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.23802v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.29745v1",
+  "arxiv_id_base": "2608.29745",
+  "version": 1,
+  "title": "JITterFlip: Uncovering Fault Attack Surfaces in JIT-Compiled LLM Serving",
+  "authors": [
+    "Tairui Wang",
+    "Zhi Zhang",
+    "Yansong Gao",
+    "Xin Zhang",
+    "Qingni Shen",
+    "Zhonghai Wu"
+  ],
+  "abstract": "LLMs are widely deployed through cloud-hosted inference services, where Just-in-Time (JIT) compilation is used to reduce recurring framework and GPU-launch overhead. JIT serving introduces a host-side control plane that selects compiled artifacts and orchestrates their execution on the GPU. Meanwhile, the shared cloud setting has motivated a growing body of bit-flip attacks (BFAs) against LLM/DNN inference. Most existing BFAs target model parameters or weights and require model-specific knowledge. A smaller body of work reduces this dependency by faulting executable code, yet still corrupts code that directly implements model computation, limiting their attack effect to inference depletion. We present JITterFlip, the first BFA targeting the host-side JIT serving control plane of GPU-based LLM inference. By faulting CPU-resident serving decisions rather than model computation, JITterFlip enables both gibberish output generation and a correct-output sponge attack. To identify exploitable targets in a large JIT compiler stack, JITterFlip develops a decision-guided fault-vulnerable code analysis. Across four text and multimodal LLM workloads, the identified vulnerable code faults exhibit cross-model transferability, produce gibberish outputs with PPL ratios of $15.45\\times$ to $2.48{\\times}10^{6}\\times$, and demonstrate correct-output sponge attacks with latency amplification of $2.03\\times$ to $181.90\\times$. JITterFlip also bypasses recent BFA defenses for LLMs while retaining both attack effects. Last, we demonstrate end-to-end Rowhammer attacks across four LLMs: a single bit flip in CPU-resident branch code propagates across the CPU-GPU boundary to disrupt GPU-executed inference without direct access to GPU memory, reaching up to $7.23{\\times}10^{6}\\times$ PPL amplification or $124.97\\times$ latency amplification while preserving the exact generated output.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-30T12:16:00Z",
+  "updated": "2026-08-30T12:16:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.29745v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.29745v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.29745v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

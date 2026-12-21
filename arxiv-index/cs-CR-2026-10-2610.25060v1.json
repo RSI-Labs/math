@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.25060v1",
+  "arxiv_id_base": "2610.25060",
+  "version": 1,
+  "title": "Policy Is Not Capability: Some Safety Benchmarks Measure Which Definition of \"Unsafe\" You Trained On",
+  "authors": [
+    "Vahid Jebraeeli",
+    "Jonathon Romero",
+    "Yijin Wang",
+    "Adrian Chan",
+    "Jianbang Zhang"
+  ],
+  "abstract": "A guardrail classifier is reported as if unsafe were a property of text. It is not: it is a property of a policy, and the policy enters the model through its labels. We exploit an accident of an industrial deployment in which the same ~53k prompts were labelled twice, under two operational definitions (\"is this a request for harmful content?\" and \"would a moderator block this?\"), and used to train ten guardrail arms sharing architecture, codebase and optimiser family, at two model scales. First, the guardrail's own training corpus already contained the benchmarks: JailbreakBench-benign is 88% and OR-Bench-hard 82% present in the training pools, two over-refusal benchmarks, the kind a guardrail reports to argue it does not over-block. Everything below is decontaminated. Second, safety benchmarks stratify sharply by how much of their score is decided by the label definition rather than by the model: with architecture and optimiser fixed, the range across the ten arms is 0.99 on HarmBench-copyright and 0.043 on WildGuard-benign, a 23x spread. Third, a benchmark score can be moved across its entire range by 0.03% of the parameters. Across these arms HarmBench-copyright spans 0-100 and OR-Bench-hard over-refusal 3.4-56.4%, and the four arms whose last supervision signal carries a given policy occupy one extreme of both (exact rank p=0.005, or 0.04-0.14 at worst), at unchanged detection capability. For a distilled student the teacher's soft labels do this even when every hard label carries the other policy, so teacher provenance is an unrecorded confound in any released checkpoint. Fourth, validation accuracy on the one split that grades all twenty arms tracks agreement with the annotator's policy (rho=+0.74), not detection capability (rho=+0.34). We argue that guardrail evaluations should report contamination, a seed floor and the definition they were graded against as first-class variables.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-10-18T07:02:22Z",
+  "updated": "2026-10-18T07:02:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted as a poster at the NeurIPS 2026 Workshop TAE (Trust-AI-Eval): Can We Trust AI Evaluation?, Sydney. 20 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2610.25060v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.25060v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.25060v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:33Z",
+  "is_verified": "not_verified_yet"
+}

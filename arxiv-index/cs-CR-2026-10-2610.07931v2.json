@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.07931v2",
+  "arxiv_id_base": "2610.07931",
+  "version": 2,
+  "title": "Where does a rust speedup come from? Language and algorithm effects in sliding window threat scorer",
+  "authors": [
+    "Nikolaos D. Tantaroudas",
+    "Ilias Karachalios",
+    "Andrew J. McCracken"
+  ],
+  "abstract": "Rewriting a hot path from Python into Rust is a common way to speed up security analytics, and large speedups are routinely reported. A rewrite usually changes the language and the algorithm at once, so a single factor can credit the language with a gain that comes from a better algorithm. We study this on a sliding window threat scorer modelled on the traffic light calculator of the SentinelSphere platform. Five implementations, three in Python and two in Rust, produce bit identical scores, confirmed by a shared checksum, and we time them from 100 to one million events in a bounded and a burst regime. The language alone contributes between about 4 and 29 times. Replacing a per event rescan of the window by an incremental update contributes more than 11,000 times in the burst regime, so the end to end factor reaches about 195,000 times when the window keeps filling and levels off near 13,000 times when it does not. A power law fit to the timings reported for the original rewrite gives growth exponents of 1.85 for Python and 0.88 for Rust, the signature of an algorithmic difference. Performance claims for security tooling should therefore report the language and algorithm contributions separately.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-06T08:08:49Z",
+  "updated": "2026-12-07T10:48:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "4 pages, 2 figures. Author affiliation updated; no changes to the content",
+  "abs_url": "https://arxiv.org/abs/2610.07931v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.07931v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.07931v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:18Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.25873v1",
+  "arxiv_id_base": "2612.25873",
+  "version": 1,
+  "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+  "authors": [
+    "Xiaoyu Xu",
+    "Minxin Du",
+    "Zi Liang",
+    "Yulin Jin",
+    "Shiming Wang",
+    "Zhicong Huang",
+    "Cheng Hong",
+    "Qingqing Ye",
+    "Haibo Hu"
+  ],
+  "abstract": "Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves parametric recall intact. We formalize the resulting gap between the intervention scope and deployed agent's leakage surface as \\textbf{Dual-Path Unlearning Mismatch}. Our evaluation reveals two failures: controlling either path alone leaves agent-level disclosure through the other, while aggressive parameter suppression reduces disclosure at the cost of retained utility. We introduce \\mute, which coordinates memory-path control and parameter-path alignment under a shared sanitized-prompt policy. Its memory controller uses query-role classification, provenance-aware reranking, and prompt admission to exclude target-linked records while preserving admissible retained evidence. Its parameter alignment operates on the same sanitized prompts and combines forget-abstention and retain-preservation objectives with conflict-aware optimization. Across two backbones and both QA and session memory on LongMemEval and AgentEHR, \\mute consistently improves the unlearning-utility trade-off. On Qwen3-8B-base with LongMemEval QA memory, it reduces disclosure on original and paraphrased forget queries to 6--7\\% while preserving approximately 97\\% retained accuracy.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T11:30:05Z",
+  "updated": "2026-12-15T11:30:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "USENIX Security 2027, accepted to appear",
+  "abs_url": "https://arxiv.org/abs/2612.25873v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25873v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.25873v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

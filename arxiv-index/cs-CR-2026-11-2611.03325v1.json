@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.03325v1",
+  "arxiv_id_base": "2611.03325",
+  "version": 1,
+  "title": "End-to-End NTT on FPGA for FHE Acceleration",
+  "authors": [
+    "Mohamed Allam",
+    "Thomas Spendlhofer",
+    "Hugo Sanz-González",
+    "Antonio J. Peña"
+  ],
+  "abstract": "Fully homomorphic encryption (FHE) enables privacy-preserving computation on encrypted data without decryption. Despite its strong security guarantees, FHE incurs substantial computational and memory overhead. In FHE-based deep learning inference, on average 63% of the CPU time is spent on the number theoretic transform (NTT) and its inverse (INTT), which reduce the complexity of polynomial multiplication from $O(N^2)$ to $O(N \\log N)$. Prior FPGA works follow two approaches: accelerating entire FHE schemes, which yields significant speedups but ties them to specific parameters and algorithms, or accelerating only the NTT, which applies across schemes, algorithms, and libraries. Most FPGA NTT designs require interconnects that grow with parallelism and utilize significant resources, which complicates routing on multi-die FPGAs. Additionally, to the best of our knowledge, end-to-end NTT acceleration within an FHE context has so far been left unexplored. We design a fully unrolled, delay-commutator streaming NTT/INTT kernel, and floorplan it across the three dies of an AMD Alveo V80. At 400 MHz, the kernel transforms a polynomial of $2^{16}$ coefficients every 5.12 $μ$s, the highest throughput among FPGA designs at this size. Offloaded end to end, it is up to 22x faster than the CPU per transform. We integrate the kernel into the Lattigo FHE library and evaluate it end to end. With 128-bit secure parameters, it accelerates core FHE operations, such as key switching and bootstrapping, by 1.8-2.2x, and neural network inference by 1.8-2.1x.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-02T15:49:14Z",
+  "updated": "2026-11-02T15:49:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.03325v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.03325v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.03325v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:51Z",
+  "is_verified": "not_verified_yet"
+}

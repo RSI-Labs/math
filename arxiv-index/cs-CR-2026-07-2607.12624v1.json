@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.12624v1",
+  "arxiv_id_base": "2607.12624",
+  "version": 1,
+  "title": "PVDetector: Detecting Prompt Injection Attacks on Purpose-Specific LLM Agents through Policy-Violation Concept Analysis",
+  "authors": [
+    "Junhui Wang",
+    "Hangtao Zhang",
+    "Zhirun Zheng",
+    "Li Zeng",
+    "Jiejun Xiao",
+    "Xi Luo",
+    "Lihua Yin",
+    "Saiqin Long"
+  ],
+  "abstract": "Large language models (LLMs) are increasingly deployed as purpose-specific agents to handle domain-specific tasks such as customer service and code generation. These agents are expected to comply with not only generic safety guardrails but also purpose-specific restrictions tailored to their designated roles. Such additional restrictions enlarge the attack surface, particularly to prompt injection (PI) attacks. To defend against such attacks, existing detection methods primarily rely on analyzing input-output patterns, yet yield limited effectiveness. To address this limitation, we turn to analyzing the hidden activation space and discover that LLMs inherently retain latent policy-violation (PV) concepts when prompted with requests beyond their designated purpose. Particularly, PV concepts capture the semantics of conflicts between user queries and predefined restrictions, implicitly reflecting LLMs' intrinsic awareness of recognizing policy violations. Building on this insight, we propose PVDetector, a training-free framework that detects PI attacks during LLM inference by measuring hidden-state alignment with PV concepts, which are derived offline from the contrastive pairs of policy-violating and policy-compliant prompts. Experiments across multiple LLMs and datasets show that PVDetector achieves <1\\% false negative rate with minimal auxiliary overhead, consistently outperforming state-of-the-art methods. Our code is available at https://github.com/Claresigle/PVDetector .",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-14T11:01:10Z",
+  "updated": "2026-07-14T11:01:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to ACM MM 2026. Code: https://github.com/Claresigle/PVDetector",
+  "abs_url": "https://arxiv.org/abs/2607.12624v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.12624v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.12624v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:53Z",
+  "is_verified": "not_verified_yet"
+}

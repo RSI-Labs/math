@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.20584v1",
+  "arxiv_id_base": "2608.20584",
+  "version": 1,
+  "title": "More Granular, Less Trust: Enforcing Intra-Process Isolation with Arm CCA in an Untrusted Management Environment",
+  "authors": [
+    "Shiqi Liu",
+    "Zhouqi Jiang",
+    "Jie Wang",
+    "Wei Zhou",
+    "Kun Sun",
+    "Zhaohui Chen",
+    "Yulai Xie"
+  ],
+  "abstract": "With the increasing adoption of confidential computing, security-sensitive applications are often deployed in confidential virtual machines (CVMs), which reduce reliance on third-party cloud providers. However, privilege attacks originating from the OS remain a significant threat in these environments. Existing finer-grained isolation schemes, such as SHELTER, provide process-level protection but are still vulnerable to intraprocess attacks and potential collusion between the OS and intra-process adversaries. Many current intra-process isolation techniques continue to depend on the OS to manage and enforce isolation domains, leading to a large Trusted Computing Base (TCB). This gap highlights the need for more granular, less trust-dependent confidential computing solutions. In this paper, we present CCAegis, a system that extends the Arm Confidential Compute Architecture (CCA) to enforce intra-process isolation of sensitive data and operations, safeguarding them from both intraprocess adversaries and the OS. We employ static analysis to track the flow of sensitive data and identify functions that handle such data. Permission-switching instructions are inserted at the function call and return points, adjusting permissions via the Granule Protection Table (GPT) to ensure that only designated functions can access the isolated data. Notably, CCAegis places trust solely in the Secure Monitor, which configures the GPTs and manages domain switching, thereby minimizing the TCB. We implemented CCAegis on both an official emulator and a real development board to assess its performance. Our experimental results show that CCAegis effectively isolates sensitive data and operations, with performance overheads ranging from 1.01x to 1.43x compared to the original version across real-world cryptographic workloads.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-20T21:42:16Z",
+  "updated": "2026-08-20T21:42:16Z",
+  "doi": "10.1109/TIFS.2025.3634981",
+  "journal_ref": "IEEE Transactions on Information Forensics and Security, vol. 20, pp. 12507-12522, 2025",
+  "comments": "Published in IEEE Transactions on Information Forensics and Security (TIFS)",
+  "abs_url": "https://arxiv.org/abs/2608.20584v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.20584v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.20584v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

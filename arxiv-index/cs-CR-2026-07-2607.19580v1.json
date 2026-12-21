@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.19580v1",
+  "arxiv_id_base": "2607.19580",
+  "version": 1,
+  "title": "End-to-End Differential Privacy in Training Deep Neural Network Classifiers",
+  "authors": [
+    "Huaiyuan Rao",
+    "Calvin Hawkins",
+    "Alexander Benvenuti",
+    "Matthew Hale"
+  ],
+  "abstract": "Differentially private machine learning enables model training on sensitive data while ensuring that individual data is unlikely to be recoverable from the parameters of the resulting model. However, existing work often privatizes both training inputs and their labels, and these protections may be conservative when labels are public or can be safely made public. Therefore, in this work we propose a novel private training framework that instead privatizes training inputs while keeping labels public. We consider neural networks with softmax output layers, and thus the mapping from training inputs to the output of the softmax layer is a mapping onto the unit simplex. We randomize softmax outputs during training by applying the Dirichlet mechanism to enforce differential privacy for the training inputs, hence the ``end-to-end'' label. Because training data is reused across multiple training epochs, we use the notion of \\Renyi differential privacy to formulate tight bounds on the strength of privacy provided by the Dirichlet mechanism across repeated uses. We show empirically that we attain new state-of-the-art accuracy when training from scratch on CIFAR10, MNIST, MedMNIST, FashionMNIST, and SVHN across all privacy budgets evaluated. Notably, when implementing $(ε, δ)$-differential privacy with $δ=10^{-5}$, we improve the prior state-of-the-art accuracy from $78.37\\%$ to $88.17\\%$ at $ε=4$ on CIFAR10, and our approach has $82.96\\%$ accuracy even for $ε=1$, which significantly outperforms prior work.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-07-21T21:15:55Z",
+  "updated": "2026-07-21T21:15:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 10 tables, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2607.19580v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.19580v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.19580v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:58Z",
+  "is_verified": "not_verified_yet"
+}

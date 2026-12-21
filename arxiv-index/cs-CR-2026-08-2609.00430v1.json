@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.00430v1",
+  "arxiv_id_base": "2609.00430",
+  "version": 1,
+  "title": "Don't Trust the Code, Check Its Effects: Runtime Refinement for Regenerated Systems Code Under an Adversarial Generator",
+  "authors": [
+    "Jinhao Hu",
+    "Ashvin Goel",
+    "Laurent Bindschaedler"
+  ],
+  "abstract": "Recent work uses large language models to generate systems code from specifications, treating the specification as the durable artifact and the implementation as disposable. Regenerating the implementation specializes it to each workload and device. However, that work lives in a forgiving setting: a component's externally visible effects, its writes and device commands, are recoverable, and the generator is honest, so trust is discharged by re-execution. We target the unforgiving setting: systems code whose effects are irreversible, produced by a generator that may be adversarial. There, re-execution cannot check an effect after the fact, and a proof fails silently when its assumptions do. We take the position that the only safe way to operate here is to deny the generated code the authority to act. The generated code only plans, while a fixed trusted mediator owns every effect and performs one only when the specification would have produced it. Because the guarantee lives in the mediator, not the code, it survives regeneration. We instantiate this as a reference monitor for regenerated device drivers, and characterize the mediability envelope, six conditions on the effect vocabulary: legibility, spec-input observability, correlatability, completeness, outcome enumerability, and explicit durability. They decide when such mediation is possible.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-31T22:06:48Z",
+  "updated": "2026-08-31T22:06:48Z",
+  "doi": "10.1145/3843967.3844678",
+  "journal_ref": null,
+  "comments": "Accepted to the 5th Workshop on Practical Adoption Challenges of ML for Systems (PACMI 2026), co-located with ACM SOSP 2026",
+  "abs_url": "https://arxiv.org/abs/2609.00430v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.00430v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.00430v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

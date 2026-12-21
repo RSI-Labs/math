@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.14453v2",
+  "arxiv_id_base": "2610.14453",
+  "version": 2,
+  "title": "SecReason: Vulnerability Detection and In-Stream Self-Repair for LLM Code Generation",
+  "authors": [
+    "Ruidong Han",
+    "Zhensu Sun",
+    "Chengyan Ma",
+    "Yuqing Niu",
+    "Zhou Yang",
+    "Siqi Ma",
+    "David Lo"
+  ],
+  "abstract": "Large language models (LLMs) may introduce security vulnerabilities into generated code, which can persist into production when verification focuses on functional correctness. Existing defenses act before, during, or after generation, but none inspects the code during generation. Security prompts and retrieved security knowledge act before any code exists, constrained decoding limits token choices but cannot guide repair, and post-hoc repair must regenerate the full response. Reasoning LLMs draft code early in their streamed chain of thought, and in this pre-delivery window the code exists only inside the reasoning stream. We present SecReason, an in-stream defense that monitors this window. Dual-track incremental scanning applies security rules, checking each statement as it is emitted and tracing dataflows across the accumulated code. When a security rule fires, SecReason interrupts generation, inserts an in-stream warning, and resumes decoding, so the model repairs the draft within the same reasoning trace without regenerating the full response. On tasks where unassisted generation introduces vulnerabilities, \\system raises the share of runs delivering secure and functionally correct code from below 15\\% to 72.8\\%--98.1\\% on \\tool{CWEval} and \\tool{SecCodeBench}. \\system consumes fewer tokens than post-hoc repair, and when security rules misfire on secure code, it limits the functional regressions from false warnings.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-10T01:27:55Z",
+  "updated": "2026-10-14T04:57:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.14453v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.14453v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.14453v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:24Z",
+  "is_verified": "not_verified_yet"
+}

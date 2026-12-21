@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.12488v1",
+  "arxiv_id_base": "2609.12488",
+  "version": 1,
+  "title": "Access Control as Verified Parse Constraints",
+  "authors": [
+    "Saranachon Iammongkol",
+    "Zhiyi Huang",
+    "David Eyers"
+  ],
+  "abstract": "Commercial security gateways repeatedly ship implementation bugs in the code path between the network and the policy decision: hand-written enforcement logic that diverges from the policy author's intent, and ad-hoc request parsers at the network boundary that introduce memory-safety flaws of their own. In both cases the bug is in the deployed enforcement code, not in the policy. Existing approaches either leave the enforcement runtime unverified or connect a formal model to a hand-written engine only by differential testing. Our contribution is a class result: a forward-only, backtrack-free EverParse validator is a verified recognizer for a bounded, finite-state class, and access-control decision functions with fixed-offset fields and bounded disjunction belong to it, so one machine-checked proof transfers to every policy in the class rather than being re-established per policy. Concretely, we encode a bounded policy language's decision function into a fixed-size byte buffer and verify the enforcement code once---covering all byte values---with an SMT solver, proving the validator accepts if and only if the decision function accepts, for every policy, request, and session. Editing rule content over a fixed endpoint set then needs no new proof; adding endpoints reruns the toolchain; extending the language needs new proofs. We establish faithful enforcement of a policy, not that a policy is itself secure. The verified gate is platform-independent, requiring only EverParse/Z3 and a C compiler, whose correctness we assume. We demonstrate a deployment on the seL4 microkernel, which ensures every request passes through the gate and that unverified components cannot corrupt the verified enforcement chain.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-11T06:33:41Z",
+  "updated": "2026-09-11T06:33:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2609.12488v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.12488v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.12488v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:45Z",
+  "is_verified": "not_verified_yet"
+}

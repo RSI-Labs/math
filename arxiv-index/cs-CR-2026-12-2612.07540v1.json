@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.07540v1",
+  "arxiv_id_base": "2612.07540",
+  "version": 1,
+  "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+  "authors": [
+    "Mathis Ayma",
+    "Damian Vizár",
+    "Giulio Masinelli"
+  ],
+  "abstract": "Cryptanalytic model extraction recovers the parameters of a neural network, up to its symmetries, from black-box queries alone. Since the paper of Carlini, Jagielski and Mironov at CRYPTO 2020, a line of work has made these attacks faster and able to reach deeper networks. This progress raises a practical question: can they be applied to models that are actually deployed? Two limitations stand in the way. The attacks have only been demonstrated on small networks, and end-to-end black-box extraction assumes a target evaluated in high precision, typically 64-bit floating point. The first limitation still leaves real targets: small networks with quantized weights are exactly what runs on Edge devices. The second limitation has so far kept these targets out of reach of such attacks, because models on the Edge compute their activations in lower precision: either 32-bit floating point (float32), or 16-bit integers (int16). It is tempting to hope that this low precision, adopted for efficiency, also protects the model. We show that it does not. We present, to our knowledge, the first end-to-end cryptanalytic extraction of fully connected ReLU networks with weights quantized to 4 or 8 bits under float32 activations, and to 4 bits under int16 activations. For example, we extract a 256-64-64-64-1 network with 8-bit weights and float32 activations, and a 128-64-64-16-1 network with 4-bit weights and int16 activations. Weight quantization also lets an offline search recover weights that previous attacks cannot reach, and giving up a known part of the input space extends the extraction to 8 hidden layers.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-04T14:21:45Z",
+  "updated": "2026-12-04T14:21:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "33 pages, 9 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2612.07540v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.07540v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.07540v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.12464v1",
+  "arxiv_id_base": "2612.12464",
+  "version": 1,
+  "title": "A Fix Is a Specification: Synthesizing Vulnerability Detection Rules with Provable Alert Bounds",
+  "authors": [
+    "Ruitao Feng",
+    "Haifeng Shen",
+    "Zhenchang Xing",
+    "Yang Liu"
+  ],
+  "abstract": "A security fix specifies its flaw: the code before it is vulnerable, and the code after it is not. The flaw often survives in sibling functions, older releases and vendored copies. Clone detectors miss copies that look different. Language-model checkers alert without limit. We turn each fix into an acceptance test for static-analysis rules. A rule must fire on the vulnerable function, stay silent on the fixed one and rarely alert elsewhere. VulFix2Rule synthesizes rules that pass this test. Its monotone rule language lets it enumerate the most general accepted rules exactly. It also bounds how often they fire on unseen code. Without any model, VulFix2Rule finds 0.731 of the recurrences of 211 test fixes from 16 C projects, at 3.3 held-out alerts per fix. On siblings sharing at most half their tokens with the fixed function, it finds 0.511, and a tuned near-clone search 0.022. On 406 C++ and 154 recent C fixes, evaluated once after freezing the design, it finds 0.770 and 0.745. Behind the same test, a frontier model's held-out alerts drop from 8.6 to 0.9 per fix. A separate scan of 14,795 repositories found 521 unpatched (repository, CVE) pairs, and we privately reported 240.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-12-08T04:43:30Z",
+  "updated": "2026-12-08T04:43:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages, 7 figures, 7 tables",
+  "abs_url": "https://arxiv.org/abs/2612.12464v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.12464v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.12464v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

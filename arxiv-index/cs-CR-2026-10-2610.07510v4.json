@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.07510v4",
+  "arxiv_id_base": "2610.07510",
+  "version": 4,
+  "title": "Understanding and Enhancing Backdoor Persistency in LLM Agent Post-Training",
+  "authors": [
+    "Qiusi Zhan",
+    "Nian Lyu",
+    "Stephanie Ding",
+    "Arnav Mehta",
+    "Chris Canal",
+    "Connor Tabarrok",
+    "Xander Davies",
+    "Daniel Kang"
+  ],
+  "abstract": "Developers can build LLM agents by adapting third-party models through benign post-training. We study a supply-chain threat in which an attacker supplies a model with a backdoor: hidden behavior that produces malicious outputs when a particular input pattern appears. Focusing on software-engineering agents, we ask whether such backdoors survive the developer's supervised fine-tuning (SFT) and subsequent task-level reinforcement learning (RL). We observe that benign SFT substantially reduces attack success, but subsequent RL often preserves the residual behavior and sometimes even increases attack success. Our analysis of backdoor erosion during SFT identifies two factors that may favor survival: initial backdoor strength and gradient compatibility with benign training. These factors motivate PersistBD, which refines an already-backdoored model before release to improve its persistency through the benign post-training process. On Qwen2.5-Coder-7B, PersistBD raises attack success from 20% to 74% after SFT and from 20% to 76% after SFT-RL, while maintaining comparable benign task performance. Together, our results show that backdoors can remain active through benign post-training and that adversaries can deliberately increase their persistence. This highlights a supply-chain risk for AI developers and motivates stronger techniques for detecting and mitigating inherited backdoors when adapting third-party models into agents. Our code is available at https://github.com/uiuc-kang-lab/PersistBD.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-05T23:23:08Z",
+  "updated": "2026-11-30T22:11:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "EMNLP 2026 Findings",
+  "abs_url": "https://arxiv.org/abs/2610.07510v4",
+  "pdf_url": "https://arxiv.org/pdf/2610.07510v4.pdf",
+  "html_url": "https://arxiv.org/abs/2610.07510v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:18Z",
+  "is_verified": "not_verified_yet"
+}

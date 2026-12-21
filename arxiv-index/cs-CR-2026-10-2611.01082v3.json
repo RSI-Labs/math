@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.01082v3",
+  "arxiv_id_base": "2611.01082",
+  "version": 3,
+  "title": "VeilFL: Two-Stage Accountability for Anonymous Federated Learning",
+  "authors": [
+    "Varesh Mishra",
+    "Aysajan Abidin",
+    "Bart Preneel"
+  ],
+  "abstract": "Secure aggregation hides each federated-learning update and reveals only the sum. Hidden updates may be poisoned, so two-server protocols such as PINE reject an update whose norm exceeds a bound, while neither server sees the update. Update privacy does not ensure participation privacy. In sensitive applications, participation alone can reveal private information. Anonymous credentials can hide which participant submitted an update, but their unlinkability also removes accountability. A participant can then submit several times in one round, and repeated faults of one participant look like isolated faults of different participants. Such settings need staged accountability, in which the faults of one participant are first linked without revealing the participant's identity, which is revealed only after a published number of faults. Straightforward approaches do not meet this goal. A persistent identifier would link every honest round, and opening each fault to an identity would reveal the participant at the first fault. A further difficulty is specific to PINE. Its rejection is a verdict that only the two servers reach, so it must be tied to one anonymous credential to serve as evidence. We present VeilFL, which adds staged accountability to PINE without modifying it. VeilFL ensures that each credential contributes at most one update per round. A joint rejection or a duplicate submission becomes a fault against one credential. Confirmed faults of one participant are linked without revealing the participant, even to the issuer. Only after a published number of linked faults can a separate committee enable identification, and submissions that are never opened remain anonymous. We prove that VeilFL achieves these properties and evaluate a Rust prototype. For updates of dimension $10^5$ and 32 clients, VeilFL adds 5.6 ms of server computation per submission, about 5% of PINE's cost.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-31T16:18:08Z",
+  "updated": "2026-12-16T09:14:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.01082v3",
+  "pdf_url": "https://arxiv.org/pdf/2611.01082v3.pdf",
+  "html_url": "https://arxiv.org/abs/2611.01082v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:48Z",
+  "is_verified": "not_verified_yet"
+}

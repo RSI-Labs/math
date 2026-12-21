@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.07555v2",
+  "arxiv_id_base": "2612.07555",
+  "version": 2,
+  "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+  "authors": [
+    "Ahmad Mohammadi",
+    "Ivan Habernal"
+  ],
+  "abstract": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this sequence-level leakage. We ask how much a mechanism can limit what a whole session reveals, and whether a mechanism that runs one turn at a time can get close to that limit. We formalize this setting as fixed-secret sequential obfuscation. At each turn a mechanism releases a prompt drawn from a public candidate set. An adversary who knows the mechanism watches the whole sequence and updates its guess about the secret. The goal is to bound the privacy leakage of the whole session, not of any single prompt. We propose two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time. It stays practically deployable but is only locally optimal. We prove that its per-turn constraints still imply a lower bound on the adversary's final error over the whole session. We test our methods on biomedical and legal question-answering tasks. The guarantee covers the mechanism's selection among public candidate prompts. The sequential mechanism keeps the Bayes-optimal adversary close to the prior floor, improves the privacy-utility tradeoff over simple rewrites and single-constraint mechanisms, and stays within a few percent of the globally optimal mechanism's utility cost.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-04T14:31:28Z",
+  "updated": "2026-12-09T14:15:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at Proceedings on Privacy Enhancing Technologies (PoPETs) 2027, Issue 2. Camera-ready version",
+  "abs_url": "https://arxiv.org/abs/2612.07555v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.07555v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.07555v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

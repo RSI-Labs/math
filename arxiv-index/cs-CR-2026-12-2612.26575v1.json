@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.26575v1",
+  "arxiv_id_base": "2612.26575",
+  "version": 1,
+  "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+  "authors": [
+    "Peio Urrutibeaskoa",
+    "Diego Munuera",
+    "Patrik Dobias",
+    "Lukas Malina",
+    "Unai Rioja"
+  ],
+  "abstract": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret. In hardware, however, a first-order masked implementation may update both shares of a value in the same clock cycle. When it does, a second-order dependency can collapse into a single univariate sample, so a design that is secure at first order may still admit a far cheaper attack than its masking order suggests. We study this effect on a recently proposed unified first-order masked ML-DSA/ML-KEM FPGA architecture. We find no exploitable first-order leakage, but identify a second-order leakage in the masked Keccak absorption during the Fujisaki-Okamoto re-encryption of ML-KEM decapsulation, where this same-cycle share update exposes the Hamming weight of the unmasked message in the variance of the leakage. Using chosen ciphertexts that reduce each message bit to a single secret coefficient, a univariate second-order CPA recovers the full ML-KEM-768 secret key from 9M traces and key enumeration. We further propose a low-cost countermeasure that randomises the pre-absorption state without modifying the masking scheme and we validate it experimentally and observe no exploitable second-order leakage. Our findings indicate that, for masked post-quantum hardware, first-order masking is necessary but not sufficient, and motivate second-order evaluation in order to know the actual security level of an implementation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T13:39:00Z",
+  "updated": "2026-12-16T13:39:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages, 8 figures, 2 tables. Power-trace dataset and countermeasure source code available at https://doi.org/10.5281/zenodo.25195575",
+  "abs_url": "https://arxiv.org/abs/2612.26575v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26575v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.26575v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

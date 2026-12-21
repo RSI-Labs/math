@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.08538v1",
+  "arxiv_id_base": "2612.08538",
+  "version": 1,
+  "title": "Integrating SRAM Physical Unclonable Functions into IEEE C37.118 for Secure Synchrophasor Communication",
+  "authors": [
+    "Swodesh Sharma",
+    "Syed Talha Imam",
+    "Sumit Paudyal",
+    "Arslan Munir"
+  ],
+  "abstract": "Synchrophasor data collected by phasor measurement units (PMUs) support various applications including state estimation, oscillation monitoring, and wide-area protection. However, the widely used IEEE C37.118 protocol transmits these data without encryption or authentication. Existing security measures rely on cryptographic keys stored in the software of a gateway near the PMU, leaving those keys vulnerable to copying and reuse on another device. This paper presents a PMU security gateway whose identity is derived from a static random-access memory (SRAM) physical unclonable function (PUF), eliminating the need to store a long-term cryptographic key on the device. The PUF responses also support mutual authentication between the PMU and phasor data concentrator (PDC) during session establishment. The gateway obtains session keys from the PUF wrapper response and encrypts and authenticates each synchrophasor frame using the established symmetric key. It delivers standard frames to the PDC, requiring no changes to either the PMU or the PDC. The approach was evaluated on a hardware-in-the-loop (HIL) testbed using a commercial PMU. All frames were delivered unchanged across repeated key renewals. Case studies demonstrate median cryptographic processing took 0.54% of the reporting interval, while total gateway handling added approximately 0.32 ms per frame. Every injected tampering, replay, and device-cloning attempt was rejected.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T04:08:53Z",
+  "updated": "2026-12-05T04:08:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to the IEEE Texas Power and Energy Conference (TPEC)",
+  "abs_url": "https://arxiv.org/abs/2612.08538v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08538v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.08538v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

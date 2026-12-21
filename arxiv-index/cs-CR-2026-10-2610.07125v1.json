@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.07125v1",
+  "arxiv_id_base": "2610.07125",
+  "version": 1,
+  "title": "Jailbreaking Open-Weight LLMs via Random Embedding Perturbations",
+  "authors": [
+    "Abhinav Sudhakar Dubey",
+    "Scott Sirri",
+    "Vaggos Chatziafratis",
+    "C. Seshadhri"
+  ],
+  "abstract": "While open-weight models have enjoyed steady progress in capabilities and wide adoption across multiple domains, their safety remains an important concern. One key feature is the ability to refuse or deflect harmful, malicious, or insensitive prompts. In this paper, we expose safety vulnerabilities across six common open-weight LLMs of various sizes that consistently lead to harmful or unsafe responses on the JailbreakBench benchmark dataset. Our proposed attack, Perturbed Embedding Vector (PEV), is a simple and fast \"jailbreaking\" technique that is cheaper than prior approaches, which typically require gradient computations, per-prompt optimizations, or altering internal weights of the models. PEV just adds independent Gaussian noise in the embedding vector representations of the prompt, with no need for further manipulations. To generate unsafe responses, we repeatedly sample additive noise from this distribution. In our experiments, we observe that the average compute cost to get the first successful attack is up to an order of magnitude less than previous attacks. The first successful jailbreak on a new prompt typically arrives within one minute on every tested model, and PEV generates unsafe responses across all models for all prompts in JailbreakBench. No other tested method achieves such results, despite them taking longer to run. More broadly, we believe that understanding the behavior of LLMs under perturbations in the embedding vectors is an important research direction: while perturbations constitute a major security risk, they can also serve as a valuable tool for exploring the dynamical behavior of such models.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-05T17:50:10Z",
+  "updated": "2026-10-05T17:50:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 4 figures, Code: https://github.com/AbhinavDubey30/Perturbed-Embedding-Vectors",
+  "abs_url": "https://arxiv.org/abs/2610.07125v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.07125v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.07125v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:18Z",
+  "is_verified": "not_verified_yet"
+}

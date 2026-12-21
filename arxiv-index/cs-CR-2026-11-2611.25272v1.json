@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.25272v1",
+  "arxiv_id_base": "2611.25272",
+  "version": 1,
+  "title": "TRACE-5G: Trust-Aware Runtime Attestation and Continuous Enforcement for 5G User Equipment",
+  "authors": [
+    "Al Nahian Bin Emran",
+    "Rajendra Paudyal",
+    "Rajendra Upadhyay",
+    "Arupjyoti Bhuyan",
+    "Duminda Wijesekera"
+  ],
+  "abstract": "The standard 5G Authentication and Key Agreement protocol (5G-AKA) authenticates subscriber credentials but does not verify the integrity of user equipment (UE). Existing literature includes admission-time device-certificate authentication and Trusted Platform Module (TPM)-based measured-boot attestation, which can additionally verify that the UE presents enrolled device credentials and boots into an approved state. However, these checks do not reveal whether harmful unauthorized software is executed after admission. We present TRACE-5G, which continuously verifies the UE's runtime software state and uses the resulting trust state to control network access. TRACE-5G retains the pre-admission certificate and boot checks, and in addition places the admitted UE in restricted connectivity while runtime integrity is verified. Linux Integrity Measurement Architecture (IMA) records runtime software measurements, TPM PCR (Platform Configuration Register) cryptographically accumulates them, and Keylime, a remote-attestation framework, repeatedly evaluates TPM and IMA evidence against enrolled references. A Trusted result grants full access on the existing PDU session, but an Untrusted result withholds or removes full access and causes network deregistration. We implement TRACE-5G on an srsRAN/Open5GS testbed with a hardware TPM2.0 UE and core-side firewall enforcement. Across ten trusted trials, Level 2 access was established in 9--12s. Across ten untrusted trials, promotion was consistently withheld; in a representative trace, restrictive policy was applied within 5ms of the Untrusted decision and UE-context release completed within 1.670s. TRACE-5G extends UE trust beyond admission without any modification of the standardized 5G protocols.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-18T23:04:36Z",
+  "updated": "2026-11-18T23:04:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the IEEE Consumer Communications & Networking Conference (CCNC 2027)",
+  "abs_url": "https://arxiv.org/abs/2611.25272v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.25272v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.25272v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:06Z",
+  "is_verified": "not_verified_yet"
+}

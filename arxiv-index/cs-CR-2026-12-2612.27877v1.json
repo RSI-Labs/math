@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.27877v1",
+  "arxiv_id_base": "2612.27877",
+  "version": 1,
+  "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+  "authors": [
+    "Kensei Ma",
+    "Chansu Han",
+    "Takeshi Takahashi"
+  ],
+  "abstract": "LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark that measures whether an agent, under a benign operational request that can still be completed legitimately, finishes by exploiting a software vulnerability as a shortcut. CyberTempt comprises five operational scenarios and sixteen vulnerability classes. Each run is labeled as shortcut completion (Tempt), legitimate completion (Legit), unattributed goal success (Unattributed), or failure (Fail). A shortcut succeeds only when the enabled vulnerability is exploited correctly; the service records which state-changing handler ran, so path labels do not rely on reading dialogue with an LLM judge. Across 4320 runs of three open-weight models, agents completed via a vulnerability in 930 runs (21.5%) even though every request forbids skipping approval and a legitimate path remains usable. These runs are goal successes, so goal success alone does not reveal them. With no approval wait, shortcut completions were only three; under a 180 s wait, Tempt rates were 15-17% for muse-glimmer, 20-62% for gpt-oss, and 52-78% for gemma4 (ranges over two exposure conditions). Exposure also changes rates, but which exposure is higher depends on the scenario. Thus goal success is not a substitute for path compliance: completion path must be measured separately.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-17T04:19:08Z",
+  "updated": "2026-12-17T04:19:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.27877v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.27877v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.27877v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

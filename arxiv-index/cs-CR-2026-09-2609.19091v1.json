@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.19091v1",
+  "arxiv_id_base": "2609.19091",
+  "version": 1,
+  "title": "When Agents Look Like Beacons: NIDS Evasion by Model Context Protocol Traffic",
+  "authors": [
+    "Muhammad Abdullah Sohail"
+  ],
+  "abstract": "The Model Context Protocol (MCP) standardizes communication between autonomous Artificial Intelligence (AI) agents and remote tools over Streamable HTTP. This shift introduces a class of machine-generated, authenticated, and high-frequency JSON-RPC traffic directly into enterprise networks. Enterprise network defenders have historically relied on machine-like cadence as an Indicator of Compromise (IoC). In this study, we show that without explicit network-layer indication, MCP traffic structurally and temporally resembles Command and Control (C2) beaconing behavior, specifically the polling architectures used by advanced persistent threats like Cobalt Strike. Counter to theoretical assumptions about machine-generated polling, our measurements reveal a visibility gap: standard enterprise Intrusion Detection Systems (IDS) and behavioral beacon-scoring frameworks do not classify MCP remote tool usage as anomalous within our testbed scope. Through a controlled Docker-based testbed simulating eleven mathematically defined traffic profiles across three TLS conditions (Opaque, TLS-Inspected, and Cleartext), we evaluate Suricata signature matching and RITA behavioral scoring against MCP JSON-RPC patterns. Our results show that MCP traffic, regardless of temporal smearing (jitter) or TLS inspection visibility, evades detection within this configuration, yielding a consistent 0.0 behavioral beacon score and near-zero IDS content alerts under the Emerging Threats (ET) Open ruleset. While opaque TLS obscures HTTP content, it exposes agent traffic to flow-level temporal analysis; however, NIDS heuristics tuned to identify traditional malware do not flag the lognormal inter-arrival distributions characteristic of generative AI reasoning loops. To address this gap, we propose an agent-native network indication standard including Agent-Native ALPN and standardized out-of-band headers.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-16T17:27:42Z",
+  "updated": "2026-09-16T17:27:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 2 figures. Accepted at the 1st IEEE ICNP Workshop on Network Infrastructure and Protocols for AI Agents (NIPA 2026)",
+  "abs_url": "https://arxiv.org/abs/2609.19091v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.19091v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.19091v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:51Z",
+  "is_verified": "not_verified_yet"
+}

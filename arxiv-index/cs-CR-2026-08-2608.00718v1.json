@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.00718v1",
+  "arxiv_id_base": "2608.00718",
+  "version": 1,
+  "title": "Adversarial Attacks in Multi-Agent LLM Pipelines: Unveiling Structural Vulnerabilities in Agentic AI Architectures",
+  "authors": [
+    "Faisal Haque Bappy",
+    "Tahrim Hossain",
+    "Tarannum Shaila Zaman",
+    "Raiful Hasan",
+    "Kamrul Hasan",
+    "Tariqul Islam"
+  ],
+  "abstract": "Multi-agent LLM pipelines orchestrate multiple specialized language model agents into structured workflows where intermediate outputs are passed across agents to solve complex tasks. This design introduces a security gap absent in single-agent settings: once an agent accepts adversarial content, it is propagated as trusted input throughout the pipeline. We argue that this vulnerability stems from the absence of boundary verification, a security primitive that enforces explicit validation of data as it crosses inter-agent boundaries, including content, identity, execution intent, and state integrity. Without such verification, modern pipelines embed implicit trust assumptions that are not adversarially robust, giving rise to structurally distinct attack surfaces (e.g., content injection, agent impersonation, plan deviation, and memory poisoning). Leveraging annotated production traces from the GAIA and SWE-Bench benchmark, we show that these vulnerabilities arise in benign deployments and largely evade existing evaluation frameworks. We further operationalize these failure modes within a controlled multi-agent setting and evaluate them across GPT-5-mini, Claude Sonnet 4.5, and Kimi K2.5 under identical pipeline configurations. The results reveal that attack success aligns with pipeline structure rather than model capability, indicating that adversarial vulnerability is fundamentally an architectural property and motivating a shift toward pipeline-level defenses.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-01T15:35:58Z",
+  "updated": "2026-08-01T15:35:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper has been accepted at the 2026 IEEE Global Communications Conference (GLOBECOM)",
+  "abs_url": "https://arxiv.org/abs/2608.00718v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.00718v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.00718v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:17Z",
+  "is_verified": "not_verified_yet"
+}

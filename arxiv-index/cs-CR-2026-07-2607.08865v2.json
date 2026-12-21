@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.08865v2",
+  "arxiv_id_base": "2607.08865",
+  "version": 2,
+  "title": "Entropy Bootstrapping for Wireless Embedded Systems",
+  "authors": [
+    "Javier Blanco-Romero",
+    "Florina Almenares Mendoza",
+    "Daniel Díaz-Sánchez",
+    "Andrés Marín-López"
+  ],
+  "abstract": "Cryptographic protocols require unpredictable randomness at first boot, yet wireless sensors often wake with uninitialized hardware or noise sources running in unverified operating states. In platforms like the ESP32, statistical testing cannot catch this cold-start failure because the internal random number generator continues returning statistically plausible bytes even when analog radio noise is disabled, producing pure pseudorandomness by design. To prevent nodes from silently anchoring security in a single unverified source, we introduce a defense-in-depth boot architecture governed by explicit source-state admission. The system combines three orthogonal roots of unpredictability: startup noise from uninitialized SRAM cells, local wireless RNG output gathered during a bounded window defined by an external packet burst, and a signed post-quantum asymmetric capsule delivering fresh entropy from a trusted peer without requiring local random generation. Rather than blending unverified numbers, the admission policy gates entropy credit on the verified operating mode of the hardware, admitting wireless RNG output only while the radio frequency circuits are active. Empirical trials confirm that incoming network traffic successfully bounds repeatable, uncorrelated hardware sampling windows, while remote capsule verification completes with minimal processing overhead. By coupling physical operating state to cryptographic accounting, commodity microcontrollers can bootstrap reliable seed entropy across complementary roots without relying on additional dedicated security hardware.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-09T18:37:14Z",
+  "updated": "2026-09-06T12:12:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.08865v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.08865v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.08865v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:48Z",
+  "is_verified": "not_verified_yet"
+}

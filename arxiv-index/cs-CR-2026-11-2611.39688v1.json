@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.39688v1",
+  "arxiv_id_base": "2611.39688",
+  "version": 1,
+  "title": "Concrete Cryptanalysis of the Permuted Reed--Solomon Pseudorandom Code for LLM Watermarking",
+  "authors": [
+    "Shuiyin Liu",
+    "Amin Sakzad"
+  ],
+  "abstract": "Pseudorandom error-correcting codes (PRCs) give undetectable and robust watermarks for large language models (LLMs). To our knowledge, the permuted Reed--Solomon code (PRSC) is the most robust PRC against worst-case edits, and its security rests on an asymptotic conjecture that has not been tested at deployable sizes. We give a keyless distinguisher for PRSC that counts the symbols at which two responses agree, a count that the secret permutations leave unchanged. We derive the exact distribution of the agreement count and the resulting sample cost $T\\approx 6/\\sqrt{D}$, where $D$ is the information per pair of responses. The cost $T$ grows as $2^{Θ(k\\log k)}$ in the message dimension $k$, which is superpolynomial in the code length $n$, so it does not contradict the conjecture, which requires $T=\\mathrm{poly}(n)$. Expressed in tokens, the cost depends on the language model only through its mean bit-flip probability $\\bar{p}$ and its embedded bits per token $κ$. Under an i.i.d. symbol model, we show that no dimension $k\\geq 2$ is decodable within the Guruswami--Sudan radius once $\\bar{p}\\geq 1-1/\\sqrt{2}$. With measured GPT-2 and Llama-2-7B statistics at gate $τ=0.2$, this translates to the fact that a 300-word response gives a cost between $2^{29}$ and $2^{58}$ (extra channel noise $η=0.1$ or $0.2$), and $2^{128}$ needs about 1000--1600 words for GPT-2 and 3500--4400 for Llama-2-7B. Our end-to-end experiments on both models, at code length $17$, agree with the predicted cost within about $0.3$ bit in most settings.",
+  "categories": [
+    "cs.CR",
+    "cs.IT"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-29T14:08:46Z",
+  "updated": "2026-11-29T14:08:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 7 tables, 1 figure",
+  "abs_url": "https://arxiv.org/abs/2611.39688v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39688v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39688v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.37838v1",
+  "arxiv_id_base": "2610.37838",
+  "version": 1,
+  "title": "TensorBound: Characterizing Tensor Binding Failures in AI Compiler and Runtime Stacks",
+  "authors": [
+    "Wen Li",
+    "Yongxi Sha",
+    "Baihong Chen"
+  ],
+  "abstract": "AI compiler and runtime stacks must preserve bindings between tensor values and their operations, storage, and execution state. These bindings can fail while the underlying objects remain present, with symptoms appearing in another layer. We present TensorBound, an empirical study of tensor binding failures in IREE and the XLA and PyTorch ecosystems. The study analyzes 264 reports and reconstructs 149 distinct repaired causes through source tracing and comparisons of pre-fix and repaired revisions. Each reconstruction connects the first invalid decision to its violated condition, physical effect, and repair. Missing eligibility checks, incorrect mappings or translations, and lost or omitted relations account for 69.1% of repaired causes. These patterns highlight the need to preserve binding facts and check the conditions for their use. The 101 first invalid decisions in compiler code identify candidate checking points before execution. Four archived IREE diagnostic attempts distinguish effect localization from source-based cause explanation. Together, these findings motivate transition-specific checks that preserve binding facts across representations and enforce the required conditions at consuming decisions.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-27T18:51:35Z",
+  "updated": "2026-10-27T18:51:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.37838v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.37838v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.37838v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:42Z",
+  "is_verified": "not_verified_yet"
+}

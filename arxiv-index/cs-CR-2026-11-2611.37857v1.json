@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.37857v1",
+  "arxiv_id_base": "2611.37857",
+  "version": 1,
+  "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+  "authors": [
+    "Carlo Alfano",
+    "Adam Stein",
+    "Neil Gollapudi",
+    "David Renardy",
+    "Nick Fram"
+  ],
+  "abstract": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often making this impractical. We introduce Iris Cyber Probe (ICP), a small recurrent classifier that reads the deployed model's activations at every token. We train ICP on top of Beam-501B-A23B using over a million labeled chunks of agentic traces sourced from automated red teaming and vendors where labels identify harmful user requests and model assistance. ICP detects 93.1% of harmful test chunks compared with 72.7% from a Kimi K3 text monitor, when calibrated to flag at most 5% of benign validation traces. For practical real-time use, we integrate ICP into vLLM and SGLang. With SGLang, we measure only a 0.6% reduction in output throughput at 64 concurrent users when the probe runs on one additional GPU.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-27T18:12:13Z",
+  "updated": "2026-11-27T18:12:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 15 figures, 14 tables",
+  "abs_url": "https://arxiv.org/abs/2611.37857v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.37857v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.37857v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

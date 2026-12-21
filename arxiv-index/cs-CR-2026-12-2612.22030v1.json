@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.22030v1",
+  "arxiv_id_base": "2612.22030",
+  "version": 1,
+  "title": "Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry",
+  "authors": [
+    "Vignesh Kondeti",
+    "Niruban R",
+    "Krishna Gupta"
+  ],
+  "abstract": "Living-off-the-land (LOTL) attacks abuse native utilities (e.g., powershell.exe, bitsadmin.exe), making them lexically similar to routine administration. Detectors evaluated on public replay captures using randomized splits and pooled ROC-AUC often appear accurate while failing under deployment constraints. We present an empirical audit across an 82,243-event Windows Sysmon/Security replay corpus (213 matched pairs, 81,817 background events) and an independent DARPA OpTC host-attribution benchmark ($n=820$ deduplicated process-creation events across three campaigns). Our experiments isolate four evaluation failure modes. First, heuristic labeling reproduces 213/213 positives with zero negative matches; a blinded two-annotator 100-event audit ($κ=0.634$ three-class; $κ=0.968$ binary-decided) contradicts legacy labels on 29/76 unanimous items, judging 60.0% (24/40) of legacy positives benign and 13.9% (5/36) of legacy negatives malicious. Second, matching split sizes exactly across five seeds still yields $0.989 \\pm 0.004$ ROC-AUC vs. $0.769$ under host-grouped evaluation, showing host/source leakage--not sample size--drives inflated scores. Third, background events dilute lookalike errors: at a 1% validation budget, TF-IDF flags 50.5% (49/97) of paired hard negatives vs. 0.55% of background events, and payload-only grouped recall collapses to zero because the validation threshold ($0.931$) exceeds the max test score ($0.923$). Fourth, 1,404 SigmaHQ rules (pySigma) achieve a 0.036% negative flag rate and 19.8% legacy recall, excelling on obfuscated scripts (72.7%-100%) while missing process-lineage (2.0%) and access-mask (13.3%) attacks. On DARPA OpTC, frozen Qwen3-Embedding-0.6B ($0.841$ macro-mean AUC) and TF-IDF ($0.816$) outperform BGE-small ($0.781$) and SecBERT ($0.652$), yet SecBERT drops to chance ($0.500$) against same-host pre-attack controls.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T11:34:24Z",
+  "updated": "2026-12-14T11:34:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 2 figures, and 5 tables. Code and audit manifests are available at https://github.com/IamVigneshk/lotl-telemetry-eval-audit-2",
+  "abs_url": "https://arxiv.org/abs/2612.22030v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22030v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.22030v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

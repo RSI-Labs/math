@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.18778v1",
+  "arxiv_id_base": "2609.18778",
+  "version": 1,
+  "title": "Vigil: Accountable Liveness against Selective Silence",
+  "authors": [
+    "Jiawei Cheng",
+    "Huiping Sun",
+    "Rui Zhou",
+    "Jinjue Zhou",
+    "Zhong Chen"
+  ],
+  "abstract": "BFT accountability is well understood for safety violations, and recent work attributes global liveness violations; \\emph{recipient-selective} silence remains unresolved. A selectively silent adversary withholds messages from some honest nodes while behaving correctly toward others. It can stall consensus yet evade every existing mechanism. We initiate a systematic study of accountability against selective silence. Negatively, a lone attacker silent toward at most $f$ honest nodes is indistinguishable from an honest node, yielding a universal lower bound $K_{\\mathrm{SI}} \\ge f{+}1$ on the \\emph{silence identification threshold}; moreover, any feedback-free repair after a silence-induced violation costs $Θ(n^3)$. Positively, \\textsc{Vigil}, a Tendermint variant, matches these bounds with attack-adaptive forwarding, via bitmap cross-attestation, core-based membership, and challenge--response auditing. It pays $O(n)$ authenticators per node when no selective silence occurs (plus $Θ(n^2)$ bitmap metadata bits per node), relays in proportion to the attack's width (sub-threshold silence can force up to $n^3/27$ relays per view, a cost we price exactly), and majority-accuses any node silent toward more than a tunable resilience $τ_A$ of honest peers ($K_{\\mathrm{SI}} = τ_A{+}1$, optimal at $τ_A = f$). We also price the residual sub-threshold griefing surface exactly and extend identification to $x$-partial synchrony. Real-network experiments on a three-region WAN, together with a simulator held to exact equality with every closed form, confirm each threshold and cost: at $2\\%$ loss, an $f{+}1$ accusation bar falsely accuses $91.2\\%$ of honest nodes, while our majority bar accuses $0.002\\%$.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-09-16T15:01:16Z",
+  "updated": "2026-09-16T15:01:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2609.18778v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.18778v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.18778v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:51Z",
+  "is_verified": "not_verified_yet"
+}

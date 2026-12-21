@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.12572v1",
+  "arxiv_id_base": "2611.12572",
+  "version": 1,
+  "title": "Text2NGAC: a multi-LLM pipeline for NGAC policy extraction with mutation-based verification",
+  "authors": [
+    "Ayesha Habib",
+    "Huixiang Zhang",
+    "Dan Zhu",
+    "Waiz Haider"
+  ],
+  "abstract": "Access-control policies are written in natural language but enforced as formal models, and translating them into NIST Next Generation Access Control (NGAC) graphs remains unsolved: prior systems cover only subsets of the NGAC model, and none verify the graphs they extract. We present Text2NGAC, a pipeline of cooperating large language models that disambiguates each sentence before extraction, escalates uncertain sentences to a multi-model ensemble, and checks the resulting graph with a five-strategy verifier whose own effectiveness is measured by controlled mutation testing. To our knowledge it is the first system to extract all four NGAC relationship types - associations, prohibitions, event-response obligations, and assignments - from real-world policy documents. Three results anchor the evaluation. The verifier detects 99.7% of 918 injected mutants and every structural fail-open fault, and the fault classes it misses are characterized and weighted by security consequence rather than left unexamined. The extracted graphs are enforceable: one corpus's graph loads unmodified into the NIST reference implementation, which reproduces all 55 access decisions the graph entails and fires an extracted obligation end-to-end. Extraction reaches 97.3-99.6% exact-tuple-match accuracy on the 714 scored sentences of four real corpora, far above three reproduced baselines on matched metrics, and paraphrase probes with semantic re-scoring bound the pipeline's sensitivity to rewording. Reported accuracy is wording- and benchmark-specific, adversarial input is outside the verifier's guarantees, and the intended deployment is extraction plus structural verification feeding expert review. A complete two-tier reproducibility artifact accompanies the paper.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-09T15:32:40Z",
+  "updated": "2026-11-09T15:32:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "33 pages, 6 figures. Under review at Cybersecurity (SpringerOpen)",
+  "abs_url": "https://arxiv.org/abs/2611.12572v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.12572v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.12572v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

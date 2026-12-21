@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.18659v2",
+  "arxiv_id_base": "2607.18659",
+  "version": 2,
+  "title": "Broken Gates: Re-evaluating Web Bot Defenses in the Age of LLM Agents",
+  "authors": [
+    "Behzad Ousat",
+    "Nikita Turkmen",
+    "Lalchandra Rampersaud",
+    "Dillan Bailey",
+    "Amin Kharraz"
+  ],
+  "abstract": "The rapid emergence of web automation across commercial crawlers, solver services, and LLM-based browser agents has created new challenges for defenses that must distinguish legitimate automated activity from scalable abuse. In response, modern bot defenses increasingly replace explicit challenges with risk-based decisions over browser, session, identity, and behavioral signals. This paper explores how current automation stacks can bypass these defenses end-to-end, evaluating seven commercial solver services and eight LLM-based browser agents against four widely deployed defenses. We find that solver services largely defeat challenge-based defenses with a 100% success rate, but collapse to an average 23% success rate on reCaptcha v3. Browser agents encounter a different bottleneck: the browser and account state presented to the verifier. Controlled experiments across browser configurations show that an established consumer account and persistent Chrome state strongly affect reCaptcha v2/v3 acceptance in our deployments, whereas Cloudflare Turnstile exhibits substantially greater sensitivity to the agent's browser control path. Reconstructing the established browser environment enables previously rejected agents to pass without model retraining. Once established, this trusted environment transfers across the agents and defenses in our testbed, adding no measurable defense-specific marginal cost to the surrounding workflow. These results expose an inherent security tension in modern non-interactive defenses: to eliminate friction, the signals they trust must be accessible to everyday human users, yet this accessibility inherently guarantees that adversaries can acquire, reproduce, and transfer the same identity signals to scale automated abuse.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-21T03:02:57Z",
+  "updated": "2026-11-05T22:46:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.18659v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.18659v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.18659v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:56Z",
+  "is_verified": "not_verified_yet"
+}

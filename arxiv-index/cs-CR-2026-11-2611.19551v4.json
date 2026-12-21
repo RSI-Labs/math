@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.19551v4",
+  "arxiv_id_base": "2611.19551",
+  "version": 4,
+  "title": "TrustBound: Mechanized Exact Closure for the Effects of Halted Autonomous Agents",
+  "authors": [
+    "Sandip Nandi",
+    "Aishwarya Bose",
+    "Apurba Bose",
+    "Soovadeep Bakshi"
+  ],
+  "abstract": "Stopping an autonomous agent does not stop the effects it has already set in motion: commands it issued through a trusted intermediary may still execute downstream, or their outcomes may be unknown, after the agent halts. We study when such an intermediary can account for every effect in an epoch and exclude further effects under earlier authority. In a Lean model, operations are recorded before they receive execution authority, and both actions are serialized with an admission fence. We prove that fencing fixes a journal covering every effect and outstanding right, that discharging those rights prevents further effects, and that truthful outcomes then give exact accounting. We instantiate the model twice. For a robot's actuator queue, a contract model proves that queued commands are outstanding authority and that flushed commands never execute. For payments requested by AI agents, a provider-contract model makes payment objects inert until registered, and a reconciliation model proves that versioned read tickets prevent false conflicts from reordered provider reads while genuine contradictions block closure. Premise-removal mutations confirm that each key premise is needed. Executed histories of both instances are checked against the models in Lean: 960 generated halt schedules of a gated actuator controller, and six scenarios, 864 generated schedules and the concurrent read-ordering cases of a payment service. The result separates two obligations that are easily conflated, preventing future effects and accounting for past ones, and states which guarantees of the trusted intermediary establish each.",
+  "categories": [
+    "cs.CR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-14T18:31:41Z",
+  "updated": "2026-12-13T05:45:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages (LNCS, including references), 2 figures, 8 tables. Code and Lean models: https://github.com/tokencraftdata/trustbound",
+  "abs_url": "https://arxiv.org/abs/2611.19551v4",
+  "pdf_url": "https://arxiv.org/pdf/2611.19551v4.pdf",
+  "html_url": "https://arxiv.org/abs/2611.19551v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:00Z",
+  "is_verified": "not_verified_yet"
+}

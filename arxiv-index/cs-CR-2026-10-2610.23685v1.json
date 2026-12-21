@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.23685v1",
+  "arxiv_id_base": "2610.23685",
+  "version": 1,
+  "title": "HardEval: An Execution-Verified Benchmark for AI-Driven Security Hardening and Compliance Remediation",
+  "authors": [
+    "Manohar Vellala",
+    "Soumya Banerjee",
+    "Sandip Roy",
+    "Ross Gore",
+    "Sachin Shetty"
+  ],
+  "abstract": "Implementing Security Technical Implementation Guide (STIG) controls remains a demanding operating-system administration task. Each natural-language security requirement must be translated into a precise and persistent configuration change. These changes span Secure Shell (SSH) configuration, authentication policy, audit rules, and kernel parameters. Existing benchmarks do not measure whether a model can perform this task on a live system. Code benchmarks evaluate isolated programs without persistent system state, while agent benchmarks largely focus on applications rather than operating-system configuration. In this paper, we introduce \\textbf{HardEval}, an execution-verified benchmark for evaluating language-model-assisted security hardening. HardEval is built from Red Hat Enterprise Linux 8 STIG controls that fail on an unhardened baseline system. Expert-written reference remediations and Open Vulnerability and Assessment Language (OVAL) checks serve as hidden ground truth for grading; they are never shown to the model, and each task states only the required security outcome while withholding the implementation. The model produces a Bash script, which is executed on a live virtual machine and graded from fail to pass using the corresponding OpenSCAP/OVAL compliance check. Evaluation of fourteen frontier and open-weight configurations reveals large and uneven capability differences across security domains. A recurring failure mode is plausible security code that does not satisfy the exact compliance condition. For four open-weight configurations, multi-run Wilson confidence intervals preserve the observed ordering. HardEval is publicly available.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-16T16:14:58Z",
+  "updated": "2026-10-16T16:14:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 4 figures, 4 tables. Code and data: https://github.com/manoharvellala/Hardeval The paper has 4 figure environments (two are images, two are the example-prompt panels) and 4 tables",
+  "abs_url": "https://arxiv.org/abs/2610.23685v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.23685v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.23685v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:30Z",
+  "is_verified": "not_verified_yet"
+}

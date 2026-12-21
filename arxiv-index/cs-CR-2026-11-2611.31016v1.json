@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.31016v1",
+  "arxiv_id_base": "2611.31016",
+  "version": 1,
+  "title": "CenShaper: Shaping Proxy Traffic for Censorship Circumvention",
+  "authors": [
+    "Shabbir Hussain",
+    "Aaron Ortwein",
+    "Roya Ensafi"
+  ],
+  "abstract": "Modern commodity DPI systems are capable of analyzing packet sizes, directions, and timings to detect circumvention tools even when those tools use sophisticated obfuscation. The anti-censorship community has called for innovation in traffic shaping and built an ecosystem that facilitates the adoption of new shaping techniques. However, a fundamental gap is halting progress: \\textit{what} should circumvention traffic look like? Past experience with traffic shaping has underscored that effective shaping must produce traffic that looks like legitimate Internet traffic while limiting the ability of censors to identify multiple proxies through shared fingerprints. In this paper, we use our access to large-scale real-world TLS traffic at a regional ISP to analyze approximately 12 million connections, finding that individual servers differ substantially from the broader TLS population and that traffic patterns vary across services. Combining these empirical observations with past experience with traffic shaping, we build CenShaper, which shapes each proxy's traffic to look like a selected TLS server. To reproduce these server-specific patterns, CenShaper trains a shared generative model using traffic from TLS connections to many servers and adapts it for each proxy using a small sample of recorded connections to its selected server. Our model evaluation shows that fingerprints learned from known proxies transfer poorly to proxies imitating previously unseen TLS services. In end-to-end testing, CenShaper reduces the detection rate of TLS-over-TLS fingerprinting from over 85\\% to approximately 3\\% at a 1\\% false positive rate. Finally, we show how running CenShaper as a sidecar process simplifies integration with existing circumvention tools, making it a practical defense against increasingly powerful traffic analysis attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-23T17:00:54Z",
+  "updated": "2026-11-23T17:00:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.31016v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.31016v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.31016v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:28Z",
+  "is_verified": "not_verified_yet"
+}

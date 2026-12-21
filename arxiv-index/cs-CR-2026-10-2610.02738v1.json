@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.02738v1",
+  "arxiv_id_base": "2610.02738",
+  "version": 1,
+  "title": "Inner Momentum for Differentially Private Muon",
+  "authors": [
+    "Bishnu Bhusal",
+    "Minh Vu",
+    "Ben Southworth",
+    "Geigh Zollicoffer",
+    "Rohit Chadha",
+    "Manish Bhattarai"
+  ],
+  "abstract": "Differentially private training clips each per-example gradient before adding noise. This clipping is radial for each example, yet unequal clipping factors can distort the relative singular-vector geometry of their average. Muon is particularly exposed to this effect, since its update is an approximate polar factor UV^T that depends only on the singular vectors that clipping can shift. To curb this degradation, we propose averaging each sampled example's Muon gradient over the current model and a short history of recent models before clipping. The clipped batch matrix then separates into a common rescaling and a covariance residual R between sampled gradients and clipping values, with ||R||_F <= sigma_lambda sigma_G, bounding the clipping-induced distortion directly. We further show that a finite Newton-Schulz iteration preserves the polar factor of its input under these spectral conditions, confirming that our correction survives orthogonalization. In private GPT-2 fine-tuning on E2E and DART at epsilon in {1, 2, 4, 8}, DP-Muon-IM improves BLEU and ROUGE-L over DP-Muon in every seed-matched comparison, and non-private diagnostics show 2-4% lower pre-noise polar error.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-10-02T03:10:53Z",
+  "updated": "2026-10-02T03:10:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "LA-UR Number: LA-UR-26-28799",
+  "abs_url": "https://arxiv.org/abs/2610.02738v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.02738v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.02738v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

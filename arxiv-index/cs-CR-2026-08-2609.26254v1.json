@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.26254v1",
+  "arxiv_id_base": "2609.26254",
+  "version": 1,
+  "title": "eBPF Security in the Wild: Structural Concentration, Failure Mechanisms, and Discovery Gaps",
+  "authors": [
+    "Baihong Chen",
+    "Hua Ming",
+    "Weifeng Pan",
+    "Tian Xie",
+    "Xiaojun Qi",
+    "Wen Li"
+  ],
+  "abstract": "Extended Berkeley Packet Filter (eBPF) is a security-critical in-kernel execution framework, yet its vulnerability landscape remains fragmented across components, semantic gaps, and testing techniques. We present an empirical study of observed eBPF vulnerabilities. We construct a multi-source dataset from Linux kernel fixing commits, syzbot reports, and public CVE/NVD records, and analyze it through a unified framework covering structural concentration, mechanism-level failure modes, architectural distribution, and discovery gaps in representative techniques. Our results show that the observed eBPF vulnerability landscape is structurally concentrated rather than broadly dispersed across many unrelated weakness types. The dominant portion is associated with a limited set of recurring system-level failures, especially in runtime execution, concurrency, object lifecycle management, and semantic inconsistencies across trusted stages. These failures are unevenly distributed across the eBPF pipeline: Runtime is the dominant exposure surface, whereas the Verifier and JIT are lowerfrequency but structurally distinct security boundaries. A rubric-based comparison of representative techniques and a version-aligned Syzkaller case study on Linux v5.10 show that, despite visible raw coverage of Runtime, Verifier, and JIT, effective exploration is semantically narrow, and observed discoveries concentrate in a small subset of Runtime failures. Overall, raw coverage alone provides an incomplete view of discovery effectiveness.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-27T06:09:14Z",
+  "updated": "2026-08-27T06:09:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.26254v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.26254v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.26254v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

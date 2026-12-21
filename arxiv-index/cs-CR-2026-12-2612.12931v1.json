@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.12931v1",
+  "arxiv_id_base": "2612.12931",
+  "version": 1,
+  "title": "flowlint: Auditing network intrusion detection datasets from the feature table alone",
+  "authors": [
+    "Pekka Pietikäinen"
+  ],
+  "abstract": "Intrusion detection research relies on a few public flow datasets, most produced by some version of CICFlowMeter. The extractor, its version and settings are rarely stated, yet each version's faults change what the columns mean, and users usually have only the released feature table. If a fault's rows follow the labels, a classifier can learn how the traffic was captured and extracted instead of the attack. I present flowlint, a linter that tells from the feature table alone which extractor family produced a dataset, which capture and extractor faults affected how many rows, and how the file was handled afterwards, such as a spreadsheet re-save. On synthetic flows with one known fault each, eight extractor builds gave the predicted verdicts in all 112 cells. On CIC-IDS2017, flowlint's count of split-off connection endings is within 0.02% of the rows a published re-extraction removed. In a registered analysis of seven public datasets, rows from extractor faults follow the labels in 15 of 17 dataset-flag pairs. In the corrected CIC-IDS2017, packets longer than an Ethernet frame appear in 99.98% of the DoS Hulk and DDoS rows and 12.5% of the benign ones, so one column nearly separates those attacks by capture setup. Public NTLFlowLyzer code, with one line re-enabled, reproduces BCCC-CIC-IDS2017's 2.4 million rows, its doubled web-attack connections included. The checks tell dataset users what to fix or drop, and give authors a reason to publish the extractor, its version and settings.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-08T11:03:01Z",
+  "updated": "2026-12-08T11:03:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "35 pages, 6 tables; 16-page supplement as ancillary file. Submitted to Computers & Security. Code: https://github.com/ouspg/flowlint; data: doi:10.5281/zenodo.24969152",
+  "abs_url": "https://arxiv.org/abs/2612.12931v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.12931v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.12931v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

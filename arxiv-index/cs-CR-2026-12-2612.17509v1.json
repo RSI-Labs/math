@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.17509v1",
+  "arxiv_id_base": "2612.17509",
+  "version": 1,
+  "title": "Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams",
+  "authors": [
+    "Naveen Karthikeyan",
+    "Pranav Swaroop S",
+    "R Suhaas",
+    "Gokulakrishnan S"
+  ],
+  "abstract": "Certificate Transparency (CT) logs record every publicly trusted TLS certificate at issuance, exposing phishing infrastructure before reactive blocklists converge. Exploiting this surface requires classifiers whose measured accuracy reflects phishing signal rather than corpus assembly, yet standard evaluation corpora pair URL-derived phishing feeds with bare benign top-lists, letting string length, entropy, and top-level-domain (TLD) mix separate the classes before any semantics are involved. We present a confound-aware detection pipeline for the CT stream: a measure-and-remove protocol that quantifies corpus confounds with information-theoretic gauges and removes them by graduated matching, a character-level lexical model evaluated under it, and a five-signal multimodal stack. Matching shows that, on our corpora and likely on similarly assembled ones, roughly two thirds of naive string-only accuracy is corpus construction. Fusing infrastructure evidence raises within-TLD macro-AUC from 0.569 to 0.701 (five-seed mean), but a confound audit attributes about 70% of this gain to one feature, registration age: age-matching shrinks the within-TLD step-up to +0.088, and removing age leaves only the smaller certificate-profile contribution. A live 8.6-hour run over 32,902 fresh registrables surfaces coordinated abuse infrastructure not listed by public feeds at scoring time, though lead time over blocklists is not yet measured. Results are preliminary, with bootstrap confidence intervals and five-seed variance on every headline.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-10T10:54:33Z",
+  "updated": "2026-12-10T10:54:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 4 figures, 4 tables. Preliminary results",
+  "abs_url": "https://arxiv.org/abs/2612.17509v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.17509v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.17509v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

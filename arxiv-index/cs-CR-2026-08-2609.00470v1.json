@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.00470v1",
+  "arxiv_id_base": "2609.00470",
+  "version": 1,
+  "title": "TRIS: A Tri-Layer Retrieval Integrity Sieve Against Knowledge Poisoning",
+  "authors": [
+    "Muhaimin Bin Munir",
+    "Akib Jawad Ononto",
+    "Nazia Shehnaz Joynab",
+    "Bhavani Thuraisingham",
+    "Latifur Khan"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) grounds large language models in external corpora, but implicit trust in retrieved documents creates a critical attack surface: PoisonedRAG shows that a handful of crafted passages can dominate dense retrieval and steer generation toward attacker-chosen answers. We present the Tri-Layer Sieve, a middleware defense that sanitizes retrieved evidence through cross-embedding-space clustering with an independent judge model, structural filtering of trigger-payload artifacts, and LLM consistency verification. The design exploits a key weakness of retrieval-stage poisoning: a single document must satisfy one embedding geometry, one internal Trigger-Payload structure, and one generation objective - rarely all three simultaneously, a fragility that persists even against an adaptive attacker who paraphrases around it. On Natural Questions, HotpotQA, and MS-MARCO with Contriever retrieval (k=50), the Sieve reduces black-box Attack Success Rate from 67.0/87.0/64.0% to 3.0/14.0/4.0%, mitigates white-box HotFlip attacks from ~74% to 27.8% on NQ with Layer 3 enabled, and drives poisoned-document MRR to 0.000, while restoring clean accuracy from 13-33% under attack to 58-76%. Under an architecture-aware adversary who paraphrases triggers to evade the structural filter, enabling the consistency layer halves adaptive ASR (32.0% to 15.0% on NQ) while raising clean accuracy by 18 points, at an added latency of ~16-19 s/query under live retrieval.",
+  "categories": [
+    "cs.CL",
+    "cs.CR",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-08-31T23:21:27Z",
+  "updated": "2026-08-31T23:21:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 2 figures, 10 tables. Accepted to Findings of EMNLP 2026",
+  "abs_url": "https://arxiv.org/abs/2609.00470v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.00470v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.00470v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

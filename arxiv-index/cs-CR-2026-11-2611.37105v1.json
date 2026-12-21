@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.37105v1",
+  "arxiv_id_base": "2611.37105",
+  "version": 1,
+  "title": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
+  "authors": [
+    "Yucheng Huang",
+    "Jinbo Wen",
+    "Jiawen Kang",
+    "Tenghui Huang",
+    "Ming Li",
+    "Chengjun Cai",
+    "Hongfa Ding",
+    "Shuyuan Lin"
+  ],
+  "abstract": "Smart contract vulnerabilities pose serious security risks to decentralized applications. Given that deployed smart contract code is generally immutable, detecting vulnerabilities before deployment is crucial. Smart Contract Vulnerability (SCV) datasets play a key role in developing and evaluating vulnerability detection tools. Existing SCV datasets are commonly constructed through tool-based labeling, manual curation, or predefined vulnerability injection. However, these approaches face three key challenges: First, vulnerability samples often lack traceable origins in real-world security incidents. Second, ground-truth labels often lack empirical validation. Third, the number of instances per vulnerability type remains limited even when both provenance and validation are available. To address these challenges, we present LineageForge, a framework that leverages Large Language Models (LLMs) to construct verifiable SCV datasets at scale from vulnerabilities exploited in real-world attacks. LineageForge consists of two modules: 1) The incident-guided discovery module identifies compatible contracts whose business logic supports the target vulnerability and collects supporting source evidence. 2) Guided by this evidence, the Evidence-Grounded Contract Construction (EGCC) module constructs a protected contract free of the target vulnerability and derives its vulnerable counterpart through targeted code changes. EGCC then adapts and executes the attack against both versions. Based on seven real-world incidents, LineageForge produces 1,059 validated instances, each pairing a protected contract with its vulnerable counterpart and providing executable proofs of concept and the execution environment for reproducible verification. LineageForge is available at https://github.com/youfafa/lineageforge-dataset.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-27T09:01:19Z",
+  "updated": "2026-11-27T09:01:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 5 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2611.37105v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.37105v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.37105v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

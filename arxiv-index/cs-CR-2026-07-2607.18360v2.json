@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.18360v2",
+  "arxiv_id_base": "2607.18360",
+  "version": 2,
+  "title": "HALLMARK: How to Diagnose LLM Citation Verifiers and When to Deploy Them",
+  "authors": [
+    "Kayoon Kim",
+    "Wieland Brendel",
+    "Patrik Reizinger"
+  ],
+  "abstract": "GPTZero found 53 NeurIPS 2025 accepted papers with hallucinated citations, and venues now screen submissions with automated reference checkers. Rule- and Large Language Model (LLM)-based verifiers are emerging, but many are released without a shared evaluation and each flags a different kind of error, so it is unclear which to trust or when to deploy them. We address this with HALLMARK (Hallucination benchmark): 2,526 BibTeX entries spanning 14 hallucination types, with per-type and diagnostic sub-test labels and further temporal, cross-domain, and real-world evaluation splits. We evaluate zero-shot and tool-augmented LLMs, a DOI-lookup baseline, and our own co-designed rule-based verifier, bibtex-updater. Verifiers can miss hallucinations and wrongly flag correct papers, so every flag still needs human review. The false positive rate (FPR) determines the review effort and thus limits deployment. The tested models exhibit an order-of-magnitude spread in FPR; agentic lookups buy recall but inflate FPR, and neither smaller models nor prompt optimization reach the frontier's operating point. A two-stage cascade with bibtex-updater avoids that inflation, providing an upper bound, given the co-design. These rankings, however, depend on what counts as a hallucination: re-scoring the types that describe a real work cited inaccurately changes which verifier ranks first, and venues have not agreed on a definition. We call for a community definition and release per-type labels and a re-scoring protocol so that any agreed definition can be scored against every verifier.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-20T13:21:27Z",
+  "updated": "2026-10-11T06:30:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint. 70 pages, 7 figures, 47 tables. Benchmark and code: https://github.com/rpatrik96/hallmark (v1.2.3); verification tool: https://github.com/rpatrik96/bibtexupdater (v1.2.0)",
+  "abs_url": "https://arxiv.org/abs/2607.18360v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.18360v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.18360v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:56Z",
+  "is_verified": "not_verified_yet"
+}

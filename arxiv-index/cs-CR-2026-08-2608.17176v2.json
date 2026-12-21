@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.17176v2",
+  "arxiv_id_base": "2608.17176",
+  "version": 2,
+  "title": "The Acknowledgment Point Is the System: Durable Policy-Decision Receipts for AI Audit Evidence",
+  "authors": [
+    "Neeraj Kumar Singh Beshane"
+  ],
+  "abstract": "An AI audit record is useful only if its durability and trust boundary are explicit. Returning a guarded decision before any durable write minimizes latency, but it cannot guarantee that evidence survives an immediate crash. We rebuild RuntimeGuard-AI around this constraint. The resulting research prototype binds each deterministic policy decision to the exact policy source, commits a privacy-minimizing record at a caller-selected synchronization boundary, and returns an Ed25519-signed receipt that states whether that boundary completed. After restart, the engine validates framed records, manifests, shard placement, sequence continuity, and replay identity. A separate attestation path groups committed records into chained, signed Merkle epochs that an auditor verifies with an externally obtained key. On an Apple M4 Pro at four worker threads and 2,048-byte prompts, buffered signed evidence reaches 27,193 requests/s with 141.9 microseconds median latency. Per-record data and full synchronization reduce throughput to approximately 242 requests/s and raise median latency to 16.0 ms. Sealing a 100,000-record signed epoch takes 97.0 ms. The result is a measured durability-latency trade-off, not a \"free\" asynchronous audit path. The prototype does not prove model execution, prevent a compromised signer from forking history, or establish legal conformity.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-17T22:35:07Z",
+  "updated": "2026-10-05T05:53:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 4 figures, 2 tables. Code and release artifacts: https://github.com/neerazz/RuntimeGuard-AI/releases/tag/v2.0.0",
+  "abs_url": "https://arxiv.org/abs/2608.17176v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.17176v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.17176v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:22Z",
+  "is_verified": "not_verified_yet"
+}

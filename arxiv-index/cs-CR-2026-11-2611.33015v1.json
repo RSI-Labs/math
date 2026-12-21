@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.33015v1",
+  "arxiv_id_base": "2611.33015",
+  "version": 1,
+  "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+  "authors": [
+    "Zixu Zhou",
+    "Xiangyu Guo",
+    "Ilya Grishchenko",
+    "David Lie"
+  ],
+  "abstract": "Identity brokers such as Keycloak, Vault, and Dex translate authentication proofs from an upstream identity provider into sessions for downstream services. Due to their central role in authentication and trust mediation, a single vulnerability in a broker compromises every downstream service behind it. In fact, recent incidents have demonstrated that even widely adopted platforms are not immune to such issues, highlighting the critical need for systematic analysis. To build such an analysis, this work first defines invariants for broker operation. These invariants are not completely covered by existing authentication specifications, primarily because brokers are unique in their duality, i.e., acting simultaneously as a relying party and an identity provider. The invariants capture the properties that identity brokers must uphold throughout their workflows, as all 60 previous CVEs we consider violate at least one invariant. Within these workflows, we further define high-level action categories. Equipped with this information, our automated tool PORTA leverages a large language model (LLM) to generate API invocation sequences corresponding to the high-level action categories, and oracle assertions aligned with the specified invariants. PORTA identifies 33 previously unreported security vulnerabilities in seven popular open-source brokers. We study these novel vulnerabilities and trace them to eight recurring patterns. We responsibly disclosed all discovered vulnerabilities: 29 have been confirmed, 14 patched, and 19 assigned CVE numbers, with 10 CVEs rated as critical.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-24T17:33:24Z",
+  "updated": "2026-11-24T17:33:24Z",
+  "doi": "10.1145/3830454.3846557",
+  "journal_ref": null,
+  "comments": "In Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security CCS26",
+  "abs_url": "https://arxiv.org/abs/2611.33015v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.33015v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.33015v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:28Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.18770v1",
+  "arxiv_id_base": "2607.18770",
+  "version": 1,
+  "title": "GLID: Gated Local Intrinsic Dimension Repairs the Blind Spots of Face-Forgery Detectors",
+  "authors": [
+    "Guang Yang",
+    "Fengchen Liu"
+  ],
+  "abstract": "Fine-tuned foundation-model detectors dominate face-forgery benchmarks, yet they stay blind to generator families absent from training. We present GLID, a detector that repairs this blind spot with geometry instead of data. GLID treats the patch tokens of a single image as a sample from a manifold and estimates their local intrinsic dimension (LID) at several depths of a frozen vision transformer. This 12-dimensional, training-free signal enters a fine-tuned detector through a confidence gate whose strength is calibrated purely in-distribution. On a 16-axis cross-generator benchmark, GLID reaches 0.805 mean AUC, first among retrained state-of-the-art baselines and never significantly behind the strongest of them on any axis. It lifts the generation axes by +0.084 AUC while moving reenactment by only -0.005. Two empirical laws explain the design. First, forged faces bend the token manifold at family-specific depths: GAN artifacts peak at the last layer, diffusion artifacts peak mid-network, and the pattern survives four backbones, three dimension estimators, and non-face imagery. Second, fine-tuning absorbs auxiliary gains exactly where training data covers: injecting 1% target-family images erases a +0.100 gain, so geometric signals matter precisely where data is unavailable. The deterministic signal also cuts the cross-seed spread of accuracy 5.5x. Code, preregistered analysis gates, and per-image scores accompany the paper.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-21T06:52:46Z",
+  "updated": "2026-07-21T06:52:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages, 16 figures",
+  "abs_url": "https://arxiv.org/abs/2607.18770v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.18770v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.18770v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:58Z",
+  "is_verified": "not_verified_yet"
+}

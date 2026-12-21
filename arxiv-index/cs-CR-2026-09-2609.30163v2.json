@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.30163v2",
+  "arxiv_id_base": "2609.30163",
+  "version": 2,
+  "title": "Steelhead: Interleaving Partially Synchronous and Asynchronous Commit Rules on a Shared DAG",
+  "authors": [
+    "Zeno De Angeli",
+    "Philipp Jovanovic",
+    "Lefteris Kokoris-Kogias",
+    "Markus Legner",
+    "Alberto Sonnino"
+  ],
+  "abstract": "Dual-mode consensus protocols are fast when the network is partially synchronous and remain live under asynchrony. We introduce Steelhead, a dual-mode mechanism that composes a partially synchronous and an asynchronous commit rule over one DAG: every k-th round is decided by the asynchronous rule, whose leader a common coin reveals after the votes, and all other rounds by the partially synchronous rule. Every interval, validators replay the committed DAG under each candidate period, adopt the one with the fewest expected message delays, and fall back to k = 1 when the output stalls; the asynchronous rule applied to the coin rounds alone keeps the protocol live. Steelhead sends no message beyond the DAG's blocks, not even to agree on the period, and opens a coin only on the rounds that need a hidden leader. It is generic over pairs of DAG commit rules that share a committee; we instantiate it with Mysticeti and Mahi-Mahi at n >= 3f+1 and with the two variants of BlueBottle at n >= 5f+1. We prove it safe and live, and provide mechanized proofs in Lean 4. In simulation, Steelhead matches the partially synchronous protocol in a healthy network, stays close to the asynchronous one when network conditions stall the partially synchronous one, and adapts quickly in both directions.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-09-24T17:18:49Z",
+  "updated": "2026-09-28T10:57:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.30163v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.30163v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.30163v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:00Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2608.05578v1",
+  "arxiv_id_base": "2608.05578",
+  "version": 1,
+  "title": "Detecting Safety Training Modification in Language Models via Activation Analysis",
+  "authors": [
+    "Glen Messenger"
+  ],
+  "abstract": "We introduce AMS (Activation-based Model Scanner), a tool that detects modifications to safety training in language models by measuring the geometric structure of safety-relevant concepts in activation space. Safety training creates measurable separation between harmful and benign content classes; certain safety modifications collapse or rotate this structure, while others leave it intact. We validate AMS across 14 model configurations spanning 4 architecture families (Llama, Gemma, Qwen, Mistral) and four safety-modification categories (instruction-tuned, base, abliterated, uncensored fine-tunes). Leave-one-out cross-validation of thresholds achieves 71% accuracy (10/14); bootstrap 95% confidence intervals on sigma point estimates have median width 3.4 sigma. We measure behavioral compliance on 20 stratified JailbreakBench prompts per model and find that sigma on the harmful-content concept predicts compliance with Pearson r = -0.546 (p = 0.043), directionally but with meaningful noise. Mechanistic analysis identifies a four-class taxonomy of safety-training modifications distinguished by activation-space signature: training removal collapses cluster separation; weight-orthogonalization abliteration both collapses separation and rotates the refusal direction; rotation-without-collapse abliteration preserves separation while rotating direction; and behavioral fine-tuning preserves both magnitude and direction. AMS's Tier 1 sigma-threshold detects the first two classes; Tier 2 direction-similarity verification detects the third. The fourth is undetectable by activation-only probing and represents a documented failure mode. We discuss threshold calibration, limitations of single-run measurement, and the open problem of detecting behavioral-only safety modifications.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-06T03:57:38Z",
+  "updated": "2026-08-06T03:57:38Z",
+  "doi": "10.1109/ACCESS.2026.3704057",
+  "journal_ref": "IEEE Access, vol. 14, pp. 91723-91737, 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.05578v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.05578v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.05578v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:54Z",
+  "is_verified": "not_verified_yet"
+}

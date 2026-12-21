@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2612.13554v1",
+  "arxiv_id_base": "2612.13554",
+  "version": 1,
+  "title": "PBKDF2 Inherits HMAC Key Collisions",
+  "authors": [
+    "Milan Broz"
+  ],
+  "abstract": "HMAC (Hash-based Message Authentication Code) has colliding keys, because a key shorter than the hash block size is padded with zero bytes and a longer key is replaced by its hash. We call the resulting collisions zero-padding and long-key collisions. Since PBKDF2 (Password-Based Key Derivation Function 2) uses HMAC keyed with the password in every iteration, it inherits both collision types, independently of the salt and the iteration count. Neither RFC 8018 nor NIST SP 800-132 describes these collisions. We describe the PBKDF2 collisions and demonstrate both collision types with OpenSSL. The same collisions exist in scrypt, which uses PBKDF2 internally. Applications that use PBKDF2 output to verify or identify binary input of variable length should mitigate these collisions.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-08T17:25:35Z",
+  "updated": "2026-12-08T17:25:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.13554v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.13554v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.13554v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

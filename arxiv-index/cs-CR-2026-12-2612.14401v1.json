@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.14401v1",
+  "arxiv_id_base": "2612.14401",
+  "version": 1,
+  "title": "Safety Gates for Vision Language Agents That Act on Screenshots",
+  "authors": [
+    "Orkhan Javadli",
+    "Anni Zimina",
+    "Javad Javadov"
+  ],
+  "abstract": "Vision language agents that control computers from screenshots often click the wrong element. Existing guardrails check clicks before execution, yet report benchmark accuracy without bounding executed error rates and call a slow vision language model on every step. We study a two-stage visual gate that executes a click or holds it for user confirmation. A fast image-text encoder inspects local crops to resolve clear cases directly, deferring only borderline clicks to a single-pass visual verifier. Using Learn then Test on a calibration split, we select routing thresholds jointly so executed unintended clicks stay below a chosen risk limit with high probability. On ScreenSpot-v2 click grounding (ordinary misclicks rather than labeled harms, analyzed overall and on state-modifying instructions), the calibrated cascade enforces its risk limit across repeated calibration draws where naive thresholding and expected-risk conformal risk control frequently exceed the target, while skipping most verifier calls and lowering confirmation friction with a stronger verifier. Under shift, the guarantee breaks on dense web pages and task-echoing pop-ups; target recalibration restores the bound under pop-ups only by holding nearly every click, halting autonomy rather than solving the attack.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-12-09T06:02:10Z",
+  "updated": "2026-12-09T06:02:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 6 figures, 8 tables. Code, prompts, split manifests and cached model outputs are in the ancillary files",
+  "abs_url": "https://arxiv.org/abs/2612.14401v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.14401v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.14401v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

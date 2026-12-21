@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.25884v1",
+  "arxiv_id_base": "2609.25884",
+  "version": 1,
+  "title": "LoRango: It Takes Two LoRAs to Unlock Hidden Behaviors in Diffusion Models",
+  "authors": [
+    "Jin Wei",
+    "Rundong Li",
+    "Ruihao Yang",
+    "Yikai Wang",
+    "Xiaoyuan Duan",
+    "Jianxiong Wu",
+    "Yanbo Wang",
+    "Chang Xu",
+    "Lingyun Zhang",
+    "Zhuyang Yu",
+    "Ping Chen",
+    "Jun Dai",
+    "Xiaoyan Sun"
+  ],
+  "abstract": "Users commonly combine multiple Low-Rank Adaptation (LoRA) adapters to personalize images with different subjects, styles, and visual attributes. Yet inspecting adapters individually does not establish the safety of their composition. We identify and characterize a pair-conditioned attack in text-to-image diffusion: individually useful and benign-appearing adapters redirect image generation when co-loaded with a specifically matched partner, whose identity serves as the trigger. We introduce LoRango to realize this attack through complementary Signature and Payload adapters. The Signature writes a pair-specific code into intermediate carrier representations, while the Payload uses code-selective responses and opposing signal/reference branches. These branches approximately cancel for standalone adapters and mismatched pairs; matched code-reader alignment breaks cancellation within native GEGLU blocks and releases the programmed action. Both adapters are exported as ordinary static LoRA files compatible with standard loaders, requiring no prompt trigger or base-pipeline modification. LoRango achieves matched-pair attack success rates of 97.9\\% on SD v1.5 and 98.7\\% on SDXL, compared with 2.8--4.6\\% when implanted adapters are loaded individually. Further experiments evaluate pair selectivity, standalone fidelity, robustness to deployment variations, and applicability across denoiser architectures. These findings show that individual-adapter inspection is insufficient to assess the security of multi-LoRA personalization and motivate auditing adapter compositions.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-22T08:50:30Z",
+  "updated": "2026-09-22T08:50:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.25884v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.25884v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.25884v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:57Z",
+  "is_verified": "not_verified_yet"
+}

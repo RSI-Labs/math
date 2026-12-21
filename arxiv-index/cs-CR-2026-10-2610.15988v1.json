@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.15988v1",
+  "arxiv_id_base": "2610.15988",
+  "version": 1,
+  "title": "CreepScope: Measuring Post-Use Authorization Exposure in Tool-Using Agents",
+  "authors": [
+    "Haoran Yu",
+    "Lifei Liu",
+    "Danping Zhang",
+    "Su Wang",
+    "Pin Qian",
+    "Yihang Chen",
+    "Xiaochong Jiang"
+  ],
+  "abstract": "Authorization checks at individual tool calls do not reveal how long earlier authority remains usable. We study this lifecycle failure as privilege creep: a capability stays reachable after its last justified workflow step. We present CreepScope, a trace-oriented evaluation protocol that samples reachable authority at every step and separates no-remaining-use exposure into stale-after-use and never-required components; Capability-Step Exposure (CSE) counts total stepwise overexposure and Residual Privilege Debt (RPD) the terminal residue, while stale-after-use exposure is the direct privilege-creep measure. A 96-cell deterministic replay over 12 controlled storage, communication, and cloud-operation workflows validates these semantics: Static Task Scope and Monotonic On-Demand retain mean CSEs of 26 and 13, whereas an oracle-controlled Step Lease has zero CSE and zero residual debt by construction. All three persistent regimes share the same stale-after-use exposure of 13, so their CSE differences come from scope and grant timing rather than post-use retention; Full Access alone adds 91.33 never-required capability-steps. A separate 24-episode local case then lets Qwen2 7B choose tools in one simulated mail workflow: the injected stale send executes in all nine persistent-policy episodes and in none of the three Step-Lease episodes, while all 24 required action sequences complete. These results establish a reproducible containment case, not cross-workflow or cross-model effectiveness. Core metrics are reconstructed from raw events, and exact gates reject incomplete or duplicated evaluation grids.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-11T23:39:44Z",
+  "updated": "2026-10-11T23:39:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.15988v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.15988v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.15988v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:24Z",
+  "is_verified": "not_verified_yet"
+}

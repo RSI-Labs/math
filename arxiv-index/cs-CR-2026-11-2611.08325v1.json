@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.08325v1",
+  "arxiv_id_base": "2611.08325",
+  "version": 1,
+  "title": "Decision Models as Retrieval Gates Against Injection and Pollution",
+  "authors": [
+    "Mahdi Ghadamyari",
+    "Reza Habibi"
+  ],
+  "abstract": "Retrieved web text can carry instructions aimed at the language model, or synthetic pages written to mislead. We test whether released open-weight decision models, which answer typed questions about a text without generating tokens, can screen retrieved passages against both threats. On a benchmark of 1,000 questions over forum-style web pages with hidden injected instructions, a Kev-4B gate reads each passage's HTML. Attack success, measured automatically, falls from 27.9% with no defence to 13.6% with the published mitigations (sanitisation, normalisation and citation prompting) and to 5.7% with the gate added. The gate takes 76 ms per passage and wrongly flags 4 of 186 benign pages with instructions for human readers. Responsiveness on clean queries stays within a point (85.6% to 86.2%). On a 200-query pollution testbed where two thirds of the candidate pages are fake, filtering the pool before the top ten are chosen keeps fake pages out of the answer (0.5% exposure) and holds accuracy at 83%, against 28% with no filter. Filtering only the top ten leaves the generator too few pages to answer. Large LLMs used as judges rank attacks better (AUROC 0.99 against 0.94) but cost ten times more. Gates catch more attacks when they read the page's HTML than when they read its plain text. Every model is open-weight.",
+  "categories": [
+    "cs.CR",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-05T17:19:19Z",
+  "updated": "2026-11-05T17:19:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2611.08325v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.08325v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.08325v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}

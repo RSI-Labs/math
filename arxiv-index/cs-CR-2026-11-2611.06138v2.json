@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.06138v2",
+  "arxiv_id_base": "2611.06138",
+  "version": 2,
+  "title": "KVGuard: A KV Cache Safety Checker for LLM Serving Systems",
+  "authors": [
+    "Jonguk Cheong",
+    "Myungbin Hwang",
+    "Eulgyu Kim",
+    "Byoungyoung Lee"
+  ],
+  "abstract": "LLM serving systems keep the KV caches of all concurrent users in one GPU buffer, so a bug in managing it can silently corrupt outputs or leak one user's data to another. Such bugs rarely crash and surface only as wrong or leaked responses, so they are hard to notice and even harder to trace to their root cause. This paper analyzes 67 such bugs in vLLM, SGLang, and TensorRT-LLM, one of which leaked other users' prompts and outputs in Cloudflare's AI service for almost two weeks, and categorizes them by the missing checks that they violate: permission, translation, initialization, and synchronization. Existing GPU memory debugging tools miss almost all of these bugs, because they check CUDA allocations rather than the blocks and slots of each request. This paper presents KVGuard, a KV cache memory safety sanitizer for PagedAttention LLM serving systems. KVGuard records the decisions of the KV cache manager in shadows and runs the four checks on every decision and every KV cache access, so it detects a violation at the operation that causes it. To keep the overhead low, KVGuard checks the block table of a GPU kernel once, before the kernel runs. For a kernel with PTX, an intermediate representation of CUDA, KVGuard relies on this check alone only if static analysis proves that it covers every access. Because KVGuard builds only on the mechanisms that PagedAttention serving systems have in common, it works with vLLM, SGLang, and TensorRT-LLM. It detects all 67 bugs, including seven newly found, whereas the best existing tool detects 6, and on an H100 it raises median time per output token (TPOT) by 1.02x to 1.42x on 8B and 14B models.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-04T08:22:37Z",
+  "updated": "2026-12-11T15:08:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 15 figures, 5 tables. v2: substantially revised and rewritten",
+  "abs_url": "https://arxiv.org/abs/2611.06138v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.06138v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.06138v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:51Z",
+  "is_verified": "not_verified_yet"
+}

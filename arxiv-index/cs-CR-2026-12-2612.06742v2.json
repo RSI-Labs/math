@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.06742v2",
+  "arxiv_id_base": "2612.06742",
+  "version": 2,
+  "title": "Computationally Efficient Nonlinear Encrypted Dynamic Control with Fully Homomorphic Encryption",
+  "authors": [
+    "Saebyul Jung",
+    "Taeseong Kim",
+    "Hanee Rhee",
+    "Yeongjun Jang",
+    "Junsoo Kim",
+    "Jung Hee Cheon"
+  ],
+  "abstract": "Homomorphic encryption (HE) has been studied extensively for encrypted control. However, although nonlinearity is inherent in many control systems, evaluating nonlinear dynamic controllers over encrypted data remains challenging due to high computational costs and the need to sustain recursive computation. We develop an HE-friendly evaluation architecture by revisiting the bilinear representation of polynomial approximations to nonlinear controller equations. By separating state and input basis terms, this representation enables recursive updates of the lifted controller state without reconstructing the state basis at every iteration. For the core bilinear computation, our circuit achieves $O(\\sqrt{n})$ key-switching complexity, improving upon the $Θ(n\\log n)$ worst-case complexity of tensor-product evaluation, where $n$ is the maximum of the state and input basis dimensions. We further improve efficiency through alternating state layouts, controller-output fusion, and linear-layer fusion into bootstrapping. We implement both approaches using the same CKKS library and evaluate them on an inverted pendulum and a quadruple-tank system. Our method achieves speedups of $3.02\\times$ and $19.6\\times$, respectively, based on the maximum per-iteration latency, and completes controller evaluation within the sampling periods in both benchmarks, whereas the tensor-product implementation exceeds them.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-04T02:49:16Z",
+  "updated": "2026-12-15T01:26:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages, 2 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2612.06742v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.06742v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.06742v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

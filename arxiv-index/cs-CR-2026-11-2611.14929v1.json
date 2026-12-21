@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.14929v1",
+  "arxiv_id_base": "2611.14929",
+  "version": 1,
+  "title": "Speech Tokenizers are Vulnerable: Transferable Semantic Attack and Robust Tokenizer",
+  "authors": [
+    "Zhisheng Zhang",
+    "Yifan Mi",
+    "Yixuan Zhou",
+    "Haiyun Li",
+    "Shengbo Cai",
+    "Dongfu Song",
+    "Ziang Xu",
+    "Jie Hao",
+    "Zhiyong Wu"
+  ],
+  "abstract": "Speech tokenizers serve as speech front ends, encoding input speech signals into representations for downstream models, such as automatic speech recognition (ASR) systems and large audio-language models (LALMs). In this paper, we find that speech tokenizers are fragile at the semantic level: small perturbations can disrupt their semantic encoding process and consequently cause severe degradation in downstream ASR and LALM performance. To study this vulnerability, we propose T-SemAttack, a transferable semantic attack based on a semantic encoder ensemble. By jointly drifting the representation spaces of multiple semantic encoders, T-SemAttack effectively disrupts the semantic content of speech while preserving perceptual quality, thereby inducing error features. We further analyze layer-wise representation drift and cross-model gradient alignment. Our findings show that perturbations can induce substantial shifts in deep semantic representations and that the input gradients of different surrogate encoders exhibit directional alignment. These observations suggest that shared adversarially sensitive directions in the input space may be a key factor underlying cross-model attack transferability. Building on these, we introduce ROSETok, a robust speech tokenizer that combines noisy training with robust semantic distillation to improve reconstruction fidelity and downstream SpeechLLM robustness. Extensive experiments on multiple datasets, 9 open-source and black-box ASR systems, and 4 LALMs demonstrate that T-SemAttack achieves strong transferable attack performance, while the proposed Robust Speech Tokenizer exhibits robustness under high-fidelity reconstruction and downstream tasks. Our code and demo are available at https://wxzyd123.github.io/t-semattack.",
+  "categories": [
+    "eess.AS",
+    "cs.AI",
+    "cs.CR",
+    "cs.SD"
+  ],
+  "primary_category": "eess.AS",
+  "published": "2026-11-11T02:33:00Z",
+  "updated": "2026-11-11T02:33:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2611.14929v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.14929v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.14929v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

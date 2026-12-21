@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.25286v1",
+  "arxiv_id_base": "2610.25286",
+  "version": 1,
+  "title": "PRICE: Privacy-Preserving Image Classification in Mobile Edge-Cloud Computing with Homomorphic Encryption",
+  "authors": [
+    "Duc-Huy Nguyen",
+    "Bui Duc Manh",
+    "Chi-Hieu Nguyen",
+    "Dinh Thai Hoang",
+    "Diep N. Nguyen",
+    "Van-Dinh Nguyen",
+    "Quoc-Viet Pham"
+  ],
+  "abstract": "Cloud-assisted image classification enables many mobile AI applications, but transmitting raw images to the cloud raises significant privacy concerns. Homomorphic encryption (HE) allows computation over encrypted data; however, existing end-to-end HE-based inference pipelines incur prohibitive latency and computational overhead, limiting their feasibility for latency-sensitive mobile systems. This paper addresses how to enable efficient encrypted image classification in mobile edge-cloud environments without sacrificing accuracy. We propose PRICE, a three-tier edge-cloud architecture that partitions deep neural network inference between a trusted edge and an untrusted cloud. The edge performs lightweight feature extraction in plaintext, while only compact embeddings are encrypted using the Cheon-Kim-Kim-Song (CKKS) scheme and offloaded to the cloud for encrypted final-layer inference. This design avoids homomorphic evaluation of deep backbone layers, significantly reducing computation depth, ciphertext size, and end-to-end latency. To further improve efficiency, we develop RowHyDiag, a row-packed hybrid diagonal encoding with hoisted-rotation-aware encrypted matrix-vector computation, which minimizes rotation operations and improves slot utilization. Extensive experiments on real devices across five datasets demonstrate that, under the evaluated 128-bit-security configurations, RowHyDiag achieves up to 31.8$\\times$ faster cloud inference, 85.3$\\times$ fewer rotations, and 83.0$\\times$ lower setup payload than the conventional Halevi-Shoup diagonal method. RowHyDiag also outperforms the PEGASUS linear-transformation baseline, providing 1.1-4.5$\\times$ faster cloud inference and 1.2-3.4$\\times$ lower setup payload. The results show that PRICE enables deployment-ready, low-latency encrypted inference for mobile edge-cloud systems under a trusted-edge threat model.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-18T14:06:17Z",
+  "updated": "2026-10-18T14:06:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.25286v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.25286v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.25286v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:33Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.02531v1",
+  "arxiv_id_base": "2612.02531",
+  "version": 1,
+  "title": "Forensic Answerability: When Do AI Agent Records Support a Claim?",
+  "authors": [
+    "Jinqian Zhang",
+    "Haojun Xia",
+    "Shujiang Wu",
+    "Chen Li",
+    "Jingkun Yue",
+    "Bibo Tu"
+  ],
+  "abstract": "Tool-using agents can turn untrusted instructions or retrieved artifacts into side effects, yet execution traces may show what ran without establishing which recorded source, authority, policy, or integrity evidence supports an incident claim, or whether a candidate rule would block the same path on replay. We define forensic answerability as a question-specific contract for a selected sink: a claim is admitted only when its required evidence objects are valid and their asserted relations are explicitly bound to the sink or the same recorded path; when a required object or binding is absent, the check reports an evidence gap rather than an inferred answer. We present Exhibit, an evidence pipeline that implements this contract through typed evidence admission, signed content-addressed artifacts, sink-centered Agent Forensic Causality Graph (AFCG) slices, and query-specific replay and policy feedback. On six matched executions scored against expectations frozen before each run, Exhibit answers all 36 forensic questions, while an independently implemented OpenTelemetry baseline answers 15 of 36 with typed semantics and 21 with its own signed seal. On three reproduced disclosed vulnerabilities, only Exhibit answers replay and recurrence; native traces answer 3 of 18 questions, typed semantics 9, the seal 12, and Exhibit all 18. On two same-execution launches, an unauthenticated MCP Inspector proxy starts Codex and Copilot and each writes a marker file; only Exhibit answers replay and recurrence. On each launch, native traces answer 1 of 6 questions, the baseline answers 3 of 6 with typed semantics and 4 with its own signed seal, and Exhibit answers all 6. Exhibit detects every tested post-recording tamper probe, and each of seven evidence-removal interventions makes the affected questions fail closed.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-01T08:35:17Z",
+  "updated": "2026-12-01T08:35:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2612.02531v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.02531v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.02531v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.11328v2",
+  "arxiv_id_base": "2612.11328",
+  "version": 2,
+  "title": "Chameleon: Compute in HE, Re-encode via MPC for Private Transformer Inference",
+  "authors": [
+    "Caokai Liang",
+    "Xinyuan Qian",
+    "Xiangfu Song",
+    "Hongwei Li",
+    "Guowen Xu"
+  ],
+  "abstract": "Privacy-preserving Transformer inference seeks to protect both user inputs and proprietary model parameters while revealing only the prescribed output. Existing hybrid systems typically evaluate linear operators with homomorphic encryption (HE) and nonlinear operators with secure multiparty computation (MPC), but interactive nonlinear evaluation makes inference highly sensitive to network latency. We present Chameleon, a low-interaction hybrid framework that evaluates all Transformer operators in HE while restricting MPC to secure re-encoding and refresh at selected HE-block boundaries, thereby replacing frequent operator-level interaction with sparse block-level interaction. Realizing this design efficiently, however, is challenging because different operators favor different HE representations, while matrix-multiplication placement and modulus-chain provisioning critically affect homomorphic cost. Chameleon addresses this challenge with HE Computation, MPC Re-encoding (HCMR), whose dedicated execution rules enable efficient composition of heterogeneous HE representations while avoiding model-wide bootstrapping. To accelerate matrix-heavy blocks, Chameleon further introduces subring-adaptive SinC packing for BLAS-reduced matrix multiplication, packing independent block-product tasks into otherwise unused SinC capacity without modifying the underlying matrix-multiplication kernels. In matched CPU experiments, Chameleon achieves up to 4.0$\\times$ and 3.5$\\times$ speedups over BLB and BumbleBee. On BERT-base, it uses 22.8$\\times$ and 32.6$\\times$ fewer interaction rounds than BLB and BOLT. At 400 Mbps, raising RTT from 0.5 to 120 ms adds only 16 seconds, versus 4.9 and 10.9 minutes for BLB and BumbleBee.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-07T15:44:51Z",
+  "updated": "2026-12-11T02:53:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.11328v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.11328v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.11328v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

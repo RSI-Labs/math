@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.23000v1",
+  "arxiv_id_base": "2612.23000",
+  "version": 1,
+  "title": "Preserving batch authorization under recipient aggregation",
+  "authors": [
+    "Juliana Tsui"
+  ],
+  "abstract": "Batching amortizes approval costs, but repeated recipients still induce redundant address transmission and balance updates. Aggre- gating payments naively changes the ordered object that signers approved and can erase record-level auditability. We present an execution transformation that decodes a batch-local recipient dictionary, authenticates the original flat or indexed Merkle commit- ment, and coalesces balance writes while retaining every ordered settlement event. A conditional refinement theorem establishes equality of the authorized ledger transition and event payloads. A matched Solidity implementation preserves the inherited direct executor and independently disables encoding compression and write coalescing. On a four-node FISCO-BCOS network, 480 confirmatory workloads and 48 state/order robustness workloads separate the two mechanisms. At 1024 obligations and 102 dis- tinct recipients, the combined method reduces lifecycle gas by 54.33% with a flat commitment and 44.93% with a reconstructed Merkle root; execution-input bytes fall by 41.63%. Encoding alone increases gas, and all-unique recipients expose transformation overhead. A choice rule frozen before confirmation avoids observed regressions on the tested matrix by retaining direct execution outside a conservative reuse region. Results concern synthetic workloads and a closed application ledger on one host; external-token behavior and other gas schedules require separate validation.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-10-06T03:39:17Z",
+  "updated": "2026-10-06T03:39:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 6 figures, 2 tables. Submitted to Blockchain: Research and Applications",
+  "abs_url": "https://arxiv.org/abs/2612.23000v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23000v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.23000v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:18Z",
+  "is_verified": "not_verified_yet"
+}

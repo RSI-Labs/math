@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.15013v1",
+  "arxiv_id_base": "2611.15013",
+  "version": 1,
+  "title": "Protecting Sensitive Knowledge Under LLM Unlearning: The Proxy Threat and a Superposition-Aware Defense",
+  "authors": [
+    "Jiayang Li",
+    "Tianqing Zhu",
+    "Longxiang Gao",
+    "Huajie Chen",
+    "Dayong Ye",
+    "Shang Wang",
+    "Huan Huo",
+    "Wanlei Zhou"
+  ],
+  "abstract": "Machine unlearning lets the owner of large language models (LLMs) remove specific entities from a trained model without retraining from scratch. Existing machine unlearning methods focus on removing the requested entities while maintaining utility. However, we observe that the representations of distinct entities in an LLM may overlap in shared parameter subspaces, a phenomenon known as knowledge superposition. Removing one entity may then affect other entities. This exposes a new security threat: legitimate unlearning requests can be exploited to remove sensitive entities that were never requested. This threat is unlike data poisoning or backdoor attacks. We define the attack as the Proxy Unlearning Attack (PUA), which selects removable proxy entities superposed with a sensitive target. The attack can even occur unintentionally, when benign users accidentally remove entities superposed with a sensitive one. In response, we propose Superposition-Aware Unlearning Protection (SAUP), a general defense framework that can be applied to unlearning requests to ensure a correct removal. SAUP performs in two stages. Before unlearning, it uses superposition detection to estimate which sensitive entities the request puts at risk. After unlearning, it decouples the shared representations and restores the affected entities, while keeping the requested entities suppressed. Our findings reveal that legitimate unlearning requests can be maliciously exploited through knowledge superposition. When dealing with unlearning requests, LLM providers need representation-level detection and recovery mechanisms to mitigate this threat and protect sensitive knowledge.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-11T04:10:32Z",
+  "updated": "2026-11-11T04:10:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "submitted to IEEE Transactions on Dependable and Secure Computing",
+  "abs_url": "https://arxiv.org/abs/2611.15013v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.15013v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.15013v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

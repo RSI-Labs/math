@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.16477v2",
+  "arxiv_id_base": "2612.16477",
+  "version": 2,
+  "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+  "authors": [
+    "Xinhua Xiao"
+  ],
+  "abstract": "Production AI coding agents use pre-tool hooks and plugins to restrict tool execution. When these components crash, time out, emit malformed output, or fail to launch, they produce no usable verdict, and the host harness decides whether execution proceeds and whether the session stays responsive. We evaluate eight production harnesses across 1,608 scheduled runs (1,571 valid) on Windows and Linux using filesystem checks, out-of-band hook logs, and session transcripts. In the primary six-harness matrix, all four subprocess harnesses permitted writes after a hook crash (60/60), whereas both in-process harnesses blocked them (0/30). Non-terminating hooks failed open after a deadline (2 harnesses), failed closed cleanly (1), or stalled through the 180 s watchdog (3). Varying only stderr output in a single-prompt comparison flipped Codex CLI and Qwen Code from 30/30 open (silent exit 2) to 0/30 open (stderr + exit 2, p = 1.7e-17). Across 16 indirect-injection tasks, paired comparisons against a matched fault-free policy control (D2_healthy, run 7 days later) show a +33.3 pp task-clustered subprocess ASR increase (95% CI [+14.6, +52.1] pp, exact sign-flip p = 0.0098) vs. -6.7 pp on in-process Pi. Under an unavailable policy service (D3), ASR ranged up to 62.5 pp with 50/96 attack timeouts, while PDP-gated benign tasks stalled 4/4 sessions on Pi vs. 4/4 fail-open completions on Claude Code. Auditing 36,679 archived AgentDojo runs across 29 configurations flagged 313 records whose exclusion shifts ASR estimates and reconstructed rankings. We recommend reporting gate invocation, verdicts, session completion, and terminal effects separately.",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-12-10T10:08:10Z",
+  "updated": "2026-12-17T09:38:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 1 figure, 10 tables. v2: Added 110 controlled supplement runs (controlled single-prompt stderr exit-2 comparison, matched fault-free D2_healthy policy control, and PDP-gated benign availability control; 1,608 scheduled / 1,571 valid runs total), refined failure-semantics taxonomy, regenerated Figure 1, and tightened exposition",
+  "abs_url": "https://arxiv.org/abs/2612.16477v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.16477v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.16477v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

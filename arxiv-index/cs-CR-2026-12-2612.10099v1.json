@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.10099v1",
+  "arxiv_id_base": "2612.10099",
+  "version": 1,
+  "title": "Effort Reallocation in Self-Verifying LLM Agent Teams",
+  "authors": [
+    "Ömer Bıçakcıoğlu",
+    "Mehmet M. Dalkilic",
+    "Hasan Kurban"
+  ],
+  "abstract": "Autonomous problem-solving systems depend on solver agents to produce candidate solutions and on verifiers to evaluate them under a shared compute budget. Generating a fixed number of candidates per task is costly. In practice, as in self-debugging coding agents and test-driven repair loops, systems produce attempts sequentially and terminate the task when the verifier accepts a candidate solution, allowing unused attempts to return to the shared budget to fund remaining tasks. We call this regime stop-and-ship. In this paper, we study how a verifier's false accepts change the reliability of the output and use of a shared budget in such systems. When false accepts are possible, hard tasks give up a larger fraction of their effort even if verifier error rates remain fixed. We define this fraction as forfeited effort, relative to a verifier with equal sensitivity that never accepts wrong results. When attempts are independent and their rates remain stable, we derive forfeited effort in closed form at every attempt limit. We then introduce Assay, a log-and-replay method that measures verifier errors and replays stop-and-ship without treating the verifier as ground truth. We apply our framework to 4,080 logged attempts across 102 scientific coding tasks using four LLM agents. On these logs, measured forfeited effort matches its finite-sample prediction, as exchangeable attempts require, and the hardest tasks forfeit the largest share of effort.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-06T23:23:15Z",
+  "updated": "2026-12-06T23:23:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "31 pages, 4 figures. Code and logs: https://github.com/KurbanIntelligenceLab/assay",
+  "abs_url": "https://arxiv.org/abs/2612.10099v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.10099v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.10099v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

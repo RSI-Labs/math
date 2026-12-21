@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.09906v1",
+  "arxiv_id_base": "2610.09906",
+  "version": 1,
+  "title": "Constrained-Action AI Remediation for SIEM/XDR via a NeMo-Guardrails Proxy",
+  "authors": [
+    "Georgios Koutidis",
+    "Nikolaos Kekatos",
+    "Tom Nianios",
+    "Alexios Lekidis"
+  ],
+  "abstract": "Security Operations Centers (SOCs) for information technology and operational technology share one incident-response problem: a flood of correlated alerts and too few analysts. Large Language Models (LLMs) are increasingly proposed as reasoning engines that triage alerts and, in autonomous deployments, issue commands that block IPs, kill processes, or quarantine files on production hosts. This coupling introduces a new risk: a single adversarial alert can become a remote code path through the LLM's reasoning, leading it to recommend an action the SOC then executes. We present a constrained-action architecture with two coordinated layers: (i) a SIEM/XDR control plane that grounds remediation in correlated host events and confines the LLM's output to a closed intent vocabulary whose templated commands are executed by thin endpoint agents, backstopped by an argument validator; and (ii) a NeMo-Guardrails proxy that wraps the SOC-analyst LLM with input- and output-rail policies, evaluated out-of-the-box against a SOC-specific adversarial corpus we release. The stock proxy lifts injection recall from 25.0% to 94.5% at a 0.1% false-positive rate, and a live red-team exercise confirms that the closed intent vocabulary and argument validator contain the observed LLM failure modes before any command crosses the trust boundary. As an architectural fit (not yet a measured operational-technology deployment), the constrained-action property suits critical-infrastructure settings where a wrong remediation has physical, not merely operational, consequences. The loop is best run human-in-the-loop or delayed: the measured rail latency keeps inline control out of scope.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-07T12:00:51Z",
+  "updated": "2026-10-07T12:00:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 3 figures, 4 tables. Accepted at the 2026 IEEE International Conference on Cyber Security and Resilience (IEEE CSR 2026)",
+  "abs_url": "https://arxiv.org/abs/2610.09906v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.09906v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.09906v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:21Z",
+  "is_verified": "not_verified_yet"
+}

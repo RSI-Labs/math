@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.03448v1",
+  "arxiv_id_base": "2610.03448",
+  "version": 1,
+  "title": "Passing the Test You Trained On: Re-evaluating Prompt-Injection Detectors for LLM Agents",
+  "authors": [
+    "Zhuowen Liu"
+  ],
+  "abstract": "LLM agents increasingly screen tool outputs with small prompt-injection detectors, and teams choose among detectors by their scores on public benchmarks. We ask whether those scores predict how a detector behaves inside an agent. We replay the ground-truth tool calls of two agent benchmarks, AgentDojo and tau-bench, without an LLM to obtain tool outputs that are benign by construction, label injected outputs by differential replay, and evaluate fifteen detectors, including Meta's Prompt Guard 2, and two task-aware LLM judges on these outputs and on the BIPIA benchmark. Detection rankings transfer poorly between benchmarks: the best detector on BIPIA catches 2% of AgentDojo injections at a 1% false-positive rate, and a detector that catches 72% of AgentDojo injections catches 15% on tau-bench. False-positive rates on tool outputs, which range from none to over 90%, do transfer between the two agent benchmarks. Where training data is public, the form of the training inputs explains the results. The BIPIA leader was trained on full BIPIA inputs, but having seen InjecAgent's attack strings as short prompts does not help it find them inside tool outputs; the best detector on both agent benchmarks shares no data with any benchmark and was trained on agent-style inputs. Evaluations meant to inform deployment should use the agent's own tool outputs, report detection at a low false-positive rate, and audit what the detector was trained on.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-02T15:30:11Z",
+  "updated": "2026-10-02T15:30:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 5 figures, 4 tables. Code: https://github.com/lzwhehe/benign-instruction-bench",
+  "abs_url": "https://arxiv.org/abs/2610.03448v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.03448v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.03448v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

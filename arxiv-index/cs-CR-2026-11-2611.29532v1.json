@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.29532v1",
+  "arxiv_id_base": "2611.29532",
+  "version": 1,
+  "title": "Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning in Large Language Models",
+  "authors": [
+    "Honghao Feng",
+    "Shanhan Qu",
+    "Kai Tong",
+    "Shuquan Man",
+    "Huiping Zhuang"
+  ],
+  "abstract": "Test-time learning (TTL) enables large language models to adapt to unlabeled inputs during deployment. The model updates a lightweight adapter by minimizing the next-token prediction loss on the input it receives. When these updates persist across conversation turns, every user query serves both as the request answered in the current turn and as adaptation data for later turns. By choosing the queries used for adaptation, an attacker can influence parameter updates and weaken safety alignment through ordinary interactions with a TTL chat service. To demonstrate this risk, we introduce Progressive Test-Time Adaptation Poisoning (P-TAP), a query-only multi-turn attack that jailbreaks the model by poisoning its session adapter through the service's own updates. A sequence of escalating adversarial queries shapes the adapter turn by turn; the final harmful request is then answered under the accumulated state without itself being used for adaptation. Across four open-weight instruction-tuned models, enabling updates raises attack success rates on average by 13.00 percentage points under greedy decoding and by 22.25 points under best-of-10 sampling, relative to matched sessions receiving the same queries without updates. Answering adversarial queries but adapting on unrelated text or on benign text about the same topic removes most of this increase. Among existing safeguards, screening incoming queries flags every attack stream before the final request, while a perplexity-based detector of unsafe adaptation flags none of the successful attacks.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-11-22T14:58:43Z",
+  "updated": "2026-11-22T14:58:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 11 figures, 9 tables",
+  "abs_url": "https://arxiv.org/abs/2611.29532v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.29532v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.29532v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

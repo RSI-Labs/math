@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.08554v1",
+  "arxiv_id_base": "2612.08554",
+  "version": 1,
+  "title": "Integrating Public Key Cryptography into IEEE C37.118 for Secure Synchrophasors",
+  "authors": [
+    "Swodesh Sharma",
+    "Muhammad Asfand Hafeez",
+    "Kazi Hassan Shakib",
+    "Sumit Paudyal",
+    "Arslan Munir"
+  ],
+  "abstract": "Phasor Measurement Units (PMUs) are central to wide-area monitoring, yet the IEEE C37.118 protocol used to transmit their data provides no built-in encryption or authentication, exposing critical synchrophasor streams to eavesdropping, spoofing, and man-in-the-middle attacks. Elliptic Curve Diffie-Hellman Ephemeral (ECDHE) offers strong security with small key sizes, making it well-suited to resource-constrained edge devices. This paper integrates public key cryptography (PKC) into the C37.118 session-establishment phase, confining costly asymmetric operations to a one-time handshake and using symmetric encryption for the high-rate data stream. The approach is validated on a Hardware-in-the-Loop (HIL) testbed in which commercial and virtual PMUs measure the IEEE 39-bus system on a real-time simulator, and an edge device between the PMUs and Phasor Data Concentrator (PDC) performs the key exchange and encryption. The ECDHE setup adds negligible startup overhead, and per-frame cryptographic latency stays well within the 16.7 ms inter-frame budget of the 60 Hz reporting rate, so encrypted frames still transmit at 60 Hz while an application-layer wrapper is designed to preserve IEEE C37.118.2 compliance downstream, validated against our PDC implementation (multi-vendor interoperability untested). These results show that lightweight PKC can secure PMU data streams.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T04:28:25Z",
+  "updated": "2026-12-05T04:28:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted for publication at the IEEE PES Grid Edge Technologies Conference & Exposition",
+  "abs_url": "https://arxiv.org/abs/2612.08554v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.08554v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.08554v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

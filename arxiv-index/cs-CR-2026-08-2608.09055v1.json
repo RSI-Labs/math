@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.09055v1",
+  "arxiv_id_base": "2608.09055",
+  "version": 1,
+  "title": "Repeated-Game Security for Restaking-Based Verifiable Inference",
+  "authors": [
+    "Zhenhang Shang",
+    "Yingzhe Yu",
+    "Kani Chen"
+  ],
+  "abstract": "Restaking-based protocols enable verifiable LLM inference without the high proving cost of zkML or the hardware trust assumptions of TEEs. Their security is commonly justified by a one-round slashing condition: a rational provider should not cheat when the expected penalty exceeds the cost saving from dishonest inference. This paper shows that this condition can overstate security when inference is supplied repeatedly under the same stake. We model verifiable inference as a discounted repeated game and identify a repeated-game gap caused by proportional slashing: detected deviations reduce future penalty exposure, while cost savings are earned again across queries. We derive the gap in closed form, show that it persists under minimum-stake ejection, and extend it to memoryless bounded-slashing protocols covering deployed designs. We propose a deployable mechanism combining history-dependent challenges, reputation-weighted slashing, and stake vesting. The mechanism restores infinite-horizon subgame-perfect incentive compatibility against stationary mixed-strategy deviations above an explicit discount-factor threshold without per-query cryptographic verification. Evaluation across nine open-weight model pairs from 0.5B to 14B parameters shows that the audit signal has the required concave detectability response. A Stackelberg audit-budget analysis shows that improved signal responsiveness reduces the baseline audit rate by 2.6x at discount factor 0.95. Calibrated to deployed parameters, surveyed protocols pass one-round incentive compatibility but admit repeated-game deviations for discount factors between 0.92 and 0.98, with deviation-profit fractions of 1.5%--8%. Our mechanism reduces deviation profits by 31%--54% while maintaining low-latency economic verification.",
+  "categories": [
+    "cs.GT",
+    "cs.CR"
+  ],
+  "primary_category": "cs.GT",
+  "published": "2026-08-10T03:03:56Z",
+  "updated": "2026-08-10T03:03:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Length: 29 pages total (15 pages main text, plus appendix and references). Figures: 5. Artifact: https://anonymous.4open.science/r/Repeated-Slashing-8031/README.md",
+  "abs_url": "https://arxiv.org/abs/2608.09055v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.09055v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.09055v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:54Z",
+  "is_verified": "not_verified_yet"
+}

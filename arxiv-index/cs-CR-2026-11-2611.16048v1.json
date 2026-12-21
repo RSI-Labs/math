@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.16048v1",
+  "arxiv_id_base": "2611.16048",
+  "version": 1,
+  "title": "Privacy Leakage from Recurrent State in LLM Inference",
+  "authors": [
+    "Weimin Fu",
+    "Shikun Liu",
+    "Qiying Li",
+    "Yuntao Liu",
+    "Pan Li",
+    "Xiaolong Guo"
+  ],
+  "abstract": "Personalized LLM services place private facts and application instructions into a prompt, then retain representations of that context for later inference. Latent-state LLMs compress part of this history into fixed-size recurrent state. The information preserved by its learned updates is implicit, and later computation can expose it even when an observer receives neither the private text nor the responses. We investigate privacy leakage from recurrent state through partial-state probing and physical observation of its use. Our methodology separates recoverable information, persistence through public dialogue, causal influence on later decisions, and leakage through power. Experiments with released hybrid implementations show that a small state observation supports multiple predictions about private facts and response rules, and that personal attributes generalize to unseen authors. The information remains inferable after public dialogue and changes later decision margins. Complete-read power recovers private facts under a fixed execution schedule. On a partitioned GPU, an unprivileged account infers age from whole-device power during public requests; a separate state-isolation experiment establishes the recurrent contribution to this channel. These findings extend context confidentiality to the lifetime and execution of retained state. They identify access-control responsibilities for serving systems, telemetry restrictions for GPU operators, and data-dependent power leakage for accelerator designers.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-11T21:57:21Z",
+  "updated": "2026-11-11T21:57:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.16048v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.16048v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.16048v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:00Z",
+  "is_verified": "not_verified_yet"
+}

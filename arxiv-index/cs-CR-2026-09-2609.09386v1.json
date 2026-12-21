@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.09386v1",
+  "arxiv_id_base": "2609.09386",
+  "version": 1,
+  "title": "LLMSec-AV: A Vulnerability Taxonomy and LLM-Driven Software Weakness Discovery Framework for Autonomous Vehicles",
+  "authors": [
+    "Md. Wasiul Haque",
+    "Sagar Dasgupta",
+    "Mizanur Rahman"
+  ],
+  "abstract": "Automated vehicles rely on millions of lines of safety-critical software, yet general-purpose analyzers do not understand which code can affect vehicle motion. This study asks whether large language models (LLMs) with explicit automated-vehicle (AV) security knowledge improve weakness detection beyond rule-based tools. We developed an AV vulnerability taxonomy with 18 weakness classes from vulnerability records, security advisories, and AV-security literature, and integrated it into LLM-based Security Analysis for Automated Vehicles (LLMSec-AV). Evaluated on Autoware, the framework decomposed 770 translation units into 4,673 functions and analyzed 161 functions under four prompting conditions involving taxonomy context, retrieval from 374 prior disclosures, and multi-step analysis. Findings were compared with 46 weakness locations mined from upstream fixes and a flag-volume-matched permutation baseline. CodeQL, Semgrep, cppcheck, and the Clang Static Analyzer evaluated the same code, with AV-specific rules added to CodeQL and Semgrep. Generated fuzzing harnesses were tested using AFL++ and sanitizers. LLM conditions recovered up to 76% of the 46 known weakness locations, outperforming conventional analyzers. CodeQL, Semgrep, and the Clang Static Analyzer matched none, while cppcheck matched one despite 1,301 alerts. Unaided prompting achieved similar detection performance, showing that the taxonomy did not drive recall. However, taxonomy context increased the share of findings assigned to a weakness class from near zero to over 80%, improving interpretability and triage. Six of the 18 classes could not be directly represented as static-analysis rules. LLMSec-AV introduces an AV-specific, machine-readable vulnerability taxonomy for weakness discovery and shows that LLMs can complement conventional analyzers by identifying and organizing safety-relevant findings in real AV software.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-08T19:39:25Z",
+  "updated": "2026-09-08T19:39:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages, 3 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2609.09386v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.09386v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.09386v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

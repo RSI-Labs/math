@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.37716v1",
+  "arxiv_id_base": "2610.37716",
+  "version": 1,
+  "title": "Generation, Not Selection: LLM Proposals for Certified Access-Control Policy Mining",
+  "authors": [
+    "Gautam Kumar",
+    "Ravi Sundaram",
+    "Shamik Sural"
+  ],
+  "abstract": "Attribute-Based Access Control (ABAC) policy mining---recovering a compact, auditable policy from an access log---is posed as minimum set cover and solved greedily, which enjoys an $s^{*}(1+\\ln m)$ guarantee. That guarantee is \\emph{conditional} on a precondition the literature never states: the candidate pool handed to greedy must contain the optimal rules. Generation, not selection, is the binding constraint, and existing generators are purely \\emph{syntactic}---they surface a rule only when enough log records witness it, so they fail on precisely the rare exception rules that fill a heavy-tailed policy. We replace the generator with a language model proposing rules \\emph{semantically}, from attribute names, and keep the combinatorial selector to carry the guarantee: every proposal is filtered against the observed denials, so soundness is independent of the proposal mechanism and an unreliable proposer can only waste candidates, never grant access. Over five seeds on each of two enterprise domains, adding semantic proposal to a syntactic miner dominates it on \\emph{ten of ten} runs---strictly better on seven---with near-optimal policies ($9.2$--$9.6$ rules against $s^{*}=9$, versus $11.2$--$14.6$) and false grants cut four- to sevenfold. Replacing the syntactic miner rather than augmenting it wins only where witnesses are scarce. An anonymization ablation isolates the mechanism: opaque attribute names cost two thirds of the model's rule recovery while leaving the syntactic baselines provably unmoved, and cost nothing where witnesses are plentiful. Semantic knowledge and log evidence are substitutes.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-27T05:38:18Z",
+  "updated": "2026-10-27T05:38:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.37716v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.37716v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.37716v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:42Z",
+  "is_verified": "not_verified_yet"
+}

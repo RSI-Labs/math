@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.18194v2",
+  "arxiv_id_base": "2612.18194",
+  "version": 2,
+  "title": "CipherScope: Runtime Semantic Observability and Diagnosis for OpenFHE Programs",
+  "authors": [
+    "Kimon Antonios Provatas",
+    "Ilias Georgakopoulos-Soares",
+    "Samuel-Karim Elyes Benhamou"
+  ],
+  "abstract": "Applications built using fully homomorphic encryption (FHE) schemes present several challenges for developers attempting to understand their execution. Traditional profiling tools identify where execution time is spent, but generally do not capture semantic properties relevant to the correctness and efficiency of encrypted programs. Examples include whether multiple rotations operate on the same ciphertext, whether generated evaluation keys are subsequently used, and how much of the configured multiplicative-depth budget is consumed during execution. Such properties are often best examined at runtime. We present CipherScope, a diagnosis and observability system for OpenFHE programs. CipherScope reconstructs program execution as a validated graph of ciphertext versions, state transitions, and provenance information. It applies a collection of conservative diagnostic rules to this graph to identify potential optimizations and configuration problems. Each rule records the evidence supporting its finding and provides an explanation when its preconditions are not satisfied. An additional focus of the system is measuring its observation boundary. Runs are assigned coverage classifications, and only completely observed runs are included in the evaluation. We evaluate CipherScope across CKKS, BFV, and BGV, measuring tracing fidelity and workload coverage. We also verify that instrumentation preserves program output for all three schemes. On a known-answer benchmark, the system detects all seeded positive cases without triggering on the hard negatives. On an independently authored workload corpus, six of eight adjudicated findings were considered actionable. Applying the corresponding changes produced speedups of up to 4x.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-11T09:12:37Z",
+  "updated": "2026-12-14T08:44:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 4 figures, 1 table",
+  "abs_url": "https://arxiv.org/abs/2612.18194v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.18194v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.18194v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.10117v2",
+  "arxiv_id_base": "2609.10117",
+  "version": 2,
+  "title": "Understanding the Security Boundary of Obfuscation-based On-Device LLM Protection",
+  "authors": [
+    "Hanyi Zhou",
+    "Chenyang Li",
+    "Yuanzhe Pang",
+    "Ke Xu",
+    "Mingwei Xu",
+    "Zhuotao Liu"
+  ],
+  "abstract": "Trusted Execution Environments (TEEs) offer a promising mechanism for safeguarding the intellectual property of on-device Large Language Models (LLMs). To overcome the inherent computational bottlenecks of TEEs, existing TEE-Shielded LLM Partition (TSLP) methods apply efficient obfuscation schemes to computationally intensive layers, offloading them to external GPUs while retaining only lightweight operations within the TEE. Although a growing body of TSLP-based approaches has emerged, these defense mechanisms remain largely heuristic. Consequently, some methods are proven vulnerable to certain specialized adversarial attacks designed to exploit their specific architectural implementations. To overcome the limitations of these heuristic designs, this paper addresses a fundamental research question: can we establish common primitives to unify representative prior methodologies, characterize the security boundary of their compositions, and systematically extend them? To this end, we formalize a set of obfuscation primitives, defined as dual-tuples of linear computations satisfying specific algebraic properties. We demonstrate that the matrix-level weight transformations of several representative efficient TSLP frameworks can be expressed as compositions of these primitives; consequently, the canonical form of these primitive compositions, denoted as \\priorboundary, defines the security boundary of this primitive family. We then expose the vulnerabilities of \\priorboundary through a novel primitive-guided attack methodology, \\sysattack, demonstrating a shared vulnerability in several prominent TSLP methods published in top-tier venues, such as ArrowCloak (Security'25), TSQP (S\\&P'25), and LoRO (NeurIPS'25). Finally, we introduce two novel obfuscation primitives and integrate them with existing constructs to formulate \\sysdefense, extending the prior security boundary \\priorboundary.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-09T12:51:55Z",
+  "updated": "2026-09-17T18:21:15Z",
+  "doi": "10.1145/3830454.3846712",
+  "journal_ref": null,
+  "comments": "16 pages. Accepted to ACM CCS 2026 (Cycle B)",
+  "abs_url": "https://arxiv.org/abs/2609.10117v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.10117v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.10117v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:45Z",
+  "is_verified": "not_verified_yet"
+}

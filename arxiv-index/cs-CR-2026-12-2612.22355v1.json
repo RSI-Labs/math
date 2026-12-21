@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.22355v1",
+  "arxiv_id_base": "2612.22355",
+  "version": 1,
+  "title": "Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing",
+  "authors": [
+    "Filippo Scaramuzza",
+    "Roya Nasiri",
+    "Cristoffer Leite",
+    "Damian A. Tamburri"
+  ],
+  "abstract": "Auditing the quality of datasets used to train Artificial Intelligence (AI) systems is essential to ensure fairness, reliability, and regulatory compliance. Conversely, existing data readiness frameworks universally assume unrestricted access to raw data, creating a fundamental tension with privacy regulations and intellectual property constraints that prevent data providers from exposing sensitive records to external auditors. We present ZKData, a system that resolves this tension by enabling third-party verification of dataset quality properties without ever revealing the underlying data. ZKData leverages Zero-Knowledge Proofs, a cryptographic technique that allows one party to prove the truth of a statement to another without revealing any information beyond the validity of the statement itself. ZKData implements eight data readiness metrics (sample size, completeness, balance, outliers, relevancy, separability, discrimination, and uniqueness) encoded as zk-SNARK circuits, and is extensible to additional metrics. To handle datasets of arbitrary size, which cannot be directly encoded in a fixed-size circuit, the system partitions the data into fixed-size chunks, proves each chunk independently in parallel, and recursively aggregates the resulting proofs via a binary Incrementally Verifiable Computation tree into a single succinct root proof. Regardless of dataset cardinality, the final proof occupies 10,944 bytes and can be verified by any third party in under 60 milliseconds. Experiments on real-world fairness datasets and a scalability benchmark show that proving time scales sub-linearly with dataset size, owing to parallel chunk proving and a logarithmically growing merge phase. To the best of our knowledge, ZKData is the first implementation of privacy-preserving data readiness auditing, and provides a practical foundation for trustworthy, regulation-compliant AI data governance.",
+  "categories": [
+    "cs.DB",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-12-14T14:34:12Z",
+  "updated": "2026-12-14T14:34:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Paper accepted for publication on Transactions on Knowledge and Data Engineering",
+  "abs_url": "https://arxiv.org/abs/2612.22355v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22355v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.22355v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.09445v2",
+  "arxiv_id_base": "2608.09445",
+  "version": 2,
+  "title": "DiffSafeMerge: Mitigating Backdoor Inheritance in Diffusion Model Merging",
+  "authors": [
+    "Jiayang Zhang",
+    "Ji Guo",
+    "Wenshu Fan",
+    "Jiachen Li",
+    "Mingxuan Li",
+    "Jiawei Zhang",
+    "Yuchao Hou",
+    "Wenbo Jiang"
+  ],
+  "abstract": "Diffusion checkpoint merging assumes benign sources, yet a compromised public checkpoint can transfer a dormant backdoor while clean generation appears normal. Mitigation is difficult without knowing the compromised source, trigger, or target, and broad sanitization degrades image quality. We introduce DiffSafeMerge (DSM), a merge-time defense requiring only a trusted reference checkpoint and a small unlabeled clean set. DSM removes each source's contribution to one block at a time, scores how strongly and consistently denoising responses shift under fixed, attack-agnostic stress probes across merge ratios, and discounts blocks critical to clean denoising. It then shrinks risky contributions toward the reference without weight redistribution and selects the attenuation strength under a clean-loss budget. Across four attacks, two datasets, and 24 target conditions, DSM records zero target matches over three seeds (including cases with 48-100% inherited attack success rate) and achieves the lowest case-averaged Fréchet Inception Distance (FID) among zero-ASR defenses. It also transfers to an independently trained BadMerging checkpoint with 0% ASR. Extended to Stable Diffusion v1.4 LoRA merging, DSM mitigates an EvilEdit cross-attention backdoor while retaining 73% of a clean LoRA's style gain, compared with 6% for scalar shrinkage.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-10T11:20:35Z",
+  "updated": "2026-12-14T15:03:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 6 figures, 15 tables",
+  "abs_url": "https://arxiv.org/abs/2608.09445v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.09445v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.09445v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

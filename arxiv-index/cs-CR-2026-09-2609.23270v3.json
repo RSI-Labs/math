@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.23270v3",
+  "arxiv_id_base": "2609.23270",
+  "version": 3,
+  "title": "Specification Before Generation: A Pre-Registered, Five-Model Paired Evaluation of a Specification Frame for LLM-Generated Code in Money, Time, Idempotency, and Access Tasks",
+  "authors": [
+    "Sandeep Dhuri"
+  ],
+  "abstract": "This paper tests whether code from large language models improves when the prompt carries a specification, a fixed preamble stating what must be true of the result. We wrote a pre-registration of hypotheses, refuters, the analysis plan, and a one-shot generation rule. Its dates are self-reported, and it became public after the run. We ran 50 backend tasks on money, time, retry safety, and access through five models from five vendor lineages, each task twice: bare, and preceded by a 267-word specification frame. Nine deterministic checkers scored the outputs. Five can be silenced by a word, and the frame supplies such a word for four. What held: on the registered count, the frame cut violations of its own named rules from 148 to 23. That is over all 250 pairs, including 30 the registered rule drops because an arm first returned no code. Without them, the registered analysis gives 140 to 22. Every per-model Holm-adjusted sign test was significant on both, and on a post hoc once-per-checker count (110 to 23). Stricter post hoc counts are weaker. With code comments removed, four word rules dropped, and two checkers' file-level findings lost, findings fell from 87 to 23, significantly in four of five models. Also without the idempotency checker, 56 to 22, significant in one. Also without money in floats, 29 to 22, none significant. What did not hold: the Bandit security scanner's drop was significant in two of five models (one without pairs it could not parse), so the registered security hypothesis failed. Of its 53 bare-arm findings, 49 were Flask debug and bind-all settings, so it mostly measured framework choice. Per the registered rule, the claim narrows to exactness discipline. The frame arm also returned more empty replies (DeepSeek 20 pairs to 0), and 33 were requested again against the registered rule. All outputs and code are published. Version 3 corrects errors in versions 1 and 2.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-09-20T01:04:45Z",
+  "updated": "2026-12-08T04:41:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 6 tables, 2 figures. Dataset: https://doi.org/10.5281/zenodo.22598204. v3 corrects errors in v1 and v2. Findings are counted per finding: 148 to 23 (registered analysis 140 to 22). Stricter post hoc counts are weaker. The registered Bandit hypothesis failed, so the claim narrows to exactness discipline. 33 empty replies were requested again. No output or score changed",
+  "abs_url": "https://arxiv.org/abs/2609.23270v3",
+  "pdf_url": "https://arxiv.org/pdf/2609.23270v3.pdf",
+  "html_url": "https://arxiv.org/abs/2609.23270v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:54Z",
+  "is_verified": "not_verified_yet"
+}

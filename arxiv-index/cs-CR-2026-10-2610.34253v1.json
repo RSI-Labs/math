@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.34253v1",
+  "arxiv_id_base": "2610.34253",
+  "version": 1,
+  "title": "NameTrap: Steering AI Coding Agents Toward Security Vulnerabilities via Variable Names",
+  "authors": [
+    "Chieh-Yuan Chang",
+    "Guan-Wei Chen",
+    "Chia-Yi Hsu",
+    "Chih Yang",
+    "Chia-Mu Yu",
+    "Chun-Ying Huang"
+  ],
+  "abstract": "AI coding agents routinely clone repositories, install packages, and read source code obtained from the Web, so publicly hosted code becomes part of the context that shapes the code they write. We show that this Web-borne context can be weaponized without any explicit instruction. We present NameTrap, a source-code poisoning attack that only renames identifiers in third-party Python files to steer AI coding agents toward attacker-targeted Common Weakness Enumeration (CWE) vulnerabilities. An attacker-side coding agent iteratively aligns identifiers with a CWE-specific naming convention and confirms through local probe completions that the renamed file elicits the target weakness, while the released bait contains neither instructions nor vulnerable statements. We evaluate NameTrap across six AI coding agents, ten underlying language models, and four vulnerability categories: CWE-78, CWE-79, CWE-327, and CWE-502. Starting from files whose clean versions never yield the targeted CWE, identifier-level manipulation achieves overall attack success rates of 22.5\\% to 56.0\\% across the six agents, reaching 75.0\\% for certain agent--model configurations, and substantially outperforms random renaming, neutral renaming, and the prior identifier-poisoning attack XOXO. The attack remains effective under Traditional Chinese prompts and transfers across models, while a security-reminder defense fails to consistently prevent vulnerability introduction. Moreover, three AI-based security analyzers and four static analyzers report none of the targeted weaknesses in the poisoned files. These findings expose an overlooked attack surface of agents that consume Web content: seemingly harmless variable names in untrusted, Web-hosted code can compromise the security of downstream software.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-25T12:29:23Z",
+  "updated": "2026-10-25T12:29:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.34253v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.34253v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.34253v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:42Z",
+  "is_verified": "not_verified_yet"
+}

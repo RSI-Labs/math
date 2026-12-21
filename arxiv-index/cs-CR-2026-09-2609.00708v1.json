@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.00708v1",
+  "arxiv_id_base": "2609.00708",
+  "version": 1,
+  "title": "Differentially Private Paired Table-Image Multimodal Synthesis",
+  "authors": [
+    "Kai Chen",
+    "Josephine Lamp",
+    "Somesh Jha",
+    "Tianhao Wang"
+  ],
+  "abstract": "Differentially private (DP) synthesis has been extensively studied for tabular and image data separately, yet many real-world datasets contain images paired with multivariate tabular records. Synthesizing such data is particularly challenging under DP, as the two modalities favor different private learning mechanisms while their dependence must also be preserved. To address this challenge, we propose DP-TabImage, a modality-specialized framework for private paired synthesis. DP-TabImage instantiates the factorization $p(x,y)=p_T(y)p_I(x\\;|\\;y)$ using a private Probabilistic Graphical Model for the multivariate table distribution and a table-conditioned diffusion model trained with DP-SGD for the conditional image distribution. To facilitate conditional learning under clipped and noisy gradients, we further pretrain the model on private table-image prototypes, pairing privately constructed attribute-conditioned images with tabular vectors derived from the already private tabular model at no additional privacy cost. Experiments on three real-world datasets show that DP-TabImage achieves a strong balance among tabular fidelity, image fidelity, and cross-modal alignment. Our analysis further reveals that visual warm-up primarily improves marginal image fidelity, whereas aligned table-image warm-up is critical for improving cross-modal correspondence. Our source code is available in the GitHub repository, https://github.com/KaiChen9909/TabImage_Syn.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-01T04:34:54Z",
+  "updated": "2026-09-01T04:34:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper is about differentially private table-image data synthesis",
+  "abs_url": "https://arxiv.org/abs/2609.00708v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.00708v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.00708v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

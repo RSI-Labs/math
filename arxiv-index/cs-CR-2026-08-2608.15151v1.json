@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2608.15151v1",
+  "arxiv_id_base": "2608.15151",
+  "version": 1,
+  "title": "SAEFUZZ: Smart Contract Vulnerability Detection through Statically Guided Evolutionary Fuzzing",
+  "authors": [
+    "Shiting Yu",
+    "Rundong Wei",
+    "Xiaoqi Li"
+  ],
+  "abstract": "The effectiveness of smart contract fuzzing depends strongly on whether generated transactions reach deep, state-dependent execution paths. Existing fuzzers often generate highly random call sequences, wasting executions on semantically invalid or low-value states and leaving vulnerabilities that require specific invocation orders unexplored. We present a lightweight method for generating fuzz test cases under bytecode-level static guidance. We construct an Ethereum virtual machine control-flow graph, extract paths containing vulnerability-relevant instructions, recover function selectors, and order externally callable functions according to storage read-write dependencies. A coverage-guided evolutionary strategy then generates, evaluates, recombines, and mutates executable seeds. Five dedicated runtime oracles target reentrancy, integer overflow or underflow, block-state dependence, unsafe delegate calls, and frozen Ether. The evaluation uses deployed Ethereum contracts, including labelled vulnerable contracts. SAEFUZZ detects most labelled vulnerable contracts, yielding 98.50% accuracy, 90.00% precision, and 81.82% recall. It also achieves 84.07% mean instruction coverage, with valid test cases accounting for 93.48% of generated cases. Ablation results indicate that static guidance, directed seed generation, and vulnerability-specific oracles each contribute to the final performance.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-15T10:06:12Z",
+  "updated": "2026-08-15T10:06:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.15151v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.15151v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.15151v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:19Z",
+  "is_verified": "not_verified_yet"
+}

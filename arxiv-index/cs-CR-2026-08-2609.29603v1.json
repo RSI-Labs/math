@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.29603v1",
+  "arxiv_id_base": "2609.29603",
+  "version": 1,
+  "title": "MoSign: Challenge-Response Motion-Watermark Authentication for Anonymous Virtual-Reality Users",
+  "authors": [
+    "Xujun Che",
+    "Thomas Carr",
+    "Depeng Xu",
+    "Aidong Lu",
+    "Shuhan Yuan"
+  ],
+  "abstract": "Social virtual reality (VR) creates a paradox. A user's body motion is a high-entropy biometric: head and hand trajectories alone re-identify users among tens of thousands with over $94\\%$ accuracy, so anonymizing the rendered avatar is a practical necessity. Yet a user often still wants to prove their identity to a chosen party from inside that anonymity. We present MoSign, which recasts digital watermarking as a challenge-response authentication protocol on the motion channel. MoSign embeds a time-varying keyed message into the style latent of a motion variational autoencoder via keystream-whitened Gaussian-Shading: watermarked motion is provably indistinguishable from watermark-free motion, since any detector's advantage reduces to breaking a pseudorandom function, so the mark composes with anonymization. The message is a keyed MAC over an epoch counter, a session nonce, and a deployment context, making MoSign replay-resistant and bounding forgery by the verifier's measured false-accept rate times the adversary's online query budget. A key-holding verifier decides with a sequential test. We identify render$\\rightarrow$record$\\rightarrow$re-estimate (\"recapture\") as the realistic VR attack surface: a generic pose estimator strips the necessarily subtle watermark, but a recapture-robust keyed reader recovers it (up to $0.96$ codeword accuracy on a projected-2D channel, $0.81$ through a full render-to-video loop), while without the key recovery stays at chance. On HumanML3D, MoSign authenticates every legitimate user at a false-accept rate of $10^{-4}$ on clean and most channels and stays undetectable (detection AUC $0.51$, chance $0.5$); on the BOXRR-23 VR dataset it carries the mark through a real anonymizer at $0.99$ codeword accuracy and adds no de-anonymization side channel.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.MM"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-30T18:48:12Z",
+  "updated": "2026-08-30T18:48:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.29603v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.29603v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.29603v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

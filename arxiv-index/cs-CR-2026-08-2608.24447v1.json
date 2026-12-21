@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.24447v1",
+  "arxiv_id_base": "2608.24447",
+  "version": 1,
+  "title": "A Drop-in KEM Replacement for Client Signatures in Post-Quantum SSH",
+  "authors": [
+    "Hongbo Liu",
+    "Yufan Su",
+    "Jiangxia Ge",
+    "Qionglu Zhang",
+    "Zhaoxuan Li",
+    "Xianhui Lu",
+    "Li Song",
+    "Wenhua Gao",
+    "Li Zhou"
+  ],
+  "abstract": "The transition to post-quantum cryptography is reshaping the Secure Shell (SSH) protocol for remote administration. Post-quantum key exchange has been deployed in OpenSSH and is being standardized, while SSH authentication largely remains a signature-replacement effort. This path preserves the familiar public-key credential model, but inherits the size and computation overhead of post-quantum signatures, which can increase latency, traffic, and server-side load. KEM-based authentication offers a natural alternative to this signature-centric path, and SSH makes this especially attractive at the user-authentication layer, which is method-extensible, separated from transport-layer key exchange and host-key authentication, and already protected by the established channel. We present a drop-in KEM-based user-authentication method for SSH that replaces client public-key signatures with a session-bound challenge-response proof. The method fits into SSH's existing user-authentication framework, preserving the public-key credential model and enabling incremental deployment alongside existing methods. We provide a reduction-based security argument in the post-quantum ACCE framework, implement the design in OpenSSH using liboqs, and evaluate it under representative RTTs, TCP initial-window settings, and post-quantum migration configurations. Our results show that KEM-based authentication is competitive with compact signature-based authentication under representative network settings, while reducing median handshake latency by up to about 10% against large-signature hybrid baselines. The advantages are clearer when post-quantum signatures stress transmission or computation: median latency under small TCP initial windows falls by up to 7.3% versus ML-DSA and 17.9% versus SLH-DSA, while server-side online cryptographic cost is 59.1% lower than that for ML-DSA in the same NIST category.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-25T12:01:47Z",
+  "updated": "2026-08-25T12:01:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 6 figures. Extended version of the paper accepted at IEEE ICNP 2026",
+  "abs_url": "https://arxiv.org/abs/2608.24447v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.24447v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.24447v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:27Z",
+  "is_verified": "not_verified_yet"
+}

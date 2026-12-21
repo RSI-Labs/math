@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.16546v2",
+  "arxiv_id_base": "2609.16546",
+  "version": 2,
+  "title": "GPUThor: Amplifying Rowhammer Attacks via Non-Uniform Patterns to Exploit ECC-Protected GPUs",
+  "authors": [
+    "Chris S. Lin",
+    "Joyce Qu",
+    "Aditya Rajeev",
+    "Gururaj Saileshwar"
+  ],
+  "abstract": "GDDR memory in GPUs is vulnerable to Rowhammer attacks, where rapid memory accesses induce bit flips in adjacent cells, enabling data tampering and privilege escalation. However, prior GPU Rowhammer attacks trigger only tens to hundreds of bit flips, orders of magnitude fewer than CPU attacks, severely limiting their practical impact. This gap stems from the reliance of existing GPU Rowhammer attacks on uniform hammering patterns that activate aggressor and decoy rows equally, which results in low hammering intensity for aggressor rows. We present GPUThor, a high-intensity Rowhammer attack on NVIDIA GPUs leveraging non-uniform hammering. GPUThor reverse engineers GPU memory-access coalescing behavior to enable non-uniform hammering patterns on GPUs, that activate aggressor rows more intensely than decoy rows. Additionally, by identifying refresh instances when in-DRAM mitigations are applied, it constructs longer attack patterns that escape mitigation across refresh intervals, further increasing hammering intensity. Together, these techniques yield 500X to 23,500X more bit flips than prior GPU Rowhammer attacks, across several NVIDIA GPUs (A4000, A4500, A5000, A6000), reaching bit flip rates close to state-of-the-art CPU Rowhammer attacks. GPUThor also enables the first Rowhammer exploits on ECC-protected GPUs, inducing uncorrectable double and triple bit flips, making denial-of-service and privilege-escalation attacks practical even on GPUs with ECC enabled.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-15T02:46:02Z",
+  "updated": "2026-11-19T09:46:37Z",
+  "doi": "10.1145/3830454.3846620",
+  "journal_ref": null,
+  "comments": "17 pages, including appendices. The paper was presented at CCS'26 (https://www.sigsac.org/ccs/CCS2026/)",
+  "abs_url": "https://arxiv.org/abs/2609.16546v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.16546v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.16546v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:51Z",
+  "is_verified": "not_verified_yet"
+}

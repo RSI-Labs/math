@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.15137v1",
+  "arxiv_id_base": "2610.15137",
+  "version": 1,
+  "title": "When the Approved File Is Unchanged: Authority-Set Integrity for Deployment and Coding-Agent Approvals",
+  "authors": [
+    "Md Imran Hossen"
+  ],
+  "abstract": "An approval for a deployment, a release, or an agent-issued command is recorded against one object: a workflow file, a script, a command line. The run that follows also reads other repository files, which decide what the deployment creates and which changes a policy allows, so an edit to one of them after approval passes any check on the approved object. Such edits are the common case. In the history of 20 public repositories, 296 of the 542 commits that change a file the run reads (54.6%) leave the approved file untouched, all of them ordinary development with no adversary involved. We demonstrate the consequence on two of those repositories: an edit outside the approved workflow adds a bucket-write policy to a deployed role, a one-line edit removes the human approval required for high-risk changes, and a check on the approved file accepts both. We define authority-set integrity: an approval is sound when it binds every repository file the authorized run is configured to read, and exact when it binds no other file. A binding over that set rejects both edits and re-requests a standing approval on about one commit in ten. The hard part is naming the set. Coding agents asked to produce the binding compute the digest correctly and bind different file sets from run to run, so a checker cannot take the set on the agent's word. It should compute the digest itself and draw the set from a source it can verify, such as the deployment tool's own record of its inputs or a manifest declared in the repository.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-10T19:30:20Z",
+  "updated": "2026-10-10T19:30:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2610.15137v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.15137v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.15137v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:24Z",
+  "is_verified": "not_verified_yet"
+}

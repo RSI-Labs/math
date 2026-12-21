@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.20732v1",
+  "arxiv_id_base": "2608.20732",
+  "version": 1,
+  "title": "Uncovering and Understanding Hidden Dependencies in the LLM API Reseller Ecosystem via Prefix-Cache Side Channels",
+  "authors": [
+    "Zimo Ji",
+    "Xin Wei",
+    "Congying Xu",
+    "Wenyuan Jiang",
+    "Xin Yang",
+    "Zongjie Li",
+    "Yudong Gao",
+    "Shuai Wang"
+  ],
+  "abstract": "LLM API resellers have become an important access layer to modern LLM services. However, multi-level resale creates an opaque supply chain: a user's request may traverse undisclosed upstream resellers, each of which can inspect or modify prompts and responses, inducing ecosystem-level confidentiality and integrity risks. Existing studies audit individual resellers, but provide little visibility into hidden dependencies across resellers. We present CacheTracer, the first API-only measurement of such hidden dependencies. Our key insight is to exploit prefix-cache reuse as a side channel to measure dependency via cache-reach relations. CacheTracer operationalizes this insight with two primitives: Flood populates fresh cache state through one endpoint, and Prove probes whether another can reuse it while excluding probe-created hits. We then conduct a real-world measurement study with CacheTracer on 39 reseller endpoints, sending 1.1 million API requests across 636 endpoint pairs. Our measurements reveal a deep, concentrated cache-reach structure: 37.1% of measured pairs exhibit shared cache reach, the containment order spans seven layers, and one cache reach is contained within at least 31 of other nodes. We further find that the recovered structure is model-specific. We also evaluate the validity of CacheTracer through both real-world consistency checks and controlled experiments. The results show its high reliability and accuracy. These findings reveal substantial hidden dependencies among seemingly independent API resellers. Such deep and concentrated dependencies can create a large potential blast radius, where a confidentiality or integrity failure along a common upstream path may affect users across multiple downstream resellers.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-21T04:35:21Z",
+  "updated": "2026-08-21T04:35:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.20732v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.20732v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.20732v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

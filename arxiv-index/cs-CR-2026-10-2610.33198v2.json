@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.33198v2",
+  "arxiv_id_base": "2610.33198",
+  "version": 2,
+  "title": "Deletion Is Not Substitution: Component Attribution in a Layered Prompt-Injection Gateway for LLM Tool Calls",
+  "authors": [
+    "İpek Abasıkeleş Turgut",
+    "Edip Gümüş"
+  ],
+  "abstract": "Prompt-injection defenses for LLM agents are commonly built as cascades of increasingly costly stages, and ablation studies evaluate their components by switching each stage off and counting the detections lost. In a cascade, however, stages are not independent: a stage's contribution depends on what is routed to it and how its verdicts are enforced, so deletion-based ablation can mislead. We test this on BARBICAN, a four-tier, fail-closed gateway for Model Context Protocol tool calls, developed in our group, that routes borderline inputs to a neural arbitrator. After reproducing its recorded evaluation exactly, we apply deletion, constant substitution, repair and transplant to its arbitration stage. The findings rest on over thirty instrumented runs over 25,000 prompts, two platforms, an independent check set and six versions from the system's history. Depending on how \"switching off\" is defined, deletion credits the stage with contributions that differ by more than an order of magnitude, whereas substitution shows that its verdicts can affect only a few inputs, all attacks. Neither repairing the stage nor replacing it with a much stronger classifier changed the system appreciably: its influence is set by its position, not its quality. An observation that bounds the decisions a routed stage can change explains this, and a cascade of public classifiers reproduces it whenever routing concentrates attacks. Treating constant verdicts as mutants, we derive a continuous-integration gate that detects a stage whose verdicts cannot reach the output and, in light of these results, offer a three-point roadmap for ablation studies.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-23T18:47:06Z",
+  "updated": "2026-11-24T06:18:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Reproduction artifacts (BARBICAN: source code, per-request traces, external detector scores and verification scripts): https://zenodo.org/records/24377040",
+  "abs_url": "https://arxiv.org/abs/2610.33198v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.33198v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.33198v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:39Z",
+  "is_verified": "not_verified_yet"
+}

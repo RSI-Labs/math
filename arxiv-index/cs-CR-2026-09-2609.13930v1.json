@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.13930v1",
+  "arxiv_id_base": "2609.13930",
+  "version": 1,
+  "title": "Enforcement of In-Kernel Stateful Security Policies via eBPF",
+  "authors": [
+    "Letterio Galletta"
+  ],
+  "abstract": "Many attacks against workloads running on multi-tenant systems are multi-step and history-dependent: sequences of innocuous operations whose malicious nature emerges only over an execution trace. Defending against them requires security policies that are stateful, are enforced within the kernel, and have a precise semantics. Currently deployed proposals fail on at least one count: kernel's built-in syscall filtering and classical MAC frameworks are stateless, while current eBPF-based tools express their policies through ad hoc YAML rules that cannot capture temporal relations among events, and whose semantics is defined only by the implementation. We present BPFence, an in-kernel runtime-verification framework that satisfies the properties above. BPFence provides a policy language with a formal semantics that can express temporal relations among events. It also provides a type system that statically distinguishes events the kernel can control from those it can only observe. Every well-typed policy is compiled into a finite-state monitor proved correct with respect to its semantics, and then into eBPF programs that run inside the kernel. We evaluate BPFence on seven case studies drawn from real-world attack patterns, and on a set of micro- and macro-benchmarks to show that the enforcement overhead remains compatible with production deployment.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-12T13:24:44Z",
+  "updated": "2026-09-12T13:24:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is the extended version of the paper appearing in Proc. ACM SIGSAC Conference on Computer and Communications Security (CCS '26). It includes the appendices with the full formal development and the additional language constructs omitted from the proceedings version",
+  "abs_url": "https://arxiv.org/abs/2609.13930v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.13930v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.13930v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:48Z",
+  "is_verified": "not_verified_yet"
+}

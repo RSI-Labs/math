@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.29019v1",
+  "arxiv_id_base": "2607.29019",
+  "version": 1,
+  "title": "GoldenRetriever: Non-Interactive Homomorphic Encrypted Retrieval for Privacy-Preserving RAG",
+  "authors": [
+    "Yang Gao",
+    "Gang Quan",
+    "Scott Piersall",
+    "Qian Lou",
+    "Dongdong Wang",
+    "Liqiang Wang"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) enhances large language models by incorporating external knowledge, but existing pipelines typically operate on plaintext data, raising significant privacy concerns. Prior work on privacy-preserving retrieval leverages cryptographic techniques such as homomorphic encryption (HE) and private information retrieval (PIR), but often relies on interactive protocols or ranking-based selection mechanisms that incur high latency and potential information leakage. In this paper, we propose a practical non-interactive encrypted retrieval framework for RAG based on threshold selection. Instead of performing expensive top-$k$ ranking under encryption, our approach selects documents whose similarity scores exceed a predefined threshold, reducing computational complexity from quadratic to linear in the corpus size. We implement this design using CKKS-based homomorphic computation, enabling fully encrypted similarity evaluation and document selection without revealing query content, intermediate scores, or selected indices. To bridge the gap between approximate encrypted computation and discrete token reconstruction, we introduce a precision-stable mask polarization method that ensures accurate recovery of selected documents. Experiments on standard retrieval benchmarks demonstrate that our approach achieves competitive retrieval effectiveness while significantly reducing latency compared to ranking-based encrypted methods. These results highlight threshold-based selection as a practical foundation for scalable and secure RAG systems.",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-31T04:44:24Z",
+  "updated": "2026-07-31T04:44:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages",
+  "abs_url": "https://arxiv.org/abs/2607.29019v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.29019v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.29019v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:09Z",
+  "is_verified": "not_verified_yet"
+}

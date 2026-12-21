@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.27886v2",
+  "arxiv_id_base": "2607.27886",
+  "version": 2,
+  "title": "Don't Trust the AI Ecosystem: Analyzing Privacy Leakage in Compromised Open-Source Components",
+  "authors": [
+    "Jin-Seong Kim",
+    "Han-Ju Lee",
+    "Seok-Won Hong",
+    "Takeshi Takahashi",
+    "Chansu Han",
+    "Tomohiro Morikawa",
+    "Seok-Hwan Choi"
+  ],
+  "abstract": "Existing model inversion (MI) attacks predominantly rely on post-training optimization to recover private data from model outputs. However, these methods are fundamentally constrained by the target model's generalization bottleneck, often yielding generic features rather than specific identities, particularly on high-dimensional datasets. In this paper, we introduce GradLock, a novel training-time injection attack that stealthily injects sensitive training data directly into the model parameters. Operating within a compromised supply chain context, GradLock leverages stateless deterministic indexing to establish isolated data vaults and employs dynamic gradient locking to prevent payload degradation during the optimization process. This mechanism allows the adversary to extract pixel-perfect data from the final model without retaining access to the training environment. Extensive experiments on MNIST, Imagenette, and CelebA demonstrate that GradLock achieves near-lossless reconstruction (SSIM ~ 1.0) and instant extraction (< 1.0s). Compared to existing training-time injection methods, our approach exhibits superior robustness against standard deployment optimizations, including quantization, pruning, and fine-tuning. Furthermore, a user deployment study reveals that 93.3% of participants failed to detect the malicious logic, highlighting a severe blind spot in the security of modern AI supply chains.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-30T09:02:02Z",
+  "updated": "2026-07-31T01:31:02Z",
+  "doi": "10.1145/3830454.3832679",
+  "journal_ref": "CCS '26: Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security, pp. 570-584 (2026)",
+  "comments": "Extended version of the paper to appear in ACM CCS 2026 (17 pages, 10 figures)",
+  "abs_url": "https://arxiv.org/abs/2607.27886v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.27886v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.27886v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:09Z",
+  "is_verified": "not_verified_yet"
+}

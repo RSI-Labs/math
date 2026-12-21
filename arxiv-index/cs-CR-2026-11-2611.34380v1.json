@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.34380v1",
+  "arxiv_id_base": "2611.34380",
+  "version": 1,
+  "title": "AgentLens: Graph-guided Security Auditing for LLM-based Agents",
+  "authors": [
+    "Peizhuo Lv",
+    "Tao Chen",
+    "Mengya Shi",
+    "Ziyu Lin",
+    "Yuxuan Chen",
+    "Ruigang Liang",
+    "Tianwei Zhang",
+    "Wei Dong",
+    "XiaoFeng Wang"
+  ],
+  "abstract": "LLM-based agents are emerging as a key paradigm for automating software engineering by coupling LLM-driven decision-making with external tools, files, APIs, and execution environments. However, weaknesses in agent implementations and insecure interactions between the agent and external resources can lead to severe consequences, including remote code execution, arbitrary file access, SQL injection, and data leakage. This makes pre-deployment auditing essential for systematically identifying implementation weaknesses and validating whether they can manifest as concrete security risks in realistic agent workflows. Existing approaches either focus on specific vulnerability classes or lack the capability to validate whether identified static weaknesses correspond to executable exploits. In this paper, we propose AgentLens, a systematic auditing framework for LLM-based agents. AgentLens analyzes the target agent's implementation, component interactions, and built-in defenses, and organizes them into an Audit Knowledge Graph that captures how these factors interact to expose potential security risks. Based on this graph, AgentLens derives candidate attack paths, generates path-specific validation payloads, and constructs realistic multi-turn audit scenarios that place these payloads in task-relevant contexts to validate whether suspected risks manifest as security-violating behaviors during execution. Across five widely-used agent applications, each with over 24,000 GitHub stars, AgentLens identifies 44 vulnerabilities, and every vulnerability is validated by being triggered during execution. Compared with the state-of-the-art approach (AgentFuzz), AgentLens detects 3.67$\\times$ more vulnerabilities. To date, 12 reported issues have been assigned CVE IDs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-25T13:45:05Z",
+  "updated": "2026-11-25T13:45:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 4 figures, 3 tables",
+  "abs_url": "https://arxiv.org/abs/2611.34380v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.34380v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.34380v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

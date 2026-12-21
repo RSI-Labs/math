@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.11751v1",
+  "arxiv_id_base": "2607.11751",
+  "version": 1,
+  "title": "When Local Monitors Miss Compositional Harm: Diagnosing Distributed Backdoors in Multi-Agent Systems",
+  "authors": [
+    "Yibo Hu",
+    "Ren Wang"
+  ],
+  "abstract": "As multi-agent, tool-using LLM systems are deployed, a common safety net is a runtime monitor that checks each message, tool call, or step on its own. We show this net has a fundamental hole. A distributed backdoor splits a harmful payload across agents, so every local check passes while the assembled object is the attack. The monitor can be right on every step and still miss the attack. The problem is not splitting itself: split fragments can still leak suspicious tokens or provenance edges. The hard case is \\emph{local benignness}. No fragment carries the harm, and what is left looks like ordinary benign traffic. We formalize this as an \\emph{observability boundary}: a monitor catches only what its view can tell apart from benign traffic. We prove that once the fragments look benign in the monitored view, no detector on that view can catch them, however strong it is. Across a controlled testbed, an external benchmark, and end-to-end agent runs, local monitors lose the signal exactly as local evidence disappears, and it returns only when the monitor sees the assembled object. A monitor trained only on benign traffic recovers the attack's code structure across held-out encodings (0.874 mean AUROC). A decoded-view gate, given the encoding family, blocks every tested attack. But seeing more is not enough: full-trace monitors and decoders still fail unless they reach the representation where the payload is exposed. Local safety is not global safety when harm is compositional, and the open problem is finding that representation.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-13T16:08:46Z",
+  "updated": "2026-07-13T16:08:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.11751v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.11751v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.11751v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:48Z",
+  "is_verified": "not_verified_yet"
+}

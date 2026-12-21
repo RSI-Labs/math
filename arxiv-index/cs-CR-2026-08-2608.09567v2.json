@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2608.09567v2",
+  "arxiv_id_base": "2608.09567",
+  "version": 2,
+  "title": "From Runnable to Verifiable: An Independent Reproducibility Study of LLM/Agent-Driven Vulnerability Validation Artifacts",
+  "authors": [
+    "Bo Chen"
+  ],
+  "abstract": "Security research artifacts---repositories, PoC exploits, and validation pipelines---are increasingly produced by LLM/agent-driven vulnerability workflows, yet the gap between \\emph{publicly available}, \\emph{runnable}, \\emph{signal-producing}, and \\emph{semantically confirmed} artifacts is poorly measured. We conduct a pre-registered reproducibility audit of this literature. A search covering 2023--2026 with dual screening yields a 104-paper consensus corpus, of which 59 papers (56.7\\%) have a publicly reachable artifact. We execute an 18-paper sample at R0/R1 and all 102 cases of the anchor benchmark (arXiv:2509.24037), with patched-counterfactual verdicts on 30 signal-producing cases and matched-negative-control verdicts on 19. Three findings stand out. First, 58/102 (56.9\\%) anchor cases contain a script-internal CVE identifier that diverges from the declared directory CVE. Second, only 10/18 (55.6\\%) paper-level artifacts complete their declared workflow at R0, rising to 11/18 (61.1\\%) after environment-only R1 repair. Third, artifact-embedded oracles prove unreliable: 20/30 patched-counterfactual audits still produce the claimed signal on the patched build, 7/19 matched negative controls still trigger on benign input, and the oracle confusion matrix has sensitivity 60\\% and specificity 45\\%. A trigger on the vulnerable build is not evidence of CVE-specific reproduction without a clean patched counterfactual. These are exploratory results from a pre-registered protocol, and our protocol---pre-registered post-conditions, R0/R1 repair ladder, G1--G3 semantic evidence levels, and patched-counterfactual oracles---is a reusable template for the security reproducibility community.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-10T13:05:02Z",
+  "updated": "2026-12-15T03:33:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "CVE-2023-25676 actually corresponds to `ParallelConcat`, whereas the paper identifies it as `QuantizeAndDequantizeV2` and uses this identification to re-specify the target of the vulnerability in the main text. We'll review the relevant passages and post a updated version",
+  "abs_url": "https://arxiv.org/abs/2608.09567v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.09567v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.09567v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

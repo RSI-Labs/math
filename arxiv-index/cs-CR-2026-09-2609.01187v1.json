@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.01187v1",
+  "arxiv_id_base": "2609.01187",
+  "version": 1,
+  "title": "Athena: Vulnerability-Affected Library Identification via Knowledge Graph Completion",
+  "authors": [
+    "Phong Trinh Duy",
+    "Trang Dang Yen",
+    "Hung Nguyen-Huu",
+    "Bach Le",
+    "Quyet-Thang Huynh",
+    "Dieu Hoang Vu",
+    "David Lo",
+    "Thanh Le-Cong"
+  ],
+  "abstract": "A single vulnerability in a widely used library can cascade through millions of dependent applications, yet more than half of vulnerability database entries contain missing or incorrect affected-library information. Existing automated approaches neglect the relational structure of vulnerability databases, treating identification as an isolated text retrieval problem. In this paper, we propose Athena, the first graph-based approach for vulnerability affected library identification. Athena models vulnerability databases as a knowledge graph and reformulates the identification problem as knowledge graph completion (KGC). It comprises three key modules: a Modeling module that constructs a security knowledge graph integrating CVEs, libraries, CWE weakness types, CPE products, and software ecosystems; a Completion module that applies a modular KGC backbone to predict missing affected libraries for a given CVE via link prediction; and a Re-ranking module that retrieves KGC candidates and rescores them using a fine-tuned LLM augmented with knowledge graph embeddings, jointly leveraging structural and textual information. Our experiments on VulLib demonstrate that Athena significantly outperforms four state-of-the-art baselines, achieving a 32% improvement in Avg. F1 over the best baseline (i.e., VulLibGen). Notably, our KGC backbone with only 110M parameters already surpasses VulLibGen's best configuration at 7B parameters, demonstrating the effectiveness of graph-based modeling; the re-ranking module then provides substantial further gains, consistently outperforming the best baseline across all evaluated LLM backbones.",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-09-01T13:01:45Z",
+  "updated": "2026-09-01T13:01:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to EMNLP 2026 (Main Conference)",
+  "abs_url": "https://arxiv.org/abs/2609.01187v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.01187v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.01187v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:36Z",
+  "is_verified": "not_verified_yet"
+}

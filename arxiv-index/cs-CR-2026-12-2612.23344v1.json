@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.23344v1",
+  "arxiv_id_base": "2612.23344",
+  "version": 1,
+  "title": "HiMAR: Rethinking CVE-to-CWE Mapping as Multi-Label Hierarchical Retrieval",
+  "authors": [
+    "Ainaz Jamshidi",
+    "Lei Zhang"
+  ],
+  "abstract": "Accurate mapping from Common Vulnerabilities and Exposures (CVEs) to Common Weakness Enumeration (CWE) categories supports vulnerability triage, remediation, and security automation. Existing methods primarily formulate this task as fixed-label classification or direct text-similarity matching. However, these formulations inadequately address vulnerabilities with multiple valid CWE labels, evolving label inventories, and the hierarchical overlap among weakness categories. For example, conventional contrastive training can introduce false-negative supervision when a CVE is paired with one valid CWE but another CWE valid for that CVE, introduced by a different example in the same batch, is treated as a negative candidate. In this paper, we present HiMAR, a multi-label-aware Siamese retrieval framework that maps CVE and CWE descriptions into a shared representation space. HiMAR prevents annotated valid labels from becoming in-batch negatives and refines the resulting encoder using mined negatives. We compare nearest non-exact, hierarchy-aware, and semi-hard negative-selection strategies, and evaluate predictions using both exact and hierarchy-aware ranking metrics. Across five random seeds, HiMAR outperforms the evaluated lexical, dense-retrieval, cross-encoder, and LLM-based baselines in both a 324-class fine-grained setting and a 92-class higher-support setting. Semi-hard refinement performs best overall, achieving Recall@10 of 0.9292 and 0.9695, respectively. When evaluated on 2026 CVEs without further fine-tuning, HiMAR retains Recall@10 of 0.9020 and 0.9553. These results support multi-label-aware hierarchical retrieval as a promising foundation for analyst-facing CVE-to-CWE recommendation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T21:30:14Z",
+  "updated": "2026-12-14T21:30:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages, 3 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2612.23344v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23344v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.23344v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

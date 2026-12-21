@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.17937v1",
+  "arxiv_id_base": "2612.17937",
+  "version": 1,
+  "title": "Beyond Payment Checks: A Security Analysis of Fund Recovery in x402",
+  "authors": [
+    "Jianyi Zhang",
+    "Jinxu Shi"
+  ],
+  "abstract": "x402 lets software agents pay for web resources with on-chain transfers, but its guarantees end at settlement. Refunds, unused-balance returns, and merchant settlements depend on add-on recovery mechanisms that release held funds or require merchant or operator liquidity after disbursement. We model each recovery obligation by its amount, beneficiary, and funding source, and separately test whether the beneficiary was paid, whether a permitted path can pay it, and whether evidence verifies payment. Using documentation, source code, paired adverse and control executions, and paid interactions with live x402 services, we analyze 28 implementation and service paths across nine mechanism families. We identify four ways payment-level checks succeed while recovery fails or cannot be verified: (i) Beneficiary binding: a valid, replay-protected refund signature pays its submitter, then locks the buyer out, violating the prototype's documented rule. (ii) Reserve protection: after an authorized withdrawal, whole-claim refunds leave a buyer unpaid even when the pool's shortfall is smaller than the claim. (iii) Path preservation: captured refunds remain bound to a failing plugin, and a Solana program sends an unspent deposit to the treasury after the payer's token account is closed. (iv) Attribution: status and API responses misreport fund movement, and a finalized live-service transfer cannot be tied to the approved refund obligation. Recipient-bound claims, surplus-only withdrawals, and recreating accounts before distribution prevent or restore several of these outcomes. We derive four design requirements from these findings.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-11T03:49:40Z",
+  "updated": "2026-12-11T03:49:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages,3 figures",
+  "abs_url": "https://arxiv.org/abs/2612.17937v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.17937v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.17937v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

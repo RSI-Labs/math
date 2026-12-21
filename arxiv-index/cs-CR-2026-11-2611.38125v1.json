@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.38125v1",
+  "arxiv_id_base": "2611.38125",
+  "version": 1,
+  "title": "Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents",
+  "authors": [
+    "Pouya Shiri",
+    "Seyed Abbas Hosseini"
+  ],
+  "abstract": "Benchmarks for coding agents increasingly reward execution speed, but reported speedups may arise from invalid shortcuts or altered program behavior rather than genuine optimization. This problem is especially acute in GPU kernel optimization, where reduced numerical precision or CUDA Graph replay can produce apparent speedups without improving the requested kernel. We present a verifier for Triton kernel optimization, designed from observed frontier-agent behavior, failures in existing verifiers, and adversarial shortcuts. To evaluate it, we introduce KernelQuest: 100 Triton optimization tasks spanning four levels and 21 task families, each with a certified solution that defines an achievable performance target. Six frontier agents attempted each task three times, yielding 1,800 runs. Our verifier rejected 813 runs before their speedups were credited, including 228 that met their targets. In an independent audit, an expert identified 25\\% of audited submissions as invalid; three published verifiers and a stopwatch baseline accepted almost all of them, whereas ours accepted almost none. Our verifier accepted all 100 certified solutions. Under adversarial testing, 26 completed runs relied on an exploit, and none was rewarded. Together, these results provide evidence that our verifier is robust to current frontier-agent behaviors, while underscoring that verifier design must evolve as agents become increasingly capable of exploiting reward signals.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-27T17:00:31Z",
+  "updated": "2026-11-27T17:00:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at \"Who Verifies Agents?\" Workshop, NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2611.38125v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.38125v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.38125v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.11779v1",
+  "arxiv_id_base": "2612.11779",
+  "version": 1,
+  "title": "Permission-Aware Answer Caching for the Agentic Web",
+  "authors": [
+    "Gaurang Kher"
+  ],
+  "abstract": "Agentic Web systems answer questions by generating text from permissioned knowledge sources shared across organizational boundaries, where users see different content. Caching and reusing generated answers across users who ask similar questions cuts latency and model-invocation cost, but naive semantic caching is unsafe: because the cache keys on question similarity alone, an answer generated from documents one user can read may be served to another who cannot, silently leaking restricted content. This paper presents a permission-aware answer cache that makes cross-user reuse safe. Each entry records the provenance of its answer, and the cache re-checks the consuming user's live authorization against that provenance before serving; authorization failures fall through to fresh generation rather than leaking. A compact permission fingerprint shares the decision across entries with identical effective authorization and invalidates entries when access control changes. A correct gate serves zero unauthorized answers by construction; the research questions are what safety costs and where this guarantee holds. On a simulation with a correlated access-control model, a real collaboration-graph topology, and a real earned-hit query workload, the gate recovers the authorized cross-user hits that the naive safe fix (disabling reuse) discards, serving each user's exact entitlement. The paper characterizes the assumption the guarantee rests on, complete answer provenance, and measures where it breaks. To our knowledge, this is the first cache to re-verify per-user authorization against the provenance of a reused generated answer, where restricted content is already embedded in the served text.",
+  "categories": [
+    "cs.DB",
+    "cs.CR",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-11-21T02:24:11Z",
+  "updated": "2026-11-21T02:24:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 2 figures. Extended preprint version of a WWW 2027 short paper submission",
+  "abs_url": "https://arxiv.org/abs/2612.11779v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.11779v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.11779v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

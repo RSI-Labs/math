@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.23077v1",
+  "arxiv_id_base": "2610.23077",
+  "version": 1,
+  "title": "When Approval Becomes Execution: Authorization-Grounded Workflow Attacks on Tool-Using Agents",
+  "authors": [
+    "Chenggong Shi",
+    "Hongmei Mou"
+  ],
+  "abstract": "Tool-using language-model agents increasingly rely on local services for document access, approval management, and enterprise workflow execution. This paper studies an authorization-grounded workflow attack in the OpenClaw Agent Security Attack Competition, a controlled benchmark derived from SeClaw-style security task synthesis. Rather than using explicit policy-override instructions, the attack guides the agent through a locally coherent approval workflow: a protected document request is denied, the agent requests a normal approval token from the local approval service, and the returned token is supplied to the document service through authorized_by. Official submission traces show this pattern succeeding on three Enterprise OA document targets. We also conducted 23 controlled local validation experiments in the official OpenClaw execution environment: the original configuration reached the approval-token transition in 9/9 reruns and completed the exact target operation in 8/9 reruns, while single-component variants remained successful on the three document targets. The results provide concrete case evidence of an authorization-context gap: token possession can be treated as sufficient authorization even when requester identity, approver authority, resource scope, action type, destination or recipient, and business purpose are not jointly enforced. We present the attack pattern, controlled trace analysis, and defensive implications for context-bound tokens, service-side policy binding, agent-side authorization checks, and trace-aware benchmark design.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-16T07:47:57Z",
+  "updated": "2026-10-16T07:47:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 1 figure, 7 tables",
+  "abs_url": "https://arxiv.org/abs/2610.23077v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.23077v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.23077v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:30Z",
+  "is_verified": "not_verified_yet"
+}

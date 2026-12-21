@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.24276v1",
+  "arxiv_id_base": "2611.24276",
+  "version": 1,
+  "title": "When Shuffling Fails: Token Recovery from Obfuscated KV Caches",
+  "authors": [
+    "Chengzhi Yi",
+    "Xiao Cheng",
+    "Wei Song",
+    "Haoyu Wang"
+  ],
+  "abstract": "LLM serving systems store, offload, and share KV caches, exposing token-level representations to infrastructure operators and co-tenants. Shuffled obfuscation combines secret linear transforms with fresh permutations, claiming security from b! possible shufflings. We show that input symmetry invalidates this counting argument: security depends on distinguishable outputs under chosen inputs. Repeated tokens produce identical first-layer Value rows, making every row permutation leave the data unchanged. Only auxiliary structures such as a single-row recovery marker vary, reducing the effective state space from b! to b. We construct Repeat-to-Reveal. The attacker collects the b distinguishable states from its own probes and exploits their rank-one differences to recover an equivalent denoiser without knowing the defender's secret parameters. A one-time calibration transfers across requests sharing the same secret epoch, enabling passive token-multiset recovery from subsequently observed cache blocks through public-model dictionary matching. We instantiate the attack on official KV-Cloak and evaluate 3,000 real WildChat user prompts across nine models and eleven configurations. The attack recovers the secret parameters with high accuracy and achieves 100 percent token-multiset recovery on GPU. Refreshing row-level secrets between epochs interrupts cross-request transfer, confirming secret reuse scope as the operative vulnerability. We further confirm orbit collapse on two other open-source defenses: the sequence-permutation implementation of Thomas et al. and PermLLM. The KV-Cloak developers invited a detailed report through their private vulnerability reporting channel.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-18T11:53:51Z",
+  "updated": "2026-11-18T11:53:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 8 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2611.24276v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.24276v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.24276v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:06Z",
+  "is_verified": "not_verified_yet"
+}

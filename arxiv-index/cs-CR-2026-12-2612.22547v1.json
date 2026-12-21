@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.22547v1",
+  "arxiv_id_base": "2612.22547",
+  "version": 1,
+  "title": "VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation",
+  "authors": [
+    "Minh-Tien Truong",
+    "Ngoc-Trung Ho",
+    "Minh-Khanh Vu",
+    "Nguyen Ngoc Thanh",
+    "Thanh-Cong Nguyen",
+    "Duc-Ly Vu"
+  ],
+  "abstract": "Integrated Development Environment (IDE) extension marketplaces, such as the Visual Studio Code (VS Code) Marketplace, have become a critical software supply-chain attack surface. Unlike browser extensions, VS Code extensions execute in an unsandboxed Node.js Extension Host with the developer's full operating-system privileges. Because legitimate tools and malware frequently invoke the same APIs, static analysis alone struggles to separate them without excessive false positives, while short dynamic runs miss dormant logic bombs; moreover, package-name dataset splitting leaks malware families across training and test sets. To address these gaps, this paper aims to enable accurate, low-latency detection of obfuscated and evasive VS Code malware under a leakage-free evaluation methodology. We present VSGuard, a two-stage detector pairing static abstract syntax tree (AST) call-shape analysis with an instrumented Node.js sandbox featuring a 366-day virtual clock and closed-loop, value-level taint tracking. We evaluate VSGuard on two leakage-audited benchmarks (group-disjoint and temporal) across 4,957 extensions: 123 malicious DataDog samples, 1,044 benign marketplace controls, and 3,790 extensions removed by Microsoft (VSMEx). On the held-out DataDog test split, Stage 1 Primary cuts false positives by 88.46% and raises precision 5.7x over Datadog GuardDog Critical (59.46% versus 10.34%, at a 2.84% versus 24.57% false-positive rate), with a 0.13 s versus 0.51 s median scan time. On the group-disjoint test set, VSGuard outperforms Trail of Bits' vsix-audit at matched flag rates (98.44% versus 78.79% precision), while the Union fusion policy raises recall from 12.63% to 29.96% (Matthews correlation coefficient from +0.21 to +0.32) at a 2.58% false-positive rate.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T15:49:21Z",
+  "updated": "2026-12-14T15:49:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 3 figures, 11 tables",
+  "abs_url": "https://arxiv.org/abs/2612.22547v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22547v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.22547v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

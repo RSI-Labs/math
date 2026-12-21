@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.32642v1",
+  "arxiv_id_base": "2609.32642",
+  "version": 1,
+  "title": "Ask Without Telling: Local SLMs Consult Cloud LLMs Without Revealing Task Intent",
+  "authors": [
+    "Yanmeng Wang",
+    "Yunxuan Li",
+    "Shilong Fan",
+    "Yuhan Zheng",
+    "Tsung-Hui Chang"
+  ],
+  "abstract": "As local small language models (SLMs) increasingly collaborate with more capable cloud large language models (LLMs), a natural privacy question arises: Can a local SLM obtain cloud LLM guidance while protecting user privacy? Existing privacy-preserving SLM-LLM frameworks primarily hide sensitive values while preserving task semantics, which can still expose what the user is trying to accomplish. For example, allocating scarce medical supplies across hospitals may signal an emerging public-health emergency, while rebalancing an investment portfolio may reveal a private investment strategy, even when names and numerical values are hidden. Recent decoy-based methods further obscure task intent by hiding the real request among alternatives, but stronger protection relies on more decoys or semantic abstraction, increasing overhead or risking utility loss. More fundamentally, existing work does not systematically characterize the components of private task intent or how each should be protected. We therefore introduce task-private consultation, which characterizes task intent through two components: task context and task operation. To the best of our knowledge, this is the first systematic study of these components and their individual and joint protection in local-cloud SLM-LLM consultation. To realize this setting, we propose PriCon, an end-to-end framework that transforms the task itself through recoverable mathematical reformulation rather than hiding it among alternatives. A local closed-loop refinement mechanism further maintains privacy and recoverability throughout consultation. Experiments on 100 tasks show that PriCon reduces cloud-side task-intent inference Hit@1 to nearly 0%, versus 93-99% under sensitive-value removal and 3-30% under decoy-based protection, while preserving cloud-assisted utility.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-26T14:04:51Z",
+  "updated": "2026-09-26T14:04:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.32642v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.32642v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.32642v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

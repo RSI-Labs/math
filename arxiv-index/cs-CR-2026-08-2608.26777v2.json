@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2608.26777v2",
+  "arxiv_id_base": "2608.26777",
+  "version": 2,
+  "title": "A Hybrid Post-Quantum Encryption Architecture with Self-Hosted Key Management for SME Cloud Data Protection",
+  "authors": [
+    "Muhammad Shaheer Bin Junaid"
+  ],
+  "abstract": "Small and medium-sized enterprises (SMEs) keep long-lived data with public cloud providers under classical public-key protection, and few employ anyone able to migrate it before harvested ciphertext becomes readable. Quantum Cloud Guard (QCG) is a software-only architecture that separates key custody from data custody. Files are encrypted on the client with AES-256-GCM in authenticated 1 MiB chunks, under a data key derived with HKDF-SHA256 from an ML-KEM-1024 shared secret that a key service on the enterprise's own server produces. Every returned key record carries an ML-DSA-87 signature checked against a pinned identity, and an in-process gateway rate-limits, bans, and challenges abusive clients. We deployed QCG and audited sixteen requirements from FIPS 203, FIPS 204, SP 800-227, SP 800-38D, SP 800-57, and CNSA 2.0 against its code, configuration, and logs. Every algorithm-level requirement was met, while every gap lay in the surrounding layers: the evaluated clients' TLS library could not negotiate the server's X25519MLKEM768 group, the TLS terminator chose AES-128 where CNSA 2.0 requires AES-256, SHA-256 remained where CNSA 2.0 lists SHA-384, and deleted keys could persist in the database file. On a 24 MHz Cortex-M4, ML-KEM-1024 key generation takes 40.84 ms; on a EUR 4.49/month two-vCPU server each ML-KEM-1024 operation takes about 0.05 ms, and a Karachi client's wide-area round trip outweighs local encryption up to 100 MB. Under a single-source flood of about 440 requests/s, the gateway kept 98.8% of attack requests from the key service. Post-quantum migration checklists should therefore cover runtimes, TLS stacks, and storage as well.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-27T08:09:17Z",
+  "updated": "2026-12-06T19:28:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.26777v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.26777v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.26777v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

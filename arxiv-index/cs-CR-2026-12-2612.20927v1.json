@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.20927v1",
+  "arxiv_id_base": "2612.20927",
+  "version": 1,
+  "title": "Beyond Payment Verification: A Lifecycle Relational Security Analysis of Agentic Payment Protocols",
+  "authors": [
+    "Yihang Huang",
+    "Shengchen Ling",
+    "Yajin Zhou",
+    "Lei Wu",
+    "Cong Wang",
+    "Wei-Bin Lee"
+  ],
+  "abstract": "Agentic payment protocols let software agents purchase resources and services on users' behalf. Because authorization, payment verification, accounting, and service delivery are often split across separate components, a payment credential can pass local verification while the overall workflow still fails to protect either the user's authorization or the merchant's assets. We present \\textsc{RelPay}, a relational security analysis framework for uncovering and diagnosing such failures across the payment lifecycle. \\textsc{RelPay} organizes security requirements around authority, consumption, and recovery as 18 security invariants, and specifies which component must enforce each check against which authoritative state. Using relational probes, it verifies whether these guarantees hold when the same payment or entitlement is reused across changing calling contexts, enforcing SDKs, or execution schedules. Applying \\textsc{RelPay} across seven agentic payment protocol families (x402, MPP, AP2, ACP, UCP, TAP, and Solana Pay) through specification review, source analysis, and targeted experiments, we uncover 22 security and interoperability findings. Representative cases include a verifier accepting unsigned delegation-reuse claims without checking the current claimant's authority, two SDKs sharing a backing store yet admitting the same transfer twice, and a funded channel collecting nothing for delivered service after the payer closes the channel and falls silent. Together, these findings show that securing agentic payments requires not only validating individual payment artifacts, but also enforcing relational guarantees at the right lifecycle boundaries.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-13T16:14:07Z",
+  "updated": "2026-12-13T16:14:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.20927v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.20927v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.20927v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.08747v1",
+  "arxiv_id_base": "2609.08747",
+  "version": 1,
+  "title": "MemSentry: A Framework for Detecting Persistent Memory Poisoning in Agentic AI",
+  "authors": [
+    "Ayan Roy",
+    "Kaustuvi Basu"
+  ],
+  "abstract": "Agentic AI systems with persistent memory introduce a distinct attack surface known as memory poisoning, in which adversarially crafted content is stored in long-term memory and subsequently influences future agent behavior. Such attacks can suppress security alerts, facilitate privilege escalation, alter trust relationships, or override security policies without modifying the underlying model weights or system prompts. To address this threat, we present MemSentry, a formal, configuration-driven framework that intercepts proposed persistent-memory writes and produces deterministic Accept, Review, or Quarantine decisions. MemSentry evaluates each write by jointly considering source trust, semantic risk, attack radius over a component-dependency DAG, access risk, and a signed security-state delta that captures whether an operation weakens or strengthens the system's security posture. We instantiate the protected environment using a 20-asset random dependency DAG and a 10 x 20 user access-control matrix, and evaluate the framework over 1,000 GPT-4-generated scenarios using a stratified 70/30 train/test split. Semantic classification is treated as a pluggable component rather than a primary contribution, and we compare four representative approaches: rule-based Regex, TF-IDF+SVM, SBERT+LR, and SetFit. SBERT+LR achieves the best overall performance with 91.7% accuracy and a 0.908 macro-F1 score, while all four methods detect 100% of external quarantine-class threats. For verified insiders, where source trust is maximal (T = 1), MemSentry does not automatically quarantine suspicious operations but instead escalates potentially dangerous writes for human review, making semantic classification important for accurately capturing insider intent.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-08T13:40:13Z",
+  "updated": "2026-09-08T13:40:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.08747v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.08747v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.08747v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

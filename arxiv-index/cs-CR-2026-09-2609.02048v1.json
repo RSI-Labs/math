@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.02048v1",
+  "arxiv_id_base": "2609.02048",
+  "version": 1,
+  "title": "Type-Directed, Secure-by-Construction Enclave Partitioning for LLVM",
+  "authors": [
+    "Wesley B. Nuzzo",
+    "Samuel Dodson",
+    "Benjamin Houle",
+    "Tarakaram Gollamudi",
+    "Anitha Gollamudi"
+  ],
+  "abstract": "Trusted Execution Environments (TEEs) provide hardware-supported isolation through enclaves that protect code and data independently of software abstractions. However, TEEs alone cannot enforce information-flow security. This problem is further aggravated in LLVM-like low-level languages that allow unrestricted pointer manipulation and unstructured control flow. Moreover, using TEEs effectively typically requires manually partitioning applications into enclave and non-enclave components, a process that is labor-intensive, error-prone, and lacks fine-grained control. We address these challenges with a three-step approach. First, we formalize SIR, an enclave-oblivious calculus based on LLVM IR, equipped with a novel permissive type system that enforces security against low-level attackers. To obtain meaningful guarantees, SIR combines information-flow control with security-aware coarse-grained memory safety. Second, we extend SIR to SIREN, an enclave-aware calculus that enforces noninterference against stronger attackers capable of observing arbitrary non-enclave memory. Third, we develop a type-driven, type-preserving compilation from SIR to SIREN that automatically produces secure enclave-aware programs, eliminating manual partitioning while providing fine-grained control over host-enclave boundaries. We implement and evaluate SPLITR on thirteen microbenchmarks and real-world workloads, including applications from SGXGauge, on Intel SGX hardware. SPLITR scales to OpenSSL (425,953 LLVM IR instructions) and supports multiple objectives that expose trade-offs among enclave TCB size, host-enclave transitions, and boundary data movement. For OpenSSL, optimizing for transitions reduces them from 393 to 187. Runtime overhead is dominated by fixed enclave costs for short-running workloads, whereas long-running applications better amortize these costs and approach native performance.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-02T03:25:29Z",
+  "updated": "2026-09-02T03:25:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.02048v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.02048v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.02048v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:36Z",
+  "is_verified": "not_verified_yet"
+}

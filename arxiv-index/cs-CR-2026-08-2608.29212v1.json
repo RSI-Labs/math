@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.29212v1",
+  "arxiv_id_base": "2608.29212",
+  "version": 1,
+  "title": "Asymmetric Phase Coding Video Watermarking",
+  "authors": [
+    "Guang Yang",
+    "Fengchen Liu"
+  ],
+  "abstract": "Existing video watermarking systems are symmetric: the party that can verify a mark holds the extractor weights or generator secret and can therefore also embed one. Benchmarks confirm the consequence, reporting that white-box forgery defeats all evaluated methods. We present a training-free video watermark that removes the shared secret. The signer embeds a complete Ed25519 signature into the phase spectrum of the chroma plane; any party holding the 32-byte public key and public per-video metadata verifies offline, with no model, no registry, and no network. The payload, 1024 bits of signed message with error correction, is an order of magnitude above common learned payloads and is carried by three design elements: a run-length temporal layout whose decoder identifies payload groups by correlation and never reads a frame index, a payload-free search that recovers scale, rotation, and translation from the carrier itself, and a closed-loop signing procedure that selects each video's embedding strength by self-verification through the unchanged public verifier. On 1000 uncurated real-world clips the system ships a verifying signature for 99.3% of the corpus and accepts a wrong public key zero times in 1000 attempts. An attack-aware acceptance gate yields embeddings that survive H.264 re-encoding at 100% and 50% rescaling at 97.4% on gated clips. The signature also verifies through a real display and capture loop, an axis absent from published evaluations.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.GR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-29T11:53:25Z",
+  "updated": "2026-08-29T11:53:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 7 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2608.29212v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.29212v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.29212v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

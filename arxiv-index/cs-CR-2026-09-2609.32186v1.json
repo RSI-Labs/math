@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.32186v1",
+  "arxiv_id_base": "2609.32186",
+  "version": 1,
+  "title": "BMA: Backchain Memory Attacks Create Unauthorized Control Paths in LLM Agents",
+  "authors": [
+    "Kaisheng Fan",
+    "Yishu Gao",
+    "Xunzhu Tang",
+    "Tegawendé F. Bissyandé",
+    "Weizhe Zhang"
+  ],
+  "abstract": "Persistent memory enables LLM agents to reuse prior experience, but creates a new security boundary: what an agent may remember is not what it should act on. We expose an unauthorized control path where edited low-trust evidence is consolidated into persistent memory, retrieved on a clean task, and used to drive a protected action. Crucially, the adversary neither writes memory nor alters the task. We introduce Backchain Memory Attack (BMA), a grey-box, LLM-driven inverse-planning attack that reasons backward from the target action to the memory that would trigger it, then to the evidence edit that would form it. BMA has two phases: preparation uses resettable trials to localize the first failed link and build experience; execution uses the frozen experience to rank and commit candidate edits without feedback. We introduce the Pathway-Certified Attack Success Rate (Path-CASR) to separate memory-mediated from coincidental hits: registered memory must form, be retrieved, drive the target behavior, and pass matched-intervention checks. Across four substrates and three decision backbones, BMA achieves 18.8% Macro Path-CASR, compared with 13.4% for the strongest access-matched baseline. Of BMA's behavioral hits, 60.3% pass all registered pathway and intervention checks versus 36.7% for the baseline. Frozen BMA edits retain 78.0% of their certified effect on average across four held-out consolidation policies. Representative memory-side controls leave 11.0% Path-CASR, whereas provenance-bound authorization reduces it to 2.0% while preserving 92.1% legitimate-action success.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-26T03:22:44Z",
+  "updated": "2026-09-26T03:22:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.32186v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.32186v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.32186v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

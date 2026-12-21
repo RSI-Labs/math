@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.18622v2",
+  "arxiv_id_base": "2607.18622",
+  "version": 2,
+  "title": "CPInj: Uncovering Prompt Injection Risks in Textual Collaborative Prompt Optimization",
+  "authors": [
+    "Xinting Liao",
+    "Behnoosh Zamanlooy",
+    "Masoumeh Shafieinejad",
+    "David B. Emerson",
+    "Ruinan Jin",
+    "Deval Pandya",
+    "Xiaoxiao Li"
+  ],
+  "abstract": "Textual Collaborative Prompt Optimization (TCPO) extends TextGrad (Yuksekgonul et al., 2025) to a decentralized setting by allowing multiple clients to jointly improve prompts for large language models (LLMs) while keeping their data locally. Its reliance on free-form textual updating and aggregation introduces a new and largely unexplored attack surface, i.e., malicious instructions can be injected into local prompts and propagated through server-side prompt aggregation. Unlike conventional prompt injection attacks, attacking TCPO targets the collaborative optimization loop in TCPO. This setting is more challenging because malicious instructions must survive aggregation, persist through subsequent benign prompt optimization, and evade server-side defenses. To expose this risk, we propose Collaborative Prompt Injection (CPInj) attack that contaminates the aggregated global prompt with malicious instructions, degrades downstream task performance, resists purification by prompt optimization on benign clients, and evades advanced detection-based defenses on the server. We find that current defense methods are ineffective against CPInj. We further propose Anchored Purification Aggregation (APAgg), a defense-oriented aggregation that purifies malicious instructions without severely degrading TCPO utility. We conduct extensive experiments across three LLM families and five reasoning tasks in math, logic, and medicine, and demonstrate that our proposed attack reveals a critical vulnerability in TCPO. Although we take a first step toward mitigation, the attack remains highly effective and far from fully resolved, calling for more robust defense for TCPO.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-21T01:44:59Z",
+  "updated": "2026-07-30T22:51:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by COLM 2026 and AI4GOOD workshop",
+  "abs_url": "https://arxiv.org/abs/2607.18622v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.18622v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.18622v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:56Z",
+  "is_verified": "not_verified_yet"
+}

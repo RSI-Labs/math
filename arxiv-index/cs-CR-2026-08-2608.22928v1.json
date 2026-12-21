@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.22928v1",
+  "arxiv_id_base": "2608.22928",
+  "version": 1,
+  "title": "When Can Agents Safely Checkpoint, Fork, Restore, and Merge? Exact Checking for Execution Edits",
+  "authors": [
+    "Yusheng Zheng",
+    "Xiaoyu Song",
+    "Yanpeng Hu",
+    "Lebin Cheng",
+    "Yuxi Huang",
+    "Wei Zhang"
+  ],
+  "abstract": "Agent runtimes can Checkpoint an execution, Fork it, Restore a checkpoint, or Merge branches without restarting a task. We call these operations execution edits, with Checkpoint recording the current execution for later use and Fork, Restore, and Merge changing what the Agent will do next. An execution edit cannot undo an earlier authorization or a tool request already sent. An unsafe edit can therefore authorize the same tool action twice, discard a result the task still requires, or conflict with a call that began before the edit. The Agent is untrusted, so the runtime uses its execution record to determine which past actions an edit must account for and which required results it must preserve to keep the subsequent execution safe. Yet existing Agent systems support such operations without deriving what each edit must preserve from the running execution, whereas prior methods for computing safe behavior take that requirement as input. We give an algorithm that decides exactly whether an edit is safe. It returns all safe ways to continue, or proves that none exists. To make this decision, the algorithm lists every way the task can finish without violating policy. It removes any way that could make a still-required result impossible to finish later. If none remain, it returns a checkable proof that no safe implementation exists. Otherwise, the remaining ways describe exactly what the runtime may allow. Our formal results cover Checkpoint and the six forms of Fork, Restore, and Merge, together with extensions, atomic enforcement, and the information every exact checker needs. Lean mechanizes the finite checker and runtime invariant, and tests validate all six edit forms. The source code, Lean proofs, and executable tests are available in the public GitHub repository at https://github.com/eunomia-bpf/agent-check-restore-safety.",
+  "categories": [
+    "cs.PL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-08-24T08:03:56Z",
+  "updated": "2026-08-24T08:03:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages",
+  "abs_url": "https://arxiv.org/abs/2608.22928v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.22928v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.22928v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:27Z",
+  "is_verified": "not_verified_yet"
+}

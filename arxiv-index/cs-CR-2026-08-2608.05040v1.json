@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.05040v1",
+  "arxiv_id_base": "2608.05040",
+  "version": 1,
+  "title": "Private Direct Preference Optimization for LLM Alignment",
+  "authors": [
+    "Yangfan Jiang",
+    "Fei Wei",
+    "Ergute Bao",
+    "Xiaokui Xiao",
+    "Yaliang Li",
+    "Bolin Ding"
+  ],
+  "abstract": "Direct preference optimization (DPO) is now a standard method for aligning large language models (LLMs) using human preference data. Each DPO example contains a prompt and a pair of candidate model responses. While prompts and responses are often public or model-generated, the relative preference between responses reflects subjective judgments and can reveal sensitive attributes of annotators or end users. Off-the-shelf privacy-preserving approaches are not well matched to this structure, leading to unnecessary noise injection and biased updates in training. In this paper, we formalize preference privacy, a label-DP-style privacy notion for DPO that protects only the relative preference between candidate responses, assuming an adversary who already knows the prompt and responses. We then design PrivDPO, a DPO variant that enforces preference privacy while remaining compatible with large-scale LLM training. Our main observation is that, for neighboring examples differing only in their preference signal, the gradient difference lies on a one-dimensional preference axis determined solely by the text; all preference information flows through this axis. PrivDPO adds calibrated randomness only along this axis via an unbiased randomized rescaling of the DPO objective, avoiding per-example gradient operations. Our experiments on three alignment benchmarks and three LLM families show that PrivDPO consistently achieves strong privacy-utility trade-offs compared with privacy-preserving baselines.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-05T16:51:02Z",
+  "updated": "2026-08-05T16:51:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "accepted for publication at CCS 2026, extended version",
+  "abs_url": "https://arxiv.org/abs/2608.05040v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.05040v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.05040v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:40Z",
+  "is_verified": "not_verified_yet"
+}

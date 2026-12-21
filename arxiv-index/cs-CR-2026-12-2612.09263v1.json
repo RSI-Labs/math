@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.09263v1",
+  "arxiv_id_base": "2612.09263",
+  "version": 1,
+  "title": "SoK: The Practical Robustness Frontier: Cost-Aware Vulnerability Analysis for Deepfake Detectors",
+  "authors": [
+    "Shaikh Akib Shahriyar",
+    "Ben Brown",
+    "Armon Barton",
+    "Ning Zhang",
+    "Matthew Wright"
+  ],
+  "abstract": "Deepfake detection is a natural target for adversarial examples: digital data that are meant to fool both humans and detection algorithms alike. Yet adversarial robustness studies for visual face-forgery detection remain fragmented across isolated attacks, detector families, and defenses. In this Systematization of Knowledge (SoK), we evaluate 15 detectors across four families (Naive CNNs, Spatial, Frequency, and Video) and nine representative defenses on FaceForensics++ (FF++) and a modified DF40 benchmark spanning 23 modern face-swapping and face-reenactment pipelines. We introduce the \\emph{Practical Robustness Frontier (PRF)}, which tracks Attack Success Rate (ASR) as a function of query budget (zero-query transfer, low-query score-based probing, high-query hard-label estimation, and adaptive white-box attacks) and uses thresholds to quantify when detectors become operationally vulnerable. Across both datasets, zero-query transfer already threatens closed-API deployments (reaching 90.0\\% median ASR within Frequency detectors on modified DF40 and exposing CLIP--Effort backbone leakage). Under low-query attacks, frequency-aware detectors break earliest, while tightly coupled video architectures (I3D, TimeSformer, and TALL) delay black-box convergence by more than 3.6x on FF++ and more than 4.4x on modified DF40 relative to Naive CNNs (remaining right-censored beyond 25,000 queries). Representative defenses provide bounded early-query protection on tightly coupled video models, but none preserves reliable robustness across sustained querying, modified DF40, or adaptive attacks. Future evaluations should therefore report cost-aware attack frontiers under realistic deployment constraints.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-06T00:09:43Z",
+  "updated": "2026-12-06T00:09:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages main, 18 pages appendix. Proposes new robustness metrics, newer insights for designing robust deepfake detectors",
+  "abs_url": "https://arxiv.org/abs/2612.09263v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09263v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09263v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

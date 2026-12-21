@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.28344v2",
+  "arxiv_id_base": "2611.28344",
+  "version": 2,
+  "title": "Enabling Verifiable Output Lineage for Virtualized ML Workload Execution",
+  "authors": [
+    "Prach Chantasantitam",
+    "Adam Caulfield",
+    "Sujaya Maiyya",
+    "N. Asokan"
+  ],
+  "abstract": "Machine learning (ML) property attestation lets a model provider demonstrate properties of their models and datasets to verifiers, and trusted execution environments (TEEs) have emerged as its most practical mechanism. However, existing TEE-based systems attest only a static snapshot of the TEE's initial configuration, leaving run-time behavior unauditable. Proof of execution (PoX) architectures close this gap by requiring the prover's root of trust to also demonstrate that (1) the attested operation actually executed and (2) the claimed outputs were affected only by that operation. Existing PoX designs, though, target microcontrollers and rely on hardware features unavailable in server-grade TEEs, so they cannot be applied directly to ML workloads. We present EVOLVE, a software-based PoX framework for server-grade TEEs. EVOLVE mediates an operation's writes and control flow to track whether a requested ML operation executes without violation. It binds the execution status to measurements of the operation's inputs and outputs, enabling verifiers to assess run-time behavior through ML property attestation. We implement EVOLVE on Intel TDX as a Rust module within its virtual firmware, with policy checks built on primitives formally verified in F*. Our evaluation shows that EVOLVE is versatile across diverse ML applications on unmodified hardware, provides formal guarantees for its policy checks. EVOLVE incurs per-request run-time overhead on average ranging from 1.07$\\times$ (for decision trees) to 2.13$\\times$ (for multi-layer perceptrons).",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-20T21:51:28Z",
+  "updated": "2026-11-25T14:49:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.28344v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.28344v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.28344v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

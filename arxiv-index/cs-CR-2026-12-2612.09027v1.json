@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.09027v1",
+  "arxiv_id_base": "2612.09027",
+  "version": 1,
+  "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
+  "authors": [
+    "Uday Bhardwaj",
+    "Sagar Samtani"
+  ],
+  "abstract": "AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions. Marketplaces use skill scanners to identify malicious skills when they are uploaded. However, vetting a skill becomes challenging due to changes after the scan and a lack of scanning for the copy that an agent loads. In this study, we designed Sentinel, a security extension for the Natural Language Interaction Protocol (NLIP), to automatically check the exact version of a skill with published rule-based and LLM-based scanners at the moment an agent loads it and return an allow, review, or block verdict. We systematically evaluated Sentinel with two rule-based scanners on 3,214 malicious skills (verified at run time) and 3,914 benign skills from MalSkillBench, and with two LLM-based scanners on a 1,300-skill sample. The rule-based scanners detected 56.8% of the malicious skills, but only 32.0% of the skills that attack through plain-language instructions (i.e., prompt injection). Replacing the weaker rule-based scanner with an LLM-based scanner on an open model increased the prompt-injection skills that Sentinel flagged from 34.3% to 56.0% and decreased the benign skills that it wrongly blocked from 6.8% to 2.8%, with a first check of about 18 s compared to 5 s. However, the scanners flagged 91% of prompt injections that ask the agent for a harmful action compared to 41% of those that target the agent's own role, goal, safety rules, or output. We also found that LLM-based scanners can report a successful scan when their model has failed, and one scanner changed its answer between scans on 20.7% of skills. Since ECMA-434 (the NLIP security standard) has no requirement for third-party components that an agent loads, we propose one.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T16:51:51Z",
+  "updated": "2026-12-05T16:51:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 2 figures, 5 tables. NDSS Workshop on Security, Privacy, and Trust in Open-Source Ecosystems and Standards (SafeOSE '27), AI Security Hackathon. Code: https://github.com/CaptainOak/sentinel-nlip",
+  "abs_url": "https://arxiv.org/abs/2612.09027v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09027v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09027v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

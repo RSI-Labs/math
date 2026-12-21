@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2608.15913v1",
+  "arxiv_id_base": "2608.15913",
+  "version": 1,
+  "title": "Conjunctive Poisoning in AI Supply-Chain Applications",
+  "authors": [
+    "Nokimul Hasan Arif",
+    "Qian Lou",
+    "Mengxin Zheng"
+  ],
+  "abstract": "Large Language and Vision-Language Models are increasingly deployed through inference pipelines that include prompt wrappers (e.g., templates and post-processing scripts) and configuration metadata (e.g., JSON/YAML files) that together shape model outputs. While model weights and binaries are routinely verified, these textual deployment artifacts remain weakly protected despite directly influencing runtime behavior. We show that a malicious developer can pair a benign-looking wrapper with crafted metadata to deterministically alter post-generation behavior without modifying model weights, training data, or inference backend. We study this behavior through a controlled conjunctive-gate implementation, where activation depends on both an embedded wrapper marker and cryptographically bound metadata. We evaluate the attack across fifteen open- and closed-source LLM/VLM deployments, and assess prompt and system level defenses including static metadata inspection, wrapper scanners, PromptShield, and SigStore-based artifact signing. To mitigate this risk, we introduce TIF-BAH, a lightweight middleware defense that verifies wrapper integrity and records behavioral attestations during inference. Our results reveal that wrapper-metadata interactions form an under-protected execution layer in modern AI deployments, exposing a deployment-time behavioral risk that is not captured by model-weight or prompt-level defenses. Code is available at https://github.com/N-H-Arif/llm_temp.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-16T20:02:12Z",
+  "updated": "2026-08-16T20:02:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.15913v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.15913v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.15913v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:19Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.05323v1",
+  "arxiv_id_base": "2610.05323",
+  "version": 1,
+  "title": "Grammar-Guided Code Watermarking with Green Temperature",
+  "authors": [
+    "Hyundong Jin",
+    "Hyeseon An",
+    "Soohan Lim",
+    "Yo-Sub Han"
+  ],
+  "abstract": "Large language model watermarking embeds detectable statistical signals during decoding, but the resulting changes to token probabilities can degrade generation quality. This trade-off is particularly important for code, where small changes in token selection can break syntax or alter program behavior. Existing code watermarking methods mitigate this risk through entropy-based insertion or syntax-aware token selection, but they do not directly construct the watermark over the set of continuations admitted by the current grammar state. We propose Grammar-Guided Code Watermarking with Green Temperature (GTCW), which integrates grammar-constrained decoding with probability-aware watermarking. At each decoding step, GTCW restricts the candidate set to grammar-admissible tokens and partitions this support into keyed green and red subsets. At eligible high-entropy positions, green temperature reweights the green tokens according to the model's relative preferences, strengthening the watermark signal while retaining the grammar constraint. Across five models and five benchmarks spanning four programming languages, GTCW achieves a mean AUROC of 73.61%, compared with 67.83% for the strongest baseline, while maintaining a mean Pass@1 of 59.18% versus 59.58% for unwatermarked generation. Our implementation is available at https://github.com/hyundong98/GTCW .",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T15:45:19Z",
+  "updated": "2026-10-04T15:45:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.05323v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.05323v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.05323v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.09243v2",
+  "arxiv_id_base": "2609.09243",
+  "version": 2,
+  "title": "In RAG We Trust? Measuring Robustness of Retrieval-Augmented Generation Under Post-Retrieval Context Tampering",
+  "authors": [
+    "Iliano Fasolino"
+  ],
+  "abstract": "Retrieval-augmented generation (RAG) grounds a language model in retrieved documents, which reduces hallucination but creates a new attack surface: if retrieved text is tampered with, the model may repeat the falsehood. We study how much a small quantized model, Llama 3.1 8B, degrades when a fraction of its retrieved context is poisoned. Three corruption strategies are tested, entity swap, number swap, and negation, each applied to zero, one, two, or three of the three retrieved passages, over a factorial sweep of 588 runs on a fact-checking task built from FEVER. Accuracy falls from 77.9% on clean context to 43.5% when all three passages are corrupted. Entity swap flips the largest share of answers that were correct on clean context. Number-based corruption stays flat while poisoned passages are a minority and jumps once they form a majority, a pattern we re-check with query-level bootstrap intervals. The model rarely invents new falsehoods; its dominant reaction is to abstain, and a lexical overlap proxy of unsupported generation falls under attack rather than rising. The study is a small-scale measurement with coarse automated labels; we treat the strategy contrasts as suggestive until decoding is controlled and stronger adjudication is in place.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-08T08:31:57Z",
+  "updated": "2026-09-26T17:17:37Z",
+  "doi": "10.5281/zenodo.22980485",
+  "journal_ref": null,
+  "comments": "4 figures. Preprint also available on Zenodo: https://doi.org/10.5281/zenodo.22980485",
+  "abs_url": "https://arxiv.org/abs/2609.09243v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.09243v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.09243v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

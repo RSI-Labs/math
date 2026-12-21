@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.26178v3",
+  "arxiv_id_base": "2609.26178",
+  "version": 3,
+  "title": "Unread or Unenforced? Separating Representation from Enforcement Failure in Content Guards",
+  "authors": [
+    "Haoyu Zhang",
+    "Yi Feng",
+    "Shibo Zheng",
+    "Hanwen Liu",
+    "Haowen Xu",
+    "Xiao Luo",
+    "Zhuoxi Wang",
+    "Mohammad Zandsalimy",
+    "Shanu Sushmita"
+  ],
+  "abstract": "When an encoded attack passes a content guard, the guard either never represented the payload's harmful content or represented it and failed to act. End-to-end attack success rate reports one number for both, yet the two have opposite remedies: one is a representational limit that more verdict-level safety training cannot reach, the other is a decision rule that it can. We separate them by reading a guard's own residual stream, using a content probe fitted on plaintext and transferred without refitting to the encoded condition, alongside the verdict logits from the same pass. Licensing that read honestly is most of the problem and is our main contribution. A conventional permutation test admits the decode measurement on most of a 19-condition encoding ladder for each of two open guards. A length-matched null and a floor calibrated on conditions the guard's base model decodes at rate zero reduce it to four conditions each; holding out the items the probe was fitted on removes one more. A further screen constrains the block axis by running plaintext content inside each condition's own wrapper. It removes the largest surviving cell. What remains is a policy failure that survives an item-level holdout on the zero-width encoding for both guards, at 8 and 7 per 100 prompts, against 17 and 23 when the probe is allowed to have seen the prompt it is scoring. It is also confined to one family of surface encodings: where an encoding leaves content linearly recoverable we can separate the two failures, and on genuine ciphers we report the cells as unmeasured rather than as evidence that nothing was decoded. Across every guard and condition pair except two, both unmeasured on the decode axis, blocked without decoding is near zero, so we find little evidence for a pure encoding-format detector under the conditions we test. That cell is the one read we do not repeat under the holdout.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-12T15:46:02Z",
+  "updated": "2026-10-12T01:54:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages (9 main paper including references, 6 supplementary material), 5 tables. Accepted as a poster at the NeurIPS 2026 JUDGe workshop (non-archival). v3 corrects errors in v2",
+  "abs_url": "https://arxiv.org/abs/2609.26178v3",
+  "pdf_url": "https://arxiv.org/pdf/2609.26178v3.pdf",
+  "html_url": "https://arxiv.org/abs/2609.26178v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.21673v2",
+  "arxiv_id_base": "2607.21673",
+  "version": 2,
+  "title": "Self-Poisoning in Adaptive Out-of-Distribution Detection: A Counting Bound, a Calibration Pitfall, and a Certified Label-Free Switch",
+  "authors": [
+    "Vishnu Bindu Balachandran"
+  ],
+  "abstract": "Test-time adaptive out-of-distribution (OOD) detectors keep a dictionary of the test points that look most OOD and score later points against it; when OOD inputs are rare, most of those points are in-distribution (ID), and the detector poisons its own dictionary. We show that this is forced by counting and needs no feedback loop: a dictionary of $Q$ stream points from a stream with $n_1$ OOD points is at least a $1-n_1/Q$ fraction ID under every admission rule; at 1% prevalence the queue of a published detector is 0.88 ID on 3,120 streams from 60 encoder and dataset combinations and 0.98 ID on ImageNet-1K. The damage is easy to mismeasure and to misrepair: pooled AUROC mixes ranking loss with score-scale drift, and conformal calibration fails when the calibrating reserve is visible to whatever writes to the dictionary. We give Warden, a wrapper that decides before it updates, calibrates on a reserve that nothing else reads, and uses the dictionary only when a label-free audit, an e-process, certifies that it beats the frozen score; its false-positive rate is valid for every reserve-oblivious adversary, and if the dictionary never gains, the switch is ever on with probability at most 5%. We prove that this caution is the price of certification: on the hardest instances with given disagreement rates, every label-free switch certified at level $δ$ must read of order $\\log(1/δ)/(πΔ)^2$ reserve points to act on a gain $Δ$ per OOD point at prevalence $π$, and for gains in the range of its grid Warden pays this price up to a constant factor. The always-on dictionary lowers AUROC by more than 0.01 on 43% of the streams, while Warden did so on 0 of 3,120 and kept 39% of the gain where the dictionary helps; where it stayed off despite a gain, no certified switch with the same reserve could have acted on 86% of the streams to which the bound applies.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "cs.CV",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-07-23T09:43:46Z",
+  "updated": "2026-12-09T21:11:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 3 figures, 9 tables",
+  "abs_url": "https://arxiv.org/abs/2607.21673v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.21673v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.21673v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:58Z",
+  "is_verified": "not_verified_yet"
+}

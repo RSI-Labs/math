@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.01207v2",
+  "arxiv_id_base": "2612.01207",
+  "version": 2,
+  "title": "Blocked Is Not Fixed: Evidence-Aware Selective Acceptance of Cross-Function C/C++ Spatial Out-of-Bounds Patches",
+  "authors": [
+    "Yi Chen",
+    "HaiQuan Wang",
+    "Shihao Li",
+    "Yun Bian",
+    "Zhe Cui"
+  ],
+  "abstract": "OSS-Fuzz treats a bug as fixed once the original proof of vulnerability (PoV) no longer crashes. When a testing budget expires without revealing a counterexample, however, non-crashing tests do not provide equal evidence for patch acceptance: how strongly a passing execution supports acceptance depends on whether it could have exposed a defect had the patch left an omission. We formulate patch acceptance as a selective decision problem with abstention and implement Assay for cross-function C/C++ spatial out-of-bounds patches. Program analysis locates unprotected call sites, large language model sessions in isolated containers construct bypass inputs, and the host relies on replayable runtime observations to report an incomplete fix, accept the patch, or abstain, while recording the provenance of each acceptance. On 42 patch pairs from 24 unseen projects, replaying the original PoV falsely accepted all 13 distinct incomplete fixes. With DeepSeek, regression mode (given the official PoV) reduced the false acceptance rate (FAR) to 12.8%, and end-to-end mode (without the official PoV) produced no false acceptances across three runs while accepting 69.0% and 62.1% of reference-valid patches, respectively; on 61 additional patch pairs and 17 newer patches from 2024-2026, end-to-end FAR was 0.0% and 12.5%. Holding search traces and decision coverage fixed, policies based on execution counts, search steps, or code coverage yielded FARs of 7.7%-12.8%, all within the 95% interval of random abstention at the same coverage. Adding a function-entry criterion targeting call-path omissions eliminated all false acceptances in this controlled comparison, and across the main DeepSeek experiments, 69 such acceptances spanning 23 distinct patches had no known false acceptances. Assay also uncovered eight bugs in recent patches that remained unfixed upstream, all reported to the maintainers.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-01T07:50:17Z",
+  "updated": "2026-12-13T16:39:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "29 pages, 5 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2612.01207v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.01207v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.01207v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

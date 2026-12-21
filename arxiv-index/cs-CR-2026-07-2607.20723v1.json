@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.20723v1",
+  "arxiv_id_base": "2607.20723",
+  "version": 1,
+  "title": "Leaky Language Models: Stealing Architecture and Inference Optimizations via Per-Token Timing",
+  "authors": [
+    "Sadegh Majidi",
+    "Niloofar Mireshghallah",
+    "Kazem Taram"
+  ],
+  "abstract": "This work presents LeakyLMs, a set of attacks that leak proprietary model, architecture, and deployment information from production language models. LeakyLMs is the first to demonstrate that key model and deployment details can be inferred using only token generation timing, even when interacting through remote APIs. LeakyLMs introduces two core attacks. The first attack targets inference optimizations and deployment strategies. For example, our attack detects whether a provider uses speculative decoding, a widely deployed inference-time optimization, and further identifies the context length of the draft model used in the pipeline. Our measurements show that Google Gemini Flash 2.5 uses speculative decoding with a draft context window of approximately 128K tokens. The second attack recovers key architectural properties, including the number of transformer layers, hidden dimension size, and number of attention heads. To achieve this, LeakyLMs builds a detailed and accurate model of token-generation timing on modern NVIDIA GPUs, characterizing how latency scales with model configuration and hardware parameters. The attack then performs a search over the architecture space using this timing model. In experiments with Llama models, the near-correct architectural configuration appears in the top-10 guesses more than 90% of the time.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-22T20:51:28Z",
+  "updated": "2026-07-22T20:51:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.20723v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.20723v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.20723v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:58Z",
+  "is_verified": "not_verified_yet"
+}

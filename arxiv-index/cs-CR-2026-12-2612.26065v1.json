@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.26065v1",
+  "arxiv_id_base": "2612.26065",
+  "version": 1,
+  "title": "Bit-Exact INT8 Requantization with Sparse Corrections",
+  "authors": [
+    "Yuntian Chen",
+    "Tianpei Lu",
+    "Jingjuan Yu",
+    "Yuxiang Luan",
+    "Jiaxin Zhang",
+    "Lu Huang",
+    "Zhanyong Tang"
+  ],
+  "abstract": "Integer inference and proof compilers commonly implement requantization with a multiplier and a shift, but a deployed kernel may round a floating-point intermediate before producing the integer code. We give an exact test for when a single multiplier suffices. For accumulators of magnitude at most 2 to the power of 24, we prove that the stored multiplier needs at most one point correction per output threshold. An independent checker verifies the resulting integer map. A single multiply and shift suffices for 1,526 of 1,794 sampled channels in four ONNX classifiers. For 141 channels, even a real slope and offset fail; in 131 of these cases, three legal layer inputs prove impossibility. On the 3,925-image Imagenette validation split, replacing only stem requantization by exact rational scaling changes a unique winning class on 22 EfficientNet-Lite4 images and 95 MobileNetV2 images in ONNX Runtime. On MobileNetV2, the certified plan matches all 1.58 billion ONNX Runtime stem codes and differs from an OpenVINO CPU deployment at four codes. Our certified arithmetic reduces constraints by 20.2% on matched scalar circuits and 18.8% on a complete digit classifier, without an observed reduction in median Groth16 proving time.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T07:40:10Z",
+  "updated": "2026-12-16T07:40:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.26065v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26065v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.26065v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

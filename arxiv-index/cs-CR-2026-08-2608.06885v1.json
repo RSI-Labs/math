@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2608.06885v1",
+  "arxiv_id_base": "2608.06885",
+  "version": 1,
+  "title": "Rigid-Covert GNSS Spoofing of UAV Swarms: A Structural Blind Spot, Its Detection Limit, and Absolute-Anchor Defenses",
+  "authors": [
+    "Minseok Park",
+    "Joon Soo Yoo"
+  ],
+  "abstract": "Cooperative UAV-swarm defenses commonly cross-check GNSS positions against measured inter-drone geometry. We show that this relative-geometry channel has a structural blind spot: a common, slowly varying translation (a rigid-covert shift, RigidShift) preserves all pairwise distances and is therefore unobservable to any relative-only detector (a gauge-freedom argument). We validate this blindness on distance-verification and semidefinite-feasibility baselines, while explicitly distinguishing it from onboard inertial/GNSS monitors that can raise a bare alarm but cannot recover the swarm's true position. To quantify when an external reference restores observability, we derive the drift-dependent detection floor $2γ/(1-t_s/T)$ for a calibrated anchor-residual detector and empirically identify an additional detector-specific noise floor (measured slope 2.66 vs. predicted 2.67). We then present a centralized anchor-rooted recovery pipeline that reconstructs swarm geometry from inter-drone ranges, aligns it to a trusted-anchor subset with Byzantine-robust fitting, and recovers the absolute positions of non-anchored drones. A segmented estimator jointly estimates anchor drift, attack rate, and onset when no clean-epoch label is available. Across statistical simulations, ArduPilot software-in-the-loop experiments, and Gazebo experiments with rendered vision anchors, the method recovers the positions of non-anchored drones to a median error of 0.39 m (20 seeds) under approximately 10.1 m of GNSS drift, and to 7.1 cm (5 seeds) in the rendered-vision multi-SITL setting. We also characterize the explicit limits imposed by non-collinear anchor geometry, anchor coverage, $τ\\to0$ drift-attack aliasing, and majority anchor compromise. All evaluations are simulation-based and use no RF spoofing hardware or physical swarm.",
+  "categories": [
+    "cs.CR",
+    "cs.RO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-07T07:15:55Z",
+  "updated": "2026-08-07T07:15:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 15 figures, Simulation-based study",
+  "abs_url": "https://arxiv.org/abs/2608.06885v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.06885v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.06885v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:54Z",
+  "is_verified": "not_verified_yet"
+}

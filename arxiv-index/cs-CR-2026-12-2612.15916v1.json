@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.15916v1",
+  "arxiv_id_base": "2612.15916",
+  "version": 1,
+  "title": "CET Shadow Stacks Demystified",
+  "authors": [
+    "Anand Balaji",
+    "Abhishek Sharma",
+    "Taehyun Noh",
+    "Zachary Yedidia",
+    "Hovav Shacham",
+    "Shravan Narayan"
+  ],
+  "abstract": "Hardware Shadow Stacks were supposed to provide robust protection against return-oriented programming at lower overhead than software-only mitigations. Intel and AMD CPUs have supported Hardware shadow stacks since 2020, as part of the Control-Flow Enforcement Technology. Six years later, no operating system (and no mainstream Linux distribution) enables shadow stacks by default in userspace; those who tried have run into unexpected obstacles. Why? We show that, far from being trivial to enable in software, shadow stacks require significant software support, with design trade-offs that affect usability and backwards compatibility. Responsibility for enabling shadow stack spans many system components, whose developers all have veto power. We also find that, despite being implemented in hardware, shadow stacks do not always have \"minimal performance impact.\" Shadow stacks slow the SPECspeed integer suite by 1-2% and 4-6% (geomean) across multiple generations of Intel and AMD CPUs respectively, with some benchmarks slowed by more than 10%. We attribute the overhead differences to microarchitectural implementation choices made by Intel and AMD. Along the way, we identify an apparent erratum in Zen 4 cores when shadow stacks are enabled that contributes to high overheads. The news is not all bad. We show that shadow stacks can scale to support even the most complex software systems, by implementing support for shadow stacks in the Firefox browser, including its JavaScript just-in-time compiler. Our modified version of Firefox is the first browser that passes its full test suite with CET shadow stacks enabled. We successfully upstreamed these patches to Firefox.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-09T23:53:37Z",
+  "updated": "2026-12-09T23:53:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.15916v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.15916v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.15916v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

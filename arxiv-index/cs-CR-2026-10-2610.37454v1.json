@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.37454v1",
+  "arxiv_id_base": "2610.37454",
+  "version": 1,
+  "title": "SecDMP: Provably Secure Data Memory-Dependent Prefetching (Extended Version)",
+  "authors": [
+    "Jens Sprengers",
+    "Marton Bognar",
+    "Lesly-Ann Daniel",
+    "Frank Piessens"
+  ],
+  "abstract": "Data memory-dependent prefetchers (DMPs) are a microarchitectural optimization recently introduced in mainstream desktop and server CPUs. Although DMPs offer performance improvements, they have been shown to enable side-channel leakage of secrets, even from constant-time code that has been hardened against Spectre attacks. Unfortunately, existing defenses either incur significant performance overhead or, as we show, fail to prevent all DMP leakage. In this work, we address this gap by designing a defense that is both secure and efficient. First, we propose a classification of DMP leakage, categorize existing and novel attacks, and analyze which leakage classes are mitigated by existing defenses. We validate this analysis empirically by implementing the first open-source DMPs on a RISC-V processor, showing that the only existing defense that aims to preserve DMP performance fails to protect against entire leakage classes. Next, we propose SecDMP, a provably secure and efficient hardware-based defense. SecDMP requires secrets to be marked in memory and ensures that DMPs never encode these secrets in the microarchitecture---without compromising performance for public data. We formally prove that SecDMP introduces no leakage beyond a baseline semantics without DMPs. Notably, when combined with speculative-execution defenses, SecDMP restores complete microarchitectural security for constant-time code. Finally, our empirical evaluation shows that SecDMP prevents all DMP leakage while incurring minimal performance overhead and hardware cost.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-27T15:55:43Z",
+  "updated": "2026-10-27T15:55:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is the extended version of our paper accepted at NDSS 2027 and consists of 32 pages",
+  "abs_url": "https://arxiv.org/abs/2610.37454v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.37454v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.37454v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:42Z",
+  "is_verified": "not_verified_yet"
+}

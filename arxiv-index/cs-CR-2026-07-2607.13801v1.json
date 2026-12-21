@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.13801v1",
+  "arxiv_id_base": "2607.13801",
+  "version": 1,
+  "title": "Traffic-Aware Randomized Smoothing for LLM-Based Network Intrusion Detection",
+  "authors": [
+    "Zhenpeng Li"
+  ],
+  "abstract": "Large language model (LLM)-based intrusion detection systems (IDS) are increasingly studied for security monitoring, yet their robustness against feasible traffic manipulation remains largely empirical. We present Traffic-Aware Randomized Smoothing (TA-RS), a classifier-agnostic certified defense that injects Gaussian noise exclusively into the directly controllable (DC) subspace -- features a remote attacker can modify -- during both fine-tuning and certification, aligning the smoothing distribution with the attacker-controllable subspace. We identify a critical prerequisite: applying standard randomized smoothing to clean-trained LLM-IDS yields weak certified accuracy in three of four (model, dataset) pairs tested (14-33%, at or below random) and only 57% in the fourth (43 pp below the noise-augmented result); noise-augmented fine-tuning recovers to 68-100% on two of three benchmark datasets (at sigma=0.25). At the L_inf-equivalent threshold R_inf = epsilon*sqrt(|DC|) (epsilon=0.05), TA-RS achieves 55-100% certified accuracy on CIC-IDS-2018 and HIKARI-2021, with median certified radii (R approx 0.45-0.96) exceeding R_inf by 1.8-5x (across sigma=0.25-1.00). Against a fairly trained iso-trained RS baseline the residual advantage is dataset-dependent (4-19 pp on CIC-IDS-2018). The larger gap -- up to 72 pp against an isotropic RS baseline that shares the DC-noise-augmented training recipe -- primarily reflects the training-certification mismatch rather than DC alignment alone: isotropic test-time noise perturbs uncontrollable features the attacker cannot exploit, triggering abstention rates up to 68%. RT-IoT2022 probes the limits of the method: it fails under the default fine-tuning recipe but recovers to 76%/69% certified accuracy (LLaMA3-8B/Qwen3-8B) when noise augmentation is increased.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-15T13:08:19Z",
+  "updated": "2026-07-15T13:08:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "44 pages, 14 figures, 14 tables. Submitted to Expert Systems with Applications",
+  "abs_url": "https://arxiv.org/abs/2607.13801v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.13801v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.13801v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:53Z",
+  "is_verified": "not_verified_yet"
+}

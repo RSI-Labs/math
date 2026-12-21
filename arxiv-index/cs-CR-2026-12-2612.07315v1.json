@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.07315v1",
+  "arxiv_id_base": "2612.07315",
+  "version": 1,
+  "title": "Infer, Don't Negotiate: Unilateral ML-Based Cipher Selection for DNSSEC",
+  "authors": [
+    "Stefan Schmid",
+    "Haya Schulmann",
+    "Juan Vanerio",
+    "Michael Waidner"
+  ],
+  "abstract": "Cryptographic agility, migrating to stronger algorithms, is a prerequisite for DNSSEC's long-term security, yet it is stuck: almost all signed domains use a single algorithm. Ciphersuite negotiation needs changes at both ends and hence has still not been deployed. We reframe the deadlock as inference rather than negotiation: the capabilities of a resolver can be inferred from its query. Our key observation is that a nameserver can predict the strongest algorithm the resolver accepts from queries and serve that unilaterally, with no resolver-side change. The prediction is performed by a capability oracle, which can be instantiated with any method that predicts which algorithms a resolver validates, e.g., a learned classifier. We implement the oracle using an off-the-shelf random forest, and show experimentally that it predicts per-algorithm support at Matthews Correlation Coefficient (MCC) >= 0.88. On queries the forest has not previously seen, serving Ed448 fails for 1% of queries from validating resolvers instead of 54.5% with a naive baseline, i.e., serving Ed448 to every validating resolver, with no oracle. Inference matches a plain dual-signed zone's availability while shrinking responses and reducing the attack surface and opening a migration path. Our proposal is downgrade-resilient independent of predictor accuracy. The ideas in this research extend to other migrations that lack negotiation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-04T11:23:00Z",
+  "updated": "2026-12-04T11:23:00Z",
+  "doi": "10.1145/3847290.3859949",
+  "journal_ref": "Proceedings of the 25th ACM Workshop on Hot Topics in Networks (HotNets '26), 2026",
+  "comments": "Published at ACM Hotnets 2026",
+  "abs_url": "https://arxiv.org/abs/2612.07315v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.07315v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.07315v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

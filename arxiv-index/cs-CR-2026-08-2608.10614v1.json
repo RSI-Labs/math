@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.10614v1",
+  "arxiv_id_base": "2608.10614",
+  "version": 1,
+  "title": "Trigger the Straggler: Load Hijack on Mixture-of-Experts LLMs",
+  "authors": [
+    "Rui Zhang",
+    "Wenbo Jiang",
+    "Hongwei Li",
+    "Zihan Wang",
+    "Rui Zhang",
+    "Chaoshun Zuo",
+    "Jianfei Sun",
+    "Guowen Xu"
+  ],
+  "abstract": "Expert parallelism (EP) is a common strategy for serving large Mixture-of-Experts (MoE) models across multiple GPUs by distributing experts among devices. Router decisions then determine both which experts process each token and which GPUs execute the resulting work. This procedure exposes a supply-chain attack surface in the serving schedule. We introduce Load Hijack, in which a malicious model provider modifies only a checkpoint's router weights, distributes the poisoned checkpoint, and retains a private trigger. When the trigger appears, the poisoned router concentrates token-to-expert assignments on experts co-located on one GPU. The resulting load makes that GPU a straggler and forces peer devices to wait, while routing on ordinary inputs remains near the clean reference. We find this conditional behavior difficult to achieve because an objective that rewards target-expert use on triggered inputs can also bias ordinary-input routing toward the same experts. To resolve this conflict, Load Hijack employs a three-stage optimization procedure that produces strong trigger-dependent concentration while keeping ordinary-input routing close to the clean reference. Across three MoE families and four corpora, Load Hijack directs 92.3% to 95.6% of triggered token assignments to the target experts. In live EP serving, triggered traffic produces 1.43x the time-to-first-token and 0.86x the throughput measured under ordinary traffic. These results show that poisoned routers can act as trigger-controlled device schedulers and motivate checkpoint audits of routing and runtime load.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-11T07:57:22Z",
+  "updated": "2026-08-11T07:57:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.10614v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.10614v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.10614v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

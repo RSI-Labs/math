@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.18910v1",
+  "arxiv_id_base": "2611.18910",
+  "version": 1,
+  "title": "Memory Safety Isn't All You Need: Code Reuse Attacks in Memory Safe Languages",
+  "authors": [
+    "Eric Cornelissen",
+    "Musard Balliu"
+  ],
+  "abstract": "Memory safety rules out classical code reuse attacks that rely on arbitrary memory corruption, but does not eliminate code reuse altogether. Attacks such as object injection, prototype pollution, class pollution, DOM clobbering, and DOM script gadgets arise in memory-safe languages without violating the underlying memory safety abstraction. We show that these seemingly different attacks share a common structure: Attacker-controlled data influences accesses to shared runtime state, such as runtime type information, prototype or class state, and the DOM, and a value fetched from that state subsequently influences a security-sensitive operation. Drawing on this insight, we develop a language-agnostic framework that decomposes an attack into a weakness, ending in a fetch from shared runtime state, and a gadget, which propagates the fetched value to a sensitive sink. We show that the framework captures five established attack classes and use it to derive stateless, mutating, and recycling weaknesses, together with simple, vertical, and horizontal gadget structures. We further systematize existing defenses into three common strategies - mediation, minimization, and constraint - and use them to derive candidate defense directions. Finally, we develop a model language that gives a formal account of code-reuse weaknesses and potential conditions for gadgets and end-to-end vulnerabilities.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-13T20:14:28Z",
+  "updated": "2026-11-13T20:14:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 9 figures, 4 tables, 20 listings, to be published in the 22nd ACM ASIA Conference on Computer and Communications Security (ACM ASIACCS 2027)",
+  "abs_url": "https://arxiv.org/abs/2611.18910v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.18910v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.18910v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T11:07:41Z",
+  "is_verified": "not_verified_yet"
+}

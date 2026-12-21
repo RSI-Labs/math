@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.19387v1",
+  "arxiv_id_base": "2608.19387",
+  "version": 1,
+  "title": "Aray: Deterministic-First Synthesis of Benign Artifacts for YARA Validation",
+  "authors": [
+    "Emanuel C. A. Valente",
+    "Lourenço A. P. Júnior",
+    "Leonardo Gonçalves Chahud",
+    "Júlio Cezar Estrella",
+    "Marcus Botacin"
+  ],
+  "abstract": "A YARA rule is easy to distribute, but the malware sample used to demonstrate a positive match is not. This complicates storage, continuous integration, disaster-recovery exercises, and reproducible scanner validation. Constructing a replacement fixture requires more than embedding literals: YARA conditions can combine alternatives, counts, offsets, integer reads, and executable-container constraints, while the resulting file should not reproduce malware behavior. Positive validation is existential: it requires one file-level member of a rule's match set, not reconstruction of the originating sample. We present Aray, a deterministic-first YARA interpreter and positive-fixture synthesizer. Models may propose constructive normalizations or typed extraction fallbacks, but never backend source or binary structure. Conventional code validates normalized rules, derives string and integer witnesses, and performs extraction, routing, collision-checked layout, and ELF, PE, or generic serialization. Only residual normalization semantics reach a bounded model judge. We evaluated Aray over 416 public-rule entries. Normalization accepted 182 entries without model assistance and 234 after model normalization. Constructibility preflight admitted 406 entries, and every admitted fixture matched its upstream original rule. This yields 406/416 (97.6%) overall and 406/406 among constructible rules, with ten expected preflight dispositions and no scanner mismatches or construction failures. An unreachable endpoint confirmed zero model invocations during realization. The original-rule oracle validates generated fixtures against their source rules; proving implication for all possible files is a separate, stronger objective. Two anchored-regex failures were repaired before the final run, so these are post-fix systems results, not a held-out estimate.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-19T19:05:25Z",
+  "updated": "2026-08-19T19:05:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 3 figures, 3 tables. The tool and this work were presented at Black Hat USA 2026 Arsenal. Code: https://github.com/c2dc/aray",
+  "abs_url": "https://arxiv.org/abs/2608.19387v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.19387v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.19387v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

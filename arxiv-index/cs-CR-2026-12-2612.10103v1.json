@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.10103v1",
+  "arxiv_id_base": "2612.10103",
+  "version": 1,
+  "title": "Towards GNN-Based Reverse Engineering of Large Gate-Level Netlists",
+  "authors": [
+    "Guangwei Zhao",
+    "Shakil Ahmed",
+    "Kaveh Shamsi"
+  ],
+  "abstract": "Graph neural networks (GNNs) have shown success in gate-level reverse engineering (RE), i.e. finding small adders/multipliers/comparators in gate-level netlists. In this paper, we show for the first time that these baseline methods fail to scale to large processor-scale designs with higher-level class labels. For a CPU gate-level netlist, architectural labels such as fetch, decode, execute, and load-store units depend on long-range structure that is only weakly reflected in local gate neighborhoods. Flat message passing therefore underperforms, even when directional signal flow is modeled explicitly. This paper proposes and experiments with various ways to improve large-scale GNN-based RE. First, we use a directional Graph U-Net with a wide hidden dimension. Second, we use graph layout-derived positional features using an off-the-shelf graph layout tool and our own proposed fast structural layout procedure that places nodes using distances to a small anchor set chosen from the graph itself. Third, we introduce a circuit-aware pooling procedure that contracts combinational regions into supernodes before graph learning, producing a much smaller supergraph while preserving directed inter-region dependencies. We evaluate these ideas on three synthesized processor cores with graph sizes ranging from roughly 55K to $\\sim$1M graph nodes. On our out-of-order core with $\\sim$1M nodes we were able to increase accuracy from 24% to 97%. Our circuit-aware pooling approach reduces the learning runtime by 57$\\times$ on the large core without significant loss in accuracy.",
+  "categories": [
+    "cs.LG",
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-12-06T23:27:02Z",
+  "updated": "2026-12-06T23:27:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted and presented at the IEEE/ACM International Conference on Computer-Aided Design (ICCAD 2026), November 8 to 12, 2026, San Jose, CA, USA. Author's accepted manuscript",
+  "abs_url": "https://arxiv.org/abs/2612.10103v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.10103v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.10103v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

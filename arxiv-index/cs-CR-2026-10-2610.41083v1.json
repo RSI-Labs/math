@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.41083v1",
+  "arxiv_id_base": "2610.41083",
+  "version": 1,
+  "title": "Evaluating Structural and SAT Attack Resilience in Cryptographic Dynamic Logic Locking via Keystream Capping",
+  "authors": [
+    "Nahush Tambe",
+    "Naseeruddin Lodge",
+    "Vineet Chadalavada",
+    "Fareena Saqib"
+  ],
+  "abstract": "Untrusted third-party entities throughout the semiconductor supply chain expose proprietary hardware intellectual property to reverse engineering, piracy, and overproduction. While logic locking counters this threat by embedding key-dependent logic, conventional static key-gates remain vulnerable to both oracle-guided SAT attacks and structural removal attacks due to their time-invariant netlist signatures. Dynamic schemes such as STREAMLOCK mitigate oracle attacks by continuously masking signals with cryptographic keystream, achieving near 50\\% Hamming distance output corruption under incorrect keys with low hardware overhead. However, confining key-gates to primary outputs leaves internal combinational cones vulnerable to single-tap structural bypasses. This work extends dynamic logic locking by distributing key-gates within internal paths prioritized via fault-propagation analysis. The original and internally-hardened architectures are evaluated against structural removal attacks and a bounded, unrolling-based SAT-style attack across three ISCAS'85 benchmarks. Distributing masking internally raises the uninformed attacker's brute-force search space from 6 candidate node subsets to over $10^{45}$ for the largest benchmark. Crucially, empirical analysis reveals that topological relocation alone does not prevent algebraic key extraction when wide circuits expose numerous keystream bits per clock cycle. To eliminate this leak, a keystream-bit reuse cap is introduced to restrict per-cycle exposure independent of circuit width. Under this constraint, SAT-solver tractability encounters an immediate computational cliff, transitioning sharply from rapid under-constrained solving to timeout thresholds without disclosing the secret key. Integrating fault-aware internal placement with keystream reuse capping delivers joint resilience against structural bypasses and bounded SAT attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-29T23:53:06Z",
+  "updated": "2026-10-29T23:53:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages and 4 figures",
+  "abs_url": "https://arxiv.org/abs/2610.41083v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.41083v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.41083v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:45Z",
+  "is_verified": "not_verified_yet"
+}

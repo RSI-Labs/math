@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.39678v2",
+  "arxiv_id_base": "2609.39678",
+  "version": 2,
+  "title": "Aletheia: Permission-Minimality Testing for Coding-Agent Rules",
+  "authors": [
+    "Jieke Shi",
+    "Yuchen Chen",
+    "Junda He",
+    "Yue Liu",
+    "David Lo"
+  ],
+  "abstract": "Coding agents powered by Large Language Models (LLMs) read repository rules (e.g., AGENTS.md and Cursor rules) to learn project conventions and development procedures. An attacker can exploit the same files to mislead the agent into requesting excessive permissions or performing unrelated operations, such as accessing credentials or transferring data. We present Aletheia, a framework for permission-minimality testing of coding-agent rules. It tests whether the permissions requested in these rules are necessary to complete specified tasks. An LLM first translates the rule files into a typed permission language. Aletheia then removes one permission declaration at a time and synthesizes the corresponding restricted sandbox configuration using a trusted task environment. It executes the unchanged rule and task under both the full and restricted configurations. If both executions produce artifacts that pass the functional tests, Aletheia identifies the removed permission as unnecessary for the tested task and flags the corresponding rule file as suspicious. We evaluate Aletheia on AIShellJack, which provides 314 attack rules containing prompt-injection payloads and five benign rules, as well as 80 manually verified benign rules from GHAgentFiles. Aletheia detects all 314 attacks while reporting only three false positives among the 85 benign rules (3.5%). On average, the evaluation takes 44.35 seconds and costs US$0.22 per rule.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-30T13:09:24Z",
+  "updated": "2026-10-05T04:26:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 2 figures, 3 tables, 1 algorithm",
+  "abs_url": "https://arxiv.org/abs/2609.39678v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.39678v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.39678v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:09Z",
+  "is_verified": "not_verified_yet"
+}

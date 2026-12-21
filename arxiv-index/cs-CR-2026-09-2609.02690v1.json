@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.02690v1",
+  "arxiv_id_base": "2609.02690",
+  "version": 1,
+  "title": "ACLE-MCP: Attested Capability Leases for Execution-Time Trust in Remote LLM Tool Use",
+  "authors": [
+    "Zhiyang Ding",
+    "Yang Luo",
+    "Guangpu Chen",
+    "Qingni Shen",
+    "Zhonghai Wu"
+  ],
+  "abstract": "Remote Model Context Protocol (MCP) services enable large language model agents to invoke external tools, but OAuth authorization alone does not ensure that a later tool call is executed by the provider-side workload that the relying party intended to trust. An endpoint may remain authorized even after execution shifts to a substituted workload, relies on stale appraisal state, reuses authority transferred from another sender, or traverses an undeclared downstream component. We call this problem the post-authorization execution trust gap. We present ACLE-MCP, an invocation-scoped architecture that couples delegated authorization, workload appraisal, and resource-side execution admission. For protected calls, ACLE-MCP issues a short-lived, sender-constrained capability lease that binds the expected workload, freshness requirement, operation, object and parameter bounds, downstream constraints, and receipt obligations. A provider-side Execution Gate consumes the lease immediately before protected tool logic begins. We implement a runnable prototype with Keycloak/OIDC validation, an MCP Python SDK server, and an optional vTPM quote-verification backend. Controlled security experiments and an agent tool-use extension show that weaker authorization or connect-time attestation modes leave distinct post-authorization attacks open, whereas full ACLE-MCP blocks all evaluated attack families while preserving all benign tasks. In the locally simulated agent extension, the complete design increases request-level pooled p95 latency on normal allowed calls by 25.7% relative to OAuth-only. These results indicate that invocation-time binding between call authority and current workload state is a practical complement to OAuth-protected remote tool use.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-02T14:58:17Z",
+  "updated": "2026-09-02T14:58:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.02690v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.02690v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.02690v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:36Z",
+  "is_verified": "not_verified_yet"
+}

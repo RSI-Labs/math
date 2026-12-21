@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.04311v2",
+  "arxiv_id_base": "2611.04311",
+  "version": 2,
+  "title": "Bilateral Protection for Private LoRA Inference with Intel TDX",
+  "authors": [
+    "Xiaodong Li",
+    "Mingyuan Ma",
+    "Dongbo Yan"
+  ],
+  "abstract": "Cross-organizational AI collaboration increasingly combines a public base language model with a task-specific low-rank adaptation (LoRA) module owned by an independent specialist to process a client organization's confidential inputs on shared cloud infrastructure. Because an untrusted cloud operator hosts execution and neither stakeholder wishes to expose its asset to the other, both the client and the adapter owner must verify that the exact same isolated service receives their secrets and executes the approved base model, tokenizer, and adapter. We design and implement a bilateral confidential inference service inside an Intel Trust Domain Extensions (TDX) trust domain (TD) in which each party independently verifies the hardware Quote, replayed boot measurements, and its Transport Layer Security (TLS) handshake public key before releasing the prompt or the weight-decryption key, while an in-memory loader passes verified model and decrypted adapter tensors directly to the inference engine without reopening filesystem paths. Across three model sizes (0.6B, 4B, and 8B parameters), the protected service reproduces same-TD native outputs token for token on 400 MultiWOZ dialogue states, 100 DialogSum summaries, and 32 MeetingBank agenda-item minutes, adding a geometric-mean remote-to-native request-time ratio of 1.0632 across 12 independent boots of the 0.6B service.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-03T04:39:28Z",
+  "updated": "2026-12-02T03:31:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 4 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2611.04311v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.04311v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.04311v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:51Z",
+  "is_verified": "not_verified_yet"
+}

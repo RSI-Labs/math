@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.10582v5",
+  "arxiv_id_base": "2612.10582",
+  "version": 5,
+  "title": "What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)",
+  "authors": [
+    "Zhongpu Chen",
+    "Rujin Liang",
+    "Zhenzhu Chen",
+    "Long Shi",
+    "Jinsheng Ba",
+    "Bin Yao"
+  ],
+  "abstract": "Modern LLM applications increasingly rely on external resources, such as knowledge bases and agent skills, to enhance their capabilities. However, this reliance also exposes LLM application pipelines to new security risks. In this paper, we present a measurement study of an attack surface arising from three significant yet overlooked charset-processing gaps between security scanners and downstream consumers. Through an audit of more than 20 systems (e.g., SkillSpector, LlamaIndex) and 13 charsets (e.g., UTF-16, GBK), we show that charset-induced violations of the \"what you scan is what you consume\" principle are widespread. By exploiting these gaps, we develop PoisonedChar, a mechanism-guided framework that systematically synthesizes charset-induced smuggling payloads through three attack vectors. Focusing on scanner evasion rather than downstream jailbreaking, PoisonedChar enables over 80% of inputs blocked in plain text to evade security scanners in several settings, although end-to-end attack success remains limited by LLM safety alignment. We further investigate the charset-transformation mechanisms underlying these attacks and develop practical countermeasures, including a lightweight mojibake detector and general design principles for enhancing charset robustness in security scanners and LLM application pipelines.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-07T08:15:02Z",
+  "updated": "2026-12-11T05:18:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is the extended version of our paper conditionally accepted at USENIX Security 2027, pending shepherd approval",
+  "abs_url": "https://arxiv.org/abs/2612.10582v5",
+  "pdf_url": "https://arxiv.org/pdf/2612.10582v5.pdf",
+  "html_url": "https://arxiv.org/abs/2612.10582v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

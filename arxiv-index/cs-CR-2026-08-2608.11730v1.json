@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.11730v1",
+  "arxiv_id_base": "2608.11730",
+  "version": 1,
+  "title": "Plaintext Recovery Against Post-Filtering Access Control",
+  "authors": [
+    "Zachary Espiritu",
+    "David Cash"
+  ],
+  "abstract": "Fine-grained access control (FGAC) mechanisms such as row-level security (RLS) and document-level security (DLS) are widely deployed in databases to restrict access to data stored in physical indexing structures shared by multiple users (e.g., in multi-tenant databases, or in the implementation of least-privilege within an organization). FGAC implementations often use post-filtering where untrusted queries run over all data and private results are redacted afterwards. Prior work shows this approach can lead to side-channels that enable attackers to test if a chosen value exists in unseen data. While damaging, prior attacks do not enable the efficient recovery of rich, high-entropy data like full records or text documents. We show these side-channels are more damaging than previously thought. Using rich query interfaces (e.g., range, prefix, and conjunctive predicates), we amplify existence leakage into reconstruction attacks. We do this in two settings: - PostgreSQL (RLS timing). We exploit a timing side-channel and expressive SQL queries (e.g., ranges, conjunctions) to enumerate unknown attribute values and, in turn, full records via binary search over large domains. - Elasticsearch/OpenSearch (DLS scoring). We exploit scoring and prefix-expansion side-channels to recover indexed terms from documents. In some cases, we can extract $n$-grams in the corpus to recover approximate text. Our results show that FGAC side-channels must be evaluated in the presence of rich predicates, which can turn membership tests into scalable reconstruction of high-entropy records.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-12T07:11:18Z",
+  "updated": "2026-08-12T07:11:18Z",
+  "doi": null,
+  "journal_ref": "Proceedings of the 35th USENIX Security Symposium (2026), 3753-3772",
+  "comments": "21 pages, 5 figures, 6 tables. Full version of https://www.usenix.org/conference/usenixsecurity26/presentation/espiritu",
+  "abs_url": "https://arxiv.org/abs/2608.11730v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.11730v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.11730v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.10319v1",
+  "arxiv_id_base": "2612.10319",
+  "version": 1,
+  "title": "Who Chooses Post-Quantum? Hybrid Key Exchange on Inbound SMTP",
+  "authors": [
+    "Md. Sultanul Arifin",
+    "Taejoong Chung"
+  ],
+  "abstract": "Hybrid post-quantum key exchange (X25519MLKEM768) protects an SMTP hop against a passive adversary who records it now and decrypts it later, but only when the TLS handshake on that hop ends on it. Whether it does depends on the receiving server and the sender's offer; support counts do not tell who chooses. In this paper, we scan IPv4 mail-exchanger endpoints in 2026 and send ClientHellos that differ only in group order and key shares to every supporting endpoint. Support grew more than fivefold, half the gain from three fleets. Under a hybrid-first default offer, 8.93% of TLS 1.3 endpoints chose the hybrid, almost exactly the supporters. In our paired run, 73.5% of supporting IPs preferred the hybrid whatever the client's order, mostly requesting it by HelloRetryRequest; 24.3% followed the client. Policy follows the TLS library; by fleet the split is about even, since most client-order fleets are single Stalwart servers; by domain, 99.24% of those behind supporting servers are behind preferring ones. The server thus decides for senders that omit the hybrid key share: the default Postfix 3.11 offer, hybrid first with only an X25519 share, obtains it at 8.67% of TLS 1.3 endpoints, always after an extra round trip.",
+  "categories": [
+    "cs.NI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.NI",
+  "published": "2026-12-07T04:33:10Z",
+  "updated": "2026-12-07T04:33:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 4 figures, 5 tables",
+  "abs_url": "https://arxiv.org/abs/2612.10319v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.10319v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.10319v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:47Z",
+  "is_verified": "not_verified_yet"
+}

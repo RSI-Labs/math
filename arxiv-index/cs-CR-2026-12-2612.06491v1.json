@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.06491v1",
+  "arxiv_id_base": "2612.06491",
+  "version": 1,
+  "title": "Retrofitting CHERI Pure-Capability Hardware Security to Legacy x86-64 Binaries",
+  "authors": [
+    "Po-An Chen",
+    "Michael Franz"
+  ],
+  "abstract": "Much of the world's critical infrastructure runs on legacy software binaries that can no longer be properly maintained, and until a replacement is built, these systems remain exposed to exploitation even when known bugs are present. We present Xstacy, the first system that retrofits security to legacy binaries by cross-compiling them to an instruction set architecture with native hardware support for spatial and temporal memory safety. Xstacy takes legacy x86-64 ELF binaries and cross-compiles them to CHERI-RISC-V and Arm Morello. Memory bugs in the original program are preserved, but the protections of the target hardware trap or contain their exploitation. Porting software onto CHERI has typically required source-level programmer decisions to explicitly deploy memory capability constructs. Our approach instead uses a target-agnostic capability-recovery method that operates at the LLVM IR level and is compatible with stock CHERI LLVM backends. Xstacy uses this technique on LLVM IR that was recovered by binary lifting, but the general approach may also be beneficial when source code is available. Our prototype retrofits hardware-protected memory capabilities to stripped x86-64 binaries at a 2.39x geomean runtime overhead over the underlying recompilation framework on physical CHERI Arm Morello hardware, offering a viable \"drop-in\" path for vulnerable legacy binaries until a full replacement exists. We address three questions: (1) Is it feasible to translate unsafe memory operations into hardware-protected pure-capability CHERI semantics? (2) What information must be recovered, and how? (3) What gap remains between automatically created capabilities and programmer-specified source-level constructs?",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-03T20:07:54Z",
+  "updated": "2026-12-03T20:07:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 6 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2612.06491v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.06491v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.06491v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

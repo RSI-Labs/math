@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.04860v1",
+  "arxiv_id_base": "2610.04860",
+  "version": 1,
+  "title": "Invisible Ink, Visible Lies: How Production Watermarking Causes LLMs to Hallucinate",
+  "authors": [
+    "Haocheng Ye",
+    "Aoting Hu",
+    "Xinwei Zhang",
+    "Xunzhu Tang",
+    "Shuchao Pang",
+    "Jason Xue"
+  ],
+  "abstract": "Text watermarking helps identify AI-generated content, but its effect on factual reliability remains underexplored. In this paper, we study watermarking hallucination: factual errors induced or amplified by watermarking even when the required evidence is present in the context and the unwatermarked model can answer correctly. Using a controlled retrieval-augmented generation setting, we compare unwatermarked and watermarked generations under the same context, query, and decoding configuration, and quantify their factual accuracy decrease. Across six representative watermarking methods, including KGW, SWEET, DiPmark, GumbelSoft, Gumbel-Max, and SynthID watermarking, we consistently observe watermark-induced hallucination. Watermarked outputs can remain fluent while introducing factual errors. We attribute this failure mode to two mechanisms: (1) token perturbations in the current-step arising from method-specific reweighting or keyed sampling, and (2) prefix-induced attention drift, which accumulates through autoregressive decoding and weakens later attention to the factual context. Motivated by this analysis, we propose two plug-in interventions at the token and attention levels that can be integrated into existing watermarking methods to improve factuality. At a matched TPR of 0.90 at 1% FPR, combining the two interventions reduces factual errors by approximately 90% relative to watermark-only decoding while preserving fluency and comparable decoding efficiency. Overall, this work highlights factuality as a first-class criterion in watermark evaluation, alongside detectability and robustness, and calls for careful factuality validation before deploying watermarks in fact-critical applications.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T02:02:08Z",
+  "updated": "2026-10-04T02:02:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2610.04860v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.04860v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.04860v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

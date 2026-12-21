@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.18118v1",
+  "arxiv_id_base": "2612.18118",
+  "version": 1,
+  "title": "PQ-DNS over QUIC: An Empirical Analysis",
+  "authors": [
+    "Fokke Heikamp",
+    "Syed W. Shah",
+    "Je Sen Teh",
+    "Zubair Baig",
+    "Robin Doss",
+    "Dongxi Liu",
+    "Warren Armstrong"
+  ],
+  "abstract": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we investigate DNS over QUIC (DoQ) as a solution for the post-quantum era. To do this, we built a custom testbed with QUIC support while ensuring a quantum-safe state. We then deployed our testbed on AWS across different geographic locations, simulating a real-world DNS infrastructure, and conducted comprehensive data collection and analysis under different settings and modes. Our investigation shows that DoQ with 0-RTT offers benefits over standard DNS with TCP fallback and leads to 43-57\\% faster resolution when hybrid signatures are used in DNSSEC. Similarly, with UDP-DoQ, the resolution time with hybrid signatures stays within 4 - 5 ms of what was observed with classical signatures or vanilla DNS (i.e., without DNSSEC). This demonstrates DoQ's efficacy for the post-quantum era in terms of resolution time. However, this advantage comes with CPU overhead that may be partly due to faster resolution over QUIC. Further investigation is needed to pinpoint the exact cause and devise an appropriate remedy for optimising the CPU usage.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-11T08:00:20Z",
+  "updated": "2026-12-11T08:00:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2612.18118v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18118v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.18118v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

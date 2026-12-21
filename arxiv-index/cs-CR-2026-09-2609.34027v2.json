@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.34027v2",
+  "arxiv_id_base": "2609.34027",
+  "version": 2,
+  "title": "PerceptFence: Content-Mediation Architecture and Deterministic Coverage for Screen-Share AI Assistants",
+  "authors": [
+    "Asmita Negi",
+    "Neeraj Kumar Singh Beshane"
+  ],
+  "abstract": "Live screen-share AI assistants observe raw screen and speech streams, but users have little runtime control over what an assistant may observe, retain, or disclose. Prompt-level privacy settings are insufficient because sensitive content enters through the capture stream. We present PerceptFence, a content-layer mediation architecture between capture, memory, and model responses, with a deterministic synthetic-fixture scaffold; the artifact omits live capture, category inference, authenticated re-consent, cross-session state, and an external model adapter. On 9,600 protocol-documented adversarial strings scored by a separately implemented exposure oracle, PerceptFence neutralises 0.828 of digit-PII payloads on the 5 seeds both systems run, versus 0.183 for Microsoft Presidio; outside that family Presidio leads 0.238 to 0.154, so the overall 0.398 to 0.260 comparison is only indicative. We then evaluate the path a deployed assistant uses: 480 synthetic developer-support screens rendered by Chrome, degraded, and read by OCR, with rules frozen before testing and three screen types held out. PerceptFence neutralises 889 of 968 OCR-surviving secrets and PII values (0.918; Wilson 95% 0.899-0.934) against 0.581 for Presidio and 0.179 for gitleaks, and 0.974 on the held-out screen types, at a measured cost of 0.763 task-token retention on those types. The contribution is a documented mediation architecture and an evaluation method with explicit coverage boundaries, not a claim of live deployment, formal privacy, novel redaction primitives, or general model robustness.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-27T23:44:04Z",
+  "updated": "2026-10-05T03:01:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 7 tables, 2 figures. Code, frozen protocol, and per-case results: https://github.com/asmitanegi/PerceptFence (release v0.4.0); archived software DOI 10.5281/zenodo.21289219",
+  "abs_url": "https://arxiv.org/abs/2609.34027v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.34027v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.34027v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:03Z",
+  "is_verified": "not_verified_yet"
+}

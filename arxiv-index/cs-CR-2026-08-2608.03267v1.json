@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.03267v1",
+  "arxiv_id_base": "2608.03267",
+  "version": 1,
+  "title": "FedGSA: Geometry-Consistent Subspace Aggregation for Differentially Private Federated LoRA",
+  "authors": [
+    "Lele Zheng",
+    "Ruijie Hu",
+    "Tao Zhang",
+    "Ke Cheng",
+    "Yulong Shen"
+  ],
+  "abstract": "Low-Rank Adaptation (LoRA) enables communication-efficient federated fine-tuning of pretrained language models. However, integrating differential privacy (DP) into federated LoRA remains challenging: independently perturbing and aggregating its two low-rank matrices can cause aggregation mismatch and the quadratic noise term. Existing methods mitigate these issues by freezing one low-rank matrix but still rely on Euclidean aggregation, which is basis-dependent and may distort the global update. To address this limitation, we propose FedGSA, a geometry-consistent aggregation framework for differentially private federated LoRA. FedGSA represents each privatized client update as a basis-invariant subspace on the Grassmann manifold. In each communication round, clients extract low-dimensional subspaces capturing dominant update directions and encode them as projection matrices. The server aggregates these representations to estimate a geometry-consistent global update subspace and reconstructs the global LoRA factors within it, reducing distortion caused by basis misalignment, privacy noise, and heterogeneous client updates. We prove that FedGSA incurs no additional privacy loss beyond client-side DP training and establish its convergence under standard assumptions. Experiments on four GLUE tasks and a language generation benchmark demonstrate consistent improvements across privacy budgets and degrees of data heterogeneity. In particular, FedGSA improves average accuracy over the strongest baseline by 2.17% and 2.27% under $ε=6$ and $ε=3$, respectively.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-04T07:39:40Z",
+  "updated": "2026-08-04T07:39:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.03267v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.03267v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.03267v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:40Z",
+  "is_verified": "not_verified_yet"
+}

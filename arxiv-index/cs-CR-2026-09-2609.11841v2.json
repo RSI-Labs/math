@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.11841v2",
+  "arxiv_id_base": "2609.11841",
+  "version": 2,
+  "title": "Atlas: Efficient Verifiable Semantic Search",
+  "authors": [
+    "Nikolay Avramov",
+    "Hidde Lycklama",
+    "Alexander Viand",
+    "Anwar Hithnawi"
+  ],
+  "abstract": "Semantic search is a core primitive of modern applications, powering recommender systems, web search, and retrieval-augmented generation for language models. However, since the client only sees the final result and never the full database, a provider may truncate search to cut cost, bias results, or otherwise deviate from the specified execution without detection. By cryptographically proving that results follow the algorithm over a committed index, we can avoid these issues. Realizing this efficiently is hard, as retrieval at scale relies on HNSW, a graph-based algorithm whose data-dependent traversal maps poorly onto the fixed constraint systems of zero-knowledge proofs. Prior verifiable systems therefore target regular, cluster-based indices that are easier to encode, sacrificing the recall of graph-based search. We present Atlas, a system that lets a provider prove a query was answered correctly against its committed index without revealing the index. At its core is a new zero-knowledge proof for HNSW search, built on three techniques: preprocessing that shifts all database-dependent cost offline, so per-query proving scales with the traversal rather than the database; a restructuring of HNSW into a fixed-size-state procedure that we prove returns the same result; and a timestep-tagged batching that merges the per-step arguments of the entire traversal into one. Atlas is the first to demonstrate verifiable graph-based search at scale, proving a query in under a second on the SIFT1M benchmark and in 1.4 seconds at 100 million vectors, while maintaining the recall of plaintext HNSW and revealing nothing about the index beyond the result. In a RAG pipeline, Atlas' proven retrieval preserves end-to-end answer quality, and reaches higher quality at lower proving cost than all prior verifiable retrieval systems.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-10T17:30:39Z",
+  "updated": "2026-12-04T14:12:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages",
+  "abs_url": "https://arxiv.org/abs/2609.11841v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.11841v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.11841v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:45Z",
+  "is_verified": "not_verified_yet"
+}

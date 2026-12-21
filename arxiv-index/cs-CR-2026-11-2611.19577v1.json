@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.19577v1",
+  "arxiv_id_base": "2611.19577",
+  "version": 1,
+  "title": "ElevatorII: High-Performance Fully-Static Cross-ISA Binary Translation",
+  "authors": [
+    "Hongyu Chen",
+    "James McGowan",
+    "Michael Franz"
+  ],
+  "abstract": "The established method for running software compiled for one instruction-set architecture (ISA) on a different ISA is by emulation in conjunction with just-in-time (JIT) compilation. This requires run-time support on the target that needs to be trusted and whose compilation decisions are hard to predict or reconstruct. We present ElevatorII, a fully static, ahead-of-time cross-ISA binary-to-binary compiler from x86 to AArch64 that challenges the established consensus. Our approach eliminates the need for run-time support on the target, removes the hard to reproduce effects of dynamic compilation, and provides the capability to exhaustively test the actual binary that is eventually executed. Our approach combines superset disassembly with observation-guided path selection. Superset disassembly overcomes the code vs. data differentiation problem by creating a separate control flow path for every possible interpretation of every byte in the input binary. It guarantees that there is pre-translated code for every possible jump destination in the original text segment, even for computed jumps that are not statically decidable. Static and observation-guided path selection then creates additional optimized \"confirmed code paths\" that overlay the regular grid. On the 11 SPEC CPU 2026 Integer benchmarks that do not use C++ exceptions, ElevatorII runs at 2.5x native AArch64 time, on par with Box64, the fastest dynamic translator, and 5x faster than QEMU. It also translates binaries obfuscated with virtualization and branch functions, which no static disassembler can follow. Our approach trades execution performance for space: our output code is 51x the size of code compiled from source. We alleviate this by separating cold code to a .text.unlikely ELF section: only 2-3% hot code winds up in the main ELF section, while the rest will likely never be loaded into memory.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-14T19:12:28Z",
+  "updated": "2026-11-14T19:12:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.19577v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.19577v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.19577v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:00Z",
+  "is_verified": "not_verified_yet"
+}

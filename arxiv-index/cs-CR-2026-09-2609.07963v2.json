@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.07963v2",
+  "arxiv_id_base": "2609.07963",
+  "version": 2,
+  "title": "Guppy: Efficient Light Clients via Recursive Zero-Knowledge Proofs",
+  "authors": [
+    "George Danezis",
+    "Deepak Maram",
+    "Arnab Roy",
+    "Alberto Sonnino",
+    "Karl Wüst"
+  ],
+  "abstract": "Traditional light clients rely on validators committing to the entire blockchain state at every block via a state commitment such as a Merkle tree, allowing clients to verify facts using short proofs. However, maintaining large and ever-growing state trees imposes a significant burden on validators and lies on the critical path of block production. As a result, many modern high-throughput chains avoid this approach altogether. This work asks whether efficient inclusion proofs can be supported without requiring validators to maintain full state commitments. We present Guppy, a protocol that achieves this by having validators commit to just the state updates. An off-chain, untrusted service, secured by recursive Zero-Knowledge Proofs (ZKPs), then maintains a verifiable Merkle tree over the full state. This design keeps validator overhead negligible and does not increase the asymptotic complexity of block construction. Our design rests on two key technical ideas. First, a hash-chain commitment moves validator signature verification out of the ZK circuit, keeping the proving circuit efficient. Second, we design a parallel recursive proving pipeline that leverages cheap recursion in modern ZKPs to ensure latency grows only logarithmically with throughput. Our Plonky2-based implementation demonstrates that Guppy can maintain a Merkle tree of size 2^30 while processing thousands of updates per second, adding only 2-4 s of latency.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-07T20:41:39Z",
+  "updated": "2026-09-23T16:21:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.07963v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.07963v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.07963v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

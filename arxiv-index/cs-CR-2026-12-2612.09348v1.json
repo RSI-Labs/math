@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.09348v1",
+  "arxiv_id_base": "2612.09348",
+  "version": 1,
+  "title": "Learning to Inherit: Distillation-Resilient Watermarking for Text-to-Image Diffusion Models",
+  "authors": [
+    "Yaopeng Wang",
+    "Huiyu Xu",
+    "Zhibo Wang",
+    "Xiujin Liu",
+    "Zhichao Li",
+    "Jiacheng Du",
+    "Qiu Wang",
+    "Kui Ren"
+  ],
+  "abstract": "Text-to-image (T2I) diffusion models are increasingly accelerated through knowledge distillation, which transfers the generative capability of a multi-step teacher model to an efficient student with substantially fewer sampling steps. However, this capability transfer also enables adversaries to derive unauthorized models from protected checkpoints, posing a growing intellectual property risk. While model watermarking provides a practical means of tracing such unauthorized derivatives, existing approaches typically encode ownership evidence as trigger-dependent behaviors or signals attached to individual generations. Such ownership evidence can be substantially weakened after diffusion distillation because these designs do not explicitly account for which watermark properties are preserved during teacher--student transfer. We analyze diffusion distillation from a distributional perspective and identify that watermark properties consistently manifested in the teacher's regular generation behavior repeatedly participate in teacher--student alignment and are therefore more likely to be inherited by the student. Based on this insight, we propose Hereditary Distributional Watermarking (HDW), which embeds a weak frequency-domain statistical property into regular generation for inheritance and amplifies the same property under a private trigger for ownership verification. HDW further aggregates the inherited statistical evidence across multiple generations to enable reliable verification despite post-distillation signal attenuation and sampling variability. Extensive experiments across representative diffusion distillation methods demonstrate that HDW enables reliable post-distillation ownership verification, achieving AUCs of 0.95 and 0.94 on DMD2 and PD, respectively, while preserving generation quality and remaining robust to common image perturbations.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-06T03:18:13Z",
+  "updated": "2026-12-06T03:18:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.09348v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09348v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09348v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

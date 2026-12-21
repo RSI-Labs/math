@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.10684v2",
+  "arxiv_id_base": "2611.10684",
+  "version": 2,
+  "title": "Audit Before You Merge: Provenance, Probing, and Continual LoRA Composition",
+  "authors": [
+    "Lenny Aharon",
+    "Neta Glazer",
+    "Lior Aharon"
+  ],
+  "abstract": "Post-hoc merging of public LoRA adapters is an attractive gradient-free path to continual adaptation, but reliable measurement of catastrophic forgetting in this setting depends on infrastructure that prior work has not addressed. We treat each adapter merge as a sequential task in a continual-learning setting, with the instruction-tuned base model's capabilities as Task 0, and study forgetting on Llama-3.1-8B-Instruct. Public adapter hubs contain modules that fail basic provenance checks: silent base-version mismatches and near-zero delta norms whose inclusion inflates measured interference by ~10pp. We propose a two-check audit (base-model match, non-trivial delta norm) and a leakage-free probing protocol as preconditions for any forgetting study in this setting. On an audited 4-adapter set, naive merging causes -10.5pp on GSM8K and -18.3pp on HumanEval, while Task Arithmetic at lambda=0.5 sits within a standard error of the unmerged baseline. A coordinate search including negative coefficients identifies the math adapter as probe-optimal at lambda=-0.5, outside the reach of positive-only mergers, suggesting forgetting has structure that negation-aware merging may exploit. The same protocol replicates on Mistral-7B-Instruct-v0.3, where 2 of 4 candidate adapters fail the audit and the audited merge reproduces the same merge-method ranking on GSM8K, supporting that our findings are not Llama-specific.",
+  "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-11-07T12:08:10Z",
+  "updated": "2026-11-19T21:34:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 4 figures, 17 tables. ICML 2026 Workshop on Continual Adaptation at Scale (CATS). Code: https://github.com/LennyAharon/audit_continual_learning v2: corrected references",
+  "abs_url": "https://arxiv.org/abs/2611.10684v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.10684v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.10684v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T11:06:55Z",
+  "is_verified": "not_verified_yet"
+}

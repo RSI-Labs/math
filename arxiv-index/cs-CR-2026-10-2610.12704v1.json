@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.12704v1",
+  "arxiv_id_base": "2610.12704",
+  "version": 1,
+  "title": "PVBRF-ID: Private, Verifiable and Byzantine-Robust Federated Intrusion Detection for Oilfield Enterprise Networks",
+  "authors": [
+    "Mustafa S. Aljumaily",
+    "Ali Ataeemh Allami",
+    "Mustafa N. Mnati",
+    "Nawar S. Alseelawi",
+    "Shahab Abdulla"
+  ],
+  "abstract": "Federated learning allows dispersed oilfield sites to train a shared intrusion detector without pooling network traffic, yet its aggregation step forces a choice between privacy and robustness. Byzantine-robust rules must read each update in the clear, whereas secure aggregation hides updates from the checks that detect poisoning. We present PVBRF-ID, a two-server protocol in which sites secret-share their updates and the servers jointly test each update's norm and its cosine similarity to a reference computed on a small clean root set, revealing one accept bit per site. Commitments, Merkle roots and a homomorphic audit make the inclusion of accepted updates publicly verifiable. On a 15-class Edge-IIoTset task with ten sites holding differently distributed data and ten random seeds, PVBRF-ID matched FedAvg on clean data (macro-F1 0.708 vs. 0.706) and withstood sign-flip attacks (0.696 vs. 0.091). Against an adaptive attacker controlling 30% of sites, PVBRF-ID with secure clipping reached 0.641, whereas FedAvg fell to 0.046; plaintext multi-Krum remained higher by 0.052. An update-inference attacker recovered each site's class mix from plaintext updates (Spearman correlation 0.81) but not from one server's view. Backdoors passed the filter, and noise-based mitigation gave only heuristic protection. The implementation uses Python 3.13, NumPy 2.3, 30 rounds and 10 seeds.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-08T20:34:03Z",
+  "updated": "2026-10-08T20:34:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 5 figures, 5 tables, 3 supplementary tables. Simulation study on public Edge-IIoTset traffic; code and raw results: https://github.com/nawaralseelawi/pvbrf-id",
+  "abs_url": "https://arxiv.org/abs/2610.12704v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.12704v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.12704v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:21Z",
+  "is_verified": "not_verified_yet"
+}

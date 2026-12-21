@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.04026v1",
+  "arxiv_id_base": "2612.04026",
+  "version": 1,
+  "title": "Partial Parameter Recovery from Gemma-Style Architectures via Black-Box Queries: Identifiability and Limits",
+  "authors": [
+    "Ruijie Ma",
+    "Yi Chen",
+    "Hongbo Yu",
+    "Anyu Wang",
+    "Xiaoyun Wang"
+  ],
+  "abstract": "Open-weight models increasingly power proprietary AI services whose weights remain confidential behind inference APIs. Even under strictly \\emph{discrete token inputs} (excluding continuous internal-state oracles), public architecture enables partial parameter recovery through hosted APIs. We study black-box partial parameter recovery from nine reduced-scale Gemma-style prototypes and validate head recovery on the pretrained \\texttt{google/gemma-3-270m} checkpoint (\\(d=640, V=262{,}144\\)). Across all tested interfaces, the tied readout leaks vocabulary-head subspaces: Final-RMSNorm shrinks effective-head ambiguity to \\(O(d)\\); Gemma~2's pre-cap subspace remains recoverable through the soft cap, with pre-cap bias lowering error by \\(47\\text{--}15{,}840\\times\\) over tested post-cap estimators; and Gemma~3~270M recovery reaches \\(10^{-14}\\text{--}10^{-7}\\) on FP64, 8-decimal, and FP32 log probabilities despite \\(1{,}605\\times\\) gain spread, while BF16 disrupts blind raw-logit width detection yet retains \\(99.83\\%\\text{--}99.94\\%\\) held-out energy. Beyond the head, enhanced controls recover single-layer MatFormer channels (before multilayer masking) and \\(d=4\\) recurrent decay spectra, whereas discrete probes do not recover MoE hyperplanes and unknown basis frames block blind 4-bit snapping. Overall, these results show that black-box parameter identifiability depends jointly on the target parameter class, readout transform, and query interface.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-02T15:39:01Z",
+  "updated": "2026-12-02T15:39:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.04026v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.04026v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.04026v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

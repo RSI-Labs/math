@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.02861v1",
+  "arxiv_id_base": "2610.02861",
+  "version": 1,
+  "title": "Containing the Autonomous Operator: A Defense-in-Depth Framework and Reference Architecture for Securing AI Agents on Kubernetes",
+  "authors": [
+    "Simhadri Podala Narasimha"
+  ],
+  "abstract": "Large language model (LLM) agents are moving from chat interfaces into infrastructure operations, where they read telemetry, call tools, generate and execute code, and change the state of production Kubernetes clusters. This collapses a boundary that conventional cloud-native security assumes: the boundary between data and control. Content that an agent merely reads (a log line, a ticket, a tool description) can redirect what it does. This paper argues that the model must not be treated as a security boundary and that agent safety on Kubernetes is therefore an infrastructure problem: every guarantee must continue to hold under the assumption that the agent is fully compromised by prompt injection. We contribute (i) a threat model and ten-class threat taxonomy for agents operating on and within Kubernetes, aligned with emerging OWASP guidance for agentic applications; (ii) nine design principles, centered on complete mediation at the tool boundary and on breaking the combination of untrusted input, sensitive access, and external egress; (iii) a seven-layer defense-in-depth framework that maps each principle to native or widely adopted Kubernetes mechanisms: workload identity, RBAC and ValidatingAdmissionPolicy, gVisor/Kata sandboxing via the SIG Apps Agent Sandbox project, FQDN-aware egress policy, an agent/MCP gateway with policy-as-code over tool arguments, and eBPF runtime enforcement; (iv) a reference architecture with concrete policy artifacts and per-layer bindings for Amazon EKS, Azure Kubernetes Service, and Google Kubernetes Engine; and (v) a qualitative evaluation comprising a threat-control coverage matrix and four attack walkthroughs, with a proposed empirical methodology. We report no measured attack-success or overhead figures; instead we identify residual risks and the measurements needed to validate the framework.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-02T05:54:52Z",
+  "updated": "2026-10-02T05:54:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages, 2 figures, 4 tables, 6 listings",
+  "abs_url": "https://arxiv.org/abs/2610.02861v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.02861v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.02861v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

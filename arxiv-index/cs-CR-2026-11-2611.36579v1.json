@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.36579v1",
+  "arxiv_id_base": "2611.36579",
+  "version": 1,
+  "title": "A Principled Architecture-Level Error Model for Understanding, Evaluating, and Mitigating DRAM Read Disturbance",
+  "authors": [
+    "Haocong Luo",
+    "Zhaoqiang Bai",
+    "Ataberk Olgun",
+    "İsmail Emir Yüksel",
+    "Nisa Bostanci",
+    "Jikun Wang",
+    "Maria Makeenkova",
+    "Onur Mutlu"
+  ],
+  "abstract": "DRAM read disturbance (e.g., RowHammer and RowPress) is a fundamental DRAM security, reliability, and robustness issue that causes bitflips in unaccessed DRAM rows. Existing architecture-level error models oversimplify the sophisticated conditions (access patterns, timings, and data patterns) of read-disturbance bitflips, while existing device-level works do not directly provide a practical methodology for architecture- and system-level modeling. Our goal is to build an architecture-level DRAM read disturbance error model that 1) is principled on device-level error mechanisms, and 2) faithfully reproduces HC_first (the minimum aggressor row activation count to induce at least one bitflip) across access patterns and timings. Our key idea is to 1) represent a victim row with three distinct victim cell types susceptible to different device-level error mechanisms, and 2) model how each cell type responds to the opening and closing of its two adjacent wordlines (the neighboring wordline, NWL, and the passing wordline, PWL) using device-level mechanisms. We validate our model on 24 commercial DDR4 modules from five manufacturers and one HBM2 stack. For each module, we fit our model to 72 HC_first measurements and validate against 178 new measurements covering new victim rows and new access patterns and timings (including beyond the fitted range). Overall, 94.4% of predicted HC_first values agree with validation measurements (+/-15%, median error 5.4%), with similar accuracy on new rows (95.0%), new patterns/timings (94.7%), and HBM2 (93.8%). We demonstrate two use cases: 1) integrating our model with gem5 and Ramulator 2 to reproduce key RowPress bitflip characteristics of a real RowPress program in full-system simulation, and 2) guiding RowPress-aware read-disturbance mitigation design and configuration more accurately than prior models. We will open-source our model.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2026-11-26T19:04:06Z",
+  "updated": "2026-11-26T19:04:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.36579v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36579v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.36579v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:50Z",
+  "is_verified": "not_verified_yet"
+}

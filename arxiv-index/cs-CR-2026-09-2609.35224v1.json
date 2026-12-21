@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.35224v1",
+  "arxiv_id_base": "2609.35224",
+  "version": 1,
+  "title": "TANGO: Watermarking Masked Diffusion Language Models in Token Pairs",
+  "authors": [
+    "Kasra Arabi",
+    "Nir Weinberger",
+    "Micah Goldblum",
+    "Niv Cohen"
+  ],
+  "abstract": "Masked-diffusion language models fill in masked positions in parallel and in no fixed order. Most practical text watermarks assume left-to-right generation. They key each token to the tokens before it, and in a diffusion model those tokens may still be masked. A fixed green list needs no such context, but it favors the same tokens at every position, so these tokens appear more often in watermarked text. An attacker who compares token frequencies in watermarked and unwatermarked text can recover the list and forge text that the provider's own detector accepts. We present TANGO, a watermark for masked-diffusion language models that keys each new token to a nearby token that is already unmasked. A secret key splits the vocabulary into color classes, and TANGO biases the new token toward a color determined by the key and the nearby token's color. The watermark is therefore embedded in pairs of tokens. Because the favored color changes from position to position, token frequencies stay much closer to those of unwatermarked text than under a fixed green list. Detection needs only the text and the key, and it does not assume any unmasking order. On two masked-diffusion models, TANGO detects nearly all unedited watermarked texts and most edited ones, and frequency attacks that forge the fixed green list fail against it.",
+  "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-09-28T14:08:33Z",
+  "updated": "2026-09-28T14:08:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.35224v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.35224v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.35224v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

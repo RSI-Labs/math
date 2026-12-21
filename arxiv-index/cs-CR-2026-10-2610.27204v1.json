@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.27204v1",
+  "arxiv_id_base": "2610.27204",
+  "version": 1,
+  "title": "A Combined Streaming FPGA Architecture for Client-Side CKKS Encoding and Encryption",
+  "authors": [
+    "Joseph Kurina",
+    "Bogdan Pasca",
+    "Suleyman Demirsoy",
+    "Sunwoong Kim"
+  ],
+  "abstract": "Homomorphic encryption allows a computing service to process encrypted data, but the client must first encode and encrypt its inputs. Sharing hardware between floating-point encoding and modular encryption reduces area but requires those transform roles to execute at different times. We present a streaming FPGA architecture for CKKS encoding and encryption that computes the shared floating-point encoding transform once and performs the integer transforms for six residue moduli in parallel. Dedicated transform pipelines exchange intermediate results on chip rather than through off-chip memory. DSP Builder generates the transform RTL, and Altera HLS IP Gen compiler compiles the surrounding SYCL pipeline into IP integrated with DMA and control logic in an accelerator functional unit. At polynomial degree N = 8192, the Altera Agilex 7 implementation delivers 5,143 complete ciphertexts per second at 471 MHz. One SEAL-Embedded CPU worker on the same workstation delivers 113 ciphertexts per second for real-valued inputs using all 4,096 slots. Measurements cover prepared-input computation through complete ciphertext construction, including FPGA submission and output delivery.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-19T19:38:29Z",
+  "updated": "2026-10-19T19:38:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to the International Conference on Field Programmable Technology (FPT) 2026",
+  "abs_url": "https://arxiv.org/abs/2610.27204v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.27204v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.27204v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:33Z",
+  "is_verified": "not_verified_yet"
+}

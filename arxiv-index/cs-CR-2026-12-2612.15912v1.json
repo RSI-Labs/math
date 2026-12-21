@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.15912v1",
+  "arxiv_id_base": "2612.15912",
+  "version": 1,
+  "title": "FerroLens: Detecting Flawed Safety Comments and Resulting Soundness Bugs in Rust-for-Linux",
+  "authors": [
+    "Priya Govindasamy",
+    "Dylan Zueck",
+    "Yuan Tan",
+    "Joseph Bursey",
+    "Brian Kyle Le",
+    "Ardalan Amiri Sani",
+    "Chengyu Song",
+    "Zhiyun Qian"
+  ],
+  "abstract": "The Rust language's type system and ownership model guarantee memory safety, eliminating many classes of bugs at compile time. As a result, Rust is being adopted in critical system software, including the Linux kernel, which now supports writing kernel modules and drivers in Rust, under the name Rust-for-Linux (R4L). Unfortunately, the aforementioned guarantees only apply to safe Rust code. However, safe Rust restricts certain operations that are necessary in the kernel, such as managing raw pointers and interacting with C code. As a result, in the Linux kernel, unsafe Rust code is used heavily for these operations. Since the compiler cannot guarantee the soundness of such code, developers are required to write down their reasoning for why the code is sound in the form of safety comments. Unfortunately, as we will show, developers make mistakes in their reasoning, resulting in flawed safety comments, which can result in soundness bugs. In this paper, we introduce a tool named FerroLens, which searches R4L's codebase for flawed safety comments as well as soundness bugs that can result from them. FerroLens has already found 391 flawed comments. Additionally, it has helped us detect 26 soundness bugs in the kernel.",
+  "categories": [
+    "cs.CR",
+    "cs.OS",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-09T23:50:35Z",
+  "updated": "2026-12-09T23:50:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages main text, 2 pages references, 3 pages appendix, 3 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2612.15912v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.15912v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.15912v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

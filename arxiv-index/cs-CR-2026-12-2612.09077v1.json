@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.09077v1",
+  "arxiv_id_base": "2612.09077",
+  "version": 1,
+  "title": "Friction Control for Risk-Based Authentication: The Price of the Guarantee in Poisoned Events",
+  "authors": [
+    "Zablon Ombiro"
+  ],
+  "abstract": "Risk-based authentication challenges a login only when it looks risky. Operators budget for the share of legitimate logins challenged (friction), but a fixed threshold does not hold it when behaviour drifts. Online conformal methods hold it for any score sequence; we ask what that costs in security. On a 1.1% sample of a public login data set, adaptive conformal inference (ACI) held friction at 4.95 to 5.01% against a 5% target, but random challenges gave 5.05%, so friction on target is no evidence of security. The guarantee has a price in poisoned events: a rule that holds friction must raise its threshold after challenged logins that prove legitimate, and an adversary with a few accounts can supply them. The number of events needed is about $α$ times the memory of the rule: 11 for ACI, 25 for a 500-score rolling window and 90 to 468 for monthly recalibration at $α$ = 0.05. With 25 poisoned logins drawn from real account histories, next-day detection of a geo-targeted attacker fell from 0.89 to 0.16 for ACI, and ordinary logins from many accounts raised friction from 5.3% to 18%. We describe bounded adaptive step-up (BAS), an anti-windup version of ACI with a per-account cap and an audit identity; under the same attack it kept detection at 0.74 at friction 4.29 to 4.57%, but it does not help against an adversary with many accounts. The attacks are simulated; no real attack traffic was available. The guarantee is a control loop needing anti-windup and audit, not a certificate.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-05T17:49:45Z",
+  "updated": "2026-12-05T17:49:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "26 pages, 4 figures. Code and results: https://github.com/IncognitoGK9/risk-based-authentication-friction-control",
+  "abs_url": "https://arxiv.org/abs/2612.09077v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.09077v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09077v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

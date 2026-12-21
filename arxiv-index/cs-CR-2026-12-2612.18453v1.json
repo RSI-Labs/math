@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.18453v1",
+  "arxiv_id_base": "2612.18453",
+  "version": 1,
+  "title": "Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs",
+  "authors": [
+    "Manuel Herrador"
+  ],
+  "abstract": "VPNs are among the most widely used privacy tools, yet they move trust rather than remove it: a commercial provider sees its customers' destinations and identity, and mesh VPNs depend on a coordination server that registers every device, distributes its keys and learns its addresses and online times. Providers now add post-quantum key exchange against \"harvest now, decrypt later\", but the trust model stays. We present PQP2P, a personal VPN between a user's own devices that needs no account, provider or coordination server. Two devices pair once through a 558-byte encrypted file on any untrusted web space, or a pasted code; the pairing transcript yields the first pre-shared key. The devices then traverse NATs on one UDP port, fall back to the user's own relay only when no direct path exists, and run unmodified WireGuard whose pre-shared key is replaced every two minutes by a hybrid ML-KEM-768/X25519 exchange in the tunnel's own socket, so the post-quantum exchange follows hole-punched and relayed paths alike. The tunnel starts only after the first exchange and fails closed when the key stops refreshing. A commit-reveal safety number bounds a man-in-the-middle's success to $10^{-6}$, opt-in remembered devices reconnect without codes, and the user's own server can be the exit, with IPv6 and (except on macOS) DNS leak protection. We evaluate PQP2P in a NAT laboratory, on six platforms and on real devices and networks, measure its costs (0.5 ms of CPU and 2.6 kB per rekeying), and report a NAT failure mode in which the order of the first probes decides whether a direct path exists.",
+  "categories": [
+    "cs.CR",
+    "cs.CY",
+    "cs.NI",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-11T12:51:53Z",
+  "updated": "2026-12-11T12:51:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 2 figures, 7 tables",
+  "abs_url": "https://arxiv.org/abs/2612.18453v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.18453v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.18453v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

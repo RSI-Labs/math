@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.10315v2",
+  "arxiv_id_base": "2607.10315",
+  "version": 2,
+  "title": "Understanding Implicit Trust Errors in Core Carrier Networks through Multi-Agent Flaw Discovery and Analysis",
+  "authors": [
+    "Ziyu Lin",
+    "Ziting Wang",
+    "Xinfeng Li",
+    "Wei Dong",
+    "XiaoFeng Wang"
+  ],
+  "abstract": "Cellular core networks (CNs) are critical infrastructure, yet their internal security model has historically relied on physical isolation: interfaces between core components often operate within an assumed trust zone. As CNs transition to cloud-native deployments, this assumption weakens, expanding the attack surface and enabling external adversaries to reach previously internal interfaces. From a root-cause analysis of security flaws reported in GitHub issues for opensource CN implementations, we found a recurring pattern of blind trust among CN components. Components may omit syntactic validation, fail to enforce semantic invariants, or allocate resources without checking availability. Once internal interfaces become reachable, these weaknesses can lead to severe impacts such as denial of service and session hijacking. We call these vulnerabilities implicit trust errors (iTrue). To detect iTrues and understand their security impacts, we designed iFinder, an LLM-driven multi-agent system that summarizes known flaws, distills them into detection patterns, and applies them to discover new iTrues in CN implementations. To suppress hallucinations produced by large language models (LLMs), we built an innovative strategy that crosschecks both 3GPP specifications and CN code to capture existing protection missed by the agents. Further, we developed a technique that uses LLMs to generate proof-of-concept (PoC) exploits for potential iTrues and iteratively refine the PoCs by automatically executing them against CN implementations and analyzing results. Running iFinder on seven prominent open-source CN implementations, we discovered 84 previously unknown vulnerabilities. Among them, 83 have already been confirmed and 81 have been assigned CVEs. Importantly, a session-hijacking flaw has been confirmed on real-world commercial 5G core networks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-11T13:42:48Z",
+  "updated": "2026-09-28T14:12:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published in the Proceedings of the 35th USENIX Security Symposium (USENIX Security 2026). This is the final version",
+  "abs_url": "https://arxiv.org/abs/2607.10315v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.10315v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.10315v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:48Z",
+  "is_verified": "not_verified_yet"
+}

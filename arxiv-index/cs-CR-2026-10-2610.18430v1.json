@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.18430v1",
+  "arxiv_id_base": "2610.18430",
+  "version": 1,
+  "title": "FedGraph: Defending Federated Large Language Model Fine-Tuning Against Backdoor Attacks via Graph-Based Aggregation",
+  "authors": [
+    "Xi Chen",
+    "Chunyi Zhou",
+    "Rui Zeng",
+    "Xiaogang Xu",
+    "Zhe Liu",
+    "Shouling Ji"
+  ],
+  "abstract": "Federated fine-tuning of large language models (LLMs) allows multiple clients to collaboratively adapt models without sharing raw data, offering strong privacy benefits. However, this setting is highly vulnerable to backdoor attacks, in which malicious clients manipulate their updates to induce targeted behaviors while maintaining normal performance on benign inputs. In this work, we make a key observation specific to federated LLM fine-tuning: malicious clients tend to exhibit strong consistency in their model updates, whereas benign clients produce more diverse and dispersed updates. This structural difference is not well captured by existing defense methods, which typically rely on direct anomaly detection in high-dimensional parameter space and therefore struggle in the presence of entangled LLM updates. Motivated by this observation, we propose FedGraph, a graph-based aggregation framework that explicitly models relationships among client updates. By representing clients as nodes in a dynamically constructed graph and extracting structural features that characterize their relative positions and interactions, FedGraph derives compact client representations that effectively separate malicious and benign behaviors. These representations are then used to identify and suppress malicious contributions during aggregation. Extensive experiments demonstrate that FedGraph significantly improves backdoor defense. It consistently reduces attack success rates to below 10% while achieving high detection accuracy (95.5% on average) and a low false positive rate (2.33%), substantially outperforming existing federated learning defenses.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-13T14:08:49Z",
+  "updated": "2026-10-13T14:08:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the ICLR 2026 Workshop on Principled Design for Trustworthy AI. This is an author-owned preprint, not the official proceedings version",
+  "abs_url": "https://arxiv.org/abs/2610.18430v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.18430v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.18430v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:27Z",
+  "is_verified": "not_verified_yet"
+}

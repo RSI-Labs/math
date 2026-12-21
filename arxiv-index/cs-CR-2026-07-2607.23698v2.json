@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.23698v2",
+  "arxiv_id_base": "2607.23698",
+  "version": 2,
+  "title": "SMARM+: Analyzing and Enhancing Shuffled Measurements for Remote Attestation in Real-Time IoT Settings",
+  "authors": [
+    "Amarin Laohajirapan",
+    "Norrathep Rattanavipanon"
+  ],
+  "abstract": "Remote attestation (RA) is a lightweight security primitive for detecting software compromise on IoT devices. Traditional RA schemes require atomic, non-interruptible memory measurements, making them difficult to deploy alongside real-time workloads. SMARM addresses this limitation by measuring memory in a secret, shuffled block order, reducing the non-interruptibility period to the duration of a single block measurement. However, SMARM was originally designed for microkernel-based systems and has not been studied in RTOS-driven real-time environments. In this work, we present the first systematic study of SMARM in real-time RTOS-based setups. We implement SMARM on commodity ARM TrustZone-M hardware running FreeRTOS and Zephyr, and introduce the Frequency Accuracy Ratio (FAR) to quantify the extent to which attestation can coexist with real-time execution under varying workloads. Our evaluation shows that SMARM's real-time compatibility is highly sensitive to block size: large blocks significantly degrade real-time availability, while small blocks incur substantial secure-storage overhead, limiting deployability on memory-constrained devices. To address this limitation, we propose SMARM+, a family of enhanced SMARM variants consisting of SMARM+PRNG and SMARM+FPE. They are designed to reduce secure-storage requirements while preserving SMARM's security guarantees and real-time behavior. Our evaluation highlights the trade-off between secure-storage reduction, attestation runtime, and energy overhead, and provides guidance on selecting among SMARM, SMARM+PRNG, and SMARM+FPE for different deployment settings.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-26T14:46:54Z",
+  "updated": "2026-07-31T13:35:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to IEEE Access",
+  "abs_url": "https://arxiv.org/abs/2607.23698v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.23698v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.23698v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:06Z",
+  "is_verified": "not_verified_yet"
+}

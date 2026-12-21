@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.27971v1",
+  "arxiv_id_base": "2610.27971",
+  "version": 1,
+  "title": "Execution-Time Validation of Context-Carrying Action Intents in Industrial Cyber-Physical Systems",
+  "authors": [
+    "Luca D'Agati",
+    "Giuseppe Tricomi",
+    "Fabio Orazio Mirto",
+    "Giovanni Merlino"
+  ],
+  "abstract": "In industrial cells, commands from learned policies, operators and schedulers reach the controller after inference, confirmation and transport, and the plant may have changed meanwhile, for instance by an operator pause. Such a command is released, or takes effect, when it is no longer correct. We call this the execution gap and ask which component should make the last check, and against which version of which state. The Action Intent Schema (AIS) is a contract in which a producer states how long its decision stays valid and what it assumes. The runtime XAIR rechecks each intent before release, can commit its authorization atomically in the context store, and can release it as a version-conditional command, which the controller executes only if its version of the state is unchanged. In controlled ablations with declared ground truth on emulated and physical cells, OpenPLC and ARM and RISC-V boards, a check on a replica always left an unprotected interval: a pause written from a few to over 100ms after submission escaped it. Only a check in the scan of a software controller, either a controller-local interlock or the version-conditional command, closed the interval for the state that controller owns; only the version-conditional command also refused commands after a pause that had been undone. A global version revoked up to every valid command under unrelated updates. Versions scoped to what the intent reads, or to the truth of its predicates, did not; with continuous signals on the variables the intent reads, only the latter avoided false revocations, though it burdens the store as predicates accumulate. On one embedded-board core, XAIR validated 148-168 intents/s.",
+  "categories": [
+    "cs.PL",
+    "cs.CR",
+    "cs.DC",
+    "eess.SY"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-10-20T10:16:08Z",
+  "updated": "2026-10-20T10:16:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "46 pages, 6 figures, 11 tables",
+  "abs_url": "https://arxiv.org/abs/2610.27971v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.27971v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.27971v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

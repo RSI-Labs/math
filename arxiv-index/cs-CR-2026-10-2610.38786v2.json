@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.38786v2",
+  "arxiv_id_base": "2610.38786",
+  "version": 2,
+  "title": "Adversarial Process Disturbances at a Deployable Alarm Budget: Detector Evaluation on a Simulator and a Real Plant",
+  "authors": [
+    "Benjamin Blakely"
+  ],
+  "abstract": "Industrial anomaly detection is evaluated largely on simulators, and recent work reports large drops, with unstable rankings, on real plant data. We ask whether that extends to the security case. We evaluate eleven detectors across classical, neural, dependency and causal families on a simulated chemical process and a sodium thermal-hydraulic facility: different processes sharing no equipment, but both continuous, at steady state, and perturbed only through temperature, pressure, flow and valve, never composition. Three conditions prior work does not cover: disturbances authored against a threat model rather than native faults; one construction applied to both processes; and detection read at a declared false-alarm budget. The drop persists throughout. The simulator panel looks deployable, neural matching classical; on plant telemetry detection collapses and the neural family trails, a gap that in-sample thresholds likely understate. Which detector wins transfers between the two processes; how often it fires does not. Two results hold on both. Sequential valve manipulation defeats the whole panel: at tier 2 no detector flags more than 0.17 of its perturbed samples, against 0.89 or better for most disturbances. And the plant's collapse is not merely that its disturbances are weaker, though they are by about twelvefold; matched on measured strength, the plant is never the better detected.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-28T19:56:24Z",
+  "updated": "2026-11-18T15:03:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: results regenerated after defect fixes. Two defective disturbance generators removed (now nine disturbances on the plant, seven on the simulator). Autoencoder rerun after an attack-labelling fix. Cross-process rank comparison now uses the per-disturbance aggregation stated in the method; ranking correlation reported as a positive association. Cost, regime and alarm-budget claims narrowed",
+  "abs_url": "https://arxiv.org/abs/2610.38786v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.38786v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.38786v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T11:05:43Z",
+  "is_verified": "not_verified_yet"
+}

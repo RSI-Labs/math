@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.21537v1",
+  "arxiv_id_base": "2608.21537",
+  "version": 1,
+  "title": "Counterfactual, Per-Decision Bias Auditing for Automated Hiring: Localizing and Explaining Disparate Impact in Applicant Tracking Systems",
+  "authors": [
+    "Jay Barach"
+  ],
+  "abstract": "Automated applicant tracking systems increasingly decide who advances in hiring, and litigation and regulation now demand that those decisions be auditable. Existing tools sit at two extremes. Group fairness metrics such as the disparate impact ratio summarize a whole population but cannot say which individual decisions were unfair or why, while local explainers such as SHAP attribute a single prediction but are not connected to the legal standard by which hiring bias is judged. We present the AI Bias Firewall (AIBF), a method that audits an applicant tracking system one decision at a time. AIBF neutralizes a candidate's protected-attribute proxies, re-scores the decision, and measures the resulting counterfactual shift, which yields a signed per-decision bias in score points, a flag for decisions the protected attributes changed, and a plain-language explanation naming the responsible factors. We evaluate on two real public datasets, Adult and COMPAS, rather than on synthetic data. The per-decision counterfactual shift is faithful, aggregating to reproduce the known group level disparity, for example a mean shift of +7.5 points for the privileged group and -8.0 for the disadvantaged group on Adult, consistent with the measured statistical parity difference. AIBF identifies the decisions that protected attributes flipped with an area under the ROC curve of 0.963 on Adult, against 0.672 for a baseline that flags by group membership, and it identifies the harmed candidates so precisely that reviewing only five percent of decisions surfaces fifty-five percent of them, against six percent under group based review. We also report a limitation: correcting flagged decisions raises the disparate impact ratio substantially but not to legal parity, because features labeled as merit carry residual proxy correlation. AIBF is released under the Apache 2.0 license with code and experiments.",
+  "categories": [
+    "cs.CY",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CY",
+  "published": "2026-08-21T18:19:20Z",
+  "updated": "2026-08-21T18:19:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 5 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2608.21537v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.21537v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.21537v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

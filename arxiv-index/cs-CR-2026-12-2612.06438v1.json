@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.06438v1",
+  "arxiv_id_base": "2612.06438",
+  "version": 1,
+  "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+  "authors": [
+    "Jude Ramanan"
+  ],
+  "abstract": "It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is that the code's integrity check, which can identify modifications that push a message outside the codespace, helps protect the ML models from adversarial attacks. We show that this is not only false, but that the algebraic structure of the codes can in fact guide an adversary. We introduce the NullSpace attack, a class of adversarial perturbations generated from a modified Projected Gradient Descent (PGD) algorithm that preserves mathematical properties, such as lying in the null space of a parity-check matrix. This allows attackers to perform adversarial attacks while passing syndrome verification. We prove that any combination of static linear integrity functions, public or hidden, is vulnerable. To address this, we propose a defense which we call Adversarial-ML-Resistant Channel Coding (AMRCC), a keyed cryptographic interleaver leveraging a Fisher-Yates shuffle that sits between quantization and encoding. Security of the detector's decision reduces to its robustness to random bit flips and to pseudorandom function (PRF) indistinguishability. We empirically demonstrate the attack, defense, and key-randomized certified robustness on simulated satellite downlinks and low-Earth-orbit (LEO) federated learning constellations with experiments using NASA's SMAP/MSL models and datasets and ETSI standardized DVB-S2 LDPC codes. Against attackers who do not see the frame, results show that AMRCC reduces success at equal information weight from 100% to less than 5% on 46 of 50 evaluated anomaly-configuration cells with zero link-budget overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.IT",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-03T19:10:52Z",
+  "updated": "2026-12-03T19:10:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "40 pages, 2 tables, 1 algorithm",
+  "abs_url": "https://arxiv.org/abs/2612.06438v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.06438v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.06438v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:58Z",
+  "is_verified": "not_verified_yet"
+}

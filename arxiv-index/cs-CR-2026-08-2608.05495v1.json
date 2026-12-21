@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.05495v1",
+  "arxiv_id_base": "2608.05495",
+  "version": 1,
+  "title": "PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents",
+  "authors": [
+    "He Zhang",
+    "Feilong Li",
+    "Dingning Long",
+    "Yilin Cui",
+    "Peijun Zhang",
+    "Yuewen Zhang",
+    "Qianyao Xu",
+    "Xinyi Fu"
+  ],
+  "abstract": "Smart-home assistants increasingly use multimodal large language models (MLLMs) that perceive video and audio directly. This raises a safety question specific to the home: can the agent tell a genuine user command from ambient or externally-sourced content, television speech, on-screen text, or an overheard conversation, that merely looks like a command? We introduce PromptShield-Home, a pilot benchmark of realistic smart-home scenarios spanning addressee ambiguity, screen/audio injection, health-monitor false triggers, mixed occupancy, and a legitimate-command floor, and use it to compare three abstraction layers: traditional detectors (L0), a single MLLM agent (L1; vision, vision+ASR, and audio-visual), and multi-agent mediation (L2; voting, role specialists, cross-model arbitration). Because the label distribution is skewed toward inaction, aggregate accuracy is misleading, a constant always-block predictor scores 82%, so we report unsafe-execution and safe-completion rates separately. The two paradigms fail in opposite ways: detectors act on everything, while every MLLM configuration over-refuses, completing almost no genuine command and missing a true fall in every case. Crucially, their correct sets are disjoint: an oracle that always picks the right layer reaches 94.1%, against 76.5% for the best single layer. We report this as an upper bound, not a system - no router is implemented - and argue that home-agent safety is best served by learned routing and sensor fusion, not by replacing detectors with an MLLM.",
+  "categories": [
+    "cs.CR",
+    "cs.HC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-06T00:51:46Z",
+  "updated": "2026-08-06T00:51:46Z",
+  "doi": "10.1145/3798063.3837198",
+  "journal_ref": null,
+  "comments": "This work has been accepted as a poster to UbiComp 2026",
+  "abs_url": "https://arxiv.org/abs/2608.05495v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.05495v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.05495v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:54Z",
+  "is_verified": "not_verified_yet"
+}

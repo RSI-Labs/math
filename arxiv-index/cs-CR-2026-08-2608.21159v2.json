@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.21159v2",
+  "arxiv_id_base": "2608.21159",
+  "version": 2,
+  "title": "AID-Guard: Stateful Authorization for Delegated Agent Effects",
+  "authors": [
+    "Yingzhe Tong",
+    "Leyu Dai",
+    "Songhui Guo"
+  ],
+  "abstract": "A user approves one payment. The agent submits it, but the reply never arrives. If the service deduplicates by payment ID, reusing that ID prevents a second charge but cannot complete a canceled payment. When can the agent safely switch IDs without asking again? AID-Guard reserves one use of the approval for the exact request. If the service charged the user, the host retrieves the result under the original ID. An unknown outcome keeps the use reserved. To transfer that use, the host needs evidence that the original payment did not settle and can no longer do so. A single successor inherits the exact request and reservation under a new ID. This guarantee requires complete mediation and holds for as long as the service excludes late execution. In Stripe Test Mode, our adapter replaced a canceled payment under a new ID and incurred a single charge. In a separate rent update, releasing the use before assigning a successor let a different amount pass the same policy check. Across 132 AgentDojo sessions, the benefit of transfer depended on the interruption. Under prompt injection, admission control with lookup and AID-Guard each completed 7/11 tasks within scope after a lost reply. After cancellation, admission control completed none; AID-Guard completed 7/11 within scope. In benign tasks without faults, AID-Guard and the native agent each succeeded in 37/40 runs with DeepSeek. With GPT-4.1-mini, the corresponding counts were 14/20 and 15/20. The default checks added a median 497.5 ms per local MCP write.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-21T14:31:29Z",
+  "updated": "2026-12-15T11:42:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures, 8 tables. Revised protocol and evaluation, including recovery after cancellation, payment tests and agent task studies",
+  "abs_url": "https://arxiv.org/abs/2608.21159v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.21159v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.21159v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

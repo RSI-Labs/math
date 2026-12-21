@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.25731v1",
+  "arxiv_id_base": "2612.25731",
+  "version": 1,
+  "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+  "authors": [
+    "Yucheng Fu",
+    "Tianyao Gu",
+    "Andrew Krapivin",
+    "Rui Zhao",
+    "Tingfeng Lan",
+    "Hanshen Xiao",
+    "Elaine Shi",
+    "Tianhao Wang"
+  ],
+  "abstract": "Mixture-of-Experts (MoE) LLMs activate only a few experts for each token, so offloading the massive expert weights to CPU DRAM has become a standard practice. In confidential computing, however, this offloading incurs leakage beyond hardware protection: the host observes the input-dependent access traces to the expert weights, and recent works have used such leakage to extract private prompts and responses. We propose O-MoE, an oblivious inference framework for MoE models in heterogeneous CPU-GPU confidential computing. O-MoE centers on an oblivious routing kernel that performs byte-level indexing with SIMD vector instructions. The kernel is fused with the feed-forward computation, which consumes routed slices of expert weights in cache to minimize DRAM traffic. For decoding a single token, where loading all the experts into cache is costly, we adapt the square-root ORAM to read the experts directly without materializing a stash, reusing our routing kernel for reshuffling. We integrate O-MoE into SGLang and serve production MoE models of 80B-400B parameters, with the expert weights in an AMD SEV-SNP confidential VM and the attention weights in an NVIDIA H100 in confidential computing mode. Prefilling 1024 tokens takes 3.0-14.5 seconds, 2.7-44x faster than the SGLang implementation that accesses all experts and 59-113x faster than the state-of-the-art oblivious algorithm that materializes the activated experts in DRAM. Decoding takes 0.22-0.75 seconds for each forward pass, 2.0-3.8x faster than our fused routing and 57-107x faster than SONIC, the state-of-the-art ORAM for hardware enclaves.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T01:51:04Z",
+  "updated": "2026-12-16T01:51:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.25731v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.25731v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.25731v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

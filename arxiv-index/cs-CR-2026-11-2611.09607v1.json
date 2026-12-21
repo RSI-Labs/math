@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.09607v1",
+  "arxiv_id_base": "2611.09607",
+  "version": 1,
+  "title": "ReplayAudit: Auditing Outsourced LLM Fine-Tuning via Sealed Records and Selective Replay",
+  "authors": [
+    "Yihan Xia",
+    "Wenxin Xu",
+    "Taotao Wang"
+  ],
+  "abstract": "Auditing outsourced LLM fine-tuning requires checking an untrusted provider's training while controlling verification cost. Uniform sampling ignores training-time signals, while checking a suspicious record can require replaying several preceding steps. We present ReplayAudit, a telemetry-guided auditing system that seals training records before challenges and independently replays sampled intervals from sealed checkpoints. Loss changes and parameter-update norms guide stratified random sampling; replay determines whether the selected computation agrees with its records. We relate sampling probabilities to replay work and evaluate the system on real LoRA training. A 7B BF16 prototype rejects a false update-norm report during a random audit; targeted checks also reject false loss reports and skipped updates. We calibrate sampling budgets offline to at least a 90% probability of directly selecting an injected step. For two learning-rate deviation settings, executing these budgets on the same honest 1.5B trajectory reduces median complete-audit wall time by 49% and 67% relative to uniform sampling. When skipped updates evade the high-anomaly stratum, the corresponding audit instead costs 38% more. These results show how deviation capture and actual replay work jointly determine the cost of telemetry-guided auditing.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-06T15:32:00Z",
+  "updated": "2026-11-06T15:32:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "23 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2611.09607v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.09607v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.09607v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}

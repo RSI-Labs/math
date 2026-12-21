@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.03390v1",
+  "arxiv_id_base": "2612.03390",
+  "version": 1,
+  "title": "ACAT: Adaptive Cryptography with Audit Trails for Secure Unmanned Aerial Vehicle Communication",
+  "authors": [
+    "Shweta Sharma",
+    "Balachandra Pulavarthi",
+    "Challapalli Sri Sathya Dileep",
+    "Amit Shukla"
+  ],
+  "abstract": "Unmanned Aerial Vehicle (UAV) mission links rekey on a fixed schedule, whether the link is quiet or under attack. Driving key rotation from telemetry fixes this, but the decision policy then becomes a target in its own right. ACAT is a prototype adaptive key manager that keeps the two apart. A deterministic projection owns the mandatory actions (rekeying, replay handling). A LinUCB contextual bandit chooses only among the actions leaves open, and it never touches key material. The cryptographic core uses HKDF-derived epoch keys, AES-256-GCM-SIV, Bloom-filter replay screening and a one-way per-record audit-key ladder; its security arguments are stated as explicit games. Over seven seeded scenarios the constraint layer alone used 172 epoch rotations where always-rekey used 1{,}360, and none on benign cruise. On eight gradual-anomaly scenarios, constraints alone answered three of six attacks with no false positives; LinUCB answered all six at a cost of 107 false-positive actions. With weights frozen, a held-out regeneration keeps the same ordering (five of six against one). Detection stays at six of six across a 90-configuration sensitivity sweep. A closed-loop adversary that keeps telemetry below every hard threshold leaves risk unanswered on $137.5$ of 150 decisions under constraints alone and on none with the bandit. On a Jetson Orin Nano to laptop link within one pre-shared-key epoch, all 115 tag-corrupted frames were rejected, no clean frame was lost, median per-frame cost was 1.2~ms, and all four audit logs verified offline. None of the cryptographic guarantees rest on the learned component.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-02T08:25:57Z",
+  "updated": "2026-12-02T08:25:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages",
+  "abs_url": "https://arxiv.org/abs/2612.03390v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03390v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.03390v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

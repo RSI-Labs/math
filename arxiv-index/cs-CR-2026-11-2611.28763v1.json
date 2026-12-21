@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.28763v1",
+  "arxiv_id_base": "2611.28763",
+  "version": 1,
+  "title": "Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub",
+  "authors": [
+    "Gabi Nakibly",
+    "Zvika Babo"
+  ],
+  "abstract": "AI coding agents now triage issues, review pull requests and pick up tasks inside GitHub repositories, and to do so they read text that anyone with a GitHub account can write. This makes GitHub a prime surface for indirect prompt injection, in which instructions embedded in untrusted content steer a model that later processes it. Prior work has demonstrated such attacks against agents on GitHub in controlled settings, but how often they occur in practice, who deploys them, and for what purpose remain unknown. We present the first large-scale empirical study of AI-directed hidden text on GitHub. We analyzed roughly 145 million issues, pull requests, comments and README files, detected text that GitHub does not render to a human reader but that an agent receives in full, and filtered it with a two-stage LLM classification, a template provenance check and an exhaustive manual review. We identify 2,281 validated findings in issues, pull requests and comments (16 per million items), and AI-directed hidden text in the READMEs of 107 repositories. We find a heterogeneous ecosystem of four uses: attacks on other parties' agents, defensive text that restricts agents, content override that steers what they write, and first-party orchestration, in which projects coordinate their own agents through hidden markers. Attacks are rare (about one in 3.3 million items) but aimed at maintainers' own triage, review and CI agents. Orchestration accounts for two thirds of the findings in issues, pull requests and comments, grew fivefold in four months, and forms a control channel that anyone who can comment can imitate. Replayed offline against five models we tested, the attacks succeed against one small, fast model in 19% of cases, and against none once HTML comments are stripped. We release our detection tool and every finding.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-21T12:15:00Z",
+  "updated": "2026-11-21T12:15:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 6 figures, 17 tables. Data and detection tool: https://github.com/rdwr-gabin/github-ipi-in-the-wild",
+  "abs_url": "https://arxiv.org/abs/2611.28763v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.28763v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.28763v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

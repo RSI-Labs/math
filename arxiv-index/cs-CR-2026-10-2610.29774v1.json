@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.29774v1",
+  "arxiv_id_base": "2610.29774",
+  "version": 1,
+  "title": "Do Flow-Generation Tools Matter? Unsupervised Characterization of MQTT Traffic Across Public Datasets",
+  "authors": [
+    "Mohammed Rashed",
+    "Carlos García-Rubio",
+    "Celeste Campo"
+  ],
+  "abstract": "Message Queue Telemetry Transport (MQTT) is widely used in IoT environments due to its lightweight publish-subscribe design and suitability for resource-constrained networks. While current MQTT security studies mainly focus on detecting attacks and optimizing classification performance, this work takes a different perspective by presenting a cross-dataset, tool-aware characterization of MQTT traffic at the flow level. This perspective is motivated by the fact that flow-generation is tool-dependent: flows are not directly observed in packet captures, but are constructed through tool-specific decisions about packet grouping, flow termination, and feature export. Using packet captures from 4 public MQTT datasets, we generated over 380K flows with 3 open-access flow-generation tools: Zeek-flowmeter, Argus, and NTLFlowLyzer. We analyzed the tool-specific flows using K-means, DBSCAN, and HDBSCAN, with and without PCA-based dimensionality reduction. We measured clustering quality using 2 metrics: (1) Silhouette score to assess label-independent cluster compactness and separation, and (2) Adjusted Rand Index to measure agreement with available labels. Our results show that the choice of flow-generation tool affects the resulting flow population, feature-space structure, and clustering behavior. Zeek-flowmeter achieves the best performance in several settings, particularly with K-means and PCA reduction to 10 components. Yet, no single tool consistently dominates across all datasets, algorithms, and evaluation metrics. These findings show that flow-level MQTT analysis should treat the dataset, flow-generation tool, preprocessing choices, clustering algorithm, and evaluation metric as interconnected experimental factors.",
+  "categories": [
+    "cs.NI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.NI",
+  "published": "2026-10-21T14:05:22Z",
+  "updated": "2026-10-21T14:05:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2610.29774v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.29774v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.29774v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

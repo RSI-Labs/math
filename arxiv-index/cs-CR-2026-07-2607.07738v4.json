@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.07738v4",
+  "arxiv_id_base": "2607.07738",
+  "version": 4,
+  "title": "REFORGE: A Laboratory for Benchmarking LLM Reverse Engineering with Auditable Ground Truth",
+  "authors": [
+    "Nicolas Koller",
+    "Andreas U. Schmidt"
+  ],
+  "abstract": "LLMs are increasingly applied to reverse-engineering tasks, and recent threat-intelligence reporting shows them operating inside live offensive-security activities. Claims about their capability, however, outpace our ability to measure it. Existing benchmarks for LLM-assisted binary analysis treat the construction of function-level ground truth as a solved pre-processing step and report accuracy without disclosing how many functions were reliably evaluable. We argue that the principal obstacle to fair evaluation is the reliability of binary-to-source association. This paper presents Reforge, a provenance-tracked pipeline that constructs function-level ground truth from source through compilation, debug-information and syntactic extraction, alignment and decompilation, and that turns association uncertainty into an eight-gate confidence funnel with three tiers. On a controlled C micro-benchmark, high-confidence yield falls from 87.2% to 73.0% across optimization levels. Between -O0 and -O3, optimization removes more than a quarter of the evaluable functions selectively, so an unpaired comparison mixes a change in which functions are measured with a change in model performance; paired analysis over a stable, source-anchored key separates the two factors. A proof-of-concept evaluation of seven contemporary LLMs on function naming demonstrates the method. An exploratory transfer pilot on two open-source C++ programs built with MSVC shows that the method carries over to a new language and toolchain while its rules do not. As written, the pipeline aligned only about a third of each program's functions, and six measured fixes raised this to most of them. The share of high-confidence functions also turned out to depend strongly on counting rules. Together, the results argue for reverse-engineering benchmarks that report how their ground truth was built, alongside what was measured on it.",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-07-07T23:17:03Z",
+  "updated": "2026-12-07T13:41:58Z",
+  "doi": null,
+  "journal_ref": "v3 published as: Proceedings of the 23rd International Conference on Applied Computing 2026 (AC 2026), Lisbon, Portugal, 24-26 October 2026, IADIS Press, pp. 202-211, ISBN 978-989-8704-82-5",
+  "comments": "18 pages, 6 figures. Revised and extended version of the conference paper published in the proceedings of the 23rd International Conference on Applied Computing 2026 (AC 2026), Lisbon, 24-26 October 2026. Best Paper Award.Submitted to the IADIS International Journal Computer Science and Information Systems",
+  "abs_url": "https://arxiv.org/abs/2607.07738v4",
+  "pdf_url": "https://arxiv.org/pdf/2607.07738v4.pdf",
+  "html_url": "https://arxiv.org/abs/2607.07738v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:44Z",
+  "is_verified": "not_verified_yet"
+}

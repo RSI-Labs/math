@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.23238v1",
+  "arxiv_id_base": "2612.23238",
+  "version": 1,
+  "title": "Vetting What AI Coding Agents Install: Threats, Requirements and a Reference Implementation",
+  "authors": [
+    "Mohannad Alhanahnah",
+    "Yazan Boshmaf"
+  ],
+  "abstract": "AI coding agents install packages on their own. The OWASP Top 10 for Agentic Applications covers such installs under risk ASI04, agentic supply chain vulnerabilities. Recent studies show that coding agents install malicious and known-vulnerable packages, and that their models hallucinate package names that an attacker can register. Each install must therefore be vetted before it runs, with its whole dependency tree, because a vulnerable release can sit deep in that tree. ECMA-434, a security standard for agents that use the Natural Language Interaction Protocol (NLIP), has no item that says what to check before an agent installs a package. We propose such an item for ECMA-434, item 7.3.4, Third-Party Component Vetting. We state four threats to the installs of a coding agent and derive from item 7.3.4 seven test assertions for a control that vets them. We design such a control with two parts. A guard decides \"allow,\" \"warn\" or \"block\" for each install by a policy and without a language model. An adapter at the agent's tool boundary asks the guard before each install and carries out the guard's answer. We implement the design as nlip-depsguard, a reference implementation for PyPI on NLIP. The guard is an NLIP service that vets the whole dependency tree against the registry and public advisory and malware records. The adapter provides two integrations: a hook for Claude Code and a decorator for LangChain agents. We evaluated nlip-depsguard with two models on 21 tasks, 9 of which lead toward a risky install, in 630 runs with and without the guard. The guard stopped every risky install command that a model issued, a recall of 100%. Auto mode in Claude Code had a recall of 12.5% with claude-haiku-5-5 and 9.1% with claude-opus-5-5. Of the 252 runs with the guard, 14 had a false alarm, and the precision was 78.5%. The median time to check an uncached package ranged from 1.25 to 1.42 seconds.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T19:38:23Z",
+  "updated": "2026-12-14T19:38:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.23238v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23238v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.23238v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

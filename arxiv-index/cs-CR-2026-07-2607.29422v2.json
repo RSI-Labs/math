@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.29422v2",
+  "arxiv_id_base": "2607.29422",
+  "version": 2,
+  "title": "AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair",
+  "authors": [
+    "Michael Fu",
+    "Qiyue Mei",
+    "Patanamon Thongtanunam",
+    "Kla Tantithamthavorn"
+  ],
+  "abstract": "Automated vulnerability repair aims to reduce the time and effort required to patch security flaws from a vulnerability triage report. We investigate how three forms of program context support vulnerability diagnosis and patch generation: code-structure context capturing cross-file data flows and memory operation patterns, runtime-execution context revealing crash semantics and memory origins, and commit-history context tracing how the affected code evolved. We present AgenticRepair, an agentic vulnerability repair framework that integrates these contexts through multi-faceted program context engineering. AgenticRepair orchestrates three specialized LLM subagents to engineer the contexts, which are then provided to a dedicated repair subagent to guide patch synthesis. On 300 SEC-Bench instances, AgenticRepair achieves an 88.7% strict oracle pass rate, compared with 48.7% for the same-model Smolagents baseline. Our ablations show that removing any context facet reduces the strict oracle pass rate, with larger decreases from replacing the scaffold or using a less capable model. However, 219 instances (73.0%) pass both the oracle and available regression tests; among 30 patches sampled from this subset, an LLM-assisted audit with human review judged 20 (66.7%) correct. These results highlight that eliminating the reported sanitizer failure does not necessarily fix the underlying vulnerability or preserve intended program behavior. Nevertheless, these findings support multi-faceted program context engineering as a promising direction for generating plausible patches, while emphasizing the need for security and behavioral validation beyond the benchmark oracle.",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-07-31T13:42:51Z",
+  "updated": "2026-12-08T06:58:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Under Review at IEEE TSE",
+  "abs_url": "https://arxiv.org/abs/2607.29422v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.29422v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.29422v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:09Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.21982v1",
+  "arxiv_id_base": "2612.21982",
+  "version": 1,
+  "title": "GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention",
+  "authors": [
+    "Tobias Wienand",
+    "Anirban Chakraborty",
+    "Flavio Toffalini"
+  ],
+  "abstract": "Modern web browsers mitigate side-channel attacks by isolating resources and restricting timing precision on shared components. Prior work has shown that shared GPU resources can nonetheless be leveraged for browser-based side channels. However, existing approaches either suffer from a limited sampling rate or depend on microarchitectural assumptions that constrain their generality. In this work, we present GPUScope, a high-frequency probe built from commonly available JavaScript APIs. By analyzing the browser-to-GPU execution path, we identify browser-specific synchronization behavior that allows sandboxed JavaScript to actively probe the shared GPU queue and observe contention. Across four machines, GPUScope achieves sampling rates of 4.5 kHz to 39.1 kHz, more than two orders of magnitude higher than passive, display-refresh-bound browser probes and 3x-10x higher than prior GPU command-queue contention probe. We demonstrate the practical implications of this channel through two attacks from sandboxed JavaScript: video fingerprinting, achieving 63.3%-94.0% top-1 accuracy on 50 YouTube videos, and website fingerprinting, achieving 89.0%-94.6% top-1 accuracy across 100 websites. We further evaluate the attacks under standard Spectre mitigations and quantify the impact of concurrent website activity on fingerprinting accuracy. We have disclosed our findings to major browser vendors such as Google, Mozilla, and Apple, who acknowledged the risk.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T11:03:46Z",
+  "updated": "2026-12-14T11:03:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 11 figures, 10 tables",
+  "abs_url": "https://arxiv.org/abs/2612.21982v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.21982v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.21982v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

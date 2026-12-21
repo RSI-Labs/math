@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.13685v1",
+  "arxiv_id_base": "2608.13685",
+  "version": 1,
+  "title": "Weird Machines in Transport Layer Security",
+  "authors": [
+    "Michael Collins",
+    "Jada Cumberland",
+    "Brianne Dunn",
+    "Ross Gore",
+    "Samuel Jackson",
+    "Sachin Shetty",
+    "Jonathan Takeshita"
+  ],
+  "abstract": "Weird machines are latent computational capabilities that emerge from the composition of architectural components. Prior work has studied this phenomenon extensively in software systems, including x86 instructions, ELF metadata, and page tables, and more recently in cyber-physical systems such as industrial control networks. This paper extends weird machine theory to a new domain: the Transport Layer Security (TLS) handshake and its two dominant implementations, OpenSSL and BoringSSL. We show that legitimate TLS primitives, including session cache entries, renegotiation logic, extension parsing, and certificate verification steps, compose into Turing-complete systems whose computation is coupled to authentication and trust decisions rather than physical actuation. We formalize this coupling, which we call trust actuation, and argue that any TLS implementation providing session storage, arithmetic on sequence counters, conditional branching on handshake state, and iteration through resumption or retry loops satisfies the conditions for arbitrary computation. We validate this theory with two working demonstrations built on real OpenSSL code paths. The first, a sentinel system, composes standard TLS primitives into a defensive mechanism that detects anomalous handshake behavior. The second, an authentication bypass, composes the same class of primitives into an attack that defeats a cipher-strength policy check through mid-connection renegotiation, without any memory corruption or external malware. Both demonstrations run against real server and client binaries in Docker.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-13T18:28:01Z",
+  "updated": "2026-08-13T18:28:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2608.13685v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.13685v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.13685v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:19Z",
+  "is_verified": "not_verified_yet"
+}

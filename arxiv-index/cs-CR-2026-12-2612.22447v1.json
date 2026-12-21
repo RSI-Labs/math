@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.22447v1",
+  "arxiv_id_base": "2612.22447",
+  "version": 1,
+  "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+  "authors": [
+    "Tsubasa Takahashi",
+    "Shumpei Shiina",
+    "Haruka Takahashi",
+    "Takuya Hayashi"
+  ],
+  "abstract": "Large language model (LLM) serving moves key-value (KV) caches between GPU and CPU memory to support long contexts and concurrent requests. While one request's cache moves in the background, other requests rely on small CPU--GPU transfers to continue decoding. Confidential computing (CC) protects data during execution and CPU--GPU communication, but can reduce transfer concurrency. On an H100 GPU with CC enabled, background KV movement reduces vLLM decoding throughput by roughly 30% relative to no movement, while the same background transfer workload leaves a non-CC comparison system near baseline. We identify two CC-associated interference modes: CUDA's legacy default stream can delay otherwise unrelated foreground operations, and bulk transfers can delay small transfers in the same direction even on separate streams. Foreground delay closely follows the time remaining until the active transfer completes, and stream isolation can shift the bottleneck to output readback. We present BOLT-KV, which removes avoidable legacy-stream coupling and divides selected KV movement into separately submitted, byte-bounded chunks. The resulting boundaries create opportunities for foreground work while preserving transfer order and completion dependencies. During GPU-to-CPU KV movement, BOLT-KV raises SGLang throughput from 78.5% to 99.7% of its no-movement baseline and reduces p99 inter-token latency from 101 to 8ms. On vLLM's KV-store backend, throughput rises from 80.1% to 88.5% of its no-movement baseline, while p99 latency falls from 74 to 41ms. BOLT-KV also reduces foreground disruption during the CPU-to-GPU KV restoration transfers, allowing protected KV movement to coexist more effectively with latency-sensitive confidential serving.",
+  "categories": [
+    "cs.DC",
+    "cs.CR",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-12-14T15:13:59Z",
+  "updated": "2026-12-14T15:13:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.22447v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22447v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.22447v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

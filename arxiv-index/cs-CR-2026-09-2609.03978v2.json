@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.03978v2",
+  "arxiv_id_base": "2609.03978",
+  "version": 2,
+  "title": "Barnacle: Adaptive Multi-Leader Scheduling for DAG-Based Consensus",
+  "authors": [
+    "George Danezis",
+    "Zeno De Angeli",
+    "Alexandru Ianov Vitanov",
+    "Philipp Jovanovic",
+    "Lefteris Kokoris-Kogias",
+    "Alberto Sonnino",
+    "Pasindu Tennage",
+    "Igor Zablotchi"
+  ],
+  "abstract": "In DAG-based consensus, all validators propose blocks concurrently, and designated leader blocks drive transaction commit. Having multiple leader slots per round cuts queuing latency, yet production deployments run a single leader because of head-of-line blocking: a slow leader stalls the pipeline for at least one leader timeout, and for several waves when its slot must wait for the fallback indirect decision rule. This risk grows with the leader count. We introduce Barnacle, an add-on that adapts the leader count at run time. Every interval, it measures on the agreed committed DAG the fraction of slots decided as commit by the direct rule, and drives the leader count with additive increase, multiplicative decrease. The measurement requires no extra messages and no cryptography, and is deterministic. Barnacle is generic over DAG protocols; we instantiate it on four protocols spanning the Byzantine (3f + 1, 5f + 1), crash-only (2c + 1), and mixed (5f + 3c + 1) fault models, with proven safety and liveness. Results show Barnacle matches the best static leader count in every regime: in a healthy network its latency is 6-13% lower than a single leader's, and under degradation it matches a single leader while remaining 35-56% below a static high count. We are currently collaborating with the Sui team to integrate Barnacle into the Sui blockchain.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-09-03T15:13:33Z",
+  "updated": "2026-09-10T14:51:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.03978v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.03978v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.03978v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:39Z",
+  "is_verified": "not_verified_yet"
+}

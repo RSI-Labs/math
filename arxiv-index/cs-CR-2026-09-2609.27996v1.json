@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.27996v1",
+  "arxiv_id_base": "2609.27996",
+  "version": 1,
+  "title": "Your Model Is Leaking: Covert Information Transfer through LLM Residual Streams",
+  "authors": [
+    "Mingyuan Li",
+    "Yanna Jiang",
+    "Guangsheng Yu",
+    "Qin Wang",
+    "Xu Wang",
+    "Wei Ni",
+    "Ren Ping Liu"
+  ],
+  "abstract": "Privacy-sensitive organizations may run large language models (LLMs) in restricted or air-gapped environments while exporting selected diagnostic artifacts. We show that a compromised runtime component can hide sensitive information in intermediate activations that are allowed to leave the restricted environment. An offline observer can recover this information with a simple linear decoder. The attack requires no model retraining or weight modification, no attacker-controlled egress, and no control over the recorder or transfer process. We introduce a residual-stream covert-channel attack that maps messages to codewords and injects them into an intermediate residual stream through a compromised runtime hook. To maintain recoverability, the injection strength is scaled with the local residual norm using the signal-to-residual-norm ratio. Across eleven models from seven architecture families, our evaluation shows 91--100% recovery on nine models with KL divergence 0.001--0.007, while evaluated activation-level detectors remain close to random guessing (AUC <= 0.56). Tested post-hoc defenses do not reliably eliminate the channel. Thus, an activation artifact can be schema-valid while carrying information that is not authorized to cross the boundary.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-23T12:27:12Z",
+  "updated": "2026-09-23T12:27:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.27996v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.27996v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.27996v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:57Z",
+  "is_verified": "not_verified_yet"
+}

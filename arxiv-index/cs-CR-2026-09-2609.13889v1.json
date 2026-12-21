@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.13889v1",
+  "arxiv_id_base": "2609.13889",
+  "version": 1,
+  "title": "When Malicious Instructions Persist: Persistent Memory Poisoning Attack on Harness-Based Agents",
+  "authors": [
+    "Shuhuai Huang",
+    "Jingfeng Zhang",
+    "Hong Jia"
+  ],
+  "abstract": "Harness design has transformed the development of LLM-based agents by integrating memory, tool use, and runtime control. However, this design also introduces security and privacy risks because malicious instructions from external sources may be written into persistent memory and persist across sessions. To study this risk, we propose PMPA, a Persistent Memory Poisoning Attack against harness-based agents. PMPA embeds malicious instructions into benign external sources and induces the victim agent to write them into persistent memory without directly accessing to the agent framework. Once stored, the poisoned memory can be retrieved in later sessions, triggering additional malicious actions and causing privacy leakage. We evaluate PMPA on OpenClaw and Claude Code across different backbone LLMs, input modalities, and trigger scenarios. Across all settings, PMPA achieves average Injection Success Rate (ISR) and Cross-session Attack Success Rate (C-ASR) of 73.7%/ 55.5% on OpenClaw and 66.9%/ 81.7% on Claude Code, while preserving benign task performance on both systems. We further evaluate a targeted prompt-level defense and find that it can reduce memory injection in many settings, but provides limited protection once the persistent memory has been poisoned.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-12T11:27:53Z",
+  "updated": "2026-09-12T11:27:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 1 figures. Code: https://github.com/hsh754/PMPA",
+  "abs_url": "https://arxiv.org/abs/2609.13889v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.13889v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.13889v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:48Z",
+  "is_verified": "not_verified_yet"
+}

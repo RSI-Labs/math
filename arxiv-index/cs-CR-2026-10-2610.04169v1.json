@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.04169v1",
+  "arxiv_id_base": "2610.04169",
+  "version": 1,
+  "title": "Language Model Fingerprinting Requires Rethinking Watermark Teachers",
+  "authors": [
+    "Jeongyeon Hwang",
+    "Anshul Nasery",
+    "Sewoong Oh",
+    "Jungseul Ok"
+  ],
+  "abstract": "LLM fingerprinting via watermark distillation embeds a statistical watermark signal into model weights, enabling model owners to identify their models behind black-box APIs. Revisiting a recent protocol, we find that its utility evaluation understates text quality degradation in open-ended generation, favoring overly strong watermark teachers. Weakening the watermark improves text quality but sacrifices detectability. To move beyond this trade-off, we rethink whether text watermarks designed for verifying generated text are suitable distillation teachers for model fingerprinting. Such watermarks are typically designed to remain detectable from an individual output, limiting how sparse the watermark signal can be. In contrast, fingerprint verification can aggregate signal across queries, making sparser watermark signals viable. This raises a key question: where should the sparse signal be placed? We analyze signal placement through token surprisal and show that, even at comparable watermark strength, different placements can target tokens with different plausibility under the base model. This motivates near-tie restriction, which uses top-1-relative logit gaps to restrict the watermark bias to tokens close to the base model's top prediction. Across multiple models, near-tie improves detection--quality frontiers under deployment changes, preserves higher text quality across query budgets, and further improves existing watermarking schemes when combined with them.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-03T00:19:29Z",
+  "updated": "2026-10-03T00:19:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.04169v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.04169v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.04169v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

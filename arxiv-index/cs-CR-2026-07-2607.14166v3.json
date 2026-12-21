@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.14166v3",
+  "arxiv_id_base": "2607.14166",
+  "version": 3,
+  "title": "Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives",
+  "authors": [
+    "Sajjad Khan"
+  ],
+  "abstract": "Production LLM-agent frameworks ship control primitives -- human-in-the-loop approval gates, run cancellation, and execution timeouts -- whose names and documentation imply barrier semantics: while a run is paused, cancelled, or timed out, no gated side effect executes. This contract holds on none of six widely used open-source frameworks. Model-free differential probes isolate a recurring sibling leak -- an approval gate suspends its own branch while a sibling's effect executes during the pause, defeating rejection -- in every framework shipping a pre-execution gate (five of six, four execution models, two language runtimes), and confirm replay double-execution, cancellation orphans, and timeout zombies. The hazard is reachable: frontier models emit the leak-triggering plan shape at rates up to 14%, and live models driving unmodified frameworks leak 215 of 1,200 runs (P(leak | emitted)=1.00); on naturalistic tau-bench episodes models serialize writes -- the everyday gap is latent -- while injection induces it deterministically and a 13-incident public corpus corroborates the replay and cancellation failures. We repair the gaps with SOUNDGATE, an environment-external Rust gate through which every side effect must be admitted, enforcing hold-until-decided, reject-cancels, dedup-on-replay, and fence-on-cancel under a stated complete-mediation contract, discharged for network egress by two kernel-enforced routes. The admission core is mechanically verified (Verus; TLA+/TLC to 7.5e7 states; TLAPS; Loom on the deployed Rust) and bridged to code by differential conformance over 1.2e7 operations with zero divergences. Under that contract SOUNDGATE blocks every measured violation on all six frameworks while releasing legitimate effects: gated tau-bench episodes complete with zero refusals at ~1 ms per write, and durable admission sustains ~12k admissions per second.",
+  "categories": [
+    "cs.SE",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-07-15T05:55:38Z",
+  "updated": "2026-08-08T07:26:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 3 figures, 11 tables. Code: pip install soundgate (PyPI)",
+  "abs_url": "https://arxiv.org/abs/2607.14166v3",
+  "pdf_url": "https://arxiv.org/pdf/2607.14166v3.pdf",
+  "html_url": "https://arxiv.org/abs/2607.14166v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:53Z",
+  "is_verified": "not_verified_yet"
+}

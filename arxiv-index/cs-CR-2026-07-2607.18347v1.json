@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.18347v1",
+  "arxiv_id_base": "2607.18347",
+  "version": 1,
+  "title": "A Decision-Centered Reference Architecture for Trustworthy Agentic Commerce",
+  "authors": [
+    "Dimitrios S. Sfiris"
+  ],
+  "abstract": "Agentic commerce extends agentic shopping into software agents that interpret policy, prepare checkout, generate transaction-facing language, and act under delegated payment authority. Protocols standardize external exchanges, but merchants still need one authoritative representation of commercial eligibility, actor authority, checkout validity, payment dispatch, generated claims, and evidence. This design-science study presents a protocol-agnostic architecture built around a canonical envelope, protected dependency and result hashes, Ed25519 or HMAC authentication, live-request rebinding, a seven-axis generated-claim gate, execution-time dependency revalidation, and eleven semantic invariants. Evaluation used an open-source JavaScript implementation, eight deterministic ecommerce scenarios, and five controlled ablations. Seven initially valid actions were permitted. After protected state changed, none could proceed without a fresh decision; a hostile-accessor case also remained blocked. Action status was consistent across configured surface-bound envelopes, and each scenario contained the three protected hashes and its targeted dependency reference. Each ablation produced the predicted unsafe regression when one safeguard was bypassed, while the protected path contained the same failure. The hostile accessor was read once, and the suite passed 66/66 tests, schema validation, and committed examples. Results support protected-dependency change detection, bounded outcome derivation, stale-decision prevention, surface-bound status consistency, refusal propagation, and verified-state identity under synthetic fixtures, but do not establish rule completeness, production security, performance, legal compliance, live interoperability, population error rates, or independent replication.",
+  "categories": [
+    "cs.SE",
+    "cs.CR",
+    "cs.MA"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-07-20T08:33:31Z",
+  "updated": "2026-07-20T08:33:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "23 pages, 3 figures. Includes ancillary reproducibility materials",
+  "abs_url": "https://arxiv.org/abs/2607.18347v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.18347v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.18347v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:56Z",
+  "is_verified": "not_verified_yet"
+}

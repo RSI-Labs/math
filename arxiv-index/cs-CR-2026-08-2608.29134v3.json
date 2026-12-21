@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.29134v3",
+  "arxiv_id_base": "2608.29134",
+  "version": 3,
+  "title": "Mechanizing Typed Regulatory Actions for Security Tokens: Semantics, Falsification, and Bounded EVM Evidence",
+  "authors": [
+    "Jinwook Kim"
+  ],
+  "abstract": "Security-token standards expose privileged controls without identifying the legal effect executed or the evidence and reversal obligations it carries. We formalize in Isabelle/HOL a reference execution semantics for the six ERC-8319 meanings: FREEZE, SEIZE, CONFISCATE, LIQUIDATE, RESTRICT, and RECOVER. It distinguishes applied, rejected, and operational-failure outcomes and mechanizes action-specific reversals, replay and epoch rules, complete frames, case-local terminality, and final receipts; the session builds without unproved placeholders or additional axioms. An indistinguishability theorem shows that bound kernel inputs cannot establish external facts about title, settlement, or entitlement. Constructive witnesses and direct mutations establish reachability and sensitivity for the declared fault set. For a successor ERC-TRUST Solidity/EVM candidate, we report separately scoped Foundry, Certora, Kontrol/KEVM, mutation, deterministic-build, runtime-identity, and independent-reproduction evidence. All twelve named evidence lanes pass with none pending, while the 74-row obligation ledger remains conditional: 70 rows are closed, two runtime-link rows remain successor obligations, and two are inapplicable. The Native runtime is bound separately from an ERC-3643 interoperability reference that explicitly reports Partial and full=false, not Verified Full. These results do not establish complete Isabelle-to-Solidity-to-EVM refinement, compiler correctness, audit completion, production readiness, deployment verification, or external legal truth. They provide a machine-checked domain semantics and an explicit map of proved, bounded, assumed, and open results.",
+  "categories": [
+    "cs.CR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-29T08:23:27Z",
+  "updated": "2026-09-06T06:13:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages, 4 figures. v3: successor evidence, Partial ERC-3643 profile, and direct RAC provenance. Artifact: https://github.com/Oraclizer/erc-trust (0.2.0-candidate.1; a1cd93c8288b2a92655a9daf2e96d7f564cda614; no successor tag or release)",
+  "abs_url": "https://arxiv.org/abs/2608.29134v3",
+  "pdf_url": "https://arxiv.org/pdf/2608.29134v3.pdf",
+  "html_url": "https://arxiv.org/abs/2608.29134v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:33Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.20370v1",
+  "arxiv_id_base": "2609.20370",
+  "version": 1,
+  "title": "The More It Says, the More You Pay: A Black-Box Audit of Provider-Side Token Inflation in LLM Services",
+  "authors": [
+    "Leilei Chen",
+    "Lan Zhang",
+    "Chen Tang",
+    "Pengcheng Sun",
+    "Jiewei Lai",
+    "Yixiao Huang",
+    "Zhaopeng Zhang",
+    "Xinpeng Shen"
+  ],
+  "abstract": "In pay-per-token LLM services, the more a model says, the more users pay. Dishonest providers can covertly manipulate generation to inflate output tokens while largely preserving task utility. We define such manipulation as a Provider-Side Token Inflation Attack (PTIA) and instantiate five representative attacks at the query, prompt, representation, and model levels of the provider-controlled pipeline. Our experiments show that each attack increases mean output length to more than 10.2x the clean baseline, demonstrating PTIA's financial appeal and feasibility at multiple stages of generation. Yet auditing PTIA from black-box responses is difficult for users. Our key observation is PTIA saturation: an initial attack sharply lengthens output, but further strengthening or composition has much less effect. We trace this saturation to stopping behavior: an initial PTIA sharply lowers the end-of-sequence token probability, whereas further intervention lowers it only marginally. Building on this insight, we design a lightweight single-probe audit that applies a controlled lengthening intervention. Under PTIA, the probe induces far fewer additional tokens than under normal service. The audit requires neither a trusted local reference model nor historical clean responses, and its separately issued original and probed requests resemble ordinary traffic, making evasion difficult. Across four open-weight models, it achieves an average detection rate of 85.1% with false-positive rates below 2%. Across 15 real LLM API services, the audit flags 7 for PTIA-consistent behavior.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-17T13:28:06Z",
+  "updated": "2026-09-17T13:28:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages, 10 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2609.20370v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.20370v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.20370v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:54Z",
+  "is_verified": "not_verified_yet"
+}

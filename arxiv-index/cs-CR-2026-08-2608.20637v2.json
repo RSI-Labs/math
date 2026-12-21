@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.20637v2",
+  "arxiv_id_base": "2608.20637",
+  "version": 2,
+  "title": "ARQ: Agentic CodeQL Query Refinement for C/C++ Vulnerability Detection",
+  "authors": [
+    "Chunyi Wang",
+    "Yunfei Ke",
+    "Junfeng Yang",
+    "Yun-Yun Tsai",
+    "Penghui Li"
+  ],
+  "abstract": "Query-based static analyzers such as CodeQL encode vulnerability patterns in detection queries. Existing queries can miss vulnerabilities or flag benign code, and broadening them can trade false negatives for false positives. We present ARQ, an agentic framework that refines C/C++ CodeQL queries with execution-grounded evidence from synthesized programs. ARQ compares a program's instrumented behavior with CodeQL's verdict, then uses validated false-negative and false-positive witnesses, including near-identical program pairs, to guide LLM-based refinement and regression testing. We evaluate ARQ by refining 12 official CodeQL queries with GPT-5.4, Claude-Sonnet-4.6, and Gemini-3.5-flash. On Juliet v1.3 and FormAI v2, refined queries detect up to 119.8\\% more true-positive query--sample detections than the original queries while maintaining precision of at least 98.0\\%. Moreover, ARQ addresses three unresolved CodeQL issues by correctly classifying their supplied reproducers and identifies two previously unreported candidate bugs in \\texttt{libpng} and \\texttt{zlib}. These results demonstrate that ARQ can substantially expand the execution-validated coverage of production CodeQL queries while preserving high precision across diverse benchmarks and real-world cases.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-21T00:20:55Z",
+  "updated": "2026-11-29T18:14:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.20637v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.20637v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.20637v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

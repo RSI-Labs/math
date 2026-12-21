@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.22348v1",
+  "arxiv_id_base": "2612.22348",
+  "version": 1,
+  "title": "ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography",
+  "authors": [
+    "Xingyu Jiang",
+    "Chenya Sun",
+    "Xiao Liang",
+    "Zhengrong Wang"
+  ],
+  "abstract": "As post-quantum deployment accelerates, lattice-based cryptography increasingly spans KEMs, signatures, and proof systems. Although these workloads share highly parallel polynomial arithmetic, their GPU implementations remain mostly handwritten and scheme-specific, entangling reusable computation with protocol-specific scheduling and control flow. This fragmentation creates a recurring engineering burden, widens the gap between cryptography and GPU expertise, and leaves demanding prover workloads such as lattice-SNARK pipelines without reusable infrastructure. We present ALCHEMY, a compiler framework that turns this manual optimization problem into a structured compilation problem. ALCHEMY combines a ring-aware polynomial substrate, a structured kernel contract, and an MLIR-based lowering pipeline to generate fused GPU implementations while keeping protocol-specific logic explicit and bounded. We instantiate one stack across Kyber, Dilithium and LaBRADOR, and evaluate both core polynomial kernels and end-to-end protocols. Across the end-to-end workloads, ALCHEMY achieves geomean speedups of 1.30$\\times$ over state-of-the-art NVIDIA cuPQC for Kyber and 1.10$\\times$ for Dilithium, (up to 1.44$\\times$). For LaBRADOR, ALCHEMY provides the first efficient GPU implementation and achieves roughly 100$\\times$ the throughput of the state-of-the-art CPU implementation. We will open-source ALCHEMY and the protocol implementations to support the community in building high-throughput, GPU-accelerated lattice-based cryptography.",
+  "categories": [
+    "cs.PL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-12-14T14:31:18Z",
+  "updated": "2026-12-14T14:31:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.22348v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.22348v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.22348v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

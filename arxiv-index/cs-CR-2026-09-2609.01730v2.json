@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.01730v2",
+  "arxiv_id_base": "2609.01730",
+  "version": 2,
+  "title": "HEAT: Faster Fully Homomorphic Inference via Approximations-Weights Co-Adaptation",
+  "authors": [
+    "Alessandro Zirilli",
+    "Davide Marincione",
+    "Evgenios M. Kornaropoulos",
+    "Giuseppe Ateniese",
+    "Emanuele Rodolà"
+  ],
+  "abstract": "Fully homomorphic encryption (FHE) allows a server to run a language model directly on encrypted user prompts, but current approaches remain prohibitively slow. Ciphertexts natively support only addition, multiplication, and rotation, and multiplications may be composed only to a bounded depth before a costly bootstrapping operation is required to continue. Every nonlinearity must therefore be approximated by an iterative method; each iteration increasing the number of multiplications. A higher iteration count buys precision but exhausts the available depth more frequently and thus triggers more bootstraps, which dominate latency. We introduce Homomorphic Encryption-Aware Training (HEAT), a fine-tuning method that makes the per-nonlinearity iteration counts learnable, enabling them and the model weights to co-adapt during training. HEAT optimizes iterations with respect to the task objective, allowing the model to adapt to approximation errors encountered during inference without architectural changes or retraining from scratch. We further relate iteration count to quantization bit width and bound, at fixed weights, the gap between our objective and quantization-aware training. On encrypted GPT-2 decoding, HEAT reduces iterations by $3.1\\times$, bootstraps by $1.6\\times$, and end-to-end latency by $1.4\\times$, while improving decode agreement over the calibrated encrypted baseline.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-01T18:02:02Z",
+  "updated": "2026-09-30T11:46:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, original extended abstract (v1, 4 pages) accepted at \"Beyond Private Training: The New Landscape of AI Privacy\" and \"Privacy in the Era of Large Opaque Models: Theoretical, Legal, and Practical Perspectives\"",
+  "abs_url": "https://arxiv.org/abs/2609.01730v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.01730v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.01730v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:36Z",
+  "is_verified": "not_verified_yet"
+}

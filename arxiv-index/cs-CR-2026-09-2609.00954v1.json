@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.00954v1",
+  "arxiv_id_base": "2609.00954",
+  "version": 1,
+  "title": "Influence of Logging Frameworks on Bind9",
+  "authors": [
+    "Max Schrötter",
+    "Hannes Signer",
+    "Bettina Schnor"
+  ],
+  "abstract": "Host-based Intrusion Prevention Systems (IPS) rely on application logs to detect and block malicious activity. However, on modern high-speed networks the logging subsystem itself becomes a bottleneck: an attacker can hide traces simply by generating enough traffic to overwhelm the application's log pipeline, dropping crucial traces. In this work, we show that widely deployed setups such as Fail2Ban monitoring BIND9 can be defeated with less than 65 Mbps of DNS traffic. Further, we show that when replacing core components of the IPS architecture with their higher-performance equivalent, iptables with eBPF and regex matching with Hyperscan, the logging backends themselves become the bottleneck. Therefore, we present FIPS, a new IPC designed for high-performance logging that bypasses the kernel and reduces copying of the log messages to a minimum. FIPS uses per-thread lock free shared memory ring buffers, supporting multiple independent consumers reading the same log stream at their own pace. FIPS offers both a native API and a drop-in replacement for the syslog interface. Our evaluation with BIND 9 shows that FIPS introduces almost no overhead compared to disabled logging, logs more requests than any other evaluated framework, and enables the IPS to ban malicious clients $2.5\\times$ faster than with file logging while sustaining $2^{16}$ attacking clients at one million requests per second.",
+  "categories": [
+    "cs.CR",
+    "cs.NI",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-01T09:12:04Z",
+  "updated": "2026-09-01T09:12:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.00954v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.00954v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.00954v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:36Z",
+  "is_verified": "not_verified_yet"
+}

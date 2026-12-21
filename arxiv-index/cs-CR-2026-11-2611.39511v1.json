@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.39511v1",
+  "arxiv_id_base": "2611.39511",
+  "version": 1,
+  "title": "Securing Enterprise Email Against Quantum Threats: A Ten-Layer Hybrid Architecture and Its Operational Costs",
+  "authors": [
+    "Akshaya C",
+    "Prathiksha R",
+    "Vasanthi B",
+    "Aswani Kumar Cherukuri"
+  ],
+  "abstract": "Encrypted mail that is captured now can be stored and decrypted later (harvest now, decrypt later), and signatures can be forged once the classical keys are broken. This work presents a hybrid post-quantum secure email architecture that adds the NIST-standardised ML-KEM-768 (FIPS 203) and ML-DSA-65 (FIPS 204) algorithms to every layer that uses public-key cryptography, while keeping classical algorithms alongside them. The design covers end-to-end S/MIME (X25519 + ML-KEM-768 key establishment through HKDF, AES-256-GCM encryption and ECDSA + ML-DSA dual signatures), hybrid DKIM (RSA + ML-DSA), SPF and DMARC evaluation, TLS 1.3 with DANE/TLSA authentication that includes an ML-DSA proof, and POP3 over TLS delivery. Verification requires both the classical and the post-quantum signature, which prevents downgrade attacks, and every received message is given a protection level so that weaker or unrecognised protection is never treated as safe. A working prototype was built in Python and evaluated on effectiveness, security, reliability and efficiency. All 136 automated tests pass, the full suite passed in 10 consecutive runs, 100 randomised end-to-end cycles succeeded, and the ML-KEM-768 and ML-DSA-65 implementations match 100 official NIST test vectors. Compared with a classical-only baseline, the hybrid design adds a constant 7,336 bytes per encrypted message, about 5.4 KB per email for the two DKIM headers and a 2.6 KB DKIM DNS record that is likely to need DNS over TCP. Against a simulated quantum attacker, the classical-only baseline failed all three attack scenarios while the hybrid design resisted all three. End-to-end delivery on a single machine averaged 187.6 ms with a pure-Python post-quantum backend. The results show that a hybrid post-quantum email system is feasible, and that its main cost is message and DNS size rather than computation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-29T10:09:05Z",
+  "updated": "2026-11-29T10:09:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.39511v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.39511v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39511v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

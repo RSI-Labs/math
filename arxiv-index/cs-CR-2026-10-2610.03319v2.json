@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.03319v2",
+  "arxiv_id_base": "2610.03319",
+  "version": 2,
+  "title": "Defense-in-Depth at the Perception-Reasoning Interface of LLM-Centric Agentic UAV Swarms",
+  "authors": [
+    "Mohammadhossein Homaei",
+    "Yousef Emami",
+    "Sajad Homayoun",
+    "Rahim Taheri",
+    "Hao Zhou",
+    "Miguel Gutierrez Gaitan",
+    "Bo Wei"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly used to schedule Uncrewed Aerial Vehicle (UAV) swarms: the model reads structured sensor reports and decides which sensors to visit. An adversary who manipulates these reports can redirect the swarm without touching the model weights or the UAVs. Defenses for this perception-reasoning interface have been proposed at the architecture level but are rarely implemented or evaluated. We implement and evaluate a five-layer defense-in-depth for this interface. The layers check report provenance, physical admissibility, agreement with UAV navigation telemetry and service history, queue conservation, and schedule starvation; when rejections persist, a deterministic scheduler that ignores the suspect input takes over. Each guarantee specifies the inputs it trusts. These include authenticated navigation telemetry, sensor positions, channel parameters, service receipts from the serving UAV, and the arrival law. Each layer is tested against an adversary that has defeated the preceding layer. For each input-side layer, we derive in closed form, before any attack is run, how far a report can be distorted before the layer reacts; predicted and measured boundaries agree. Replacing a rejected report with the last accepted one denies the adversary control of the schedule but increases cost by 79% and 74% over the undefended systems for the two detectors. Imputing it from the trusted predictors instead lowers the degradation ratio from 3.13 to 1.88, the deterministic fallback lowers it to 2.24, and a starvation constraint removes 37.5% of the attack-induced cost without explicitly detecting the attack.",
+  "categories": [
+    "cs.CR",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-02T13:54:35Z",
+  "updated": "2026-12-15T11:07:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 11 tables, 4 Figures",
+  "abs_url": "https://arxiv.org/abs/2610.03319v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.03319v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.03319v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

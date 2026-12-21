@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2611.10157v1",
+  "arxiv_id_base": "2611.10157",
+  "version": 1,
+  "title": "BACGUARD: Fact-Grounded Runtime Mitigation of Broken Access Control",
+  "authors": [
+    "Moses Ndebugre"
+  ],
+  "abstract": "Broken Access Control (BAC) has been the foremost category in the OWASP Top Ten since 2021, primarily due to the challenges in enforcing authorization at the application layer. Traditional mechanisms depend on logic embedded in the application, referencing relational database information such as permissions, roles, or ownership. However, missing or incorrect checks can go undetected by external systems, leaving applications vulnerable. This paper presents BACGUARD, a reverse proxy designed to enforce authorization for unmodified applications. BACGUARD reconstructs authorization relations by leveraging authenticated user data from session stores and object ownership from relational schemas. It evaluates whether users are permitted to access resources and blocks unauthorized requests in real time. Unlike existing approaches, BACGUARD bases its authorization on database joins, making the system resilient to forgery. For most requests, decisions are made deterministically. In cases where access control violations are only apparent in response data, such as cross-user data leakage, a language model is used as a fallback. Evaluations on six applications, including those with known vulnerabilities, demonstrate that BACGUARD's hybrid deterministic and language model-based approach blocks all tested attacks with a false-positive rate below 0.7%. Competing solutions like Web Application Firewalls are less effective and more disruptive. The results highlight BACGUARD's primary contribution: the external reconstruction of authorization facts, enabling robust enforcement even when the application itself is flawed.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-06T19:24:05Z",
+  "updated": "2026-11-06T19:24:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 7 figures",
+  "abs_url": "https://arxiv.org/abs/2611.10157v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.10157v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.10157v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}

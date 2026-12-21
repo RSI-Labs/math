@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.15153v1",
+  "arxiv_id_base": "2608.15153",
+  "version": 1,
+  "title": "An Adaptive Gradient Clipping and Noise Injection Mechanism for Differentially Private Federated Learning",
+  "authors": [
+    "Wenjing Wei",
+    "Alla Jammine",
+    "Farid Nait-Abdesselam"
+  ],
+  "abstract": "Differentially private federated learning must balance privacy protection against model accuracy and training efficiency. Static gradient clipping applies a fixed threshold throughout training and across model layers, which can cause excessive clipping when the threshold is too small or unnecessarily large noise when it is too large. This paper presents DDP-SA-adaptive, an adaptive gradient clipping and noise adding mechanism for differentially private federated learning with secure aggregation. At each communication round, every client determines a separate clipping threshold for each model layer from the median of its per-sample gradient norms. The resulting layer-wise thresholds adapt to the evolving gradient distributions and calibrate the Laplace noise added before the updates are encoded and secret-shared among intermediate aggregation servers. We evaluate the proposed mechanism on a federated regression task in terms of efficiency, accuracy, privacy, convergence, clipping norm, and noise magnitude. Compared with the static DDP-SA baseline, DDP-SA-adaptive reduces the number of communication rounds by 6.81%, total training time by 19.21%, and average per-round training time by 13.33%, leading to improved training efficiency. It also reduces test loss by 98.74% and increases test R2 by 3.41%, leading to improved model accuracy. To attain R2 = 0.99, the adaptive mechanism operates with a privacy budget of approximately epsilon = 0.1, compared with epsilon = 0.4 for static DDP-SA, thus providing stronger privacy protection and achieving stronger privacy guarantees. These results demonstrate that round-wise, layer-wise adaptation can improve the privacy-accuracy-efficiency trade-off of differentially private federated learning.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-15T10:10:34Z",
+  "updated": "2026-08-15T10:10:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to International Conference on Computing, Networking and Communications (ICNC 2027)",
+  "abs_url": "https://arxiv.org/abs/2608.15153v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.15153v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.15153v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:19Z",
+  "is_verified": "not_verified_yet"
+}

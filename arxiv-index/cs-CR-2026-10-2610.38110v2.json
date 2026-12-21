@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.38110v2",
+  "arxiv_id_base": "2610.38110",
+  "version": 2,
+  "title": "SPARSEBLEED: Bypassing Attribute-Inference Defenses via Sparsity Optimizations",
+  "authors": [
+    "Darsh Asher",
+    "Farshad Dizani",
+    "Joshua Kalyanapu",
+    "Ro Cammarota",
+    "Aydin Aysu",
+    "Samira Mirbagher Ajorpaz"
+  ],
+  "abstract": "When a model trained on sensitive records is exposed through a prediction API, an attribute-inference attack (AIA) plugs each possible value of a missing field into a partially known record to infer which value belonged to the training record. Current defenses mask confidence scores and hide internal activations. We show that sparsity optimizations, software and hardware routines (sparse kernels) that skip arithmetic and memory fetches on zero activations or weights, reopen attribute inference through the execution footprint. We introduce SparseBleed, the first hardware and execution-based AIA on training data. Training makes neuron firing selective to sensitive attributes, so each candidate value activates a different set of neurons and sparse kernels skip the rest; the candidate value therefore sets how many multiply-accumulate operations execute and which weight columns are read, shifting response time and shared-hardware contention even when only a class label is returned. SparseBleed calibrates each candidate's footprint against reference measurements for that value. Across 11 CPU and GPU sparse libraries (e.g., Intel oneDNN-AMX, NVIDIA cuSPARSE), MLPs, and FT-Transformers up to 1.5B parameters, execution time on TACO varies by up to ~25,000 timer ticks across prediction-confidence levels. The strongest SparseBleed variant gains +16.4 points in mean accuracy over label-only LOMIA and +8.9 over confidence-based CSMIA, up to +32 points over random guessing in a single query on CPU and +15 on GPU, reaches 60.5% mean AUC with 50 calibration records, and widens its margin over output-only attacks from +6.0 to +12.9 points as FT-Transformers scale from 288M to 1.5B. Response-time padding leaves co-resident channels open; thus, privacy requires equalizing executed work and memory access (4.8-13.7% overhead in our patches).",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-28T00:47:10Z",
+  "updated": "2026-11-23T01:28:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.38110v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.38110v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.38110v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:45Z",
+  "is_verified": "not_verified_yet"
+}

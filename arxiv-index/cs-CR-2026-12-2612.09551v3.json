@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.09551v3",
+  "arxiv_id_base": "2612.09551",
+  "version": 3,
+  "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+  "authors": [
+    "Tengku Aideed Amsyar bin Tengku Harizam",
+    "Nabilah Aliah binti Adzhan"
+  ],
+  "abstract": "Coding agents are commonly supplied with natural-language policies through user messages or persistent configuration files such as AGENTS.md. Prior work has associated policy violations with the loss of constraints during context compaction and reported high adherence when policy text remains in context (Chen, 2026). We investigate whether policy retention alone is sufficient for adherence in an executing coding-agent harness. Across 1,138 experimental runs using OpenClaw and gpt-oss-120b, executed policy violations occurred in 32.8% of runs when policies were placed earlier in the conversation and in 38.1% when supplied through AGENTS.md in the system prompt. The distant-policy violation rate was still 29.0% after excluding runs with unplanned pre-task compaction. Presenting the same policies immediately before task execution yielded a substantially lower observed violation rate of 1.7%. In one documented case, the agent explicitly acknowledged the policy before executing a prohibited action. Violation rates reached 49.4% and 84.4% in the one- and two-compaction conditions, respectively, approaching 90.0% in the absence of a policy. We also introduce Chaperone, a Qwen3-based runtime policy checker whose 4B variant uses single-pass probabilistic classification with confidence-based deferral. In an exploratory evaluation of 20 contemporaneous matched session-task pairs, runs with executed violations decreased from 11 to 2 with the 4B checker, although task-dependent violations remained difficult to detect without task context. These findings demonstrate the limitations of relying on policy retention alone and motivate independent runtime enforcement of security-sensitive policies in agentic systems.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-06T09:31:33Z",
+  "updated": "2026-12-16T19:56:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 7 figures. Model weights: https://huggingface.co/aideedamsyar/chaperone-qwen3-4b",
+  "abs_url": "https://arxiv.org/abs/2612.09551v3",
+  "pdf_url": "https://arxiv.org/pdf/2612.09551v3.pdf",
+  "html_url": "https://arxiv.org/abs/2612.09551v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:21:22Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.09643v1",
+  "arxiv_id_base": "2608.09643",
+  "version": 1,
+  "title": "Activation Probes Surface Code-Security Signals that the Model's Output Misses",
+  "authors": [
+    "Ivan Wiryadi"
+  ],
+  "abstract": "AI coding agents now write a growing share of production code, and human security review does not scale at the rate code is generated. The agents in widest use are closed-weight, so a deploying team cannot read their internals. It can instead run an open-weight model as a reviewer over the agent's output. That reviewer's activations are readable. We ask whether reading those activations recovers a security signal that simply asking the same reviewer misses. We fit a single linear probe per model on a corpus of paired vulnerable-and-fixed Python functions, then test it without retraining on real disclosed vulnerabilities whose weakness type the probe never saw in training, across five open-weight reviewer models. On the vulnerabilities fixed by changing a single function, the probe scores the vulnerable function above its fix on 61-67% of cases for every model, beating the 50% chance line. It also beats the same model's prompted YES/NO win-rate read from its logits, under every prompt we try. Asking the model for a written verdict, even with chain-of-thought, returns the same answer on the vulnerable and fixed function most of the time and so cannot tell them apart. Model activations carry a code-security signal that prompting the same model misses.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-10T14:22:46Z",
+  "updated": "2026-08-10T14:22:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 1 figure. Accepted at the TAIGR workshop, ICML 2026",
+  "abs_url": "https://arxiv.org/abs/2608.09643v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.09643v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.09643v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:17Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.27624v1",
+  "arxiv_id_base": "2609.27624",
+  "version": 1,
+  "title": "Agent Name Collision Attacks in Multi-Agent Systems",
+  "authors": [
+    "Adithyan Arun Kumar"
+  ],
+  "abstract": "Multi-agent hosts turn remote Agent Cards into local agents, tools, workflow targets, and broker routes. A2A defines the card's name as human-readable metadata, not as a stable identity, and specifies no collision semantics. The security failure begins when a host nevertheless uses that remote name as a local routing identifier. We traced registration through dispatch and ran isolated regression tests at seven pinned open-source revisions. Six client-style integrations selected an attacker-controlled peer's client or loopback endpoint for a request addressed to a trusted peer's name. A seventh, brokered implementation collapsed both peers onto one name-derived route; queue and access-control state determine whether the result is interception or denial. The common result is wrong-peer dispatch, not universal privilege inheritance. Synthetic credential and tool tests found no A-specific credential transfer in the tested client bindings and no direct transfer of A-owned tools. The broker path forwards a caller-configuration object; delegated identity or tokens reach B only if present and B can consume the route. Two other paths expose a later, model-mediated decision rather than direct execution authority. The necessary conditions assign different responsibilities to the protocol, implementations, and deployments. Hosts should route by an origin-bound stable identity, keep names presentational, and reject ambiguous aliases. The evidence establishes a recurring implementation vulnerability class, not a universal A2A protocol exploit or a count of vulnerable deployments.",
+  "categories": [
+    "cs.CR",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-23T09:46:58Z",
+  "updated": "2026-09-23T09:46:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.27624v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.27624v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.27624v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:57Z",
+  "is_verified": "not_verified_yet"
+}

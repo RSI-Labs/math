@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.20668v3",
+  "arxiv_id_base": "2610.20668",
+  "version": 3,
+  "title": "CascadeLedger: Counterfactual Auditing of Information and Resource Integrity in LLM Cascades",
+  "authors": [
+    "Miaobo Hu",
+    "Shuhao Hu",
+    "Xiaobo Guo",
+    "Xin Wang",
+    "Bokun Wang",
+    "Daren Zha"
+  ],
+  "abstract": "We introduce CascadeLedger, a counterfactual framework for auditing the execution of budgeted language-model cascades. The protocol enforces call-before-read semantics, binds successful reads to service and cache identities, and records service availability and per-component budget transitions. It freezes the event trace before any target or task scorer is joined. The central object is aggregate-equivalent trace validity: two executions can share a final answer, declared resource projection, and service histogram while differing in whether their routing decisions used only legitimately observable information. We complement single-trace invariants with counterfactual prefix non-interference (CPNI), which couples a visible prefix and policy randomness while changing only a declared hidden family. The counterfactual influence frontier (CIF) locates the earliest violating prefix and a minimal hidden witness. Projection-preserving adversarial mutation (PPAM) searches for invalid traces that pass a non-counterfactual checker. In a frozen-candidate replay on GSM8K, counterfactual checks detect some injected implementation faults that the single-trace checker misses. Under service unavailability or a tight budget, those faults can remain inactive and go undetected. On the same benchmark, the learned cross-entropy router and the sequential format verifier match fixed routing in accuracy and use more service calls. The utility-trained routers show no consistent improvement over fixed routing.",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-14T10:24:28Z",
+  "updated": "2026-12-07T03:55:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2610.20668v3",
+  "pdf_url": "https://arxiv.org/pdf/2610.20668v3.pdf",
+  "html_url": "https://arxiv.org/abs/2610.20668v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:27Z",
+  "is_verified": "not_verified_yet"
+}

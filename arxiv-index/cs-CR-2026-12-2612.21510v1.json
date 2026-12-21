@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.21510v1",
+  "arxiv_id_base": "2612.21510",
+  "version": 1,
+  "title": "Towards Automated Algebraic Side-Channel Analysis of Sequential Circuits",
+  "authors": [
+    "Shakil Ahmed",
+    "Kaveh Shamsi"
+  ],
+  "abstract": "Algebraic side-channel analysis leverages formal methods such as SAT or SMT to recover secret key bits from side-channel information. For generic combinational circuits, recent pseudo-Boolean SAT-based procedures (PowerSAT attacks used in circuit deobfuscation) automate this process by iteratively generating and performing informative power queries and incrementally constraining the key space to keys consistent with the power side-channel observations until a consistent key assignment is found or the current power model is proven insufficient to determine a functionally unambiguous key. However, existing PowerSAT variants are combinational. We present a SAT-based framework for sequential side-channel analysis that operates over sequential transition-power models using incremental bounded model checking (BMC) techniques. While the base procedure is sufficient for theoretical security analysis of sequential circuits against error-free toggle-count-observing attackers, for live attacks, we use small machine learning (ML) models to map real traces to the Boolean/integer information that the algebraic side needs. We explore predicting toggle counts of subsets of wires using ML from traces, which works in practice because real traces leak more than aggregate toggle counts. We pair this with error handling and modeling on the SAT side. We evaluate our procedures using ideal and FPGA traces against small generic sequential circuits and against full-unknown-state Trivium. Our ML-algebraic hybrid framework was able to recover the 288-bit state of Trivium in its post-initialization phase in less than a minute with little circuit-specific manual work by simply feeding its sequential circuit description to the procedure.",
+  "categories": [
+    "cs.CR",
+    "cs.AR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-14T05:17:54Z",
+  "updated": "2026-12-14T05:17:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 6 figures, 3 tables. Accepted for publication in the 2027 IEEE International Symposium on Hardware Oriented Security and Trust (HOST 2027)",
+  "abs_url": "https://arxiv.org/abs/2612.21510v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.21510v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.21510v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

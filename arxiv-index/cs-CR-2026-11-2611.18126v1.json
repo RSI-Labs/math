@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.18126v1",
+  "arxiv_id_base": "2611.18126",
+  "version": 1,
+  "title": "Hello Again: Exploiting Replay Protected Monotonic Counters to Brute-Force Windows Hello PINs",
+  "authors": [
+    "Christian Werling",
+    "Matti Finder",
+    "Hans Niklas Jacob",
+    "Julian Prein",
+    "Niclas Kühnapfel",
+    "Jean-Pierre Seifert"
+  ],
+  "abstract": "Windows Hello is the primary authentication mechanism on over one billion Windows 11 devices, supporting PINs as short as four digits. Such low-entropy PINs are viable only because the TPM's anti-hammering protection mitigates brute-force attacks. Most modern x86 platforms rely on firmware TPMs (fTPMs) that persist their non-volatile (NV) state, including the lockout state, to SPI flash. On newer platforms, rollback prevention of this state is delegated to the flash chip via Replay Protected Monotonic Counters (RPMCs), a JEDEC-standardized mechanism operating over a physically accessible bus. We present the first practical security analysis of RPMC in shipping x86 systems. Using low-cost interposer hardware, we identify multiple implementation flaws, two of which fundamentally undermine RPMC's security model: First, Winbond SPI flash - the leading NOR flash vendor with over 25% market share - leaks its HMAC key under voltage glitching, enabling arbitrary counter forgery. Second, AMD's NV controller does not verify RPMC increments, so an interposer can suppress them unnoticed. Moreover, AMD platforms without RPMC flash appear to lack NV rollback protection altogether: on two AMD desktops, reflashing an old image resets the fTPM's lockout counters. Both flaws enable rollbacks of the fTPM's NV state (AMD, Intel, or Pluton), including its lockout counters. We demonstrate this end-to-end on locked, encrypted hardware: our setup finds a 4-digit Windows Hello PIN in 40 hours instead of 69 days. A compromised PIN also grants access to device-bound keys and Hello-based enterprise SSO. The same primitive defeats BitLocker's TPM+PIN pre-boot protector, reducing the worst-case time for a default-length 6-digit PIN from 19 years to 20 days.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-13T12:53:55Z",
+  "updated": "2026-11-13T12:53:55Z",
+  "doi": "10.1145/3830454.3846631",
+  "journal_ref": null,
+  "comments": "This is a slightly updated version of the paper published at ACM CCS '26 (https://doi.org/10.1145/3830454.3846631). The section Changes from the CCS '26 Version lists all changes",
+  "abs_url": "https://arxiv.org/abs/2611.18126v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.18126v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.18126v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:00Z",
+  "is_verified": "not_verified_yet"
+}

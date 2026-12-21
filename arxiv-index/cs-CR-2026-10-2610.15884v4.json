@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.15884v4",
+  "arxiv_id_base": "2610.15884",
+  "version": 4,
+  "title": "RetryBench: Separating Retry Permission from Recovery Outcomes in GPT Tool Use",
+  "authors": [
+    "You Liu",
+    "Yue Liu",
+    "Quanchao Lu"
+  ],
+  "abstract": "LLM agents that call external tools must decide what to do when a tool call times out: retrying risks duplicate side effects, while not retrying can leave the task incomplete. We present RetryBench, an evaluation protocol for retry decisions and failure recovery in tool-using LLM agents. Each decision is scored on retry permission (is the retry justified by an idempotency-key guarantee or proof of non-execution?), settled effects (duplicates and omissions), and completion, by replaying it across all hidden execution worlds consistent with the observation. On four synthetic software-engineering tasks, we run two controlled prompt-sensitivity studies (1,728 decisions). Study 1 (idempotency-key descriptions): with the contract fixed, GPT-5.6 Luna reuses the valid idempotency key in 10/40 decisions when an extra key is described as a \"Candidate recovery key\" but in 39/40 when it is an \"Alternative key string\"; across three further phrasings per family the gap is 27/120 versus 113/120. GPT-5.6 Sol and Terra are at ceiling (40/40). Study 2 (action order): under underspecified lookup guarantees, retry rates are 17-27 points lower for GPT-5.6 Terra and GPT-5.4 when retry is listed first (option-order bias), mainly on two tasks; we make no claim about which behavior is better. Findings are limited to researcher-chosen phrasings, four tasks and unpinned model aliases. Code and all model responses are released.",
+  "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-10-11T20:00:44Z",
+  "updated": "2026-11-04T07:00:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "LLM agents, tool use, idempotency, retry, failure recovery, evaluation, prompt sensitivity, position bias, reliability",
+  "abs_url": "https://arxiv.org/abs/2610.15884v4",
+  "pdf_url": "https://arxiv.org/pdf/2610.15884v4.pdf",
+  "html_url": "https://arxiv.org/abs/2610.15884v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:24Z",
+  "is_verified": "not_verified_yet"
+}

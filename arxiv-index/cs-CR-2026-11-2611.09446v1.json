@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.09446v1",
+  "arxiv_id_base": "2611.09446",
+  "version": 1,
+  "title": "Logit Laundering: Evading Data-Use Auditing in Large Language Models",
+  "authors": [
+    "Ruihan Hu",
+    "Wei Luo",
+    "Yu-Ming Shang",
+    "Jiakai Wang",
+    "Chuxuan Zhang",
+    "Mei Li",
+    "Xi Zhang",
+    "Meikang Qiu"
+  ],
+  "abstract": "Data-use auditing in Large Language Models (LLMs) aims to determine whether the given data has been used for training, thereby supporting data ownership safeguards. A dominant solution is data watermarking, which embeds traceable signals into training data and detects them in model outputs. Recent studies have proposed many watermarking-based auditing methods in LLMs. However, systematic investigation from an adversarial perspective remains limited: non-compliant LLM providers would use unauthorized copyrighted datasets for training their own models to enhance model capabilities, while attempting to evade detection by auditors, thereby avoiding legal liability. To fill this research gap, we propose a novel evasion framework, termed Logit Laundering, where the non-compliant LLM provider manipulates model outputs at inference time to undermine detectable watermark signals. Specifically, we design a logit reshaping module to suppress watermark-induced statistical signals by integrating a statistical bias estimator as a plug-and-play component. This design keeps the model parameters unchanged and performs manipulation only in the logit space, thereby enabling auditing evasion while minimizing the impact on model's learned knowledge. To further balance evasion effectiveness and model utility, we introduce a confidence-aware scaling module to adaptively calibrate the suppression strength based on next-token prediction confidence. Extensive evaluations show that Logit Laundering can successfully evade existing various state-of-the-art auditing methods, significantly attenuating detectable signals, while preserving model utility on downstream tasks. Our work highlights the need for exploring more robust auditing methods to guard against evasion behaviors.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-06T13:20:30Z",
+  "updated": "2026-11-06T13:20:30Z",
+  "doi": "10.1145/3830454.3846794",
+  "journal_ref": null,
+  "comments": "Accepted to ACM CCS 2026",
+  "abs_url": "https://arxiv.org/abs/2611.09446v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.09446v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.09446v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}

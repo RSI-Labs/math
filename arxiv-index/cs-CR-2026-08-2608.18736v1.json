@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.18736v1",
+  "arxiv_id_base": "2608.18736",
+  "version": 1,
+  "title": "FedLNS: Leverage LayerNorm Signature Modeling to Mitigate Adversarial Manipulation in Federated LLMs",
+  "authors": [
+    "Kai Li",
+    "Jong-Ik Park",
+    "Carlee Joe-Wong",
+    "Wei Ni",
+    "Falko Dressler"
+  ],
+  "abstract": "Federated training enables language models to learn from distributed private text, but the server cannot directly verify the local supervision or optimization process that produces each client update. A malicious client can therefore train on corrupted targets, introduce incorrect context-token associations, and degrade the global model through repeated aggregation. Such degradation can also increase the risk of unreliable or hallucinatory generation. We propose Federated Learning with Normalization Signatures (FedLNS), a server-side framework for lightweight malicious-update screening. FedLNS represents each client update through changes in trainable normalization-layer parameters and screens suspicious updates against a robust, history-aware cross-client reference. Because the signatures are extracted at the server from the returned local models, FedLNS requires no additional client-to-server parameter or metadata exchange compared to standard federated learning (FL) methods. After screening, the retained full-model updates can be aggregated using standard FL or another compatible aggregation rule. FedLNS requires no raw client data, trusted server dataset, labeled attack examples, or separately trained detector. Experiments on GPT-style, BERT-style, and LLaMA-style models trained from scratch with 200 clients show that, under 40% population-level target manipulation, FedLNS achieves lower test perplexity than the strongest of six baselines for all three architectures under both IID (independently and identically distributed) and non-IID data partitions.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-08-19T09:43:09Z",
+  "updated": "2026-08-19T09:43:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages (main body), 36 pages (appendix), 3 figures, 98 tables",
+  "abs_url": "https://arxiv.org/abs/2608.18736v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.18736v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.18736v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:22Z",
+  "is_verified": "not_verified_yet"
+}

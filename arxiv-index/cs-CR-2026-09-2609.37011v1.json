@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.37011v1",
+  "arxiv_id_base": "2609.37011",
+  "version": 1,
+  "title": "OPFL: Optimistic Verification of Federated Learning via Empirical Boundary",
+  "authors": [
+    "Hongxu Su",
+    "Jianzhu Yao",
+    "Xuechao Wang",
+    "Pramod Viswanath"
+  ],
+  "abstract": "Federated learning enables multiple clients to collaboratively train models without sharing their private data. However, the lack of visibility into local training makes it difficult to verify whether clients follow the prescribed training procedure or submit malicious updates, such as model poisoning. A natural approach is to replay client training for verification. However, privacy-preserving replay produces numerical results that cannot be directly matched with local client execution because the two run in different environments. We present OPFL, an optimistic verification framework for privacy-preserving federated learning. To protect data privacy, OPFL performs replay inside secure multi-party computation (MPC). Although gradients computed on MPC and local GPUs are not bitwise identical, we observe that their absolute differences are stable and bounded. OPFL therefore calibrates an empirical boundary offline and uses it to distinguish benign numerical deviations from malicious manipulation. To reduce the cost of expensive MPC replay, OPFL adopts optimistic verification by post auditing only sampled training steps. Experiments on LeNet, BERT, and Qwen show that the boundary generalizes across datasets, input lengths, and GPUs, while achieving $0$\\% ASR against model poisoning and PGD-based attacks. On a LeNet workload, at $p=0.01$, OPFL is approximately $98.6\\times$ faster than full MPC-based FL and $625.5\\times$ faster than ZK-based approach.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-29T08:32:56Z",
+  "updated": "2026-09-29T08:32:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 3 figures, 9 tables",
+  "abs_url": "https://arxiv.org/abs/2609.37011v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.37011v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.37011v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.37015v1",
+  "arxiv_id_base": "2610.37015",
+  "version": 1,
+  "title": "RePAIR: Inverting Backdoor Attacks in Semantic Segmentation",
+  "authors": [
+    "Arnold Brosch",
+    "Kira Maag"
+  ],
+  "abstract": "Despite significant advances in computer vision, semantic segmentation models remain vulnerable to backdoor attacks, posing a security risk. These attacks redirect pixels of a chosen victim class to an attacker-specified target class when a trigger is present, while preserving clean predictions. Existing defenses are largely derived from image classification, while dedicated segmentation defenses remain scarce and typically require retraining or model modification. We introduce RePAIR, a post-hoc, label-free, attack-unaware defense based on the observation that backdoor-induced shifts can be stronger in the classifier head than in internal representations, leaving recoverable victim-class semantics. RePAIR infers the victim-target relation from an unlabeled, potentially contaminated image pool, constructs a safety-approved semantic reference, and localizes suspicious pixels by comparing head predictions with internal semantic evidence. It then applies feature-space and output corrections toward the inferred victim semantics, while conservative localization and output constraints limit changes to benign predictions. We model the attack as adversarial probability transport and repair as its approximate reversal, deriving bounds and sufficient conditions for localization, residual attack success, clean-side changes, defense-induced target predictions, and attack-unaware pair identification. Experiments across segmentation architectures and attack settings show that RePAIR substantially reduces attack success while largely preserving clean performance.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "math.PR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-10-27T10:53:47Z",
+  "updated": "2026-10-27T10:53:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "26 pages total, 9 pages main paper, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2610.37015v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.37015v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.37015v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:42Z",
+  "is_verified": "not_verified_yet"
+}

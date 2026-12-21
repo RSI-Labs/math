@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.26063v1",
+  "arxiv_id_base": "2612.26063",
+  "version": 1,
+  "title": "LeakChain: Detecting Sensitive Data Leakage Across Distributed Serverless Applications",
+  "authors": [
+    "Maryam Rostamipoor",
+    "Aliakbar Sadeghi",
+    "Michalis Polychronakis"
+  ],
+  "abstract": "Serverless applications routinely handle sensitive data such as API keys, access tokens, and database credentials, which flow across functions via queues, storage buckets, databases, and other services. Existing static analysis tools are not designed to track sensitive data across these service boundaries, nor do they account for potential misconfigurations of the cloud resources through which data flows. We present LeakChain, a static analysis framework that detects sensitive data leakage in serverless applications by combining taint tracking with Infrastructure-as-Code (IaC)-derived execution semantics and resource security configurations. LeakChain extracts function trigger relationships and misconfiguration annotations from IaC templates, and uses them to augment a unified taint analysis that tracks sensitive data across intra-function, inter-function, and service-mediated paths. We implemented LeakChain on top of CodeQL for Python-based AWS Lambda applications deployed with the Serverless Framework and AWS SAM, and evaluate it on LeakBench, a purpose-built benchmark comprising 36 serverless applications, as well as 1,698 real-world multi-function, multi-service applications from GitHub. LeakChain achieves 100% precision and 92.4% recall on LeakBench, and detects 1,170 sensitive data exposure flows in the real-world study, 880 of which are manually confirmed (75.2% precision). Nearly half of the detected flows (44.2%) cross function or service boundaries, exposures that are invisible to conventional code-only analysis, while 83% of the applications that deliver sensitive data to a cloud service send it to at least one resource their own IaC leaves insecurely configured.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-16T07:37:20Z",
+  "updated": "2026-12-16T07:37:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 6 figures, 10 tables",
+  "abs_url": "https://arxiv.org/abs/2612.26063v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26063v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.26063v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

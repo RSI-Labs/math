@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.24133v1",
+  "arxiv_id_base": "2612.24133",
+  "version": 1,
+  "title": "SAS: Swift and Secure First-Order Masked Dot Product for Deep Neural Networks",
+  "authors": [
+    "Lorenzo Casalino",
+    "Yves Sidi",
+    "Rubén Salvador"
+  ],
+  "abstract": "Recent work has studied the application of masking, a formally proven countermeasure, to protect deep neural networks (DNNs) from side-channel weight extraction. However, state-of-the-art software masking for DNNs does not account for potential security degradation caused by microarchitecture-induced leakage. In this paper, we show how the core of DNN inference, the dot product between inputs and weights, is potentially exposed to such a problem, and provide a methodology for developing optimised, leakage-free first-order masked dot product gadgets. Taking an Arm Cortex-M4-powered STM32F303RDT6 integrated on the ChipWhisperer CW308T-STM32F3 as a case study, we first show how the state-of-the-art gadget fails to preserve the expected security guarantees, due to both compiler optimisations and microarchitecture-induced leakage. Second, we characterise for the first time the side-channel behaviour of the Arm MLA instruction, which accelerates multiply-and-accumulate operations of the dot product. Third, we propose a methodology that builds on this characterisation to design an efficient, side-channel-secure first-order dot-product gadget. We assess the information leakage of our gadget using a ChipWhisperer Husky, demonstrating no evidence of leakage up to 3 million power traces while achieving a 33.10% speed-up compared to the reference, microarchitecture-unaware dot product gadget. Our gadget provides significant side-channel security improvements when integrated into convolution layers, while incurring a 4.01% slowdown for a CNN compared to the state-of-the-art reference. Our work provides a systematic approach to designing efficient, side-channel-secure inference on edge devices.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T09:59:08Z",
+  "updated": "2026-12-15T09:59:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear at the international conference \"Design, Automation and Test in Europe\" (DATE) 2027. 6 pages. 1 references page. 13 figures. 5 code listings. 2 tables. For the associated code artefacts, see https://doi.org/10.5281/zenodo.25187799",
+  "abs_url": "https://arxiv.org/abs/2612.24133v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24133v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.24133v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

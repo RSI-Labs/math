@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.35908v1",
+  "arxiv_id_base": "2609.35908",
+  "version": 1,
+  "title": "Similarity Is Not Validity: Defending LLM Semantic Caches Against Poisoning",
+  "authors": [
+    "Zihan Zhang",
+    "Shuangjie Yao",
+    "Zesen Liu",
+    "Zhixiang Zhang",
+    "Wai Ip Lai",
+    "Dung Hiu Hilton Yeung",
+    "Chun Kit Zhang",
+    "Fuchen Ma",
+    "Yuanyuan Yuan",
+    "Yu Jiang",
+    "Dongdong She"
+  ],
+  "abstract": "Semantic caches reduce LLM serving costs by reusing previously generated answers for semantically similar queries. However, retrieval is based solely on embedding similarity between the incoming query and cached queries. This design enables cache poisoning: an attacker can cache a malicious response under a query with high cosine similarity to benign requests. The vulnerability stems from a gap between retrieval similarity and answer validity. From an information-bottleneck perspective, query embeddings can lose information needed to distinguish valid from invalid cache hits, which limits any matching algorithm that uses only these embeddings. We propose a novel defense that recovers this necessary information from the raw text of the cache key. Across poisoning attacks, adversarial queries share a rewrite-residual structure: they pair a rewrite of the target query with residual content. The rewrite maintains high similarity, while the residual elicits the malicious response. Deleting the residual makes the remaining rewrite more similar to the incoming query. We exploit this structure using Deletion Gain to search shortened variants of the cached query for similarity gains, and an Answer Check to test whether the removed text contributes to the stored answer. We prove that Deletion Gain stays positive when a deletion leaves text close enough to the rewrite, and we search for such deletions with a sliding window. Across three poisoning attack classes, our defense blocks 82.0% to 98.2% of poisoned entries at a 5% false-positive rate, with negligible serving overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-28T06:52:22Z",
+  "updated": "2026-09-28T06:52:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 5 figures, 17 tables. Code: https://github.com/shentoumengxin/deletion-gain",
+  "abs_url": "https://arxiv.org/abs/2609.35908v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.35908v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.35908v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

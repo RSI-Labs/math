@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.20567v1",
+  "arxiv_id_base": "2610.20567",
+  "version": 1,
+  "title": "Prioritizing Microservice Requests via Retries",
+  "authors": [
+    "Ofek Lavi",
+    "Jhonatan Tavori",
+    "Hanoch Levy",
+    "Anat Bremler-Barr"
+  ],
+  "abstract": "Cloud services rapidly shift towards independently-managed microservices architectures. This independence may lead to temporary microservices miscoordination, resulting in overloads and rejections of valuable transactions. This weakness may further be exploited by attackers to launch overload attacks inflicting performance and cost damages. Retry operations are a key machinery aiming at overcoming seldom rejections. However, during overload periods they: a) Fail protecting valuable transactions from rejections, and b) Trigger large-scale performance-degrading retry storms. We propose simple modifications in retry operations, overcoming these deficiencies by transforming retries into a rejection prioritization mechanism, DiffTry (Differential Retries). It is based on a simple, lightweight, distributed and stateless design and requires neither overload sensing nor microservices coordination. We develop an analytical model capturing DiffTry's effectiveness for two services in tandem, then generalize it to networks of services. Our theoretical framework lets practitioners quantify, for a given network, the resulting prioritization and rejection rates, and yields formal guarantees that DiffTry substantially reduces the impact of both incidental and adversarial orchestrated overloads. We validate these predictions in simulation and on a live Kubernetes deployment, where DiffTry is a simple drop-in service-mesh plugin requiring no application changes; the measured rejection closely matches the analysis.",
+  "categories": [
+    "cs.NI",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.NI",
+  "published": "2026-10-14T17:51:58Z",
+  "updated": "2026-10-14T17:51:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.20567v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.20567v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.20567v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:30Z",
+  "is_verified": "not_verified_yet"
+}

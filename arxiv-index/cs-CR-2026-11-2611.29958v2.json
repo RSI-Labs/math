@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.29958v2",
+  "arxiv_id_base": "2611.29958",
+  "version": 2,
+  "title": "Packing Stern into L2: GPU-Accelerated Primal-Shortened ISD for High-Codimension Binary Goppa Key Recovery",
+  "authors": [
+    "Raullen Chai",
+    "Xinxin Fan"
+  ],
+  "abstract": "Primal-Shortened Information-Set Decoding (ISD) with quadratic polar lifting recently pushed TII McEliece Track-2 key recovery to $mt=126$ (TII-228, $2{,}463$ CPU core-hours), with over $99\\%$ of runtime spent harvesting weight-$(2t+1)$ codewords. Porting MiniMax's Mode-6 Stern sampler directly to one block per SM leaves $1.0\\text{-}1.5\\text{ GB}$ of hash tables active and stalls on global memory. We pack $128$ syndrome bits into one $16$-byte ulonglong2 without left-triple indices (lossless for $mt \\le 145$, and extended to $mt \\le 192$ via truncated range pre-filtering), share $G \\in \\{4, 8\\}$ cooperative tables inside GPU L2 cache, batch $64G$ random systematic reductions per launch, and widen the shortening prefix $n'$ to cut modeled GPU-hours by $34\\%\\text{-}47\\%$. Across five Track-2 challenges ($mt = 108 \\to 153$), every recovered private key passes both the official SageMath checker and a standalone pure-Python verifier. Eight Modal L40S GPUs solve TII-228 ($mt=126$) in $18.9\\text{ min}$ ($2.15$ GPU-hours, $3.0\\times$ faster in wall-clock than MiniMax's EPYC cluster). We further recover keys for the previously undocumented challenges TII-237 ($mt=135$, $22.1$ L4 GPU-hours), TII-235 ($mt=144$, $39.62$ L40S GPU-hours, $17.97\\text{ s}$ lift), and TII-185 ($mt=153$, $140.4$ L40S + $\\approx 60$ L4 GPU-hours, $39.01\\text{ s}$ lift). These results do not demonstrate practical recovery against Classic McEliece parameters ($mt \\ge 768$).",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-23T03:21:55Z",
+  "updated": "2026-11-24T15:05:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2611.29958v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.29958v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.29958v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

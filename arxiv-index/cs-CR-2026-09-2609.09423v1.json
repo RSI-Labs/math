@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.09423v1",
+  "arxiv_id_base": "2609.09423",
+  "version": 1,
+  "title": "FPGA Acceleration of Fully Homomorphic Encryption with Adaptive Key Switching",
+  "authors": [
+    "Zhihan Xu",
+    "Jayashree Adivarahan",
+    "Rajgopal Kannan",
+    "Viktor K. Prasanna"
+  ],
+  "abstract": "Fully Homomorphic Encryption (FHE) enables privacy-preserving cloud services but incurs substantial computation overhead, making hardware acceleration essential. Among FHE operations, key-switching is a major performance bottleneck. Recent cryptographic advances introduce a novel key-switching method (i.e., KLSS) that reduces certain operational complexity but demands higher computational precision than the traditional Hybrid Key Switching (HKS) method. This trade-off leads to distinct computation and memory requirements, making the relative latency of KLSS and HKS highly dependent on hardware parallelism, FHE security parameters, and available on-chip memory capacity, particularly on FPGA platforms, where memory resources and parallelism must be carefully balanced. In this work, we first propose a memory-efficient KLSS datapath that eliminates off-chip ciphertext transfers. We then develop a performance model to analyze and compare the overheads of both KLSS and HKS. Our analysis reveals that an adaptive solution supporting both methods can achieve lower overall latency than a static method during FHE computation. Guided by the performance model, we design an adaptive FPGA-based FHE accelerator that dynamically selects between HKS and KLSS during computation. We implement the accelerator on an Alveo U280 and evaluate it across multiple FHE benchmarks. Experimental results demonstrate that our adaptive solution achieves a 1.84-3.31$\\times$ speedup in bootstrapping latency and a 1.66-2.52$\\times$ speedup in secure image classification compared to state-of-the-art FPGA accelerators.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-08T20:24:21Z",
+  "updated": "2026-09-08T20:24:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.09423v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.09423v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.09423v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

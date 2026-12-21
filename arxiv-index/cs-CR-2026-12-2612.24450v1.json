@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.24450v1",
+  "arxiv_id_base": "2612.24450",
+  "version": 1,
+  "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs",
+  "authors": [
+    "Shiyu Miao",
+    "Ziyi Wu",
+    "Zirui Huang",
+    "Tianshuo Zheng",
+    "Yunlong Mao",
+    "Sheng Zhong"
+  ],
+  "abstract": "Outsourced LLM inference meets the computational demands of modern models but raises critical privacy concerns, as exposed hidden states can be inverted to reconstruct prompts and responses. Recent defenses protect hidden states by obfuscating them into a private representation space via joint model-embedding obfuscation. However, residual connections across cloud-executed layers enforce a structural vulnerability: intermediate representations must share a global invertible linear transformation to preserve additive consistency. Exploiting this shared structure, we introduce PairLens, an attack that recovers the secret transformation from corresponding hidden states of the original and obfuscated models. Notably, PairLens requires only a tiny-even single-digit-set of known token correspondences: driving identical computation flows through both models yields abundant corresponding hidden states to compromise the entire secret representation space. To actively expand these correspondences, we further propose EchoProbe, a novel active statistical attack that probes behavioral consistency directly across model checkpoints. Free from user-interaction collection, our attack reconstructs prompts and responses under every obfuscated snapshot even when clients frequently rotate keys. We further adapt PairLens to split-inference settings and Mixture-of-Experts (MoE) architectures. Extensive evaluations across seven dense and five large-scale MoE LLMs demonstrate high-fidelity reconstruction-achieving token recovery rates of at least 63.2% and up to 97.2% across all evaluated models and datasets-and strong noise robustness, exposing fundamental vulnerabilities in linear transformation-based obfuscation.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T13:19:54Z",
+  "updated": "2026-12-15T13:19:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.24450v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24450v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.24450v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.29350v2",
+  "arxiv_id_base": "2611.29350",
+  "version": 2,
+  "title": "DuetFHE: Compiling Dual-Lane Nonlinear Circuits for Complex-Packed CKKS Inference",
+  "authors": [
+    "Ke Chang",
+    "Jian Wang",
+    "Xuan Xu",
+    "Jiqiang Liu"
+  ],
+  "abstract": "Complex packing in CKKS stores two real streams in the real and imaginary lanes of each slot. Direct squaring couples the lanes, while squaring them separately requires two ciphertext-ciphertext multiplications (HMults). DuetFHE is a GPU compiler that uses a phase transformation to square both lanes independently with one HMult. It reuses dual-lane squares in polynomial activations and the modular-reduction stage of CKKS bootstrapping. The compiler further plans ciphertext scales and reuses conjugates to sustain the complex-packed representation across stages. On a single RTX 5090, DuetFHE accelerates four polynomial activations by $1.60$--$1.79\\times$ over direct evaluation on two real ciphertexts. For two-image AESPA ResNet-20 inference, it maintains packed execution across convolutions, square activations, and bootstrapping, achieving a $1.97\\times$ end-to-end speedup over the fastest tested EasyFHE batched baseline on both the RTX 5090 and RTX PRO 6000.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-22T09:38:39Z",
+  "updated": "2026-11-24T08:04:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "4 pages, 1 figure, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2611.29350v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.29350v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.29350v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

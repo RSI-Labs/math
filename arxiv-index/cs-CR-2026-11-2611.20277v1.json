@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2611.20277v1",
+  "arxiv_id_base": "2611.20277",
+  "version": 1,
+  "title": "A Bleichenbacher bit-by-bit oracle attack from partial message knowledge",
+  "authors": [
+    "Juan Carlos García Escartín"
+  ],
+  "abstract": "Oracle attacks show the importance of a correct implementation of cryptographic standards when translated into code. A notable example is the Bleichenbacher attack on RSA with PKCS#1 v1.5 padding and all the improvements that have been suggested over the decades. This paper shows how an attacker knowing a few least significant bytes of an RSA message can take advantage of a server with an oracle side-channel to decrypt the full message bit by bit. We will consider two oracles that can be tested with chosen ciphertexts: one revealing whether the decrypted message starts with the 00 02 bytes and a second one revealing if the decrypted message is fully PKCS compliant. For an attacker knowing the three least significant bytes of the message, the first oracle provides an attack where one oracle call gives the next least significant bit of the message and the second an attack which requires, with high probability, a small constant number of oracle calls to the oracle, with a constant which depends on the length of the message and the desired probability of success. The attack divides the message bits into two sections, one with the known part and one with the unknown part, and then chooses transformations that will keep the unknown part, except for the last unknown bit, orders of magnitude below the integer coming from the known part. The resulting string either gives a valid padding or not depending on the value of the unknown bit. The attacker can minimize the number of oracle calls at the cost of some local computation. Finally, the same method is adapted to show how it can also be used to extract the few least significant bytes of the message with an increased cost where the main complexity is finding a second valid message with a correct padding starting from the original captured ciphertext.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-15T22:15:58Z",
+  "updated": "2026-11-15T22:15:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Comments welcome",
+  "abs_url": "https://arxiv.org/abs/2611.20277v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.20277v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.20277v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:04Z",
+  "is_verified": "not_verified_yet"
+}

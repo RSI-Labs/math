@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.27850v1",
+  "arxiv_id_base": "2612.27850",
+  "version": 1,
+  "title": "Breaking the Harness Ceiling: Formalizing Crash Capabilities with API Recomposition",
+  "authors": [
+    "Zian Luo",
+    "Yunlong Lyu",
+    "Yinuo Liu",
+    "Yang Liu",
+    "Juanru Li",
+    "Peng Chen",
+    "Ting Liu",
+    "Hao Chen"
+  ],
+  "abstract": "Fuzzing is an effective method for finding memory safety bugs, but determining their security impacts from crashes remains challenging. Existing approaches assess crash capabilities by varying inputs within a fixed fuzzing harness. However, input variation cannot reveal security consequences that require API calls the harness never invokes. In C/C++ libraries, such calls can change which objects and data a faulty memory access reaches or how the accessed data is subsequently used. We present CapLift, a framework for assessing memory corruption bugs that breaks this harness ceiling through capability formalization and API recomposition. We formalize crash capabilities using an eight-attribute profile that relates the target memory access to its observed effects under a given API usage. This formulation turns capability assessment into a search for API sequences and inputs that satisfy specified access and effect conditions. To construct these sequences, CapLift composes API calls using the dependencies, state updates, and data-flow relations recovered by path-sensitive analysis. For each resulting sequence, CapLift generates a harness and combines constraint solving with execution feedback to find inputs that satisfy these conditions. Our evaluation on CVE-reported vulnerabilities in real-world libraries shows that CapLift uncovers crash capabilities beyond the reach of the original harnesses.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-17T03:47:20Z",
+  "updated": "2026-12-17T03:47:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 8 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2612.27850v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.27850v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.27850v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

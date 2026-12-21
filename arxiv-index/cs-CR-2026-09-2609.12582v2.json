@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.12582v2",
+  "arxiv_id_base": "2609.12582",
+  "version": 2,
+  "title": "NovaFabric: Tamper-Evident, Replayable Evidence for Autonomous AI Agent Runs",
+  "authors": [
+    "Mohsen Seyedkazemi Ardebili"
+  ],
+  "abstract": "Agent-observability platforms capture traces, but a trace is mutable, carries no re-execution recipe, and is silent on whether captured secrets were removed. Regulation (EU AI Act, ISO 42001, NIST AI RMF) presumes independently checkable records. We present NovaFabric, producing audit-grade execution evidence: provider-neutral, tamper-evident, with a replay recipe, shareable. It records an agent run, without changing agent code, into a portable Run Capsule, sealed with a holistic DSSE signature, RFC 3161 timestamp, Merkle log and redaction attestation. Sealed runs can be re-executed from stored OpenAI/Anthropic responses, inspected offline, and exported as an Evidence Bundle verifiable with stock tools (specified, not evaluated). The contribution is integration (OpenTelemetry, DSSE/in-toto, W3C PROV), not new cryptography. Eight research questions, at measured scope. Evaluated build: replay not demonstrated: 0/10 mocked replays completed; 2 ran no workload; all 28 recorded model calls were Ollama calls without stored responses; whether 8 timeouts reached a live model was not measured; our harness passed every outcome. Pre-registered re-measurement (v0.109.0 pre-release, oracle-scored): 0/270 replays live; 30/30 replays of a minimal OpenAI-compatible agent faithful; file-writing agents 0/30. The trust layer rejects three tested tamper classes; end to end the shipped CLI caught 3/8 mutations (v0.101.0), 8/8 (v0.106.1). Declared-stream completeness: 0.652 (95% CI +/-0.064, ten scenarios). Redaction: 14/14 credential types, 9/9 decoys kept; diff localises 140/140 mutations. Blast radius: 45.5ms p99 at 10M edges (3.3x faster than DuckDB), 167.9ms at 100M (1 client). A 314-machine, ten-region run: ingest lossless but capped at 61.6 req/s (p99 26.8s) by per-worker serialisation. Seven defects: 4 fixed, 2 (ours) withdrawn, 1 open. Verification assumes a stated trusted computing base.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-11T08:35:43Z",
+  "updated": "2026-12-10T21:28:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: 48 pages, 6 figures, 9 tables, 2 listings. Withdraws v1's replay result (\"no live model call in 10/10\" was not supported; 0/10 replays completed) and re-measures replay with independent oracles. Re-times capture overhead (median +1.9%). Adds an end-to-end tamper test (v0.101.0 caught 3/8 mutations, v0.106.1 8/8). Corrects architecture descriptions; states that replay does not check the seal",
+  "abs_url": "https://arxiv.org/abs/2609.12582v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.12582v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.12582v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:45Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.01365v1",
+  "arxiv_id_base": "2610.01365",
+  "version": 1,
+  "title": "Sleeping Secrets: How Fine-Tuning Reawakens Privacy Risks in Language Models",
+  "authors": [
+    "Jianhong Li",
+    "Jiahao Chen",
+    "Yuwen Pu",
+    "Chunyi Zhou",
+    "Oubo Ma",
+    "Zhou Feng",
+    "Hangtao Zhang",
+    "Jichao Bi",
+    "Chunqiang Hu"
+  ],
+  "abstract": "Beyond adapting Large Language Models (LLMs) to specialized applications, fine-tuning has recently been shown to recover private information that is no longer accessible through direct queries. Previous fine-tuning recovery attacks, however, require genuine private supervision drawn from the same distribution, i.e., the previous training dataset. We argue that such recovery remains possible without such impractical knowledge. We show that LLM-generated candidates can provide sufficient supervision to recover previously learned private associations. Based on this, we propose ReGap, a data-free attack that recovers private associations using task structure, filters them by answer-token likelihood, and updates the target model via low-rank adaptation. Specifically, ReGap requires neither target answers nor auxiliary genuine private supervision. Across six GPT-2, OPT, and Qwen3 models, ReGap improves target-association recovery by 6-21 percentage points over the post-training target model. Recovery remains substantial even when the adaptation identities are disjoint from all memorized and evaluation identities, with no exact target answers appearing in the generated or selected supervision. Moreover, the same trained adapters increase recovery from 42\\% to 63\\% on a previously exposed checkpoint, but produce no gain on a matched checkpoint that never encountered the targets. This contrast shows that adaptation alone is insufficient to explain the observed recovery and that prior target exposure strongly affects post-adaptation recoverability. Our findings highlight that routine model customization can reawaken latent privacy risks, warranting urgent attention from the academic and industrial communities.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-01T09:36:17Z",
+  "updated": "2026-10-01T09:36:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "34 pages",
+  "abs_url": "https://arxiv.org/abs/2610.01365v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.01365v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.01365v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

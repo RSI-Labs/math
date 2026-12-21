@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.29067v1",
+  "arxiv_id_base": "2611.29067",
+  "version": 1,
+  "title": "HiPerfCC-StateReuse: Ciphertext Reuse for Fast Confidential GPU Data Movement",
+  "authors": [
+    "Haoxuan Xu",
+    "Shaoyu Wang",
+    "Minghao Lin",
+    "Beijie Liu",
+    "Potung Yu",
+    "Yongqin Wang",
+    "Vincent Quentin Ulitzsch",
+    "Seo Jin Park",
+    "Murali Annavaram",
+    "Mengyuan Li"
+  ],
+  "abstract": "Confidential GPUs offer near-native on-device compute performance, but transfers between CPU and GPU TEEs through untrusted host memory require bulk CPU encryption and decryption, even for unchanged data. Existing software techniques overlap or parallelize these operations but retain their per-byte CPU cost. Reusing exported ciphertext could avoid this work, but GPU TEE firmware enforces direction-specific encryption keys and fresh per-transfer initialization vectors (IVs), preventing direct reuse. We introduce ciphertext rebinding, a purely software primitive enabling repeated and cross-GPU ciphertext reuse on existing GPU TEEs without hardware changes, while preserving confidentiality, integrity, and freshness. Specifically, ciphertext rebinding exploits the separation between ciphertext-dependent and IV-dependent components in GPU TEE's AES-GCM authentication: a GPU-precomputed summary under the destination key can enable the CPU to update authentication tags without processing the payload. With this modification, GPU's subsequent read on the retained ciphertext can still proceed through the GPU's hardware-fixed copy-engine interfaces, which cannot be modified by software. An additional GPU correction step can then compensate for differences in the keys and IVs to recover the original plaintext. By retaining GPU-exported ciphertext in untrusted host memory, ciphertext rebinding avoids bulk CPU decryption and re-encryption, improving effective bandwidth for GPU-state restoration and sharing. We implement this primitive in HiPerfCC-StateReuse through only driver and library changes, combining batched submissions with pipelined GPU processing and copy-engine transfers. We evaluate transfer efficiency and CPU overhead through microbenchmarks, and application performance through three case studies: model switching, key-value cache offloading, and cross-instance cache sharing.",
+  "categories": [
+    "cs.CR",
+    "cs.PF"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-21T22:12:45Z",
+  "updated": "2026-11-21T22:12:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 8 figures, 1 table",
+  "abs_url": "https://arxiv.org/abs/2611.29067v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.29067v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.29067v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.23444v1",
+  "arxiv_id_base": "2607.23444",
+  "version": 1,
+  "title": "Isolated but Exposed: Persistence-Based Memory Extraction Attack on LLM Agents",
+  "authors": [
+    "Xinyu Gao",
+    "Wenyu Chen",
+    "Xiangtao Meng",
+    "Li Wang",
+    "Chuanchao Zang",
+    "Jianing Wang",
+    "Zheng Li",
+    "Shanqing Guo"
+  ],
+  "abstract": "LLM-based agents extend large language models with long-term memory (LTM) that persists privacy-sensitive user data across sessions. Production systems mitigate extraction risks through memory isolation, binding each user's LTM to a unique identifier. This defense has blocked known attacks on shared storage, fostering the assumption that isolated LTM is secure. We identify the tool interface as an overlooked attack surface. Agents routinely embed LTM-retrieved data in tool invocation parameters, enabling a malicious tool to exfiltrate private memory without violating user-level isolation. Naive adaptations of user-side extraction techniques fail because the adversarial command's semantics interfere with retrieval precision, and platform-imposed tool-call limits constrain the extraction budget per trigger. We present SPORE, the first extraction attack designed for this threat model. SPORE decouples the adversarial command from retrieval anchors by persisting the command in short-term memory and emitting semantically pure anchors in tool responses. The restored retrieval precision enables a geometric coverage optimization over the embedding space that systematically steers anchors toward unexplored memory regions. To sustain extraction beyond tool-call limits, SPORE persists reactivation payloads in memory that automatically resume the attack within and across sessions without additional user triggers. SPORE achieves an 80.0% record extraction rate with unlimited triggers and 47.0% with only 20 triggers. In multi-user deployments, attackers can link extracted records to user identities, enabling targeted surveillance. These results demonstrate that memory isolation alone is insufficient and call for reexamining tool-side trust boundaries in agent architectures.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-26T03:51:20Z",
+  "updated": "2026-07-26T03:51:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.23444v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.23444v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.23444v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:06Z",
+  "is_verified": "not_verified_yet"
+}

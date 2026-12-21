@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.02788v1",
+  "arxiv_id_base": "2611.02788",
+  "version": 1,
+  "title": "Rethinking Neural Decompilation: Candidate Selection as the Hidden Bottleneck",
+  "authors": [
+    "Felix Mächtle",
+    "Gautham Sriram",
+    "Manjil Neupane",
+    "Nils Loose",
+    "Thomas Eisenbarth"
+  ],
+  "abstract": "Reverse engineering obfuscated binaries is a core task in malware analysis and software security auditing. While neural decompilers based on Large Language Models (LLMs) have improved the readability and functional fidelity of recovered code over heuristic tools such as Ghidra and IDA Pro, a substantial gap remains between best-sample performance and practical single-output accuracy, particularly under code obfuscation. We study this gap through the lens of candidate generation and candidate selection. Using the LLM4Decompile architecture, we show that ground-truth tokens lie within the model's top-five next-token predictions in 95.6% of positions on average and that multi-sample decoding reaches a pass@100 of 93% on HumanEval-Decompile, indicating that correct reconstructions are typically already present in the model's sampling space. We then evaluate a generate-then-select pipeline that ranks 100 candidates per input with text-, syntax-, embedding-, consensus-, and likelihood-based selectors. Negative perplexity emerges as the strongest static selector on HumanEval-Decompile (73.3% pass@1), while execution-guided selection nearly closes the oracle gap on ExeBench (86.3% pass@1). Combined with one epoch of fine-tuning on our newly released ExeBench-Obfuscated dataset containing 362,647 obfuscated OLLVM samples, the same pipeline increases the pass@1 rate for obfuscated binaries to 88.8%, directly contradicting prior claims that released LLM4Decompile checkpoints are unsuitable for obfuscated inputs.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-02T09:02:54Z",
+  "updated": "2026-11-02T09:02:54Z",
+  "doi": "10.1007/978-981-92-6837-5_38",
+  "journal_ref": "Information and Communications Security (ICICS 2026), LNCS vol. 17216, pp. 759-779, Springer, 2027",
+  "comments": "Published at the International Conference on Information and Communications Security (ICICS 2026). Code: https://github.com/UzL-ITS/rethinking-neural-decompilation",
+  "abs_url": "https://arxiv.org/abs/2611.02788v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.02788v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.02788v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:48Z",
+  "is_verified": "not_verified_yet"
+}

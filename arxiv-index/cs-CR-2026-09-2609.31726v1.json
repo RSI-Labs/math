@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.31726v1",
+  "arxiv_id_base": "2609.31726",
+  "version": 1,
+  "title": "High-Capacity Robust Medical Image Exfiltration via Neural Network Weight Replacement",
+  "authors": [
+    "Elie Thellier",
+    "Huiyu Li",
+    "Nicholas Ayache",
+    "Hervé Delingette"
+  ],
+  "abstract": "Collaborative medical AI platforms allow researchers to train models on sensitive imaging data while restricting data export. However, trained models can serve as covert carriers of patient information: medical images may be encoded within model parameters and reconstructed outside the secure environment. Existing defenses rely on lightweight sanitization (e.g., fine-tuning, pruning, quantization) and limited statistical auditing, creating a realistic insider exfiltration risk. We introduce a high-capacity neural steganography attack that encodes medical images as continuous latent representations embedded into model initialization. A StyleGAN2-based adversarial autoencoder learns compact latent codes regularized to match standard weight initialization statistics, keeping embedded parameters statistically consistent with clean models. Noise injection during training improves robustness to export-time mitigation. The carrier model remains functional on its intended task and hidden images can be reconstructed directly from its weights after export. This continuous encoding enables robust and scalable exfiltration, allowing up to 99 brain MRI volumes to be embedded within a 30MB model, and remains recoverable under mitigations that disrupt prior bit-level schemes. While reconstructions are approximate rather than pixel-exact, embedded content remains anatomically recognizable and recoverable at scale, exposing a privacy risk distinct from prior bit-level approaches. Experiments on MIMIC-CXR, BraTS, and LiTS demonstrate effectiveness across modalities, tasks, and architectures, highlighting the need for structural defenses beyond parameter-level sanitization. Code is available at https://github.com/ElieThellier/high-capacity-robust-medical-image-exfiltration.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-09-22T08:24:10Z",
+  "updated": "2026-09-22T08:24:10Z",
+  "doi": null,
+  "journal_ref": "MICCAI 2026 - 29th International Conference on Medical Image Computing and Computer Assisted Intervention, Sep 2026, Strasbourg, France",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.31726v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.31726v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.31726v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:57Z",
+  "is_verified": "not_verified_yet"
+}

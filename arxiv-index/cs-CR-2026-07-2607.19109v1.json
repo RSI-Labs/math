@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.19109v1",
+  "arxiv_id_base": "2607.19109",
+  "version": 1,
+  "title": "Exploiting Load/Store Leakage of Sparse Vectors for Key Recovery in HQC",
+  "authors": [
+    "Gustavo Banegas",
+    "Benjamin Smith",
+    "Jad Zahreddine"
+  ],
+  "abstract": "Hamming Quasi-Cyclic (HQC) is a code-based key encapsulation mechanism selected by NIST for standardization, making its resistance to implementation attacks critically important. We present a side-channel attack that exploits load/store leakage in the manipulation of HQC's sparse secret vectors. Analysing Cortex-M4 assembly generated from the reference implementation, we identify a leakage surface in which the low and high 32-bit halves of each 64-bit word leak with different strengths, due to compiler-generated register spilling. We exploit this leakage to construct a simple zero-word distinguisher classifying machine words of the secret vector as zero or nonzero from electromagnetic measurements. The recovered zero positions are then translated into decoding hints, reducing HQC key recovery to a shortened syndrome-decoding problem. We analyse the resulting decoding complexity for all HQC parameter sets: at 32-bit granularity an expected 88.7% of the machine words of y are zero for HQC-1, cutting the decoding to $\\approx$ 2 46 bit operations. Experiments on a Cortex-M4 validate the predicted low/high-half asymmetry-approximately 500 traces for the stronger low-half channel and 5,000 for the weaker high-half channeland recover the zero words of an HQC-1 key at 32-bit granularity. Finally, we discuss practical countermeasures that eliminate the sparsity exploited by the attack.",
+  "categories": [
+    "cs.CR",
+    "math.NT"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-21T13:53:36Z",
+  "updated": "2026-07-21T13:53:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.19109v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.19109v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.19109v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:58Z",
+  "is_verified": "not_verified_yet"
+}

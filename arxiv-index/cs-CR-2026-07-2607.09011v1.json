@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.09011v1",
+  "arxiv_id_base": "2607.09011",
+  "version": 1,
+  "title": "Secret Scanner Agent: Extracting Secrets and Access Context from Unstructured Documents",
+  "authors": [
+    "Zixiao Chen",
+    "Mariko Wakabayashi",
+    "Charlotte Siska"
+  ],
+  "abstract": "Exposed documents such as emails, chat threads, tickets, and incident notes routinely leak credentials, but during incident response a leaked secret is only half the story. Responders also need to identify the ``door'' the secret opens: the account, tenant, endpoint, database, cloud resource, or other system that the credential could allow an attacker to access. Traditional secret scanners rely on regular expressions or trained classifiers which work well on well-formatted code, yet they struggle when a credential is fragmented, reformatted, or far from the resource it unlocks, and they report the secret string without naming what it opens. We present Secret Scanner Agent (SSA), a multi-agent large-language-model system that extracts both the secret and its associated door, together with supporting evidence, from unstructured exposed documents. SSA pairs a detection agent that favors recall with a review agent that filters false positives and recovers missing context. Because real credential data is sensitive, we evaluate SSA on synthetic benchmarks we generated that span 23 secret types and multiple document formats, scored with a three-step pipeline of programmatic matching, an LLM judge, and human review. Across six models, multi-agent SSA improves extraction precision over a single-agent variant, with the largest gains on door extraction, by up to 16 percentage points. SSA matches a regular-expression scanner's precision while more than tripling its recall, and against thirteen security analysts it is more precise, recovers nearly twice as many secret--door pairs, and runs five to seventeen times faster. By returning the secret, its door, and supporting evidence in one result, SSA turns credential detection into an actionable finding for triage and remediation.",
+  "categories": [
+    "cs.CR",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-10T00:28:34Z",
+  "updated": "2026-07-10T00:28:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to the Conference on Applied Machine Learning for Information Security (CAMLIS) 2026",
+  "abs_url": "https://arxiv.org/abs/2607.09011v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.09011v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.09011v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:48Z",
+  "is_verified": "not_verified_yet"
+}

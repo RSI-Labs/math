@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.27782v1",
+  "arxiv_id_base": "2608.27782",
+  "version": 1,
+  "title": "Memorization Is Not Extraction: Tight Differential-Privacy Bounds and Audit Blind Spots",
+  "authors": [
+    "Xujun Che",
+    "Depeng Xu",
+    "Shuhan Yuan"
+  ],
+  "abstract": "Memorization in large language models is measured through a zoo of definitions whose formal relations are unknown, and differential privacy (DP) is treated as a proxy against all of them at once. We pin down the exact DP constant for the two that carry the practical weight, counterfactual memorization and adaptive extraction, and show that they do not control each other. Under $f$-DP, every adaptive extraction protocol with list budget $m$ succeeds with probability at most $1-f(κ)$ for the oblivious baseline $κ$, and the bound is tight on a dense set of baselines: DP uniformly controls extraction exactly up to a threshold in how well the secret can be guessed a priori. Min-entropy certifies that baseline distribution-free, since $H_\\infty\\geε\\log_2 e+\\log_2(m/τ)$ holds extraction below a risk level $τ\\le1/2$ under pure $ε$-DP for every prior, and is exact on uniform priors. On the memorization side, $f$-DP caps the counterfactual memorization of any bounded score at an advantage functional $η(f)$, equal to $\\tanh(ε/2)$ under pure DP; for $k\\ge2$ duplicated copies the naive $ε\\mapsto kε$ bound $\\tanh(kε/2)$ is unattainable, the exact constant being a closed-form staircase attained by geometric noisy counting. That cap is attained inside the local score class used in practice, and it is there that the two measures separate: one mechanism is memorized yet unextractable, another fully extractable yet exactly invisible to every loss-based score. The two-sided blind spot this opens for loss-based auditing and unlearning verification survives on billion-parameter models: a reserved-trigger release is recovered verbatim from one prompt while the audits practitioners deploy certify it clean.",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-27T23:28:08Z",
+  "updated": "2026-08-27T23:28:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.27782v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.27782v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.27782v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

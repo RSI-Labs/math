@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.12622v1",
+  "arxiv_id_base": "2611.12622",
+  "version": 1,
+  "title": "Reconfiguring System-Level Protection Through Bounded Delegation in RISC-V MCUs",
+  "authors": [
+    "Luís Cunha",
+    "José Martins",
+    "Manuel Rodríguez",
+    "Tiago Gomes",
+    "Uwe Moslehner",
+    "Kai Dieffenbach",
+    "Georg Schmalz",
+    "Kajetan Nuernberger",
+    "Thomas Roecker",
+    "Sandro Pinto"
+  ],
+  "abstract": "MCU-based embedded and cyber-physical systems increasingly require protection policies to change at runtime as resources, software, and system composition evolve. Yet widely used COTS MCU protection mechanisms are still largely designed around statically established policies. While they can restrict which domains modify protection primitives, they generally do not constrain what policy an authorized domain may create. As a result, domains may expand protection rules beyond their intended scope or interfere with boundaries established by other domains. We identify bounded configuration authority as a missing primitive for secure dynamic policy evolution and introduce an ownership-aware model in which explicit ownership and rule containment bound both configuration authority and recursive delegation. Changes to active protection-rule ranges are validated before commit, preserving protection boundaries without extending the normal access-checking datapath. We implement the model in an open-source RISC-V World Checker integrated into a CVA6-based SoC. Our FPGA evaluation shows no degradation in access latency or operating frequency, with 7.1% LUT and 1.2% FF overhead for eight rules. In an OTA update case study, direct reconfiguration under delegated authority reduces policy-transition latency by 89.5% over hypervisor mediation and 94.6% over trusted firmware mediation, while preserving established authority boundaries. All artifacts will be open-sourced to support the evolution of RISC-V specifications and system-level protection designs.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-09T16:04:21Z",
+  "updated": "2026-11-09T16:04:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.12622v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.12622v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.12622v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:57Z",
+  "is_verified": "not_verified_yet"
+}

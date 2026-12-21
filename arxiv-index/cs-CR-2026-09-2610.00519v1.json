@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.00519v1",
+  "arxiv_id_base": "2610.00519",
+  "version": 1,
+  "title": "Harbormaster: Evidence-Gated, Replay-Safe Maritime Anomaly Detection on AWS",
+  "authors": [
+    "Arun Sharma"
+  ],
+  "abstract": "Ships broadcast their positions through the Automatic Identification System (AIS), and those reports can be false or missing. An operator who acts on an anomaly alert needs that alert to be attributable, reviewable, and recoverable after a failure. This paper describes Harbormaster, a production-shaped system on AWS that follows three rules. Physics checks run on every report before any learned model runs. The DynamoDB read store is an idempotent projection of PostgreSQL, and a guard on the log sequence number (LSN) of each change protects every write to it. A candidate model must pass a holdout gate and a shadow comparison before a canary gives it traffic, and a burn-rate check guards each canary step. The paper proves that replaying any prefix or suffix of the change log leaves each projected key at the value of its highest applied LSN. It also notes effects this result does not cover, such as repeated cache invalidations and repeated audit rows. In a bounded AWS window, a one-hour soak returned 35,999 HTTP 200 responses to 36,000 requests, with a 95th-percentile (p95) client latency of 142.751 ms. In a separate bounded AWS run of 900 s, the stream path received a burst of 400 records/s, and its consumer lag later drained to zero. Every number in the paper carries a label that says where it was measured, and the paper lists the parts of the design that were never built.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-30T18:10:48Z",
+  "updated": "2026-09-30T18:10:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.00519v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.00519v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.00519v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:09Z",
+  "is_verified": "not_verified_yet"
+}

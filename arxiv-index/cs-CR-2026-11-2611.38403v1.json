@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.38403v1",
+  "arxiv_id_base": "2611.38403",
+  "version": 1,
+  "title": "A Systematic Security Analysis of Traffic Signal Controllers",
+  "authors": [
+    "Lu Gao",
+    "Yongxin Liu"
+  ],
+  "abstract": "Traffic signal controllers translate detector observations, engineering parameters, and supervisory commands into signal indications governing vehicle and pedestrian movements. We conduct a systematic security analysis of three traffic signal controllers: Open Controller, developed with the City of Helsinki and field-tested in its Jätkäsaari living lab; SCOPE, a USDOT-funded dual-controller system field-tested at an Orlando intersection on ATC cabinet hardware; and openTLC. We identify 17 security-relevant software findings. We characterize the findings by CWE-mapped root causes, triggering conditions, and observed effects, and separately classify attacker access and validation scope. In the evaluated configurations, four findings are reachable through unauthenticated network inputs and four through detector-publisher inputs; one involves local engineering input examined in an isolated test. Seven additional findings arise during ordinary operation or faults; one has no established attacker-controlled entry. The findings span authorization failures, input validation, safety constraint enforcement, state and lifecycle management, and memory safety. Their demonstrated effects include conflicting green indications, insufficient vehicle clearance intervals, interrupted controller operation, persistent phase starvation, incorrect redundancy validation, and shortened pedestrian timing. We analyze the underlying software mechanisms and validate representative findings through original-controller execution and corrective-patch experiments. We developed TrafficVET, a testing framework that extracts controller constraints, drives the original software, and checks traces with independent safety oracles; its blind campaigns first surfaced three of the reported findings, including the pedestrian-clearance and restart defects.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-28T01:02:26Z",
+  "updated": "2026-11-28T01:02:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 5 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2611.38403v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.38403v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.38403v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

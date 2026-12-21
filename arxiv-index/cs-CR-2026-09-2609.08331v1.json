@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.08331v1",
+  "arxiv_id_base": "2609.08331",
+  "version": 1,
+  "title": "Do Input-Level Defenses Transfer to Observation-Level Attacks on VideoLLMs?",
+  "authors": [
+    "Bangshuo Zhu",
+    "Wei Song",
+    "Yuxin Cao",
+    "Yuezhong Wu",
+    "Zhiquan Liu",
+    "Yuekang Li",
+    "Jingling Xue"
+  ],
+  "abstract": "Video Large Language Models (VideoLLMs) are increasingly deployed in safety-critical applications such as content moderation and video analytics. To process long videos efficiently, VideoLLMs rely on frame sampling, token compression, and modality fusion, which together form an observation pipeline that reduces the raw video to a compact internal representation. Recent observation-level attacks exploit this pipeline to prevent the model from perceiving harmful content, yet no defense has been explicitly designed for this threat. We introduce DefTEval, a controlled evaluation framework that systematically assesses whether input-level adversarial defenses, which operate on the pixel content of already-sampled frames, can mitigate observation-level attacks. Across five VideoLLMs, eleven representative defenses, and five attack types, we find that input-level defenses offer limited and inconsistent protection, with harmful detection rates frequently near zero. Critically, defenses fail even against attacks that embed harmful signals in every sampled frame, indicating that the bottleneck extends beyond sampling omission to the suppression of signals that do enter the model. Token compression discards localized features, and modality fusion systematically down-weights weakened visual signals. Furthermore, defense effectiveness is dominated by model architecture rather than by the defense method itself, and detection rates vary drastically across content categories, exposing structural weaknesses in temporal reasoning. These findings demonstrate that securing VideoLLMs requires system-level robustness mechanisms spanning sampling-aware coverage guarantees, token-level preservation of safety-relevant features, and modality-balanced fusion.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-09-08T06:59:19Z",
+  "updated": "2026-09-08T06:59:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint. Under review at IEEE Transactions on Dependable and Secure Computing. 13 pages, 1 figure, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2609.08331v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.08331v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.08331v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

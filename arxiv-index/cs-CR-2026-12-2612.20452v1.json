@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.20452v1",
+  "arxiv_id_base": "2612.20452",
+  "version": 1,
+  "title": "Breaking the Training Wall in Neural Cryptanalysis: $L^2(Q)$ Rao-Blackwell Privileged Bridging",
+  "authors": [
+    "Xin Chen",
+    "Xiutao Feng"
+  ],
+  "abstract": "Neural differential distinguishers implicitly aggregate complex differential hulls, yet consistently stall well below the information-theoretic round limit. We show this ceiling is primarily an optimization wall: in deep rounds, binary real-versus-random labels retain unit variance, burying stochastic gradients in mini-batch noise, while black-box neural scores lack a composition rule across cipher splits. We introduce $L^2(Q)$ Rao-Blackwell Privileged Bridging, a framework exploiting white-box intermediate states offline during training while remaining strictly black-box online. Over a balanced joint trajectory distribution $Q$, it establishes an exact, assumption-free $L^2(Q)$ advantage decomposition for any bijective iterated cipher. Under the standard independent round-key assumption, regressing onto the intermediate posterior is Bayes-equivalent to binary-label regression while eliminating early-round label variance. In practice, regressing onto $d$-channel ZCA-whitened bridge features recovers the projected online posterior and amplifies parameter gradient signal-to-noise ratio by $Ω(1/σ_1)$ ($>10^2\\times$ in deep rounds). Under strict black-box testing (up to $2^{26}$ ciphertext pairs), our method extends single-key neural distinguishing by two full rounds ($>5σ$ confidence) where end-to-end training collapses to random guessing: advancing PRESENT-64 from 8 to 10 key-protected rounds and GIFT-64-128 from 7 to 9 rounds (cutting 8-round data complexity by $44.8\\times$). On SPECK32/64, it removes manual curricula at 7-8 rounds. Across all three ciphers, it substantially outperforms classical differential and prior end-to-end baselines. As an architecture-agnostic training wrapper, it also unlocks unmodified DBitNet on 9 standard rounds of PRESENT-64 and 9-round GIFT-64-128 where end-to-end training fails.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-13T05:56:14Z",
+  "updated": "2026-12-13T05:56:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 10 figures",
+  "abs_url": "https://arxiv.org/abs/2612.20452v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.20452v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.20452v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

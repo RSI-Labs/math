@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.20453v2",
+  "arxiv_id_base": "2611.20453",
+  "version": 2,
+  "title": "Taint Analysis via Heap-Aware Propagation",
+  "authors": [
+    "Yusen Su",
+    "Jorge A. Navas",
+    "Arie Gurfinkel"
+  ],
+  "abstract": "Taint analysis for C depends on how precisely the analysis tracks tainted values as they flow through memory objects. Without field sensitivity, a tainted object field can spuriously taint an entire object, producing significant false alarms. In this paper, we present a field-sensitive taint analysis that combines Data Structure Analysis (DSA) for field-sensitive points-to information with a data-flow analysis for tracking explicit dependencies. We identify that existing DSA-style analyses lose precision on a common object pattern: a C struct object that mixes scalar fields with a flexible array member. When such an array is accessed with symbolic indices, DSA loses points-to field sensitivity for the entire object, inflating false alarms in the data-flow analysis. To address this, we propose I-DSA, which extends DSA by representing field positions as intervals, so that a pointer with symbolic bounds merges only the fields within those bounds. We further develop a sound data-flow analysis based on abstract interpretation. We implement I-DSA on top of SeaDSA and the data-flow analysis inside Crab. Our tool targets LLVM IR and supports configurable taint policies by instrumenting the IR with taint intrinsics. Our experiments show that I-DSA reduces the false alarms caused by this pattern at little cost in the pointer analysis, that SVF, an inclusion-based pointer analysis, shows a similar field-sensitivity loss, and that our taint analysis scales better than PhASAR on real-world programs.",
+  "categories": [
+    "cs.LO",
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.LO",
+  "published": "2026-11-16T03:23:21Z",
+  "updated": "2026-11-21T04:02:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is an extended version of the VMCAI 2027 paper. The artifact is available at https://doi.org/10.5281/zenodo.19826762",
+  "abs_url": "https://arxiv.org/abs/2611.20453v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.20453v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.20453v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:04Z",
+  "is_verified": "not_verified_yet"
+}

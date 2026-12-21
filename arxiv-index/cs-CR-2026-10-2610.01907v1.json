@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.01907v1",
+  "arxiv_id_base": "2610.01907",
+  "version": 1,
+  "title": "Detection and Resolution of Periodic Artifacts in OpenDP's Discrete Laplace Sampler",
+  "authors": [
+    "Cesare Gerolimetto Fabrello",
+    "Valeria Rossi",
+    "Alberto Trombetta",
+    "Massimo Caccia"
+  ],
+  "abstract": "Differential privacy implementations rely on precise sampling from noise distributions to provide formal privacy guarantees. We report the discovery of systematic artifacts in OpenDP's discrete Laplace sampler that manifest as periodic distortions in the output distribution. Through systematic testing, we trace these artifacts to a faulty implementation in the rational arithmetic library used by the bernoulli_exp1 function, a low-level primitive that implements sampling from Bernoulli(e^(-x)) distributions. We present a diagnostic methodology that isolates the faulty component in the nested sampling hierarchy and propose an alternative implementation based on exact rational arithmetic that eliminates the artifacts. Statistical validation with 10^6 samples confirms that the corrected sampler produces outputs indistinguishable from the theoretical distribution at the tested precision level.",
+  "categories": [
+    "cs.CR",
+    "stat.CO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-01T15:51:08Z",
+  "updated": "2026-10-01T15:51:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.01907v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.01907v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.01907v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:12Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.19924v1",
+  "arxiv_id_base": "2608.19924",
+  "version": 1,
+  "title": "Securing Filesystems for Confidential Computing",
+  "authors": [
+    "Dimitra Giantsidi",
+    "Antoine Delignat-Lavaud",
+    "Cédric Fournet",
+    "Jinnan Guo",
+    "Heidi Howard",
+    "Tianjiao Huang",
+    "Kapil Vaswani",
+    "Stavros Volos"
+  ],
+  "abstract": "Confidential computing protects applications inside Trusted Execution Environments (TEEs), but it leaves storage vulnerable. Even with disk encryption, a malicious cloud provider can roll back, replay, fork, or tamper with disk state, breaking the integrity and freshness guarantees required by stateful applications. Existing solutions either assume trusted storage, incur high overheads, or push integrity logic into applications. We present ShieldFS, a POSIX-compliant filesystem that provides end-to-end integrity and freshness for persistent storage in the confidential-computing threat model without requiring application changes. ShieldFS represents permissible filesystem states using succinct cryptographic commitments, maintained inside TEEs and replicated in a lightweight trusted registry. On-disk data structures, including a write-ahead log and a storage pool, are authenticated using hash chains and an embedded Merkle tree. ShieldFS utilizes transactions and copy-on-write to update persistent filesystem state and commitments atomically. The commitments are verified during reads, ensuring that rollback, replay, and equivocation attacks are detected even when the entire I/O stack is untrusted. We implement the design by extending ZFS, yielding ShieldZFS. Evaluation with standard filesystem benchmarks and real-world workloads shows that ShieldZFS provides strong integrity and freshness guarantees with performance comparable to state-of-the-art filesystems.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-20T11:41:15Z",
+  "updated": "2026-08-20T11:41:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.19924v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.19924v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.19924v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:24Z",
+  "is_verified": "not_verified_yet"
+}

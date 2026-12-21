@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.30292v1",
+  "arxiv_id_base": "2611.30292",
+  "version": 1,
+  "title": "MirrorGuard: Defending LiDAR Perception against Passive Mirror Attacks",
+  "authors": [
+    "Aymen Bouferroum",
+    "Ildi Alla",
+    "Selma Yahia",
+    "Vincent Lenders",
+    "Valeria Loscri"
+  ],
+  "abstract": "Mirror-based LiDAR attacks passively redirect automotive LiDAR's beams to create phantom objects in the vehicle perception. Recent work has demonstrated that these attacks may cause vehicles to brake for a phantom where nothing stands. Every phantom return is a genuine time-of-flight measurement, so current spoofing defenses are not able to differentiate phantoms from real objects. We present MirrorGuard, a physics-informed defense that identifies and removes mirror-induced phantom returns before they affect downstream perception. MirrorGuard tests three consequences of the reflected path. Every phantom bearing crosses the mirror's finite aperture, its opaque surface blocks any direct return beyond it, and the two reflections off the mirror dim the phantom. MirrorGuard identifies a phantom by these cues over multiple scans and removes the reflected beams before it reaches any detector or occupancy grid. On real-world recordings of this attack, MirrorGuard removes 96.31% of the phantom's returns at 98.30% precision, with 99.99% of non-phantom returns untouched. In a closed loop with the CARLA driving simulator and the open-source stack (Autoware), a vehicle without the defense halts for an obstacle that is not present and a following car crashes into its rear. With MirrorGuard, no vehicle produces a halt or a crash. MirrorGuard runs at 59 ms mean per scan on a CPU and is a software-only solution that does not require new hardware or environmental training.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-23T08:47:33Z",
+  "updated": "2026-11-23T08:47:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.30292v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.30292v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.30292v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:28Z",
+  "is_verified": "not_verified_yet"
+}

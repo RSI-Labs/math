@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.17313v1",
+  "arxiv_id_base": "2610.17313",
+  "version": 1,
+  "title": "TRAP: Tree-Guided Reinforcement-Augmented Probing for Automated LLM Jailbreaking",
+  "authors": [
+    "Mohammad Reza Mirbagheri",
+    "Amir Mahdi Sadeghzadeh"
+  ],
+  "abstract": "Aligned large language models (LLMs) remain vulnerable to jailbreak prompts that circumvent their safety guardrails, making the identification of these vulnerabilities important for understanding and mitigating model weaknesses. Existing automated jailbreak methods explore prompt candidates or reuse attack experience, but generally do not learn over a persistent hierarchy that connects related jailbreak strategies, such as role-play, encoding, and obfuscation. This leaves the relationships among reusable strategies underused in guiding adaptive attack selection. We present Tree-Guided Reinforcement-Augmented Probing (TRAP), a hierarchical framework for automated jailbreak strategy discovery that requires only black-box access to the target LLM. TRAP organizes established jailbreak methods and successful attack templates into a semantic strategy tree, connecting broad attack approaches to concrete, reusable strategies. A reinforcement-learning policy based on a tree-structured gradient bandit explores this tree and uses evaluator feedback to update strategy preferences along each selected path. The policy retains these preferences across attack objectives, allowing experience from earlier attempts to guide subsequent strategy selection. Retrieval-augmented prompt construction translates the selected strategy into an attack for the current objective using relevant successful examples. Experiments on AdvBench across seven aligned LLMs show that TRAP outperforms its counterparts on six models under the reported method settings and the common primary evaluator, achieving attack success rates of 45.6% to 97.9% on these models. These findings support hierarchical strategy learning as an effective approach to discovering jailbreak vulnerabilities in aligned LLMs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-12T19:10:37Z",
+  "updated": "2026-10-12T19:10:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages. Code: https://github.com/Rezamirbagheri110/TRAP",
+  "abs_url": "https://arxiv.org/abs/2610.17313v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.17313v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.17313v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:27Z",
+  "is_verified": "not_verified_yet"
+}

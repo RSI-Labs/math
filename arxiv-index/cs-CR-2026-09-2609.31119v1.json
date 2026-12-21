@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.31119v1",
+  "arxiv_id_base": "2609.31119",
+  "version": 1,
+  "title": "SADRA: Sound Capability-based Access Control System for Resource-Disaggregated Architectures",
+  "authors": [
+    "Hamed Rasifard",
+    "Amir Farahani Khojasteh",
+    "Hamed Nemati",
+    "Michael Backes"
+  ],
+  "abstract": "Resource disaggregation separates memory and accelerators from compute nodes and makes them remotely accessible. This improves resource sharing, but also removes the local kernel from the resource-access path. Under an untrusted host, compromised host software may use stale authority, exceed delegated authority, or reuse authority provisioned for another process. Prior work identifies capability-based access control as well suited to these architectures. Our systematization of twenty-two prior capability systems finds that none combines host-independent validation of process authority, authoritative enforcement at the resource, and revocation that remains effective while remote authorization state is stale. We present SADRA, a distributed capability-based access-control system for resource-disaggregated architectures. SmartNIC hardware isolated from host software independently checks every inter-node request at two points, first at the compute node against the requesting process's authority and again at the resource against the current authoritative access state. Linked process, compute, and resource capabilities allow these checks to use local state without coordination on the access path. When distributed authority is revoked, SADRA denies subsequent dependent accesses at the resource without waiting for remote nodes to update, while stale capability state is reclaimed separately. We prove capability safety, authority safety, revocation soundness, and strong isolation for a formal architectural model, and model-check the formalization with SPIN. Our FPGA SmartNIC prototype sustains 89.5 Gbit/s aggregate throughput, within run-to-run variation of a non-enforcing baseline that peaks at 90--91 Gbit/s. Cleanup of a 128-capability subtree completes in 528 ns, while access denial does not depend on completion of that cleanup.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-25T11:10:17Z",
+  "updated": "2026-09-25T11:10:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "38 pages, 9 figures",
+  "abs_url": "https://arxiv.org/abs/2609.31119v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.31119v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.31119v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:00Z",
+  "is_verified": "not_verified_yet"
+}

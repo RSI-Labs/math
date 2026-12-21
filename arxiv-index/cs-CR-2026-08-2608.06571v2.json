@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.06571v2",
+  "arxiv_id_base": "2608.06571",
+  "version": 2,
+  "title": "Vision-Language Model Confidence Is Not a Property of the Answer",
+  "authors": [
+    "Reza Khanmohammadi",
+    "Erfan Miahi",
+    "Ivan Brugere",
+    "Simerjot Kaur",
+    "Charese H. Smiley",
+    "Kundan Thind",
+    "Mohammad M. Ghassemi"
+  ],
+  "abstract": "Vision-language models are increasingly deployed behind a confidence gate: the system reads how confident the model is in its answer and defers when confidence is low. This makes the confidence signal itself worth attacking. We show that a white-box adversary who perturbs only the input image, within an L-infinity budget of 8/255 and while keeping the model's answer byte-identical, can invert the confidence ranking, lowering it on correct answers and raising it on wrong ones until the signal points the wrong way. Most of the inversion persists even when the whole next-token distribution is held near the clean one, so the answer does not determine the confidence attached to it. Confidence is a separate signal read from the same network, and it can be corrupted on its own. A gate reading it is turned against itself, rejecting good answers and accepting wrong ones it was built to catch. Across four vision-language models and three visual question-answering benchmarks, the attack drives the model-internal readouts below chance in 83 of 84 readout-by-cell profiles under an adversary that knows which answers are correct; for the two readouts carrying a disjoint calibration reference, it falls below chance under an adversary that does not. Training a probe on frozen hidden states does not fix this: the robustness it gains is paid for with the information that made it useful. Nor does reading confidence from a separate, independently trained model, which holds up only until the attacker reaches it and then falls into the same regime. How far an answer-preserving adversary can reach a signal governs where it survives; whether a robust and informative readout can be built remains open. For deployment, a gate under this attack can admit most wrong answers it would otherwise catch and, corrected for how often the model is wrong, can leave the system worse off than using no gate at all.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-06T20:27:52Z",
+  "updated": "2026-10-05T02:44:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.06571v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.06571v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.06571v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:54Z",
+  "is_verified": "not_verified_yet"
+}

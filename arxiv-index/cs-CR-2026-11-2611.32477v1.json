@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.32477v1",
+  "arxiv_id_base": "2611.32477",
+  "version": 1,
+  "title": "A Star is Reborn: The PHP Interpreter Rewritten in Safe Rust",
+  "authors": [
+    "Tianyu Li",
+    "Bo Wang",
+    "Prateek Saxena",
+    "Umang Mathur"
+  ],
+  "abstract": "PHP powers most of the web, yet its C interpreter has had many memory-safety vulnerabilities. Reimplementing the interpreter in safe Rust offers a promising way to eliminate these vulnerabilities. However, eliminating native memory violations alone does not necessarily prevent unintended accesses to the logical memory of the translated program. To prevent such failures, we introduce logical memory safety, which confines the program operations to their permitted memory. In this paper, we formalize this property for PHP through an abstract PHP machine model that captures how the PHP interpreter manages program values while abstracting away functionality details. Guided by this model, we reimplement the PHP 5.0.0 engine in safe Rust, and formally prove that, for a core fragment of PHP, our Rust translation refines the abstract PHP machine, thereby establishing logical memory safety for this fragment. Our translation safely handles all 173 memory vulnerabilities we collected that affect PHP 5.0.0 prior to the rewrite. The Rust version matches the C implementation on all functionality tests, and produces identical outputs for the real-world PHP applications we evaluate. To our knowledge, this is the first principled safe Rust port of a core fragment of the PHP interpreter that combines formal guarantees of logical memory safety with functional compatibility. The improved security comes at a modest average runtime overhead of only 15% compared to C.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-24T12:06:39Z",
+  "updated": "2026-11-24T12:06:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.32477v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.32477v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.32477v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:28Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.20406v1",
+  "arxiv_id_base": "2612.20406",
+  "version": 1,
+  "title": "Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs",
+  "authors": [
+    "Dhruvakumar Aklekar",
+    "Naseeruddin Lodge",
+    "Chaitanya Bhure",
+    "Fareena Saqib"
+  ],
+  "abstract": "A RISC-V System-on-Chip (SoC) may combine untrusted parts: firmware with memory-safety errors and third-party crypto and interface blocks. Multi-Granular Information Flow Tracking (MG-IFT) gives each part the check that suits its cost. Explicit byte tags, kept in two planes by a RoCC accelerator, protect firmware data at the instruction level. Frozen structural rules flag the AES engine's outputs for review at design time, where gate-level IFT (GLIFT) hardware would add 304% area. Precise GLIFT hardware in the SPI controller, fed each byte's instruction-level tag, checks chip-select and clock timing at run time for 63.5% of the controller's area. Because a flow does not prove a leak, we report what each check shows and misses. Triage flags both AES Trojans we inserted but not the SPI Trojan, which run-time GLIFT flags three transfers before its trigger. In a workload with both policies, all 221 attacks succeed without tags; with them, in simulation and on an FPGA, no attack reply is sent and no benign request raises an instruction-level alarm. Bulk software tags are faster on the board (median 2.1% against 3.8% of a request), so the hardware offers isolation and a trap, not speed.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-13T04:03:25Z",
+  "updated": "2026-12-13T04:03:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 5 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2612.20406v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.20406v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.20406v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

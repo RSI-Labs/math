@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.29134v1",
+  "arxiv_id_base": "2612.29134",
+  "version": 1,
+  "title": "Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation",
+  "authors": [
+    "Weizhao Jin",
+    "Tancrede Lepoint"
+  ],
+  "abstract": "Private Evolution (PE) is an API-only framework for differentially private (DP) synthetic text (Lin et al., 2024). Each PE iteration spends privacy budget on a noisy nearest-neighbor vote histogram used to select synthetic candidates. We show that this histogram is under-utilized and can be denoised without additional privacy loss under the PE framework: the denoiser is DP post-processing of the noisy histogram, the synthetic candidate graph, and the public vote sum constraints. Our estimator, GRE, solves one convex program that combines the sum-to-N simplex constraint with Laplacian smoothness on the candidate kNN graph. These are complementary: the simplex constraint preserves the known total but ignores geometry, while the graph penalty uses geometry but does not enforce the histogram constraints. Empirically, histogram error minimization, one-shot ranking accuracy maximization, and closed-loop PE generation quality are not strictly connected. We therefore set the smoothing strength by a degrees-of-freedom rule aimed at closed-loop generation quality. In end-to-end runs with top-$N$ selection, GRE improves MAUVE over AugPE on AG News at all four privacy budgets and lowers it on DBpedia; the benefit is dataset-dependent and we report both outcomes.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-17T16:58:49Z",
+  "updated": "2026-12-17T16:58:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.29134v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.29134v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.29134v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:24Z",
+  "is_verified": "not_verified_yet"
+}

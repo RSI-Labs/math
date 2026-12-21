@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.04897v1",
+  "arxiv_id_base": "2610.04897",
+  "version": 1,
+  "title": "WLPA: A Network Management Framework for Allocating Scarce Quantum-Safe Link Postures under Weakest-Link Exposure",
+  "authors": [
+    "Bhanwar Gupta",
+    "Sanjeev Rana"
+  ],
+  "abstract": "Network operators migrating distributed systems to post-quantum and quantum-safe cryptography face a resource-management problem: quantum key distribution (QKD) gives the strongest guarantee available but is hardware-scarce and costly, so only a fraction of a deployment's links can receive it. Default practice -- ranking links by traffic or centrality and upgrading the top scorers -- optimizes each link in isolation, while a distributed job's real security is set by whichever active link ends up weakest. We present WLPA (Weakest-Link Posture Assignment), an implementation-ready decision framework and algorithm for allocating scarce quantum-safe postures under hardware, latency, and compliance constraints. WLPA computes the optimal weakest-link posture in closed form and returns an assignment in O(|E| log |E|) time -- 125 ms for a 20,000-link network on a laptop -- with a breach-aware refinement matching an exact integer program under common conditions. Our central contribution is a dichotomy telling operators exactly when existing per-link heuristics already match this optimum and when they systematically fail: under constant upgrade cost and uniform traffic-driven risk the two coincide exactly; once costs vary or an adversary concentrates on weak targets, heuristics leave the weakest link unprotected, unboundedly. We validate WLPA across 19 experiments: four microservice topologies, a real enterprise network (SNAP email-Eu-core), a post-quantum latency benchmark, a Qiskit BB84 simulation and a real-hardware BB84 run on IBM's ibm_marrakesh processor, checks against real production traffic traces, a CVE-calibrated correlated-compromise study, Bayesian uncertainty quantification, and seven baseline methods. A concrete-security reduction grounds the framework as theoretical foundation, not primary contribution.",
+  "categories": [
+    "cs.CR",
+    "quant-ph"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T03:19:10Z",
+  "updated": "2026-10-04T03:19:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Network resource management; Quantum-safe network design; Post-quantum migration; Cloud and cluster network operations; Quantum key distribution; Security allocation algorithms; Zero Trust architecture",
+  "abs_url": "https://arxiv.org/abs/2610.04897v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.04897v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.04897v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

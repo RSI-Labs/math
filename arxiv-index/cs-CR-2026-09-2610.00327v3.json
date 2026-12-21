@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.00327v3",
+  "arxiv_id_base": "2610.00327",
+  "version": 3,
+  "title": "Fixed-Key Typed Audit Programs for Reinterpretation-Resistant, Post-Seal Claim-Local Auditing of Sealed QA Tool-Agent Traces",
+  "authors": [
+    "Miaobo Hu",
+    "Shuhao Hu",
+    "Xiaobo Guo",
+    "Xin Wang",
+    "Bokun Wang",
+    "Yina Sa",
+    "Daren Zha"
+  ],
+  "abstract": "After a tool-agent run is sealed, an auditor may select claims and diagnostics, and an untrusted post-seal compiler must open exactly the authenticated inputs that those diagnostics read. We study this sealed diagnostic closure for six static fixed-key/fixed-count diagnostics on extractor-recognized claim spans selected from sealed HotpotQA tool-agent traces. Our Typed Audit Predicate Language (TAPL) and Audit-Closure Compiler (ACC) place evaluation and dependencies in one signed program. An independent verifier therefore recomputes the selected closure from the authenticated program and rejects any missing or unexplained object. Manual-readset ACC also distrusts the post-seal compiler, yet it assumes that its separate read-set specification agrees with its evaluator; placing both in one program removes that assumption. Our proofs rest on trusted recorder/catalog/verifier, primitive-footprint, SHA-256, and Ed25519 assumptions. Under these assumptions, we prove that supported selections under one independently pinned tuple of run, root, manifest, key, and catalog yield rejection or full-record diagnostic equivalence without trusting the post-seal compiler. They also resist reinterpretation by a later catalog. On 18,432 constructed query-schema cells that reuse sealed outputs, TAPL-ACC and updated Manual ACC both matched the full-record diagnostic tuple on every cell, and neither accepted an omission in 8,240 applicable tests. On 600 paired HotpotQA cases with Qwen3-4B, detailed rather than generic feedback yielded 194 versus 181 correct answers with citation support: +2.17 percentage points (95% CI $[0.00,4.67]$). Neither the prespecified three-point gain nor a lower bound above zero was met, leaving equivalence unsettled. These results concern structural verification, not a demonstrated gain in answer quality.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-09-29T08:36:16Z",
+  "updated": "2026-12-06T20:50:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2610.00327v3",
+  "pdf_url": "https://arxiv.org/pdf/2610.00327v3.pdf",
+  "html_url": "https://arxiv.org/abs/2610.00327v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:06Z",
+  "is_verified": "not_verified_yet"
+}

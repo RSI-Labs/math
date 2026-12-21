@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.24145v1",
+  "arxiv_id_base": "2612.24145",
+  "version": 1,
+  "title": "Collisions in Context: Detecting HashDoS Risks in C++ Software",
+  "authors": [
+    "Shuangxiang Kan",
+    "Penghao Jiang",
+    "Yuelin Wang",
+    "Jiaolong Kong",
+    "Yuekang Li",
+    "Xiao Cheng",
+    "Xiaofei Xie"
+  ],
+  "abstract": "Hash-collision denial of service (HashDoS) exploits the worst-case behavior of hash tables by using colliding keys to increase computational costs and degrade service availability. Existing approaches identify weak hash algorithms or search for inputs that increase execution cost. However, a weak hash does not establish that an attacker controls the table's keys, and a costly execution does not establish that hash collisions caused the slowdown. Detecting this risk requires both identifying tables that can accumulate attacker-controlled collision keys and verifying that these collisions cause substantial performance degradation. We present HASHTRACE, an automated tool that addresses these challenges in C++ software through source analysis and targeted collision testing. To identify exposed tables, HASHTRACE relates attacker control over keys to hash behavior and the application constraints that govern key accumulation. To validate collision costs, it constructs collision workloads tailored to supported candidates and compares them with ordinary workloads, measuring the overhead attributable to collisions under the tested conditions. On 15 real-world open-source C++ projects, HASHTRACE identifies risks in 42 hash tables, of which 36 have been fixed or confirmed by maintainers. We also construct FLOODBENCH, a benchmark of 50 labeled C++ programs with 33 exploitable and 17 safe cases. Compared with Harm-DoS, SlowFuzz, PerfFuzz, and Singularity, HASHTRACE achieves broader coverage across the real-world projects and higher recall and F1 on FLOODBENCH. An ablation study shows how candidate analysis improves detection and targeted collision construction strengthens performance validation.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-15T10:07:49Z",
+  "updated": "2026-12-15T10:07:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.24145v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24145v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.24145v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:23:01Z",
+  "is_verified": "not_verified_yet"
+}

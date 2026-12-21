@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.30595v2",
+  "arxiv_id_base": "2610.30595",
+  "version": 2,
+  "title": "Temporal Liquidity Crossing for Blockchains: An EIP-1559 Extension for Admission Below the Base Fee",
+  "authors": [
+    "Duanyang Dan Guo"
+  ],
+  "abstract": "Transactions differ in how their value changes with execution time and relative position. Ethereum's EIP-1559 lets them compete through fee fields, but a fee bid gives no enforceable claim to an earlier position in the block, and no way to express willingness to accept a later one. Its base fee is a hard admission floor. We introduce temporal liquidity markets (TLM), a framework for crossing complementary temporal requirements: transactions seeking early-region execution (consumers) can fund transactions that opt into exclusion from that region (providers). Selected consumers complete within the early region and are ordered among themselves by authorization density, both validator-checked. In our block-local EIP-1559 extension, providers may be admitted below the base-fee floor. Under TLM regulation, funding-conditioned and capacity-capped provider gas is excluded from the ordinary EIP-1559 controller input. Counting it there instead raises the base fee and displaces ordinary demand at a positive base-fee fixed point. Exclusion lets the controller regulate ordinary demand at its original target and preserves the no-TLM ordinary allocation by construction; in synthetic experiments it raises total utilization with funded gas. Selected consumers pay their signed authorizations, which fund provider shortfalls; the surplus is burned. We state an adversary model with strategic senders and builders and prove eight properties under it, among them validator-checked rule validity, full burn of the base fee, and no subsidy. An inserted consumer bid cannot raise any other consumer's charge. With a provider fee-cap floor, a small, capped inclusion fee and a consumer allowance tied to funded provider gas by a large enough link ratio, no finite set of consumer bids or providers that the builder inserts raises its direct fee payoff.",
+  "categories": [
+    "cs.GT",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.GT",
+  "published": "2026-10-22T01:55:46Z",
+  "updated": "2026-10-30T21:47:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages",
+  "abs_url": "https://arxiv.org/abs/2610.30595v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.30595v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.30595v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

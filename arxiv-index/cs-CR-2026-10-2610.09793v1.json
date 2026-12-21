@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.09793v1",
+  "arxiv_id_base": "2610.09793",
+  "version": 1,
+  "title": "Formal Runtime Verification for Tool-Using LLM Agents: An Offline Same-Benchmark Study on AgentDojo and STAC",
+  "authors": [
+    "Nikolaos Kekatos",
+    "Stylianos Basagiannis",
+    "Marinelio Chintri",
+    "Alexios Lekidis",
+    "Tom Nianios",
+    "Ioannis Seitoglou",
+    "Anastasios Temperekidis",
+    "Panagiotis Katsaros"
+  ],
+  "abstract": "Guardrails for tool-using LLM agents are usually application-specific rules, which makes multi-step, data-dependent safety policies hard to specify, audit and reuse. As a declarative alternative, we evaluate metric first-order temporal logic (MFOTL), replaying the recorded trajectories that AgentDojo, STAC and R-Judge already ship through the unmodified MonPoly monitor, offline and without running an agent. On these corpora, five generic obligations flag 71.8% of STAC attack chains and 70.1% of successful AgentDojo attacks, but also fire on 29.3% of benign runs. This imprecision stems from the corpora rather than the logic: they rarely record approvals and never record timestamps, so history-dependent obligations reduce to detecting risky action types. Where the trace does carry relational context, provenance-aware policies discriminate better; that context, however, is itself attackable, and one planted line defeats a naive provenance check on 94-99% of the runs it would otherwise flag. Binding provenance to the lookup that produced it closes this evasion at no cost in detection or benign firing. Taken together, these results show that formal temporal monitoring adds value exactly when the trace exposes trustworthy history. We therefore quantify how far current benchmarks are from that point and propose a twelve-field enforcement-ready trace schema.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-07T10:08:46Z",
+  "updated": "2026-10-07T10:08:46Z",
+  "doi": "10.1145/3847353.3847499",
+  "journal_ref": null,
+  "comments": "14 pages, 1 figure, 13 tables. Accepted at the 8th Workshop on CPS&IoT Security and Privacy (CPSIoTSec '26), co-located with ACM CCS 2026, The Hague",
+  "abs_url": "https://arxiv.org/abs/2610.09793v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.09793v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.09793v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:21Z",
+  "is_verified": "not_verified_yet"
+}

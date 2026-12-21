@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.16818v1",
+  "arxiv_id_base": "2611.16818",
+  "version": 1,
+  "title": "Signed Dyadic Path Encoding for Efficient Non-Interactive Private Decision Tree Evaluation over TFHE",
+  "authors": [
+    "Xintong Song",
+    "Yiqiang Zhao",
+    "Qizhi Zhang",
+    "Yao Li",
+    "Jiaji He",
+    "Fei Zhao"
+  ],
+  "abstract": "Private decision-tree evaluation lets a server classify a client's encrypted query without learning the input. In the non-interactive, path-based setting over TFHE, the server returns a single encrypted prediction by aggregating per-path comparison outcomes, and the standard per-leaf formulation pays one programmable bootstrap (PBS) per leaf, which dominates the cost. We propose a signed dyadic path-sum encoding that nearly halves this cost: each internal node receives a signed dyadic label so that every root-to-leaf path accumulates a distinct integer sum, which lets the two children of a leaf-parent be packed into a single test polynomial and resolved by one PBS, reducing the PBS count from the number of leaves to the number of leaf-parents. We formalize the distinct-sum property and prove that the dyadic labeling is the range-minimal encoding satisfying it, and its half-symmetric signed form is magnitude-optimal, tightening the comparison-stage noise bound at fixed parameters. We derive the two conditions under which the encrypted evaluation returns the exact prediction and instantiate parameters with per-inference failure below $2^{-64}$ at 128-bit security. We show that the ring degree grows linearly with the consumed plaintext range, which confines the profitable regime to depths $\\leq 4$, where our method stays faster even when each scheme runs at its own cost-optimal parameters. We further extend the encoding to gradient-boosted ensembles. On standard UCI benchmarks at depths 1-4, our method reduces single-tree latency by $1.51\\times$-$1.92\\times$ and ensemble latency by $2\\times$, without accuracy loss, while preserving the compact, non-interactive response.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-12T13:54:22Z",
+  "updated": "2026-11-12T13:54:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages (15 + 2 pages of supplementary material), 6 figures, 9 tables. Submitted to IEEE Transactions on Emerging Topics in Computing",
+  "abs_url": "https://arxiv.org/abs/2611.16818v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.16818v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.16818v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:00Z",
+  "is_verified": "not_verified_yet"
+}

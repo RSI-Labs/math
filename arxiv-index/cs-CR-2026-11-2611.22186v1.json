@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.22186v1",
+  "arxiv_id_base": "2611.22186",
+  "version": 1,
+  "title": "Is 4-Bit Quantization More Than Noise to a Chat Model's Safety Behaviour? Attributing Behavioural Shifts with Matched Perturbations",
+  "authors": [
+    "Ege Kaya"
+  ],
+  "abstract": "Chat models on phones and laptops are usually 4-bit copies of the model that was evaluated, and audits of such copies disagree about what quantization does to refusal. A 4-bit build is one of many weight perturbations of the same size, so a change in its behaviour could come from its specific rounding error or from any perturbation that large. In a pre-registered study of three 3-4B chat models, with paired tests, blind human labels and an 8-bit null, we find two 4-bit shifts of opposite sign: with a compliant reply prefilled, Qwen2.5-3B continues into harmful content more often, and on held-out jailbreaks Llama-3.2-3B complies 10.3 points less often. Matched perturbations separate the two. Shuffled and Gaussian versions of the error average close to zero, while scaling the real error, from its mirror image to twice its size, changes behaviour near-linearly. At half the real error, Llama's likelihood is almost unchanged, yet it already complies 5.8 points less often, and llama.cpp's Q4_K_M, at the same bits per weight, moves neither model. Refusal under 4-bit quantization depends on the specific rounding error, not on bits per weight or likelihood, so each build has to be compared with its original.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-17T04:20:17Z",
+  "updated": "2026-11-17T04:20:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 4 figures. Code and labels: https://github.com/egekaya1/qrefusal",
+  "abs_url": "https://arxiv.org/abs/2611.22186v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.22186v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.22186v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:04Z",
+  "is_verified": "not_verified_yet"
+}

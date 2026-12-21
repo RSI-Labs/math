@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.38480v1",
+  "arxiv_id_base": "2611.38480",
+  "version": 1,
+  "title": "Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems",
+  "authors": [
+    "Naga Lakshmi Subha Pavan Kumar Ghantasala",
+    "Saibala Lakkaraju",
+    "Srinivas Chava",
+    "Kristine Wetch",
+    "Moshe Adam Van Berg",
+    "Elvis Dang",
+    "Vamsi Kadiyala",
+    "Satish Raj Katakam"
+  ],
+  "abstract": "Login traffic to software-as-a-service (SaaS) systems is one of the earliest places an attack becomes visible, but rule-based monitoring struggles with new attack vectors and with slow, low-volume attacks designed to stay under thresholds. We describe a technical framework for authentication threat detection, disclosed in US Patent Application Publication US 2026/0006036 A1, as an architecture and a fully specified reference method rather than a proven detector. It builds logon baselines for each user, user category and device and compares users with their peers; scores new activity with an unsupervised model such as an isolation forest; has subject matter experts turn outliers into tagging rules for threat categories such as brute force, credential checking, reconnaissance, low-and-slow access and misconfiguration, with organizational context filtering out expected activity; and trains a supervised classifier on the rule-labeled data that runs in tandem with the unsupervised model and has an explicit reject option, so anomalies it cannot confidently categorize are still routed to response. Beyond the publication, we give a formal statement of the method, concrete procedures for feature construction, threshold selection, the reject option and baseline updating, a comparison with prior work on authentication anomaly detection, UEBA and analyst-in-the-loop learning, an evaluation protocol, and a proof of concept on the Los Alamos authentication data. There, the framework's detector scored below two simple baselines on real red-team activity (ROC-AUC 0.73 against 0.76). On synthetic attacks injected into real traffic, the categorization stage reached a macro-F1 of 0.88, but the reject option caught most of one held-out category and little of the others. We make no claim that the framework outperforms existing approaches.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-28T03:33:00Z",
+  "updated": "2026-11-28T03:33:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "29 pages, 5 figures, 13 tables. Describes the method of US Patent Application Publication US 2026/0006036 A1",
+  "abs_url": "https://arxiv.org/abs/2611.38480v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.38480v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.38480v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

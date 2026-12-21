@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.10506v1",
+  "arxiv_id_base": "2612.10506",
+  "version": 1,
+  "title": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+  "authors": [
+    "Muhammad Abdullah Haroon",
+    "Abdul Rehman Antall",
+    "Muhammad Ali Hadi",
+    "Danyal Farhat"
+  ],
+  "abstract": "Classifiers on cameras, drones and other edge devices are almost always compressed before deployment, and the most practical physical attack on them is an adversarial patch. Certified defenses such as PatchCleanser can guarantee that no patch of a given size changes a prediction, but no study has checked whether that guarantee survives compression of the classifier underneath it. We answer this with a controlled study of 148 trained models. We train a certifiable ResNet-18 on CIFAR-10 and compress it at 2x, 4x and 8x with quantization (FP16, post-training INT8, quantization-aware INT4), unstructured magnitude pruning and knowledge distillation. A dense network of the same size trained from scratch serves as a capacity control. Every configuration is trained with three seeds and compared with paired confidence intervals, and the 4x configurations are repeated on GTSRB, MobileNetV2 and ImageNette (ResNet-50). Compression that keeps the trained weights keeps the certificate: every quantized and pruned model stays within 1.5 pp of the baseline's 71.6% certified accuracy against a patch covering 2.4% of the image, even at 8x. Retraining a smaller network does not: the matched dense model loses 10.4 pp at 8x, about six points of certified accuracy for every point of clean accuracy, while a pruned model with the same number of non-zero weights certifies 9.0 pp more. The loss comes from capacity, not sparsity. Weight-preserving compression also keeps the full model's attack surface, so quantization offers no protection against patches made on the public full-precision model. Finally, accuracy under a single random occluder predicts certified accuracy far better than clean accuracy (Spearman $ρ$ = +0.84 vs. +0.50), an attack-free check before deployment. ImageNette, where the full ResNet-50 is over-parameterized for its data, is the one setting in which smaller models certify more.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-11-30T18:43:23Z",
+  "updated": "2026-11-30T18:43:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 7 figures, 11 tables. Code and per-run results: https://github.com/AbdullahPatti/CNN-Adversarial-Patch",
+  "abs_url": "https://arxiv.org/abs/2612.10506v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.10506v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.10506v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:35Z",
+  "is_verified": "not_verified_yet"
+}

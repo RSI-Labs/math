@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.01342v2",
+  "arxiv_id_base": "2611.01342",
+  "version": 2,
+  "title": "J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration",
+  "authors": [
+    "Running Yang",
+    "Beidi Zhao",
+    "Xiaoxiao Li"
+  ],
+  "abstract": "Prefill jailbreaks can cause safety-aligned language models to continue an unsafe assistant prefix even when they would refuse the same request under normal decoding. We study how the model's internal harmfulness and refusal signals evolve along this attacker-controlled trajectory. Using the Jacobian lens, we track vocabulary-grounded harmfulness and refusal signals from the assistant header through prefilling and subsequent generation. We identify a characteristic phenomenon, which we call refusal-state erosion: both the refusal signal and the harmfulness signal weaken as the prefill progresses, but the refusal signal progressively declines to the benign baseline by the end of the prefill, while the harmfulness signal remains above its benign baseline and detectable during subsequent generation. Motivated by this observation, we introduce J-Anchor, a training-free inference-time defense that uses the model's pre-attack harmfulness and refusal signals as a request-specific anchor and selectively restores weakened refusal in J-space during prefilling and decoding. J-Anchor substantially reduces attack success under both fixed and deep prefill attacks across different model families. J-Anchor largely preserves benign behavior and reasoning ability, and ablations highlight the importance of targeted restoration in the J-space refusal subspace. Our results suggest that preserving latent refusal dynamics offers a promising route to robust defense against prefill jailbreaks. Code is available at https://github.com/ubc-tea/J-Anchor.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-31T23:19:05Z",
+  "updated": "2026-12-02T03:19:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2611.01342v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.01342v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.01342v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:48Z",
+  "is_verified": "not_verified_yet"
+}

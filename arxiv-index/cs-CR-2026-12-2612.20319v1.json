@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.20319v1",
+  "arxiv_id_base": "2612.20319",
+  "version": 1,
+  "title": "Auditing Membership-Inference Claims for Geometry-Shaped Encoders",
+  "authors": [
+    "Shilin Zhang",
+    "Kangning Wang"
+  ],
+  "abstract": "Two training pipelines can release identical classifiers and still receive different membership-inference scores, measured as the area under the receiver operating characteristic curve (AUC). In a DermaMNIST pilot, bitwise-identical releases received white-box AUCs of 0.512 and 0.489 after separate shadow calibration, and most of the gap came from a reversal of score orientation. A defense is commonly evaluated by fitting a separate scorer to models trained with it, so a reported difference can reflect changes in both the release and the evaluator. We audit class-conditional geometry shaping by crossing the released models with both scorers and repeating the comparison at the selected checkpoint, a fixed epoch, and matched validation accuracy. Across five paired seeds on SVHN, the matched comparison gives an AUC decrease of about 0.026 under either fixed scorer and under separate scoring. On PathMNIST the decrease is smaller, and the paired interval includes zero when each arm uses its own scorer. At matched target false-positive rates the true-positive rates of both arms are near zero, so the AUC difference is not an operational low-false-positive improvement.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-13T00:04:48Z",
+  "updated": "2026-12-13T00:04:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint. 12 pages, 4 figures. Supplement included as ancillary file",
+  "abs_url": "https://arxiv.org/abs/2612.20319v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.20319v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.20319v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:38Z",
+  "is_verified": "not_verified_yet"
+}

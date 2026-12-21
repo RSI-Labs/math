@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.20470v1",
+  "arxiv_id_base": "2611.20470",
+  "version": 1,
+  "title": "Beyond Semantic Prompts: Unified Watermarking and Access Control for Text-to-Image Diffusion Models",
+  "authors": [
+    "Fangming Shi",
+    "Li Li",
+    "Guorui Feng",
+    "Xinpeng Zhang"
+  ],
+  "abstract": "Text-to-image diffusion services require both traceability of generated content and differentiated access to generation capabilities. However, existing watermarking methods commonly expose watermark control through mechanisms beyond the text-prompt interface, while credential-based access control does not inherently enforce distinct output quality levels. We propose a unified framework that enables customizable multi-bit watermark embedding and tiered access control through a single text prompt. A unified prompt represents watermark messages using designated words and associates protocol structures with different access states. The framework adopts a two-stage training strategy. First, watermark payload partitioning represents messages as designated watermark words, while vocabulary extension assigns each protocol word a dedicated token with a learnable input embedding. Guided by a frozen reference model and a pretrained watermark codec, joint adaptation of the U-Net and protocol-token embeddings transfers message-dependent watermark patterns into the generation process. Second, a prompt-structure recognition network controls feature modulation within the variational autoencoder decoder, which is trained to produce clear watermarked images, blurred previews, or black outputs according to the access state. Experiments demonstrate reliable watermark recovery, robustness to common image-processing operations and evaluated model modifications, and consistent performance across diverse generation settings. The controlled decoder also achieves distinct output behaviors under restricted access while closely preserving reference decoding fidelity and watermark recoverability under full access. Our open-source code and model weights will be public after acceptance.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-16T03:36:58Z",
+  "updated": "2026-11-16T03:36:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 10 figures, 5 tables",
+  "abs_url": "https://arxiv.org/abs/2611.20470v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.20470v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.20470v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:04Z",
+  "is_verified": "not_verified_yet"
+}

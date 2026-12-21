@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.05453v1",
+  "arxiv_id_base": "2610.05453",
+  "version": 1,
+  "title": "The Poisoned Conversation: Privacy-Leaking Watermarks in Unified Multimodal Models",
+  "authors": [
+    "Tobias Braun",
+    "Jonas Henry Grebe",
+    "Emil Sivic",
+    "Patrick Mohr Gordillo",
+    "Hossein Shakibania",
+    "Marcus Rohrbach",
+    "Anna Rohrbach"
+  ],
+  "abstract": "Multimodal models are increasingly shifting toward unified architectures that understand and generate text, images, and other modalities within a shared conversational context. This design enables fluid interaction across modalities, but it also changes the privacy threat model: Information revealed in one part of a conversation may remain accessible when the model later generates content in another modality. This risk is particularly concerning in settings where users rely on locally deployed models for privacy, assuming that sensitive interactions remain confined to their device. We introduce Privacy-Leaking Watermarks (PLWs): invisible, trigger-dependent watermarks that a malicious model provider can condition on prior chat history. With this adversarial intervention, the usual separation breaks: a sensitive keyword or semantic cue mentioned earlier in the conversation can cause a later, unrelated image to carry a hidden yet detectable watermark. PLWs pose a novel threat to users of unified multimodal models: A poisoned model can retain utility while covertly turning image generation into a channel for privacy leakage, even when deployed locally. Across 13 sensitive-attribute triggers and two model families, PLWs reach up to 100.0% TPR at 1% FPR. For example, across all tested conversational separations, OmniGen2 detects every prior disclosure of depression while falsely flagging only 1% of images generated without such a disclosure.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-04T18:53:31Z",
+  "updated": "2026-10-04T18:53:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Code: https://github.com/multimodal-ai-lab/PLW",
+  "abs_url": "https://arxiv.org/abs/2610.05453v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.05453v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.05453v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:15Z",
+  "is_verified": "not_verified_yet"
+}

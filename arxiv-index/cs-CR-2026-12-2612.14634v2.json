@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.14634v2",
+  "arxiv_id_base": "2612.14634",
+  "version": 2,
+  "title": "Orchestrated Chaos: Transforming Stochastic Race Conditions into Deterministic Exploits",
+  "authors": [
+    "Efstratios Chatzoglou",
+    "Vyron Kampourakis",
+    "Georgios Kambourakis",
+    "Angelos Stavrou"
+  ],
+  "abstract": "Race conditions are traditionally viewed as unreliable, stochastic vulnerabilities limited by network jitter and protocol state. In this paper, we demonstrate how race conditions in HTTP/3 and extensible priorities in RFC 9218 can become near-deterministic server-side vulnerabilities. To that end, we introduce two novel attack classes: Temporal Hijacking (TH) and Server-Side Race Orchestration (SSRO), comprising a total of nine variants that achieve timing control via the protocol's internal state, reducing dependence on network synchronization. A remote attacker, without any permissions and using standard client-side protocols, can weaponize Time-of-Check to Time-of-Use (TOCTOU) vulnerabilities to violate critical business logic. This includes altering the protocol's FIFO state to enable the concurrent execution of mutually exclusive ``Purchase-and-Cancel'' actions. Our approach exposes a critical architectural composition flaw: where Single-Packet Attacks (SPA) fail, our methods consistently trigger over 16x the permitted transactions in typical N-tier, real-world deployments. Leveraging payload-induced latency (JSON padding) further increased success rates by 20x. Moreover, evaluating different backend databases revealed a 67\\% variance in resilience. A large-scale analysis of 10,000 domains shows that 87\\% of top-ranking web infrastructure is susceptible to priority-based orchestration attacks. Our findings have been reported to CERT via a coordinated disclosure process, and our open-source identification tool, TimeOrch, is publicly available at https://github.com/efchatz/timeorch.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-12-09T09:26:50Z",
+  "updated": "2026-12-16T07:26:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.14634v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.14634v2.pdf",
+  "html_url": "https://arxiv.org/abs/2612.14634v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:22:12Z",
+  "is_verified": "not_verified_yet"
+}

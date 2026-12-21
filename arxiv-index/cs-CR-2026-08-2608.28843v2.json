@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.28843v2",
+  "arxiv_id_base": "2608.28843",
+  "version": 2,
+  "title": "Curvature Cryptanalysis of Smooth Transformer Feed-Forward Networks",
+  "authors": [
+    "Munawar Hasan",
+    "Apostol Vassilev"
+  ],
+  "abstract": "We show that smooth two-layer feed-forward networks (FFNs) expose an additional structural model extraction channel under a chosen-input raw-output oracle at the FFN branch; consider transformer FFN branches with GELU or SiLU activations under chosen-input raw-output access, without access to parameters, gradients, or internal activations; exploit a second-order leakage channel in which projected input Hessians form different mixtures of the same hidden symmetric rank-one factors induced by the FFN input weights. We formalize resulting Hessian collection as a partially symmetric decomposition to establish conditions for local identifiability and stability to exploit vector-output stencil reuse to reduce the structural query cost by a factor of 16. On independently trained CIFAR-10 vision transformers, only 16 projected Hessians, corresponding to 8193 black-box queries, recover the hidden FFN directions with average absolute cosine alignment above 0.91, with 86.7.1 % of GELU and 91.1 % of SiLU directions exceeding 0.90 alignment. Recovery remains high across independently trained models, repeated extraction runs, and all transformer blocks. The recovered structure supports functional extraction too. Keeping the recovered directions fixed and fitting only the remaining FFN parameters yields high-fidelity substitutes with more than 92 % top-1 agreement, while test accuracy remains within 1.24% and 0.57% of the GELU and SiLU targets. Output rounding and Gaussian noise substantially reduce recovery under a fixed attack configuration, but adapting the finite-difference step restores average alignment to 0.9188 and 0.9081. This is an end-to-end path from black-box second-order observations to hidden FFN-structure recovery and functional replacement. Under the stated oracle model, smooth FFN curvature exposes internal parameter geometry that behavioral fidelity alone cannot reveal.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-08-28T20:26:07Z",
+  "updated": "2026-09-16T19:07:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 8 tables, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2608.28843v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.28843v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.28843v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:30Z",
+  "is_verified": "not_verified_yet"
+}

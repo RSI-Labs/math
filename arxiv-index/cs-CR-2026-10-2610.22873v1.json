@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.22873v1",
+  "arxiv_id_base": "2610.22873",
+  "version": 1,
+  "title": "Stealthy Poisoning Attacks via Reused KV Cache of Reasoning",
+  "authors": [
+    "L. Zhu",
+    "Y. Jung",
+    "S. Szyller"
+  ],
+  "abstract": "Modern large language model (LLM) systems reuse key-value (KV) caches to accelerate inference. Recent work has shown that reusing KV caches from reasoning traces can also improve task performance, similar to retrieval-augmented generation (RAG). We demonstrate that this form of KV cache reuse introduces new poisoning vulnerabilities. We propose R$^2$ECAP (Reused Reasoning-Cache Poisoning), a black-box attack that plants poisoned reasoning traces solely through interactions with a system's chat interface. R$^2$ECAP constructs two traces: a preceding trace that steers the model toward an adversarial target and a retained trace that carries this target. Because the retained trace is generated conditioned on the preceding trace, its KV cache preserves residual adversarial influence, even after the preceding trace and its cache entries are discarded. We evaluate R$^2$ECAP on three open-weight LLMs and three datasets. R$^2$ECAP achieves up to 79% attack success rate (ASR) and outperforms HijackKV, a state-of-the-art white-box KV poisoning attack, in 8 of 9 resource-constrained settings. It also achieves 46% ASR in a realistic reasoning-trace retrieval system. Finally, R$^2$ECAP remains stealthy, with only 1% of its retained responses detected by a popular prompt injection detector.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-16T03:22:33Z",
+  "updated": "2026-10-16T03:22:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18pages, 2figures",
+  "abs_url": "https://arxiv.org/abs/2610.22873v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.22873v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.22873v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:30Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.25430v1",
+  "arxiv_id_base": "2607.25430",
+  "version": 1,
+  "title": "SafeStats: Efficient 2PC Protocols for Data Statistic-Related Functions",
+  "authors": [
+    "Tanren Liu",
+    "Xianjia Meng",
+    "Yang Liu",
+    "Xin Kang",
+    "Chenhui You",
+    "Yong Zeng",
+    "Zhuo Ma"
+  ],
+  "abstract": "Statistical analysis on sensitive datasets like medical records and financial transactions is essential for decision-making, but raises significant privacy concerns. While existing secure Two-Party Computation (2PC) makes extensive efforts in designing the common secure primitives (e.g., addition and multiplication) or machine learning-related functions, few pay attention to the statistical functions. In this paper, we propose SafeStats, a secure toolkit tailored for 2PC secure statistical analysis. Specifically, to develop SafeStats, we first refer to Microsoft Excel's statistical library and summarize that most statistical operations can be achieved with three core functions:1) frequency counting, 2) sorting, and 3) non-linear math functions. Then, for each core statistical function, SafeStats presents an efficient 2PC implementation. For secure frequency counting, SafeStats adopts a secure shift-based strategy to avoid invoking expensive 2PC equality test protocols. For secure sort, SafeStats involves a secure segment-indicator protocol to achieve secure counting-based sort, which enables fast element sorting over specific statistical scenarios without the need for secure comparison. For non-linear math functions, we enhance the current reduce-then-approximate paradigm by introducing a bisection-based range reduction protocol. Finally, we implement SafeStats and test it on 14 common statistical analysis cases. As an example, for the chi-square test, SafeStats achieves a 1.5 $\\times$ runtime speedup and a 4.2 $\\times$ reduction in communication compared to directly using the current general-purpose 2PC library to realize it.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-28T08:25:30Z",
+  "updated": "2026-07-28T08:25:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2607.25430v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.25430v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.25430v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:06Z",
+  "is_verified": "not_verified_yet"
+}

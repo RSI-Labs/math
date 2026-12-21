@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.08906v2",
+  "arxiv_id_base": "2607.08906",
+  "version": 2,
+  "title": "Proof-of-Continuity: A Temporal Model for Authority Propagation in Distributed Systems and AI Agents",
+  "authors": [
+    "Nicola Gallo"
+  ],
+  "abstract": "Proof-of-Possession authorization models derive authority from the possession of artifacts such as tokens, credentials, or capabilities. This paper argues that possession is insufficient for discrete execution chains, whether they span multiple services or occur as separated steps within the same machine, because it does not guarantee preservation of the causal relationship between the origin of a request and the authority exercised at later steps. We introduce Proof-of-Continuity, a minimal authority-propagation discipline for the Provenance Identity Continuity (PIC) model, in which each execution step must be causally linked to the previous step and may only propagate a non-expansive subset of the authority received from the origin. It introduces Proof of Relationship, a single-hop causal primitive whose transitive composition is Proof-of-Continuity; these complement Proof-of-Possession rather than replace it. Under this model, the confused deputy condition cannot be satisfied as valid model behavior: any privilege exercised at a later step must already be present in the origin authority context. This is directly relevant to distributed systems and AI agents, where executors invoke tools and downstream services while holding multiple authority sources, so that the same authority/causality mismatch recurs across service boundaries. Under Proof-of-Continuity these sources may be carried together but are never merged into a combined authority, since each step is authorized only against the authority context of the lineage that caused it. This paper concerns authorization propagation rather than authentication: identity and authentication mechanisms such as OIDC, verifiable credentials, wallets, and workload identity remain complementary mechanisms for establishing the origin, while Proof-of-Continuity addresses how authority propagates after that origin exists.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-09T19:59:29Z",
+  "updated": "2026-10-08T11:15:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "23 pages, 1 table, This work has been improved, extended and submitted to the IEEE NCA 2026 for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+  "abs_url": "https://arxiv.org/abs/2607.08906v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.08906v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.08906v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:48Z",
+  "is_verified": "not_verified_yet"
+}

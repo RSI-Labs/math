@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.18391v1",
+  "arxiv_id_base": "2610.18391",
+  "version": 1,
+  "title": "HULK: An Efficient Algorithm for Enabling Fast Bulk Bitwise Operations on Homomorphically Encrypted Data",
+  "authors": [
+    "Mayank Kabra",
+    "Phillip Widdowson",
+    "Harshita Gupta",
+    "Rakesh Nadig",
+    "Nisa Bostancı",
+    "Eirini Tzermpou",
+    "Rakesh Kumar",
+    "Spiros Galanopoulos",
+    "Ataberk Olgun",
+    "Abdullah Giray Yağlıkçı",
+    "Mohammad Sadrosadati",
+    "Onur Mutlu"
+  ],
+  "abstract": "A wide range of important cloud applications, e.g., database analytics, graph analytics, and genome analysis, spend a considerable amount of time performing bulk bitwise operations (e.g., AND, OR, XOR). These applications often operate on highly sensitive data, making data privacy a critical concern. Homomorphic encryption (HE) enables secure computation on encrypted data without requiring decryption, ensuring privacy in untrusted and shared environments. We analyze 13 end-to-end applications across three domains (healthcare, graph, and database analytics) and observe that bulk bitwise operations take 62-100% of the execution time of the healthcare and graph workloads. The key problem is that existing HE approaches perform them with high-latency homomorphic operations (e.g., multiplication or lookup tables) and significantly increase the data size. Our goal is to enable fast bulk bitwise operations on homomorphically encrypted data by designing an efficient HE algorithm that reduces the use of these costly operations. To this end, we propose HULK, which performs two key steps: (1) it constructs bulk bitwise operations using low-cost homomorphic additions, which compute the Hamming weight of the encrypted operand bits in every slot of a packed ciphertext without any homomorphic multiplication, and (2) it decodes the result of an AND, OR, or XOR from the Hamming weight with a single indicator polynomial, keeping the result in the standard encoding. Across 13 end-to-end applications in healthcare, graph, and database analytics, HULK improves performance over the arithmetic approach used by prior works by up to 7.26x (CPU) and 6.65x (GPU), and on average by 2.32x/1.78x/1.45x (CPU) and 2.08x/1.70x/1.51x (GPU) for healthcare/graph/database analytics. When we increase the reduction depth in a representative application, HULK's speedup grows to 10.10x over the state-of-the-art GPU baseline.",
+  "categories": [
+    "cs.CR",
+    "cs.AR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-13T13:41:41Z",
+  "updated": "2026-10-13T13:41:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 10 figures, 3 tables. Code: https://github.com/CMU-SAFARI/HULK",
+  "abs_url": "https://arxiv.org/abs/2610.18391v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.18391v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.18391v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:27Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.02125v1",
+  "arxiv_id_base": "2608.02125",
+  "version": 1,
+  "title": "Vulnerability Detection in AArch64 Machine Code Using a Digital Twin",
+  "authors": [
+    "Oleksandr Mostovyi",
+    "Denys Symonov"
+  ],
+  "abstract": "This paper proposes an explainable digital twin for vulnerability detection in AArch64 machine code without access to source code. The digital twin reproduces the concrete execution of a program and preserves the state of registers, processor flags, memory, and live allocated blocks. Each instruction is transformed into a trace event containing the instruction name, operand values, and the post-instruction state. Vulnerabilities are represented as symbolic rules in Kleene algebra with tests: each rule specifies an event sequence and predicates over the machine state. This approach enables the detection of not only isolated unsafe instructions but also multi-step execution patterns. The rules are compiled into finite automata that scan the trace without using an SMT solver. The experimental evaluation covers three CWE classes: integer overflow (CWE-190), null pointer dereference (CWE-476), and heap buffer overflow (CWE-122). The system detected all three predefined vulnerabilities and produced no report on the safe trace. Each detection result includes the triggered rule, the trace position, and the concrete state values, thereby providing a reproducible explanation.",
+  "categories": [
+    "cs.CR",
+    "cs.PL",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-08-03T12:15:42Z",
+  "updated": "2026-08-03T12:15:42Z",
+  "doi": "10.15407/jai2026.02.212",
+  "journal_ref": "Artificial Intelligence (Shtuchnyi Intelekt), 2026, Vol. 31, No. 2, pp. 212-219",
+  "comments": "8 pages, 4 figures, 1 table. Published in Artificial Intelligence (Ukraine), 2026, Vol. 31, No. 2",
+  "abs_url": "https://arxiv.org/abs/2608.02125v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.02125v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.02125v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:14:17Z",
+  "is_verified": "not_verified_yet"
+}

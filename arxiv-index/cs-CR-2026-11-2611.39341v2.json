@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.39341v2",
+  "arxiv_id_base": "2611.39341",
+  "version": 2,
+  "title": "Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision",
+  "authors": [
+    "Jiaqi Zheng",
+    "Zirui Chen",
+    "Xiaoyang Dong"
+  ],
+  "abstract": "Cryptanalytic model extraction seeks to recover a neural network's hidden parameters from black-box input--output queries. Prior Transformer attacks either target isolated layers without normalization and skip connections, or require all-position outputs, positional encodings, and extended-precision arithmetic. Modern Transformer blocks, however, tightly couple dual pre-RMSNorm layers, residual connections, multi-head softmax Attention, and biased ReLU or SwiGLU feed-forward networks (FFNs) under last-token outputs and finite-precision arithmetic. We present an end-to-end, precision-agnostic extraction attack on a complete dual pre-RMSNorm residual Transformer block, handling both biased ReLU and bias-free SwiGLU FFNs using only bounded, positional-encoding-free queries and strict last-token outputs. Rather than relying on isolated sublayer access or numerically fragile pole-finding, our attack decouples the block sequentially: recovering the aggregate Attention map, extracting the coupled FFN, reconstructing all effective Attention heads through a shared backend, and jointly refining the full block. We evaluate the same pipeline across native FP64, FP32, FP16, and BF16 implementations up to $d=256$, $H=8$ heads, and $m=1024$ (over one million parameters). At this scale, extraction uses $0.26\\text{-}0.47$ vector queries per parameter and achieves holdout relative $L_2$ errors of at most $2.20\\times 10^{-15}$ in FP64, $5.49\\times 10^{-7}$ in FP32, $1.07\\times 10^{-3}$ in FP16, and $8.16\\times 10^{-3}$ in BF16.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-29T05:01:43Z",
+  "updated": "2026-12-02T09:51:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.39341v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.39341v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.39341v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:20:12Z",
+  "is_verified": "not_verified_yet"
+}

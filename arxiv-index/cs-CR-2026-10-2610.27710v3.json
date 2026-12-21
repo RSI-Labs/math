@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.27710v3",
+  "arxiv_id_base": "2610.27710",
+  "version": 3,
+  "title": "Privacy Accounting for Empirical Denoisers",
+  "authors": [
+    "William Cheng",
+    "Dongjun Kim",
+    "Mijung Park"
+  ],
+  "abstract": "Diffusion models have emerged as the foundation of modern generative systems, yet their high memorization capacity raises privacy concerns. While differentially private (DP) training provides formal guarantees, it comes at a cost in sample quality. In this work, we study a complementary question: how much privacy loss is incurred during the sampling process itself? Directly analyzing modern neural denoisers is challenging because their sensitivity to a single training example is generally intractable. To overcome this challenge, we construct and analyze a clipped privacy-accountable empirical denoiser, a training-free estimator of the Bayes-optimal denoiser, whose per-step sensitivity can be computed explicitly, allowing each denoising step to be a Gaussian mechanism. This perspective enables privacy accounting under Gaussian DP when each training example contributes to each denoising step, and under $f$-DP trade-off functions when each generated sample uses a single randomly subsampled block of the training data. We report every $(\\varepsilon, δ)$ guarantee as a certified upper bound from a privacy loss distribution accountant, and use a cumulant-based Edgeworth approximation as a fast diagnostic, characterizing where it is reliable and where it becomes anti-conservative. We also analyze the privacy loss along the denoising trajectory and show that it grows steeply near the critical window in which semantic content is formed. This observation motivates hybrid samplers that use the private empirical denoiser through the formative steps where it remains a faithful proxy for the neural denoiser, then switch to a public neural denoiser for the remaining refinement. Our results on CIFAR-10 and CelebA-64 show that the privacy of diffusion models depends not only on the training procedure, but also on sampling-time design choices such as subsampling, stopping time, and hybrid denoising.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-10-20T06:30:08Z",
+  "updated": "2026-10-23T17:35:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "31 pages, 7 figures",
+  "abs_url": "https://arxiv.org/abs/2610.27710v3",
+  "pdf_url": "https://arxiv.org/pdf/2610.27710v3.pdf",
+  "html_url": "https://arxiv.org/abs/2610.27710v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:36Z",
+  "is_verified": "not_verified_yet"
+}

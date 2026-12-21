@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.27596v2",
+  "arxiv_id_base": "2611.27596",
+  "version": 2,
+  "title": "Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill",
+  "authors": [
+    "Bowen Sun",
+    "Chaowei Xiao"
+  ],
+  "abstract": "Requests to an LLM service often repeat a long prefix, such as an agent's instructions or a conversation history, and reusing its cached keys and values saves prefill computation. A cache hit, however, makes the response arrive earlier and can reveal that another request used the same prefix, so providers share the cache only within an account. Under least privilege, even permission to send and pay for requests should not expose other requests' prompts in the same account. This matters because agents send unreviewed requests carrying private data, resellers pool users behind one account, and credentials can be stolen. Isonomy therefore isolates each request by default and lets requests opt into explicit sharing groups. Rather than give up reuse, it keeps one cache shared across accounts and hides only hits on prefixes cached outside a request's group. To hide such hits, prior work suggests that the savings from cache reuse must be hidden from every request, not only from the one that hits. However, our measurements on commercial APIs found no sign that a request can observe the work done for others, so there it may suffice to delay only the request that hits. Built on vLLM, Isonomy releases a response with such a hit only when it would have been ready as a miss, on the instance that routing would then have chosen. It either estimates that time and randomizes the release, or lets other requests fill the work that the hit skips. On eight instances, timing probes detect hits with an estimated advantage over guessing of at most 0.07, against up to 0.98 without protection. Isonomy also retains up to 0.98 of unprotected sharing's throughput, against 0.95 for sharing within an account, so stricter isolation need not cost performance.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-11-20T13:26:04Z",
+  "updated": "2026-12-01T01:35:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.27596v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.27596v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.27596v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

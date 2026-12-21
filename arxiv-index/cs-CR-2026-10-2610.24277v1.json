@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.24277v1",
+  "arxiv_id_base": "2610.24277",
+  "version": 1,
+  "title": "SPIDES: Information-Flow Control for Browser Agents",
+  "authors": [
+    "Egor Zverev",
+    "Juhee Kim",
+    "Leon Trampert",
+    "Boris Köpf",
+    "Aashish Kolluri",
+    "Shruti Tople",
+    "Santiago Zanella-Béguelin"
+  ],
+  "abstract": "Browser agents automate complex workflows by reading and acting on arbitrary page content, but this flexibility exposes them to prompt injection attacks and unintended data exfiltration. Recent work argues that LLM-driven browser agents erode traditional web security boundaries such as the Same-Origin Policy (SOP) by acting across origins with the user's authority and no built-in isolation. We argue that restoring SOP is neither sufficient (a same-origin public sink can leak private data) nor necessary (legitimate tasks require authorized cross-origin flows) for protecting the security of users. We propose SPIDES, which instead enforces information-flow control by gating primitive browser actions such as typing, clicking and navigating on labels propagated from element-level HTML confidentiality and integrity annotations. Untrusted and confidential content is masked from the agent's context, while policies block unauthorized flows, providing security guarantees against both prompt injection and data exfiltration that hold independently of the model driving the agent. To evaluate SPIDES and baseline defenses under a common threat model, we build MicroNet, a closed ecosystem of 28 interlinked websites with element-level ground-truth labels and paired benign/adversarial tasks. SPIDES achieves 0% attack success rate by design while retaining high task completion rate and autonomy. Our findings demonstrate that information-flow control is an effective technique to extend web security to browser agents, gaining on autonomy and utility against state-of-the-art baselines. The source code and data are openly accessible at https://github.com/microsoft/SPIDES.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-10-16T22:12:45Z",
+  "updated": "2026-10-16T22:12:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.24277v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.24277v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.24277v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:33Z",
+  "is_verified": "not_verified_yet"
+}

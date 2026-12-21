@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.08258v2",
+  "arxiv_id_base": "2609.08258",
+  "version": 2,
+  "title": "Revoked but Still Authoritative: An Empirical Study of Revocation Enforcement in Agent-Memory Systems",
+  "authors": [
+    "Yi Ting Shen",
+    "Kentaroh Toyoda",
+    "Alex Leung"
+  ],
+  "abstract": "Long-lived language-model agents depend on persistent memory. Current agent-memory systems preserve history through soft revocation: a contradicted fact is marked invalid and retained rather than deleted. Whether that mark is enforced at read time is unexamined. In this paper, we measure at runtime whether five such systems return revoked facts to agents that act on them. Our key finding is that no system enforces revocation in every tested setting, and the failure takes three forms: the revocation is never recorded, never returned to the caller, or ignored at retrieval. Where the mark is exposed, the revoked fact was retrieved in every case, outranked its replacement in eight of the nine situations, and led agents to the unsafe action in 44.2% and 42.1% of trials. In a direct-insertion ablation, rewriting the revoked policies without self-authorizing language leaves exposure at 9/9 situations, while the unsafe rate falls to 8.1%; the rewrite changes the top rank in one situation. Passing the store's own validity metadata back to the agent lowers the unsafe rate to 1.2%. We argue that the missing control is a check on read-time validity, whether a record is still authorized when read, rather than on provenance, where it came from. We release a guard that wraps retrieval on any backend and withholds revoked and conflicting facts.",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-09-08T05:03:09Z",
+  "updated": "2026-12-07T04:14:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Camera-ready version of the NeurIPS 2026 PALM Workshop. Code is available at https://github.com/VulcanLab/Memory-Rebirth-Attack",
+  "abs_url": "https://arxiv.org/abs/2609.08258v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.08258v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.08258v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:17:42Z",
+  "is_verified": "not_verified_yet"
+}

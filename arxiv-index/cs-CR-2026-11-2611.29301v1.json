@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.29301v1",
+  "arxiv_id_base": "2611.29301",
+  "version": 1,
+  "title": "AscendFHE: Efficient Fully Homomorphic Encryption on Ascend NPUs",
+  "authors": [
+    "Honghui You",
+    "Haoping Yang",
+    "Wenzhe Wang",
+    "Lei Ju"
+  ],
+  "abstract": "Fully homomorphic encryption enables cloud servers to run neural networks on encrypted inputs. In CKKS, inference requires costly arithmetic on high-degree polynomials. On Ascend neural processing units, preparing operands and reconstructing intermediate results add to this cost, while limited local memory constrains parallel execution. We present AscendFHE, a CKKS backend that coordinates Ascend's matrix engines and vector cores for bootstrapping and encrypted inference. It uses balanced-byte encoding and exact modular reconstruction to reduce vector work and packs intermediate results in the next operator's input format to avoid redundant transfers. Its two-task pipeline reuses shared buffers after their last read to overlap matrix and vector execution within the local memory budget. On Ascend 910B3, AscendFHE achieves a 4.61$\\times$ bootstrapping speedup and 1.59$\\times$--2.00$\\times$ encrypted-inference speedups across ResNet-20, BERT-base, and Llama 3 8B over our Vector-based Ascend port of Cheddar.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-22T07:45:59Z",
+  "updated": "2026-11-22T07:45:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.29301v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.29301v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.29301v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:19:09Z",
+  "is_verified": "not_verified_yet"
+}

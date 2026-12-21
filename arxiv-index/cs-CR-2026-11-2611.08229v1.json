@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.08229v1",
+  "arxiv_id_base": "2611.08229",
+  "version": 1,
+  "title": "Escalate or Close: How Fast-Tier Models Handle Held-Out Web Attack Families in Two-Tier Triage",
+  "authors": [
+    "Maciej Kisielewicz",
+    "Michał Kędziora",
+    "Ngoc Thanh Nguyen"
+  ],
+  "abstract": "In two-tier triage a fast model decides most web requests and escalates the rest to a slow tier, so an attack the fast tier closes is never examined. We hold each of seven attack families out of training, recalibration and thresholds, splice the payloads into parameters of real browsing traffic, and compare zero-shot decision models, which return a probability for a typed question, with supervised detectors, a local language model, the OWASP Core Rule Set and an anomaly baseline. Detectors trained on the known families can give much of a held-out family a confident benign verdict: over 10 training runs, ModernBERT gives 37% to 60% of held-out path traversal a probability below 0.05 and escalates only 50% to 81% of it within a 5% benign budget, against nearly all of the same requests when traversal is known. Jev and Clef, two hosted decision models whose budget decisions do not depend on the held-out family, escalate at least 97.6% of every family within the same budget, but their undisclosed training data may contain these public families. Tests on recent exploits need controls for request shape: Jev escalates 37% of benign twins (exploit requests with the attack replaced by legitimate values), and detectors trained on older exploits learn what scanner requests look like. A search guided by Jev's probability gets 43% of held-out attacks past Jev within 300 queries, but Jev's answers vary: asked again, it escalates those requests in 60% of its answers.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-05T16:13:19Z",
+  "updated": "2026-11-05T16:13:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 4 figures, 24 tables",
+  "abs_url": "https://arxiv.org/abs/2611.08229v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.08229v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.08229v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:18:54Z",
+  "is_verified": "not_verified_yet"
+}
