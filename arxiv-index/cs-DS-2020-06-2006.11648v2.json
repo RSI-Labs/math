@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.11648v2",
+  "arxiv_id_base": "2006.11648",
+  "version": 2,
+  "title": "Training (Overparametrized) Neural Networks in Near-Linear Time",
+  "authors": [
+    "Jan van den Brand",
+    "Binghui Peng",
+    "Zhao Song",
+    "Omri Weinstein"
+  ],
+  "abstract": "The slow convergence rate and pathological curvature issues of first-order gradient methods for training deep neural networks, initiated an ongoing effort for developing faster $\\mathit{second}$-$\\mathit{order}$ optimization algorithms beyond SGD, without compromising the generalization error. Despite their remarkable convergence rate ($\\mathit{independent}$ of the training batch size $n$), second-order algorithms incur a daunting slowdown in the $\\mathit{cost}$ $\\mathit{per}$ $\\mathit{iteration}$ (inverting the Hessian matrix of the loss function), which renders them impractical. Very recently, this computational overhead was mitigated by the works of [ZMG19,CGH+19}, yielding an $O(mn^2)$-time second-order algorithm for training two-layer overparametrized neural networks of polynomial width $m$. We show how to speed up the algorithm of [CGH+19], achieving an $\\tilde{O}(mn)$-time backpropagation algorithm for training (mildly overparametrized) ReLU networks, which is near-linear in the dimension ($mn$) of the full gradient (Jacobian) matrix. The centerpiece of our algorithm is to reformulate the Gauss-Newton iteration as an $\\ell_2$-regression problem, and then use a Fast-JL type dimension reduction to $\\mathit{precondition}$ the underlying Gram matrix in time independent of $M$, allowing to find a sufficiently good approximate solution via $\\mathit{first}$-$\\mathit{order}$ conjugate gradient. Our result provides a proof-of-concept that advanced machinery from randomized linear algebra -- which led to recent breakthroughs in $\\mathit{convex}$ $\\mathit{optimization}$ (ERM, LPs, Regression) -- can be carried over to the realm of deep learning as well.",
+  "categories": [
+    "cs.LG",
+    "cs.DS",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2020-06-20T20:26:14Z",
+  "updated": "2020-12-09T02:02:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2006.11648v2",
+  "pdf_url": "https://arxiv.org/pdf/2006.11648v2.pdf",
+  "html_url": "https://arxiv.org/abs/2006.11648v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:30:36Z",
+  "is_verified": "not_verified_yet"
+}

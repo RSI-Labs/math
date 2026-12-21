@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2403.18682v3",
+  "arxiv_id_base": "2403.18682",
+  "version": 3,
+  "title": "JumpBackHash: Say Goodbye to the Modulo Operation to Distribute Keys Uniformly to Buckets",
+  "authors": [
+    "Otmar Ertl"
+  ],
+  "abstract": "Introduction. Distributed data processing and storage systems require efficient methods to distribute keys across buckets. While simple and fast, the traditional modulo-based mapping is unstable when the number of buckets changes, leading to spikes in system resource utilization, such as network or database requests. Consistent hash algorithms minimize remappings but are either significantly slower, require floating-point arithmetic, or are based on a family of hash functions rarely available in standard libraries. This work introduces JumpBackHash, a consistent hash algorithm that overcomes those shortcomings. Methodology. JumpBackHash applies the concept of active indices borrowed from consistent weighted sampling, which inherently leads to consistency. It generates the active indices in reverse order, which avoids floating-point operations, enables the minimization of consumed random values and the use of a standard pseudorandom generator, and finally leads to a very efficient algorithm. Results. Theoretical analysis shows that JumpBackHash has an expected constant runtime. The expected value and the variance of the number of consumed random values perfectly agree with the experiments. Empirical tests also confirm the consistency. Conclusion. JumpBackHash offers a fast and efficient solution for uniformly distributing keys across buckets in distributed systems. Its simplicity, performance, and the availability of a production-ready Java implementation as part of the Hash4j open source library make it a viable replacement for the modulo-based approach for improving assignment and system stability.",
+  "categories": [
+    "cs.DS",
+    "cs.DB",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-03-27T15:26:09Z",
+  "updated": "2025-11-09T10:57:12Z",
+  "doi": "10.1002/spe.3385",
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2403.18682v3",
+  "pdf_url": "https://arxiv.org/pdf/2403.18682v3.pdf",
+  "html_url": "https://arxiv.org/abs/2403.18682v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:05:54Z",
+  "is_verified": "not_verified_yet"
+}

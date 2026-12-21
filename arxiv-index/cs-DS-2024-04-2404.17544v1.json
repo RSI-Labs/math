@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.17544v1",
+  "arxiv_id_base": "2404.17544",
+  "version": 1,
+  "title": "Root-to-Leaf Scheduling in Write-Optimized Trees",
+  "authors": [
+    "Christopher Chung",
+    "William Jannen",
+    "Samuel McCauley",
+    "Bertrand Simon"
+  ],
+  "abstract": "Write-optimized dictionaries are a class of cache-efficient data structures that buffer updates and apply them in batches to optimize the amortized cache misses per update. For example, a B^epsilon tree inserts updates as messages at the root. B^epsilon trees only move (\"flush\") messages when they have total size close to a cache line, optimizing the amount of work done per cache line written. Thus, recently-inserted messages reside at or near the root and are only flushed down the tree after a sufficient number of new messages arrive. Although this lazy approach works well for many operations, some types of updates do not complete until the update message reaches a leaf. For example, deferred queries and secure deletes must flush through all nodes along their root-to-leaf path before taking effect. What happens when we want to service a large number of (say) secure deletes as quickly as possible? Classic techniques leave us with an unsavory choice. On the one hand, we can group the delete messages using a write-optimized approach and move them down the tree lazily. But then many individual deletes may be left incomplete for an extended period of time, as their messages wait to be grouped with a sufficiently large number of related messages. On the other hand, we can ignore cache efficiency and perform a root-to-leaf flush for each delete. This begins work on individual deletes immediately, but harms system throughput. This paper investigates a new framework for efficiently flushing collections of messages from the root to their leaves in a write-optimized data structure. Our goal is to minimize the average time that messages reach the leaves. We give an algorithm that O(1)-approximates the optimal average completion time in this model. Along the way, we give a new 4-approximation algorithm for scheduling parallel tasks for weighted completion time with tree precedence constraints.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-04-26T17:17:17Z",
+  "updated": "2024-04-26T17:17:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2404.17544v1",
+  "pdf_url": "https://arxiv.org/pdf/2404.17544v1.pdf",
+  "html_url": "https://arxiv.org/abs/2404.17544v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:06:41Z",
+  "is_verified": "not_verified_yet"
+}

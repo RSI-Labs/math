@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.16545v2",
+  "arxiv_id_base": "2305.16545",
+  "version": 2,
+  "title": "CARAMEL: A Succinct Read-Only Lookup Table via Compressed Static Functions",
+  "authors": [
+    "Benjamin Coleman",
+    "David Torres Ramos",
+    "Vihan Lakshman",
+    "Chen Luo",
+    "Anshumali Shrivastava"
+  ],
+  "abstract": "Lookup tables are a fundamental structure in many data processing and systems applications. Examples include tokenized text in NLP, quantized embedding collections in recommendation systems, integer sketches for streaming data, and hash-based string representations in genomics. With the increasing size of web-scale data, such applications often require compression techniques that support fast random $O(1)$ lookup of individual parameters directly on the compressed data (i.e. without blockwise decompression in RAM). While the community has proposd a number of succinct data structures that support queries over compressed representations, these approaches do not fully leverage the low-entropy structure prevalent in real-world workloads to reduce space. Inspired by recent advances in static function construction techniques, we propose a space-efficient representation of immutable key-value data, called CARAMEL, specifically designed for the case where the values are multi-sets. By carefully combining multiple compressed static functions, CARAMEL occupies space proportional to the data entropy with low memory overheads and minimal lookup costs. We demonstrate 1.25-16x compression on practical lookup tasks drawn from real-world systems, improving upon established techniques, including a production-grade read-only database widely used for development within Amazon.com.",
+  "categories": [
+    "cs.DS",
+    "cs.DB",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-05-26T00:08:14Z",
+  "updated": "2026-03-27T01:51:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages. The first version of this paper included an additional theorem related to Bloom filter pre-filtering. This result was removed in subsequent versions and significantly improved upon in a follow-up paper arXiv:2603.24882",
+  "abs_url": "https://arxiv.org/abs/2305.16545v2",
+  "pdf_url": "https://arxiv.org/pdf/2305.16545v2.pdf",
+  "html_url": "https://arxiv.org/abs/2305.16545v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:57:36Z",
+  "is_verified": "not_verified_yet"
+}

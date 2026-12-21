@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2010.15755v2",
+  "arxiv_id_base": "2010.15755",
+  "version": 2,
+  "title": "A more Pragmatic Implementation of the Lock-free, Ordered, Linked List",
+  "authors": [
+    "Jesper Larsson Träff",
+    "Manuel Pöter"
+  ],
+  "abstract": "The lock-free, ordered, linked list is an important, standard example of a concurrent data structure. An obvious, practical drawback of textbook implementations is that failed compare-and-swap (CAS) operations lead to retraversal of the entire list (retries), which is particularly harmful for such a linear-time data structure. We alleviate this drawback by first observing that failed CAS operations under some conditions do not require a full retry, and second by maintaining approximate backwards pointers that are used to find a closer starting position in the list for operation retry. Experiments with both a worst-case deterministic benchmark, and a standard, randomized, mixed-operation throughput benchmark on three shared-memory systems (Intel Xeon, AMD EPYC, SPARC-T5) show practical improvements ranging from significant, to dramatic, several orders of magnitude.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2020-10-29T16:59:49Z",
+  "updated": "2020-10-30T09:57:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2010.15755v2",
+  "pdf_url": "https://arxiv.org/pdf/2010.15755v2.pdf",
+  "html_url": "https://arxiv.org/abs/2010.15755v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:34:07Z",
+  "is_verified": "not_verified_yet"
+}

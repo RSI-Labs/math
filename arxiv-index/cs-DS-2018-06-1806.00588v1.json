@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1806.00588v1",
+  "arxiv_id_base": "1806.00588",
+  "version": 1,
+  "title": "Fast Locality Sensitive Hashing for Beam Search on GPU",
+  "authors": [
+    "Xing Shi",
+    "Shizhen Xu",
+    "Kevin Knight"
+  ],
+  "abstract": "We present a GPU-based Locality Sensitive Hashing (LSH) algorithm to speed up beam search for sequence models. We utilize the winner-take-all (WTA) hash, which is based on relative ranking order of hidden dimensions and thus resilient to perturbations in numerical values. Our algorithm is designed by fully considering the underling architecture of CUDA-enabled GPUs (Algorithm/Architecture Co-design): 1) A parallel Cuckoo hash table is applied for LSH code lookup (guaranteed O(1) lookup time); 2) Candidate lists are shared across beams to maximize the parallelism; 3) Top frequent words are merged into candidate lists to improve performance. Experiments on 4 large-scale neural machine translation models demonstrate that our algorithm can achieve up to 4x speedup on softmax module, and 2x overall speedup without hurting BLEU on GPU.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2018-06-02T06:18:15Z",
+  "updated": "2018-06-02T06:18:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1806.00588v1",
+  "pdf_url": "https://arxiv.org/pdf/1806.00588v1.pdf",
+  "html_url": "https://arxiv.org/abs/1806.00588v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:12:36Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2408.11375v1",
+  "arxiv_id_base": "2408.11375",
+  "version": 1,
+  "title": "Bootstrapping Dynamic APSP via Sparsification",
+  "authors": [
+    "Rasmus Kyng",
+    "Simon Meierhans",
+    "Gernot Zöcklein"
+  ],
+  "abstract": "We give a simple algorithm for the dynamic approximate All-Pairs Shortest Paths (APSP) problem. Given a graph $G = (V, E, l)$ with polynomially bounded edge lengths, our data structure processes $|E|$ edge insertions and deletions in total time $|E|^{1 + o(1)}$ and provides query access to $|E|^{o(1)}$-approximate distances in time $\\tilde{O}(1)$ per query. We produce a data structure that mimics Thorup-Zwick distance oracles [TZ'05], but is dynamic and deterministic. Our algorithm selects a small number of pivot vertices. Then, for every other vertex, it reduces distance computation to maintaining distances to a small neighborhood around that vertex and to the nearest pivot. We maintain distances between pivots efficiently by representing them in a smaller graph and recursing. We construct these smaller graphs by (a) reducing vertex count using the dynamic distance-preserving core graphs of Kyng-Meierhans-Probst Gutenberg [KMPG'24] in a black-box manner and (b) reducing edge-count using a dynamic spanner akin to Chen-Kyng-Liu-Meierhans-Probst Gutenberg [CKL+'24]. Our dynamic spanner internally uses an APSP data structure. Choosing a large enough size reduction factor in the first step allows us to simultaneously bootstrap our spanner and a dynamic APSP data structure. Notably, our approach does not need expander graphs, an otherwise ubiquitous tool in derandomization.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-08-21T06:52:34Z",
+  "updated": "2024-08-21T06:52:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2408.11375v1",
+  "pdf_url": "https://arxiv.org/pdf/2408.11375v1.pdf",
+  "html_url": "https://arxiv.org/abs/2408.11375v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:09:28Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2407.00041v1",
+  "arxiv_id_base": "2407.00041",
+  "version": 1,
+  "title": "Accelerating Lattice QCD Simulations using GPUs",
+  "authors": [
+    "Tilmann Matthaei"
+  ],
+  "abstract": "Solving discretized versions of the Dirac equation represents a large share of execution time in lattice Quantum Chromodynamics (QCD) simulations. Many high-performance computing (HPC) clusters use graphics processing units (GPUs) to offer more computational resources. Our solver program, DDalphaAMG, previously was unable to fully take advantage of GPUs to accelerate its computations. Making use of GPUs for DDalphaAMG is an ongoing development, and we will present some current progress herein. Through a detailed description of our development, this thesis should offer valuable insights into using GPUs to accelerate a memory-bound CPU implementation. We developed a storage scheme for multiple tuples, which allows much more efficient memory access on GPUs, given that the element at the same index is read from multiple tuples simultaneously. Still, our implementation of a discrete Dirac operator is memory-bound, and we only achieved improvements for large linear systems on few nodes at the JUWELS cluster. These improvements do not currently overcome additional introduced overheads. However, the results for the application of the Wilson-Dirac operator show a speedup of around 3 for large lattices. If the additional overheads can be eliminated in the future, GPUs could reduce the DDalphaAMG execution time significantly for large lattices. We also found that a previous publication on the GPU acceleration of DDalphaAMG, underrepresented the achieved speedup, because small lattices were used. This further highlights that GPUs often require large-scale problems to solve in order to be faster than CPUs",
+  "categories": [
+    "hep-lat",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "hep-lat",
+  "published": "2024-05-29T16:17:27Z",
+  "updated": "2024-05-29T16:17:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "source code available: https://github.com/Gustavroot/DDalphaAMG",
+  "abs_url": "https://arxiv.org/abs/2407.00041v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.00041v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.00041v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:07:28Z",
+  "is_verified": "not_verified_yet"
+}

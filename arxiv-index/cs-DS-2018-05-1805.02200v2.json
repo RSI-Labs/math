@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1805.02200v2",
+  "arxiv_id_base": "1805.02200",
+  "version": 2,
+  "title": "Wormhole: A Fast Ordered Index for In-memory Data Management",
+  "authors": [
+    "Xingbo Wu",
+    "Fan Ni",
+    "Song Jiang"
+  ],
+  "abstract": "In-memory data management systems, such as key-value stores, have become an essential infrastructure in today's big-data processing and cloud computing. They rely on efficient index structures to access data. While unordered indexes, such as hash tables, can perform point search with O(1) time, they cannot be used in many scenarios where range queries must be supported. Many ordered indexes, such as B+ tree and skip list, have a O(log N) lookup cost, where N is number of keys in an index. For an ordered index hosting billions of keys, it may take more than 30 key-comparisons in a lookup, which is an order of magnitude more expensive than that on a hash table. With availability of large memory and fast network in today's data centers, this O(log N) time is taking a heavy toll on applications that rely on ordered indexes. In this paper we introduce a new ordered index structure, named Wormhole, that takes O(log L) worst-case time for looking up a key with a length of L. The low cost is achieved by simultaneously leveraging strengths of three indexing structures, namely hash table, prefix tree, and B+ tree, to orchestrate a single fast ordered index. Wormhole's range operations can be performed by a linear scan of a list after an initial lookup. This improvement of access efficiency does not come at a price of compromised space efficiency. Instead, Wormhole's index space is comparable to those of B+ tree and skip list. Experiment results show that Wormhole outperforms skip list, B+ tree, ART, and Masstree by up to 8.4x, 4.9x, 4.3x, and 6.6x in terms of key lookup throughput, respectively.",
+  "categories": [
+    "cs.DB",
+    "cs.CC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2018-05-06T12:31:28Z",
+  "updated": "2019-02-16T03:49:13Z",
+  "doi": "10.1145/1810479.1810540",
+  "journal_ref": null,
+  "comments": "15 pages; 18 figures; 1 table",
+  "abs_url": "https://arxiv.org/abs/1805.02200v2",
+  "pdf_url": "https://arxiv.org/pdf/1805.02200v2.pdf",
+  "html_url": "https://arxiv.org/abs/1805.02200v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:11:41Z",
+  "is_verified": "not_verified_yet"
+}

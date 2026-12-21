@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.08553v4",
+  "arxiv_id_base": "2306.08553",
+  "version": 4,
+  "title": "Noise Stability Optimization for Finding Flat Minima: A Hessian-based Regularization Approach",
+  "authors": [
+    "Hongyang R. Zhang",
+    "Dongyue Li",
+    "Haotian Ju"
+  ],
+  "abstract": "The training of over-parameterized neural networks has received much study in recent literature. An important consideration is the regularization of over-parameterized networks due to their highly nonconvex and nonlinear geometry. In this paper, we study noise injection algorithms, which can regularize the Hessian of the loss, leading to regions with flat loss surfaces. Specifically, by injecting isotropic Gaussian noise into the weight matrices of a neural network, we can obtain an approximately unbiased estimate of the trace of the Hessian. However, naively implementing the noise injection via adding noise to the weight matrices before backpropagation presents limited empirical improvements. To address this limitation, we design a two-point estimate of the Hessian penalty, which injects noise into the weight matrices along both positive and negative directions of the random noise. In particular, this two-point estimate eliminates the variance of the first-order Taylor's expansion term on the Hessian. We show a PAC-Bayes generalization bound that depends on the trace of the Hessian (and the radius of the weight space), which can be measured from data. We conduct a detailed experimental study to validate our approach and show that it can effectively regularize the Hessian and improve generalization. First, our algorithm can outperform prior approaches on sharpness-reduced training, delivering up to a 2.4% test accuracy increase for fine-tuning ResNets on six image classification datasets. Moreover, the trace of the Hessian reduces by 15.8%, and the largest eigenvalue is reduced by 9.7% with our approach. We also find that the regularization of the Hessian can be combined with weight decay and data augmentation, leading to stronger regularization. Second, our approach remains effective for improving generalization in pretraining multimodal CLIP models and chain-of-thought fine-tuning.",
+  "categories": [
+    "cs.LG",
+    "cs.DS",
+    "math.OC",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-06-14T14:58:36Z",
+  "updated": "2024-09-23T16:52:43Z",
+  "doi": null,
+  "journal_ref": "Trans. Mach. Learn. Res. 2024",
+  "comments": "39 pages",
+  "abs_url": "https://arxiv.org/abs/2306.08553v4",
+  "pdf_url": "https://arxiv.org/pdf/2306.08553v4.pdf",
+  "html_url": "https://arxiv.org/abs/2306.08553v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:58:02Z",
+  "is_verified": "not_verified_yet"
+}

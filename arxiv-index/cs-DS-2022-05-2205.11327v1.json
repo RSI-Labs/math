@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2205.11327v1",
+  "arxiv_id_base": "2205.11327",
+  "version": 1,
+  "title": "HyperLogLogLog: Cardinality Estimation With One Log More",
+  "authors": [
+    "Matti Karppa",
+    "Rasmus Pagh"
+  ],
+  "abstract": "We present HyperLogLogLog, a practical compression of the HyperLogLog sketch that compresses the sketch from $O(m\\log\\log n)$ bits down to $m \\log_2\\log_2\\log_2 m + O(m+\\log\\log n)$ bits for estimating the number of distinct elements~$n$ using $m$~registers. The algorithm works as a drop-in replacement that preserves all estimation properties of the HyperLogLog sketch, it is possible to convert back and forth between the compressed and uncompressed representations, and the compressed sketch maintains mergeability in the compressed domain. The compressed sketch can be updated in amortized constant time, assuming $n$ is sufficiently larger than $m$. We provide a C++ implementation of the sketch, and show by experimental evaluation against well-known implementations by Google and Apache that our implementation provides small sketches while maintaining competitive update and merge times. Concretely, we observed approximately a 40% reduction in the sketch size. Furthermore, we obtain as a corollary a theoretical algorithm that compresses the sketch down to $m\\log_2\\log_2\\log_2\\log_2 m+O(m\\log\\log\\log m/\\log\\log m+\\log\\log n)$ bits.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-05-23T14:15:57Z",
+  "updated": "2022-05-23T14:15:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 7 figures, KDD '22",
+  "abs_url": "https://arxiv.org/abs/2205.11327v1",
+  "pdf_url": "https://arxiv.org/pdf/2205.11327v1.pdf",
+  "html_url": "https://arxiv.org/abs/2205.11327v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:48:15Z",
+  "is_verified": "not_verified_yet"
+}

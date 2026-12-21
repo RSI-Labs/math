@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1006.2880v2",
+  "arxiv_id_base": "1006.2880",
+  "version": 2,
+  "title": "Fast Incremental and Personalized PageRank",
+  "authors": [
+    "Bahman Bahmani",
+    "Abdur Chowdhury",
+    "Ashish Goel"
+  ],
+  "abstract": "In this paper, we analyze the efficiency of Monte Carlo methods for incremental computation of PageRank, personalized PageRank, and similar random walk based methods (with focus on SALSA), on large-scale dynamically evolving social networks. We assume that the graph of friendships is stored in distributed shared memory, as is the case for large social networks such as Twitter. For global PageRank, we assume that the social network has $n$ nodes, and $m$ adversarially chosen edges arrive in a random order. We show that with a reset probability of $ε$, the total work needed to maintain an accurate estimate (using the Monte Carlo method) of the PageRank of every node at all times is $O(\\frac{n\\ln m}{ε^{2}})$. This is significantly better than all known bounds for incremental PageRank. For instance, if we naively recompute the PageRanks as each edge arrives, the simple power iteration method needs $Ω(\\frac{m^2}{\\ln(1/(1-ε))})$ total time and the Monte Carlo method needs $O(mn/ε)$ total time; both are prohibitively expensive. Furthermore, we also show that we can handle deletions equally efficiently. We then study the computation of the top $k$ personalized PageRanks starting from a seed node, assuming that personalized PageRanks follow a power-law with exponent $α< 1$. We show that if we store $R>q\\ln n$ random walks starting from every node for large enough constant $q$ (using the approach outlined for global PageRank), then the expected number of calls made to the distributed social network database is $O(k/(R^{(1-α)/α}))$. We also present experimental results from the social networking site, Twitter, verifying our assumptions and analyses. The overall result is that this algorithm is fast enough for real-time queries over a dynamic social network.",
+  "categories": [
+    "cs.DS",
+    "cs.DB",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2010-06-15T03:37:51Z",
+  "updated": "2010-08-31T14:17:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1006.2880v2",
+  "pdf_url": "https://arxiv.org/pdf/1006.2880v2.pdf",
+  "html_url": "https://arxiv.org/abs/1006.2880v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:29:33Z",
+  "is_verified": "not_verified_yet"
+}

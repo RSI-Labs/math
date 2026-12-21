@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1407.7269v1",
+  "arxiv_id_base": "1407.7269",
+  "version": 1,
+  "title": "Faster and Simpler Sketches of Valuation Functions",
+  "authors": [
+    "Keren Cohavi",
+    "Shahar Dobzinski"
+  ],
+  "abstract": "We present fast algorithms for sketching valuation functions. Let $N$ ($|N|=n$) be some ground set and $v:2^N\\rightarrow \\mathbb R$ be a function. We say that $\\tilde v:2^N\\rightarrow \\mathbb R$ is an $α$-sketch of $v$ if for every set $S$ we have that $\\frac {v(S)} α \\leq \\tilde v(S) \\leq v(S)$ and $\\tilde v$ can be described in $poly(n)$ bits. Goemans et al. [SODA'09] showed that if $v$ is submodular then there exists an $\\tilde O(\\sqrt n)$-sketch that can be constructed using polynomially many value queries (this is the best possible, as Balcan and Harvey [STOC'11] show that no submodular function admit an $n^{\\frac 1 3 - ε}$-sketch). Based on their work, Balcan et al. [COLT'12] and Badanidiyuru et al. [SODA'12] show that if $v$ is subadditive then there exists an $\\tilde O(\\sqrt n)$-sketch that can be constructed using polynomially many demand queries. All previous sketches are based on complicated geometric constructions. The first step in their constructions is proving the existence of a good sketch by finding an ellipsoid that ``approximates'' $v$ well (this is done by applying John's theorem to ensure the existence of an ellipsoid that is ``close'' to the polymatroid that is associated with $v$). The second step is showing this ellipsoid can be found efficiently, and this is done by repeatedly solving a certain convex program to obtain better approximations of John's ellipsoid. In this paper, we give a much simpler, non-geometric proof for the existence of good sketches, and utilize the proof to obtain much faster algorithms that match the previously obtained approximation bounds. Specifically, we provide an algorithm that finds $\\tilde O(\\sqrt n)$-sketch of a submodular function with only $\\tilde O(n^\\frac{3}{2})$ value queries, and an algorithm that finds $\\tilde O(\\sqrt n)$-sketch of a subadditive function with $O(n)$ demand and value queries.",
+  "categories": [
+    "cs.GT",
+    "cs.DS"
+  ],
+  "primary_category": "cs.GT",
+  "published": "2014-07-27T18:15:23Z",
+  "updated": "2014-07-27T18:15:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1407.7269v1",
+  "pdf_url": "https://arxiv.org/pdf/1407.7269v1.pdf",
+  "html_url": "https://arxiv.org/abs/1407.7269v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:46:32Z",
+  "is_verified": "not_verified_yet"
+}

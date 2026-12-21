@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1904.00943v2",
+  "arxiv_id_base": "1904.00943",
+  "version": 2,
+  "title": "Distributed Metropolis Sampler with Optimal Parallelism",
+  "authors": [
+    "Weiming Feng",
+    "Thomas P. Hayes",
+    "Yitong Yin"
+  ],
+  "abstract": "The Metropolis-Hastings algorithm is a fundamental Markov chain Monte Carlo (MCMC) method for sampling and inference. With the advent of Big Data, distributed and parallel variants of MCMC methods are attracting increased attention. In this paper, we give a distributed algorithm that can correctly simulate sequential single-site Metropolis chains without any bias in a fully asynchronous message-passing model. Furthermore, if a natural Lipschitz condition is satisfied by the Metropolis filters, our algorithm can simulate $N$-step Metropolis chains within $O(N/n+\\log n)$ rounds of asynchronous communications, where $n$ is the number of variables. For sequential single-site dynamics, whose mixing requires $Ω(n\\log n)$ steps, this achieves an optimal linear speedup. For several well-studied important graphical models, including proper graph coloring, hardcore model, and Ising model, our condition for linear speedup is weaker than the respective uniqueness (mixing) conditions. The novel idea in our algorithm is to resolve updates in advance: the local Metropolis filters can often be executed correctly before the full information about neighboring spins is available. This achieves optimal parallelism without introducing any bias.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-04-01T16:26:44Z",
+  "updated": "2019-07-14T05:16:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1904.00943v2",
+  "pdf_url": "https://arxiv.org/pdf/1904.00943v2.pdf",
+  "html_url": "https://arxiv.org/abs/1904.00943v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:19:02Z",
+  "is_verified": "not_verified_yet"
+}

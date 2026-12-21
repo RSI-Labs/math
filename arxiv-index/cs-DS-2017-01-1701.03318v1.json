@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1701.03318v1",
+  "arxiv_id_base": "1701.03318",
+  "version": 1,
+  "title": "Comparing MapReduce and Pipeline Implementations for Counting Triangles",
+  "authors": [
+    "Edelmira Pasarella",
+    "Maria-Esther Vidal",
+    "Cristina Zoltan"
+  ],
+  "abstract": "A common method to define a parallel solution for a computational problem consists in finding a way to use the Divide and Conquer paradigm in order to have processors acting on its own data and scheduled in a parallel fashion. MapReduce is a programming model that follows this paradigm, and allows for the definition of efficient solutions by both decomposing a problem into steps on subsets of the input data and combining the results of each step to produce final results. Albeit used for the implementation of a wide variety of computational problems, MapReduce performance can be negatively affected whenever the replication factor grows or the size of the input is larger than the resources available at each processor. In this paper we show an alternative approach to implement the Divide and Conquer paradigm, named dynamic pipeline. The main features of dynamic pipelines are illustrated on a parallel implementation of the well-known problem of counting triangles in a graph. This problem is especially interesting either when the input graph does not fit in memory or is dynamically generated. To evaluate the properties of pipeline, a dynamic pipeline of processes and an ad-hoc version of MapReduce are implemented in the language Go, exploiting its ability to deal with channels and spawned processes. An empirical evaluation is conducted on graphs of different topologies, sizes, and densities. Observed results suggest that dynamic pipelines allows for an efficient implementation of the problem of counting triangles in a graph, particularly, in dense and large graphs, drastically reducing the execution time with respect to the MapReduce implementation.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2017-01-12T12:04:15Z",
+  "updated": "2017-01-12T12:04:15Z",
+  "doi": "10.4204/EPTCS.237.2",
+  "journal_ref": "EPTCS 237, 2017, pp. 20-33",
+  "comments": "In Proceedings PROLE 2016, arXiv:1701.03069",
+  "abs_url": "https://arxiv.org/abs/1701.03318v1",
+  "pdf_url": "https://arxiv.org/pdf/1701.03318v1.pdf",
+  "html_url": "https://arxiv.org/abs/1701.03318v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:02:17Z",
+  "is_verified": "not_verified_yet"
+}

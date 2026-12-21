@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2405.06208v2",
+  "arxiv_id_base": "2405.06208",
+  "version": 2,
+  "title": "A Lock-free Binary Trie",
+  "authors": [
+    "Jeremy Ko"
+  ],
+  "abstract": "A binary trie is a sequential data structure for a dynamic set on the universe $\\{0,\\dots,u-1\\}$ supporting Search with $O(1)$ worst-case step complexity, and Insert, Delete, and Predecessor operations with $O(\\log u)$ worst-case step complexity. We give a wait-free implementation of a relaxed binary trie, using read, write, CAS, and ($\\log u$)-bit AND operations. It supports all operations with the same worst-case step complexity as the sequential binary trie. However, Predecessor operations may not return a key when there are concurrent update operations. We use this as a component of a lock-free, linearizable implementation of a binary trie. It supports Search with $O(1)$ worst-case step complexity and Insert, Delete and Predecessor with $O(c^2 + \\log u)$ amortized step complexity, where $c$ is a measure of the contention. A lock-free binary trie is challenging to implement as compared to many other lock-free data structures because Insert and Delete operations perform a non-constant number of modifications to the binary trie in the worst-case to ensure the correctness of Predecessor operations.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-05-10T02:44:56Z",
+  "updated": "2025-09-03T01:05:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2405.06208v2",
+  "pdf_url": "https://arxiv.org/pdf/2405.06208v2.pdf",
+  "html_url": "https://arxiv.org/abs/2405.06208v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:07:04Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1908.04686v1",
+  "arxiv_id_base": "1908.04686",
+  "version": 1,
+  "title": "Space-Efficient Construction of Compressed Suffix Trees",
+  "authors": [
+    "Nicola Prezza",
+    "Giovanna Rosone"
+  ],
+  "abstract": "We show how to build several data structures of central importance to string processing, taking as input the Burrows-Wheeler transform (BWT) and using small extra working space. Let $n$ be the text length and $σ$ be the alphabet size. We first provide two algorithms that enumerate all LCP values and suffix tree intervals in $O(n\\logσ)$ time using just $o(n\\logσ)$ bits of working space on top of the input BWT. Using these algorithms as building blocks, for any parameter $0 < ε\\leq 1$ we show how to build the PLCP bitvector and the balanced parentheses representation of the suffix tree topology in $O\\left(n(\\logσ+ ε^{-1}\\cdot \\log\\log n)\\right)$ time using at most $n\\logσ\\cdot(ε+ o(1))$ bits of working space on top of the input BWT and the output. In particular, this implies that we can build a compressed suffix tree from the BWT using just succinct working space (i.e. $o(n\\logσ)$ bits) and any time in $Θ(n\\logσ) + ω(n\\log\\log n)$. This improves the previous most space-efficient algorithms, which worked in $O(n)$ bits and $O(n\\log n)$ time. We also consider the problem of merging BWTs of string collections, and provide a solution running in $O(n\\logσ)$ time and using just $o(n\\logσ)$ bits of working space. An efficient implementation of our LCP construction and BWT merge algorithms use (in RAM) as few as $n$ bits on top of a packed representation of the input/output and process data as fast as $2.92$ megabases per second.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-08-12T10:58:49Z",
+  "updated": "2019-08-12T10:58:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: substantial text overlap with arXiv:1901.05226",
+  "abs_url": "https://arxiv.org/abs/1908.04686v1",
+  "pdf_url": "https://arxiv.org/pdf/1908.04686v1.pdf",
+  "html_url": "https://arxiv.org/abs/1908.04686v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:22:29Z",
+  "is_verified": "not_verified_yet"
+}

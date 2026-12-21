@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1811.11007v1",
+  "arxiv_id_base": "1811.11007",
+  "version": 1,
+  "title": "Systematic Exploration of the High Likelihood Set of Phylogenetic Tree Topologies",
+  "authors": [
+    "Chris Whidden",
+    "Brian C. Claywell",
+    "Thayer Fisher",
+    "Andrew F. Magee",
+    "Mathieu Fourment",
+    "Frederick A. Matsen"
+  ],
+  "abstract": "Bayesian Markov chain Monte Carlo explores tree space slowly, in part because it frequently returns to the same tree topology. An alternative strategy would be to explore tree space systematically, and never return to the same topology. In this paper, we present an efficient parallelized method to map out the high likelihood set of phylogenetic tree topologies via systematic search, which we show to be a good approximation of the high posterior set of tree topologies. Here `likelihood' of a topology refers to the tree likelihood for the corresponding tree with optimized branch lengths. We call this method `phylogenetic topographer' (PT). The PT strategy is very simple: starting in a number of local topology maxima (obtained by hill-climbing from random starting points), explore out using local topology rearrangements, only continuing through topologies that are better than than some likelihood threshold below the best observed topology. We show that the normalized topology likelihoods are a useful proxy for the Bayesian posterior probability of those topologies. By using a non-blocking hash table keyed on unique representations of tree topologies, we avoid visiting topologies more than once across all concurrent threads exploring tree space. We demonstrate that PT can be used directly to approximate a Bayesian consensus tree topology. When combined with an accurate means of evaluating per-topology marginal likelihoods, PT gives an alternative procedure for obtaining Bayesian posterior distributions on phylogenetic tree topologies.",
+  "categories": [
+    "q-bio.PE",
+    "cs.DS"
+  ],
+  "primary_category": "q-bio.PE",
+  "published": "2018-11-27T14:19:08Z",
+  "updated": "2018-11-27T14:19:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 16 figures",
+  "abs_url": "https://arxiv.org/abs/1811.11007v1",
+  "pdf_url": "https://arxiv.org/pdf/1811.11007v1.pdf",
+  "html_url": "https://arxiv.org/abs/1811.11007v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:16:33Z",
+  "is_verified": "not_verified_yet"
+}

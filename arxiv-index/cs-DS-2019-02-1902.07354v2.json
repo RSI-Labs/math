@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1902.07354v2",
+  "arxiv_id_base": "1902.07354",
+  "version": 2,
+  "title": "Concurrent Distributed Serving with Mobile Servers",
+  "authors": [
+    "Abdolhamid Ghodselahi",
+    "Fabian Kuhn",
+    "Volker Turau"
+  ],
+  "abstract": "This paper introduces a new resource allocation problem in distributed computing called distributed serving with mobile servers (DSMS). In DSMS, there are $k$ identical mobile servers residing at the processors of a network. At arbitrary points of time, any subset of processors can invoke one or more requests. To serve a request, one of the servers must move to the processor that invoked the request. Resource allocation is performed in a distributed manner since only the processor that invoked the request initially knows about it. All processors cooperate by passing messages to achieve correct resource allocation. They do this with the goal to minimize the communication cost. Routing servers in large-scale distributed systems requires a scalable location service. We introduce the distributed protocol GNN that solves the DSMS problem on overlay trees. We prove that GNN is starvation-free and correctly integrates locating the servers and synchronizing the concurrent access to servers despite asynchrony, even when the requests are invoked over time. Further, we analyze GNN for \"one-shot\" executions, i.e., all requests are invoked simultaneously. We prove that when running GNN on top of a special family of tree topologies---known as hierarchically well-separated trees (HSTs)---we obtain a randomized distributed protocol with an expected competitive ratio of $O(\\log n)$ on general network topologies with $n$ processors. From a technical point of view, our main result is that GNN optimally solves the DSMS problem on HSTs for one-shot executions, even if communication is asynchronous. Further, we present a lower bound of $Ω(\\max\\{k, \\log n/\\log\\log n\\})$ on the competitive ratio for DSMS. The lower bound even holds when communication is synchronous and requests are invoked sequentially.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2019-02-20T00:10:02Z",
+  "updated": "2019-11-16T22:59:53Z",
+  "doi": "10.4230/LIPIcs.ISAAC.2019.53",
+  "journal_ref": "Proceedings of 30th International Symposium on Algorithms and Computation 149 (2019) 53:1--53:18",
+  "comments": "34 pages, conference version in ISAAC 2019",
+  "abs_url": "https://arxiv.org/abs/1902.07354v2",
+  "pdf_url": "https://arxiv.org/pdf/1902.07354v2.pdf",
+  "html_url": "https://arxiv.org/abs/1902.07354v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:18:09Z",
+  "is_verified": "not_verified_yet"
+}

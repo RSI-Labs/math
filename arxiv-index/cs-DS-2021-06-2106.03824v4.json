@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.03824v4",
+  "arxiv_id_base": "2106.03824",
+  "version": 4,
+  "title": "Parallel Batch-Dynamic Algorithms for $k$-Core Decomposition and Related Graph Problems",
+  "authors": [
+    "Quanquan C. Liu",
+    "Jessica Shi",
+    "Shangdi Yu",
+    "Laxman Dhulipala",
+    "Julian Shun"
+  ],
+  "abstract": "Maintaining a $k$-core decomposition quickly in a dynamic graph has important applications in network analysis. The main challenge for designing efficient exact algorithms is that a single update to the graph can cause significant global changes. Our paper focuses on \\emph{approximation} algorithms with small approximation factors that are much more efficient than what exact algorithms can obtain. We present the first parallel, batch-dynamic algorithm for approximate $k$-core decomposition that is efficient in both theory and practice. Our algorithm is based on our novel parallel level data structure, inspired by the sequential level data structures of Bhattacharya et al [STOC '15] and Henzinger et al [2020]. Given a graph with $n$ vertices and a batch of updates $\\mathcal{B}$, our algorithm provably maintains a $(2 + \\varepsilon)$-approximation of the coreness values of all vertices (for any constant $\\varepsilon > 0$) in $O(|\\mathcal{B}|\\log^2 n)$ amortized work and $O(\\log^2 n \\log\\log n)$ depth (parallel time) with high probability. As a by-product, our $k$-core decomposition algorithm also gives a batch-dynamic algorithm for maintaining an $O(α)$ out-degree orientation, where $α$ is the current arboricity of the graph. We demonstrate the usefulness of our low out-degree orientation algorithm by presenting a new framework to formally study batch-dynamic algorithms in bounded-arboricity graphs. Our framework obtains new provably-efficient parallel batch-dynamic algorithms for maximal matching, clique counting, and vertex coloring. We implemented and experimentally evaluated our $k$-core decomposition algorithm on a 30-core machine with two-way hyper-threading on $11$ graphs of varying densities and sizes. [...]",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-06-07T17:45:59Z",
+  "updated": "2023-09-26T22:17:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Abstract truncated per arXiv limits; add densest subgraph observation, fix Table 3 typos",
+  "abs_url": "https://arxiv.org/abs/2106.03824v4",
+  "pdf_url": "https://arxiv.org/pdf/2106.03824v4.pdf",
+  "html_url": "https://arxiv.org/abs/2106.03824v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:39:43Z",
+  "is_verified": "not_verified_yet"
+}

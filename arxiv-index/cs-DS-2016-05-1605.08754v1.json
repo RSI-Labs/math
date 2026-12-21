@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1605.08754v1",
+  "arxiv_id_base": "1605.08754",
+  "version": 1,
+  "title": "Faster Eigenvector Computation via Shift-and-Invert Preconditioning",
+  "authors": [
+    "Dan Garber",
+    "Elad Hazan",
+    "Chi Jin",
+    "Sham M. Kakade",
+    "Cameron Musco",
+    "Praneeth Netrapalli",
+    "Aaron Sidford"
+  ],
+  "abstract": "We give faster algorithms and improved sample complexities for estimating the top eigenvector of a matrix $Σ$ -- i.e. computing a unit vector $x$ such that $x^T Σx \\ge (1-ε)λ_1(Σ)$: Offline Eigenvector Estimation: Given an explicit $A \\in \\mathbb{R}^{n \\times d}$ with $Σ= A^TA$, we show how to compute an $ε$ approximate top eigenvector in time $\\tilde O([nnz(A) + \\frac{d*sr(A)}{gap^2} ]* \\log 1/ε)$ and $\\tilde O([\\frac{nnz(A)^{3/4} (d*sr(A))^{1/4}}{\\sqrt{gap}} ] * \\log 1/ε)$. Here $nnz(A)$ is the number of nonzeros in $A$, $sr(A)$ is the stable rank, $gap$ is the relative eigengap. By separating the $gap$ dependence from the $nnz(A)$ term, our first runtime improves upon the classical power and Lanczos methods. It also improves prior work using fast subspace embeddings [AC09, CW13] and stochastic optimization [Sha15c], giving significantly better dependencies on $sr(A)$ and $ε$. Our second running time improves these further when $nnz(A) \\le \\frac{d*sr(A)}{gap^2}$. Online Eigenvector Estimation: Given a distribution $D$ with covariance matrix $Σ$ and a vector $x_0$ which is an $O(gap)$ approximate top eigenvector for $Σ$, we show how to refine to an $ε$ approximation using $ O(\\frac{var(D)}{gap*ε})$ samples from $D$. Here $var(D)$ is a natural notion of variance. Combining our algorithm with previous work to initialize $x_0$, we obtain improved sample complexity and runtime results under a variety of assumptions on $D$. We achieve our results using a general framework that we believe is of independent interest. We give a robust analysis of the classic method of shift-and-invert preconditioning to reduce eigenvector computation to approximately solving a sequence of linear systems. We then apply fast stochastic variance reduced gradient (SVRG) based system solvers to achieve our claims.",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "math.NA",
+    "math.OC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2016-05-26T03:53:00Z",
+  "updated": "2016-05-26T03:53:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Appearing in ICML 2016. Combination of work in arXiv:1509.05647 and arXiv:1510.08896",
+  "abs_url": "https://arxiv.org/abs/1605.08754v1",
+  "pdf_url": "https://arxiv.org/pdf/1605.08754v1.pdf",
+  "html_url": "https://arxiv.org/abs/1605.08754v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:57:35Z",
+  "is_verified": "not_verified_yet"
+}

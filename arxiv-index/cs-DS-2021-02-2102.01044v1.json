@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2102.01044v1",
+  "arxiv_id_base": "2102.01044",
+  "version": 1,
+  "title": "Jiffy: A Lock-free Skip List with Batch Updates and Snapshots",
+  "authors": [
+    "Tadeusz Kobus",
+    "Maciej Kokociński",
+    "Paweł T. Wojciechowski"
+  ],
+  "abstract": "In this paper we introduce Jiffy, the first lock-free, linearizable ordered key-value index that offers both (1) batch updates, which are put and remove operations that are executed atomically, and (2) consistent snapshots used by, e.g., range scan operations. Jiffy is built as a multiversioned lock-free skip list and relies on CPU's Time Stamp Counter register to generate version numbers at minimal cost. For faster skip list traversals and better utilization of the CPU caches, key-value entries are grouped into immutable objects called revisions. Moreover, by changing the size of revisions and thus modifying the synchronization granularity, our index can adapt to varying contentions levels (smaller revisions are more suited for write-heavy workloads whereas large revisions benefit read-dominated workloads, especially when they feature many range scan operations). Structure modifications to the index, which result in changing the size of revisions, happen through (lock-free) skip list node split and merge operations that are carefully coordinated with the update operations. Despite rich semantics, Jiffy offers highly scalable performance, which is comparable or exceeds the performance of the state-of-the-art lock-free ordered indices that feature linearizable range scan operations. Compared to its (lock-based) rivals that also support batch updates, Jiffy can execute large batch updates up to 7.4x more efficiently.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-02-01T18:29:10Z",
+  "updated": "2021-02-01T18:29:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2102.01044v1",
+  "pdf_url": "https://arxiv.org/pdf/2102.01044v1.pdf",
+  "html_url": "https://arxiv.org/abs/2102.01044v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:36:32Z",
+  "is_verified": "not_verified_yet"
+}

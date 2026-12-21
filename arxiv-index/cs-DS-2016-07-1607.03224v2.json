@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1607.03224v2",
+  "arxiv_id_base": "1607.03224",
+  "version": 2,
+  "title": "A fast algorithm for identifying Friends-of-Friends halos",
+  "authors": [
+    "Yu Feng",
+    "Chirag Modi"
+  ],
+  "abstract": "We describe a simple and fast algorithm for identifying friends-of-friends features and prove its correctness. The algorithm avoids unnecessary expensive neighbor queries, uses minimal memory overhead, and rejects slowdown in high over-density regions. We define our algorithm formally based on pair enumeration, a problem that has been heavily studied in fast 2-point correlation codes and our reference implementation employs a dual KD-tree correlation function code. We construct features in a hierarchical tree structure, and use a splay operation to reduce the average cost of identifying the root of a feature from $O[\\log L]$ to $O[1]$ ($L$ is the size of a feature) without additional memory costs. This reduces the overall time complexity of merging trees from $O[L\\log L]$ to $O[L]$, reducing the number of operations per splay by orders of magnitude. We next introduce a pruning operation that skips merge operations between two fully self-connected KD-tree nodes. This improves the robustness of the algorithm, reducing the number of merge operations in high density peaks from $O[δ^2]$ to $O[δ]$. We show that for cosmological data set the algorithm eliminates more than half of merge operations for typically used linking lengths $b \\sim 0.2$ (relative to mean separation). Furthermore, our algorithm is extremely simple and easy to implement on top of an existing pair enumeration code, reusing the optimization effort that has been invested in fast correlation function codes.",
+  "categories": [
+    "astro-ph.IM",
+    "cs.DS"
+  ],
+  "primary_category": "astro-ph.IM",
+  "published": "2016-07-12T03:24:53Z",
+  "updated": "2017-05-31T19:11:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 6 figures. Published in Astronomy and Computing",
+  "abs_url": "https://arxiv.org/abs/1607.03224v2",
+  "pdf_url": "https://arxiv.org/pdf/1607.03224v2.pdf",
+  "html_url": "https://arxiv.org/abs/1607.03224v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:58:42Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1807.01341v1",
+  "arxiv_id_base": "1807.01341",
+  "version": 1,
+  "title": "SWIFT: Maintaining weak-scalability with a dynamic range of $10^4$ in time-step size to harness extreme adaptivity",
+  "authors": [
+    "Josh Borrow",
+    "Richard G. Bower",
+    "Peter W. Draper",
+    "Pedro Gonnet",
+    "Matthieu Schaller"
+  ],
+  "abstract": "Cosmological simulations require the use of a multiple time-stepping scheme. Without such a scheme, cosmological simulations would be impossible due to their high level of dynamic range; over eleven orders of magnitude in density. Such a large dynamic range leads to a range of over four orders of magnitude in time-step, which presents a significant load-balancing challenge. In this work, the extreme adaptivity that cosmological simulations present is tackled in three main ways through the use of the code SWIFT. First, an adaptive mesh is used to ensure that only the relevant particles are interacted in a given time-step. Second, task-based parallelism is used to ensure efficient load-balancing within a single node, using pthreads and SIMD vectorisation. Finally, a domain decomposition strategy is presented, using the graph domain decomposition library METIS, that bisects the work that must be performed by the simulation between nodes using MPI. These three strategies are shown to give SWIFT near-perfect weak-scaling characteristics, only losing 25% performance when scaling from 1 to 4096 cores on a representative problem, whilst being more than 30x faster than the de-facto standard Gadget-2 code.",
+  "categories": [
+    "cs.DC",
+    "astro-ph.IM",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2018-07-03T18:37:58Z",
+  "updated": "2018-07-03T18:37:58Z",
+  "doi": null,
+  "journal_ref": "Proceedings of the 13th SPHERIC International Workshop, Galway, Ireland, June 26-28 2018, pp. 44-51",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1807.01341v1",
+  "pdf_url": "https://arxiv.org/pdf/1807.01341v1.pdf",
+  "html_url": "https://arxiv.org/abs/1807.01341v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:13:02Z",
+  "is_verified": "not_verified_yet"
+}

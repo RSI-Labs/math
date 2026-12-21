@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2411.03071v1",
+  "arxiv_id_base": "2411.03071",
+  "version": 1,
+  "title": "Multi-dimensional Approximate Counting",
+  "authors": [
+    "Dingyu Wang"
+  ],
+  "abstract": "The celebrated Morris counter uses $\\log_2\\log_2 n + O(\\log_2 σ^{-1})$ bits to count up to $n$ with a relative error $σ$, where if $\\hatλ$ is the estimate of the current count $λ$, then $\\mathbb{E}|\\hatλ-λ|^2 <σ^2λ^2$. A natural generalization is \\emph{multi-dimensional} approximate counting. Let $d\\geq 1$ be the dimension. The count vector $x\\in \\mathbb{N}^d$ is incremented entry-wisely over a stream of coordinates $(w_1,\\ldots,w_n)\\in [d]^n$, where upon receiving $w_k\\in[d]$, $x_{w_k}\\gets x_{w_k}+1$. A \\emph{$d$-dimensional approximate counter} is required to count $d$ coordinates simultaneously and return an estimate $\\hat{x}$ of the count vector $x$. Aden-Ali, Han, Nelson, and Yu \\cite{aden2022amortized} showed that the trivial solution of using $d$ Morris counters that track $d$ coordinates separately is already optimal in space, \\emph{if each entry only allows error relative to itself}, i.e., $\\mathbb{E}|\\hat{x}_j-x_j|^2<σ^2|x_j|^2$ for each $j\\in [d]$. However, for another natural error metric -- the \\emph{Euclidean mean squared error} $\\mathbb{E} |\\hat{x}-x|^2$ -- we show that using $d$ separate Morris counters is sub-optimal. In this work, we present a simple and optimal $d$-dimensional counter with Euclidean relative error $σ$, i.e., $\\mathbb{E} |\\hat{x}-x|^2 <σ^2|x|^2$ where $|x|=\\sqrt{\\sum_{j=1}^d x_j^2}$, with a matching lower bound. The upper and lower bounds are proved with ideas that are strikingly simple. The upper bound is constructed with a certain variable-length integer encoding and the lower bound is derived from a straightforward volumetric estimation of sphere covering.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-11-05T13:09:47Z",
+  "updated": "2024-11-05T13:09:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2411.03071v1",
+  "pdf_url": "https://arxiv.org/pdf/2411.03071v1.pdf",
+  "html_url": "https://arxiv.org/abs/2411.03071v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:11:32Z",
+  "is_verified": "not_verified_yet"
+}

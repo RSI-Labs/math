@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.01936v1",
+  "arxiv_id_base": "2404.01936",
+  "version": 1,
+  "title": "Settling Time vs. Accuracy Tradeoffs for Clustering Big Data",
+  "authors": [
+    "Andrew Draganov",
+    "David Saulpic",
+    "Chris Schwiegelshohn"
+  ],
+  "abstract": "We study the theoretical and practical runtime limits of k-means and k-median clustering on large datasets. Since effectively all clustering methods are slower than the time it takes to read the dataset, the fastest approach is to quickly compress the data and perform the clustering on the compressed representation. Unfortunately, there is no universal best choice for compressing the number of points - while random sampling runs in sublinear time and coresets provide theoretical guarantees, the former does not enforce accuracy while the latter is too slow as the numbers of points and clusters grow. Indeed, it has been conjectured that any sensitivity-based coreset construction requires super-linear time in the dataset size. We examine this relationship by first showing that there does exist an algorithm that obtains coresets via sensitivity sampling in effectively linear time - within log-factors of the time it takes to read the data. Any approach that significantly improves on this must then resort to practical heuristics, leading us to consider the spectrum of sampling strategies across both real and artificial datasets in the static and streaming settings. Through this, we show the conditions in which coresets are necessary for preserving cluster validity as well as the settings in which faster, cruder sampling strategies are sufficient. As a result, we provide a comprehensive theoretical and practical blueprint for effective clustering regardless of data size. Our code is publicly available and has scripts to recreate the experiments.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-04-02T13:31:19Z",
+  "updated": "2024-04-02T13:31:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2404.01936v1",
+  "pdf_url": "https://arxiv.org/pdf/2404.01936v1.pdf",
+  "html_url": "https://arxiv.org/abs/2404.01936v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:05:54Z",
+  "is_verified": "not_verified_yet"
+}

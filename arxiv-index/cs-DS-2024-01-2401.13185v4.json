@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2401.13185v4",
+  "arxiv_id_base": "2401.13185",
+  "version": 4,
+  "title": "Fast Partition-Based Cross-Validation With Centering and Scaling for $\\mathbf{X}^\\mathbf{T}\\mathbf{X}$ and $\\mathbf{X}^\\mathbf{T}\\mathbf{Y}$",
+  "authors": [
+    "Ole-Christian Galbo Engstrøm",
+    "Martin Holm Jensen"
+  ],
+  "abstract": "We present algorithms that substantially accelerate partition-based cross-validation for machine learning models that require matrix products $\\mathbf{X}^\\mathbf{T}\\mathbf{X}$ and $\\mathbf{X}^\\mathbf{T}\\mathbf{Y}$. Our algorithms have applications in model selection for, for example, principal component analysis (PCA), principal component regression (PCR), ridge regression (RR), ordinary least squares (OLS), and partial least squares (PLS). Our algorithms support all combinations of column-wise centering and scaling of $\\mathbf{X}$ and $\\mathbf{Y}$, and we demonstrate in our accompanying implementation that this adds only a manageable, practical constant over efficient variants without preprocessing. We prove the correctness of our algorithms under a fold-based partitioning scheme and show that the running time is independent of the number of folds; that is, they have the same time complexity as that of computing $\\mathbf{X}^\\mathbf{T}\\mathbf{X}$ and $\\mathbf{X}^\\mathbf{T}\\mathbf{Y}$ and space complexity equivalent to storing $\\mathbf{X}$, $\\mathbf{Y}$, $\\mathbf{X}^\\mathbf{T}\\mathbf{X}$, and $\\mathbf{X}^\\mathbf{T}\\mathbf{Y}$. Importantly, unlike alternatives found in the literature, we avoid data leakage due to preprocessing. We achieve these results by eliminating redundant computations in the overlap between training partitions. Concretely, we show how to manipulate $\\mathbf{X}^\\mathbf{T}\\mathbf{X}$ and $\\mathbf{X}^\\mathbf{T}\\mathbf{Y}$ using only samples from the validation partition to obtain the preprocessed training partition-wise $\\mathbf{X}^\\mathbf{T}\\mathbf{X}$ and $\\mathbf{X}^\\mathbf{T}\\mathbf{Y}$. To our knowledge, we are the first to derive correct and efficient cross-validation algorithms for any of the $16$ combinations of column-wise centering and scaling, for which we also prove only $12$ give distinct matrix products.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-01-24T02:16:03Z",
+  "updated": "2025-09-26T14:33:09Z",
+  "doi": "10.1002/cem.70008",
+  "journal_ref": "Journal of Chemometrics. Volume 39, Issue 3, 2025, e70008",
+  "comments": "This version matches the corrected, published article in Journal of Chemometrics, DOI: https://doi.org/10.1002/cem.70008",
+  "abs_url": "https://arxiv.org/abs/2401.13185v4",
+  "pdf_url": "https://arxiv.org/pdf/2401.13185v4.pdf",
+  "html_url": "https://arxiv.org/abs/2401.13185v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:03:52Z",
+  "is_verified": "not_verified_yet"
+}

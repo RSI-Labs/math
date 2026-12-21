@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1911.08275v1",
+  "arxiv_id_base": "1911.08275",
+  "version": 1,
+  "title": "Corrfunc: Blazing fast correlation functions with AVX512F SIMD Intrinsics",
+  "authors": [
+    "Manodeep Sinha",
+    "Lehman H. Garrison"
+  ],
+  "abstract": "Correlation functions are widely used in extra-galactic astrophysics to extract insights into how galaxies occupy dark matter halos and in cosmology to place stringent constraints on cosmological parameters. A correlation function fundamentally requires computing pair-wise separations between two sets of points and then computing a histogram of the separations. Corrfunc is an existing open-source, high-performance software package for efficiently computing a multitude of correlation functions. In this paper, we will discuss the SIMD AVX512F kernels within Corrfunc, capable of processing 16 floats or 8 doubles at a time. The latest manually implemented Corrfunc AVX512F kernels show a speedup of up to $\\sim 4\\times$ relative to compiler-generated code for double-precision calculations. The AVX512F kernels show $\\sim 1.6\\times$ speedup relative to the AVX kernels and compare favorably to a theoretical maximum of $2\\times$. In addition, by pruning pairs with too large of a minimum possible separation, we achieve a $\\sim 5-10\\%$ speedup across all the SIMD kernels. Such speedups highlight the importance of programming explicitly with SIMD vector intrinsics for complex calculations that can not be efficiently vectorized by compilers. Corrfunc is publicly available at https://github.com/manodeep/Corrfunc/.",
+  "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "cs.DS"
+  ],
+  "primary_category": "astro-ph.IM",
+  "published": "2019-11-15T20:52:09Z",
+  "updated": "2019-11-15T20:52:09Z",
+  "doi": "10.1007/978-981-13-7729-7_1",
+  "journal_ref": null,
+  "comments": "Paper II for the Corrfunc software package, paper I is on arXiv here: arXiv:1911.03545. Appeared in the refereed proceedings for the \"Second Workshop on Software Challenges to Exascale Computing\"",
+  "abs_url": "https://arxiv.org/abs/1911.08275v1",
+  "pdf_url": "https://arxiv.org/pdf/1911.08275v1.pdf",
+  "html_url": "https://arxiv.org/abs/1911.08275v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:25:06Z",
+  "is_verified": "not_verified_yet"
+}

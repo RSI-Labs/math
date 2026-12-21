@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1511.06468v1",
+  "arxiv_id_base": "1511.06468",
+  "version": 1,
+  "title": "Faster Parallel Solver for Positive Linear Programs via Dynamically-Bucketed Selective Coordinate Descent",
+  "authors": [
+    "Di Wang",
+    "Michael Mahoney",
+    "Nishanth Mohan",
+    "Satish Rao"
+  ],
+  "abstract": "We provide improved parallel approximation algorithms for the important class of packing and covering linear programs. In particular, we present new parallel $ε$-approximate packing and covering solvers which run in $\\tilde{O}(1/ε^2)$ expected time, i.e., in expectation they take $\\tilde{O}(1/ε^2)$ iterations and they do $\\tilde{O}(N/ε^2)$ total work, where $N$ is the size of the constraint matrix and $ε$ is the error parameter, and where the $\\tilde{O}$ hides logarithmic factors. To achieve our improvement, we introduce an algorithmic technique of broader interest: dynamically-bucketed selective coordinate descent (DB-SCD). At each step of the iterative optimization algorithm, the DB-SCD method dynamically buckets the coordinates of the gradient into those of roughly equal magnitude, and it updates all the coordinates in one of the buckets. This dynamically-bucketed updating permits us to take steps along several coordinates with similar-sized gradients, thereby permitting more appropriate step sizes at each step of the algorithm. In particular, this technique allows us to use in a straightforward manner the recent analysis from the breakthrough results of Allen-Zhu and Orecchia [2] to achieve our still-further improved bounds. More generally, this method addresses \"interference\" among coordinates, by which we mean the impact of the update of one coordinate on the gradients of other coordinates. Such interference is a core issue in parallelizing optimization routines that rely on smoothness properties. Since our DB-SCD method reduces interference via updating a selective subset of variables at each iteration, we expect it may also have more general applicability in optimization.",
+  "categories": [
+    "cs.DS",
+    "math.NA"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2015-11-20T01:10:13Z",
+  "updated": "2015-11-20T01:10:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1511.06468v1",
+  "pdf_url": "https://arxiv.org/pdf/1511.06468v1.pdf",
+  "html_url": "https://arxiv.org/abs/1511.06468v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:54:00Z",
+  "is_verified": "not_verified_yet"
+}

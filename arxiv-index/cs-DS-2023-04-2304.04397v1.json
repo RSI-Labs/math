@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2304.04397v1",
+  "arxiv_id_base": "2304.04397",
+  "version": 1,
+  "title": "Randomized and Deterministic Attention Sparsification Algorithms for Over-parameterized Feature Dimension",
+  "authors": [
+    "Yichuan Deng",
+    "Sridhar Mahadevan",
+    "Zhao Song"
+  ],
+  "abstract": "Large language models (LLMs) have shown their power in different areas. Attention computation, as an important subroutine of LLMs, has also attracted interests in theory. Recently the static computation and dynamic maintenance of attention matrix has been studied by [Alman and Song 2023] and [Brand, Song and Zhou 2023] from both algorithmic perspective and hardness perspective. In this work, we consider the sparsification of the attention problem. We make one simplification which is the logit matrix is symmetric. Let $n$ denote the length of sentence, let $d$ denote the embedding dimension. Given a matrix $X \\in \\mathbb{R}^{n \\times d}$, suppose $d \\gg n$ and $\\| X X^\\top \\|_{\\infty} < r$ with $r \\in (0,0.1)$, then we aim for finding $Y \\in \\mathbb{R}^{n \\times m}$ (where $m\\ll d$) such that \\begin{align*} \\| D(Y)^{-1} \\exp( Y Y^\\top ) - D(X)^{-1} \\exp( X X^\\top) \\|_{\\infty} \\leq O(r) \\end{align*} We provide two results for this problem. $\\bullet$ Our first result is a randomized algorithm. It runs in $\\widetilde{O}(\\mathrm{nnz}(X) + n^ω ) $ time, has $1-δ$ succeed probability, and chooses $m = O(n \\log(n/δ))$. Here $\\mathrm{nnz}(X)$ denotes the number of non-zero entries in $X$. We use $ω$ to denote the exponent of matrix multiplication. Currently $ω\\approx 2.373$. $\\bullet$ Our second result is a deterministic algorithm. It runs in $\\widetilde{O}(\\min\\{\\sum_{i\\in[d]}\\mathrm{nnz}(X_i)^2, dn^{ω-1}\\} + n^{ω+1})$ time and chooses $m = O(n)$. Here $X_i$ denote the $i$-th column of matrix $X$. Our main findings have the following implication for applied LLMs task: for any super large feature dimension, we can reduce it down to the size nearly linear in length of sentence.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-04-10T05:52:38Z",
+  "updated": "2023-04-10T05:52:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2304.04397v1",
+  "pdf_url": "https://arxiv.org/pdf/2304.04397v1.pdf",
+  "html_url": "https://arxiv.org/abs/2304.04397v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:56:18Z",
+  "is_verified": "not_verified_yet"
+}

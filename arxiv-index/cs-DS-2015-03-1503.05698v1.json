@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1503.05698v1",
+  "arxiv_id_base": "1503.05698",
+  "version": 1,
+  "title": "The Lock-free $k$-LSM Relaxed Priority Queue",
+  "authors": [
+    "Martin Wimmer",
+    "Jakob Gruber",
+    "Jesper Larsson Träff",
+    "Philippas Tsigas"
+  ],
+  "abstract": "Priority queues are data structures which store keys in an ordered fashion to allow efficient access to the minimal (maximal) key. Priority queues are essential for many applications, e.g., Dijkstra's single-source shortest path algorithm, branch-and-bound algorithms, and prioritized schedulers. Efficient multiprocessor computing requires implementations of basic data structures that can be used concurrently and scale to large numbers of threads and cores. Lock-free data structures promise superior scalability by avoiding blocking synchronization primitives, but the \\emph{delete-min} operation is an inherent scalability bottleneck in concurrent priority queues. Recent work has focused on alleviating this obstacle either by batching operations, or by relaxing the requirements to the \\emph{delete-min} operation. We present a new, lock-free priority queue that relaxes the \\emph{delete-min} operation so that it is allowed to delete \\emph{any} of the $ρ+1$ smallest keys, where $ρ$ is a runtime configurable parameter. Additionally, the behavior is identical to a non-relaxed priority queue for items added and removed by the same thread. The priority queue is built from a logarithmic number of sorted arrays in a way similar to log-structured merge-trees. We experimentally compare our priority queue to recent state-of-the-art lock-free priority queues, both with relaxed and non-relaxed semantics, showing high performance and good scalability of our approach.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2015-03-19T10:34:38Z",
+  "updated": "2015-03-19T10:34:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Short version as ACM PPoPP'15 poster",
+  "abs_url": "https://arxiv.org/abs/1503.05698v1",
+  "pdf_url": "https://arxiv.org/pdf/1503.05698v1.pdf",
+  "html_url": "https://arxiv.org/abs/1503.05698v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:50:01Z",
+  "is_verified": "not_verified_yet"
+}

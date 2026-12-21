@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1605.05773v1",
+  "arxiv_id_base": "1605.05773",
+  "version": 1,
+  "title": "Distributed Parallel D8 Up-Slope Area Calculation in Digital Elevation Models",
+  "authors": [
+    "Richard Barnes",
+    "Clarence Lehman",
+    "David Mulla"
+  ],
+  "abstract": "This paper presents a parallel algorithm for calculating the eight-directional (D8) up-slope contributing area in digital elevation models (DEMs). In contrast with previous algorithms, which have potentially unbounded inter-node communications, the algorithm presented here realizes strict bounds on the number of inter-node communications. Those bounds in turn allow D8 attributes to be processed for arbitrarily large DEMs on hardware ranging from average desktops to supercomputers. The algorithm can use the OpenMP and MPI parallel computing models, either in combination or separately. It partitions the DEM between slave nodes, calculates an internal up-slope area by replacing information from other slaves with variables representing unknown quantities, passes the results on to a master node which combines all the slaves' data, and passes information back to each slave, which then computes its final result. In this way each slave's DEM partition is treated as a simple unit in the DEM as a whole and only two communications take place per node.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2016-05-18T22:13:03Z",
+  "updated": "2016-05-18T22:13:03Z",
+  "doi": null,
+  "journal_ref": "Proceedings of the 2011 International Conference on Parallel and Distributed Processing Techniques and Applications. Las Vegas, NV. p. 833-838",
+  "comments": "6 pages, 2 figures, 8 algorithms",
+  "abs_url": "https://arxiv.org/abs/1605.05773v1",
+  "pdf_url": "https://arxiv.org/pdf/1605.05773v1.pdf",
+  "html_url": "https://arxiv.org/abs/1605.05773v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:57:35Z",
+  "is_verified": "not_verified_yet"
+}

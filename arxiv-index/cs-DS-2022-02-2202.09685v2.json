@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2202.09685v2",
+  "arxiv_id_base": "2202.09685",
+  "version": 2,
+  "title": "Scalable Fine-Grained Parallel Cycle Enumeration Algorithms",
+  "authors": [
+    "Jovan Blanuša",
+    "Paolo Ienne",
+    "Kubilay Atasu"
+  ],
+  "abstract": "Enumerating simple cycles has important applications in computational biology, network science, and financial crime analysis. In this work, we focus on parallelising the state-of-the-art simple cycle enumeration algorithms by Johnson and Read-Tarjan along with their applications to temporal graphs. To our knowledge, we are the first ones to parallelise these two algorithms in a fine-grained manner. We are also the first to demonstrate experimentally a linear performance scaling. Such a scaling is made possible by our decomposition of long sequential searches into fine-grained tasks, which are then dynamically scheduled across CPU cores, enabling an optimal load balancing. Furthermore, we show that coarse-grained parallel versions of the Johnson and the Read-Tarjan algorithms that exploit edge- or vertex-level parallelism are not scalable. On a cluster of four multi-core CPUs with $256$ physical cores, our fine-grained parallel algorithms are, on average, an order of magnitude faster than their coarse-grained parallel counterparts. The performance gap between the fine-grained and the coarse-grained parallel algorithms widens as we use more CPU cores. When using all 256 CPU cores, our parallel algorithms enumerate temporal cycles, on average, $260\\times$ faster than the serial algorithm of Kumar and Calders.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2022-02-19T21:55:17Z",
+  "updated": "2022-05-31T08:02:48Z",
+  "doi": "10.1145/3490148.3538585",
+  "journal_ref": null,
+  "comments": "To be published in Proceedings of the 34th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA '22). The source codes of all the algorithms evaluated in our experiments are available here https://github.com/IBM/parallel-cycle-enumeration",
+  "abs_url": "https://arxiv.org/abs/2202.09685v2",
+  "pdf_url": "https://arxiv.org/pdf/2202.09685v2.pdf",
+  "html_url": "https://arxiv.org/abs/2202.09685v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:46:05Z",
+  "is_verified": "not_verified_yet"
+}

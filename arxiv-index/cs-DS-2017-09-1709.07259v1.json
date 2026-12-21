@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1709.07259v1",
+  "arxiv_id_base": "1709.07259",
+  "version": 1,
+  "title": "A Communication-Efficient Distributed Data Structure for Top-k and k-Select Queries",
+  "authors": [
+    "Felix Biermeier",
+    "Björn Feldkord",
+    "Manuel Malatyali",
+    "Friedhelm Meyer auf der Heide"
+  ],
+  "abstract": "We consider the scenario of $n$ sensor nodes observing streams of data. The nodes are connected to a central server whose task it is to compute some function over all data items observed by the nodes. In our case, there exists a total order on the data items observed by the nodes. Our goal is to compute the $k$ currently lowest observed values or a value with rank in $[(1-\\varepsilon)k,(1+\\varepsilon)k]$ with probability $(1-δ)$. We propose solutions for these problems in an extension of the distributed monitoring model where the server can send broadcast messages to all nodes for unit cost. We want to minimize communication over multiple time steps where there are $m$ updates to a node's value in between queries. The result is composed of two main parts, which each may be of independent interest: (1) Protocols which answer Top-k and k-Select queries. These protocols are memoryless in the sense that they gather all information at the time of the request. (2) A dynamic data structure which tracks for every $k$ an element close to $k$. We describe how to combine the two parts to receive a protocol answering the stated queries over multiple time steps. Overall, for Top-$k$ queries we use $O(k + \\log m + \\log \\log n)$ and for $k$-Select queries $O(\\frac{1}{\\varepsilon^2} \\log \\frac{1}δ + \\log m + \\log^2 \\log n)$ messages in expectation. These results are shown to be asymptotically tight if $m$ is not too small.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2017-09-21T11:06:04Z",
+  "updated": "2017-09-21T11:06:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1709.07259v1",
+  "pdf_url": "https://arxiv.org/pdf/1709.07259v1.pdf",
+  "html_url": "https://arxiv.org/abs/1709.07259v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:07:10Z",
+  "is_verified": "not_verified_yet"
+}

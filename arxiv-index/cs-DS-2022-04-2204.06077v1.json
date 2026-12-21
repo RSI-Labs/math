@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2204.06077v1",
+  "arxiv_id_base": "2204.06077",
+  "version": 1,
+  "title": "PaC-trees: Supporting Parallel and Compressed Purely-Functional Collections",
+  "authors": [
+    "Laxman Dhulipala",
+    "Guy E. Blelloch",
+    "Yan Gu",
+    "Yihan Sun"
+  ],
+  "abstract": "Many modern programming languages are shifting toward a functional style for collection interfaces such as sets, maps, and sequences. Functional interfaces offer many advantages, including being safe for parallelism and providing simple and lightweight snapshots. However, existing high-performance functional interfaces such as PAM, which are based on balanced purely-functional trees, incur large space overheads for large-scale data analysis due to storing every element in a separate node in a tree. This paper presents PaC-trees, a purely-functional data structure supporting functional interfaces for sets, maps, and sequences that provides a significant reduction in space over existing approaches. A PaC-tree is a balanced binary search tree which blocks the leaves and compresses the blocks using arrays. We provide novel techniques for compressing and uncompressing the blocks which yield practical parallel functional algorithms for a broad set of operations on PaC-trees such as union, intersection, filter, reduction, and range queries which are both theoretically and practically efficient. Using PaC-trees we designed CPAM, a C++ library that implements the full functionality of PAM, while offering significant extra functionality for compression. CPAM consistently matches or outperforms PAM on a set of microbenchmarks on sets, maps, and sequences while using about a quarter of the space. On applications including inverted indices, 2D range queries, and 1D interval queries, CPAM is competitive with or faster than PAM, while using 2.1--7.8x less space. For static and streaming graph processing, CPAM offers 1.6x faster batch updates while using 1.3--2.6x less space than the state-of-the-art graph processing system Aspen.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-04-12T20:40:15Z",
+  "updated": "2022-04-12T20:40:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is a preliminary version of a paper that will appear at the ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI 2022)",
+  "abs_url": "https://arxiv.org/abs/2204.06077v1",
+  "pdf_url": "https://arxiv.org/pdf/2204.06077v1.pdf",
+  "html_url": "https://arxiv.org/abs/2204.06077v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:47:23Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1612.01855v2",
+  "arxiv_id_base": "1612.01855",
+  "version": 2,
+  "title": "Communication-Avoiding Parallel Algorithms for Solving Triangular Systems of Linear Equations",
+  "authors": [
+    "Tobias Wicky",
+    "Edgar Solomonik",
+    "Torsten Hoefler"
+  ],
+  "abstract": "We present a new parallel algorithm for solving triangular systems with multiple right hand sides (TRSM). TRSM is used extensively in numerical linear algebra computations, both to solve triangular linear systems of equations as well as to compute factorizations with triangular matrices, such as Cholesky, LU, and QR. Our algorithm achieves better theoretical scalability than known alternatives, while maintaining numerical stability, via selective use of triangular matrix inversion. We leverage the fact that triangular inversion and matrix multiplication are more parallelizable than the standard TRSM algorithm. By only inverting triangular blocks along the diagonal of the initial matrix, we generalize the usual way of TRSM computation and the full matrix inversion approach. This flexibility leads to an efficient algorithm for any ratio of the number of right hand sides to the triangular matrix dimension. We provide a detailed communication cost analysis for our algorithm as well as for the recursive triangular matrix inversion. This cost analysis makes it possible to determine optimal block sizes and processor grids a priori. Relative to the best known algorithms for TRSM, our approach can require asymptotically fewer messages, while performing optimal amounts of computation and communication in terms of words sent.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2016-12-06T15:20:38Z",
+  "updated": "2017-03-22T10:57:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 1 figure, accepted at IPDPS 2017",
+  "abs_url": "https://arxiv.org/abs/1612.01855v2",
+  "pdf_url": "https://arxiv.org/pdf/1612.01855v2.pdf",
+  "html_url": "https://arxiv.org/abs/1612.01855v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:01:25Z",
+  "is_verified": "not_verified_yet"
+}

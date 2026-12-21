@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2207.00915v1",
+  "arxiv_id_base": "2207.00915",
+  "version": 1,
+  "title": "Approximating Dynamic Time Warping Distance Between Run-Length Encoded Strings",
+  "authors": [
+    "Zoe Xi",
+    "William Kuszmaul"
+  ],
+  "abstract": "Dynamic Time Warping (DTW) is a widely used similarity measure for comparing strings that encode time series data, with applications to areas including bioinformatics, signature verification, and speech recognition. The standard dynamic-programming algorithm for DTW takes $O(n^2)$ time, and there are conditional lower bounds showing that no algorithm can do substantially better. In many applications, however, the strings $x$ and $y$ may contain long runs of repeated letters, meaning that they can be compressed using run-length encoding. A natural question is whether the DTW-distance between these compressed strings can be computed efficiently in terms of the lengths $k$ and $\\ell$ of the compressed strings. Recent work has shown how to achieve $O(k\\ell^2 + \\ell k^2)$ time, leaving open the question of whether a near-quadratic $\\tilde{O}(k\\ell)$-time algorithm might exist. We show that, if a small approximation loss is permitted, then a near-quadratic time algorithm is indeed possible: our algorithm computes a $(1 + ε)$-approximation for $DTW(x, y)$ in $\\tilde{O}(k\\ell / ε^3)$ time, where $k$ and $\\ell$ are the number of runs in $x$ and $y$. Our algorithm allows for $DTW$ to be computed over any metric space $(Σ, δ)$ in which distances are $O(log(n))$-bit integers. Surprisingly, the algorithm also works even if $δ$ does not induce a metric space on $Σ$ (e.g., $δ$ need not satisfy the triangle inequality).",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-07-02T22:59:34Z",
+  "updated": "2022-07-02T22:59:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "A shorter version of this paper will be published in ESA 2022",
+  "abs_url": "https://arxiv.org/abs/2207.00915v1",
+  "pdf_url": "https://arxiv.org/pdf/2207.00915v1.pdf",
+  "html_url": "https://arxiv.org/abs/2207.00915v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:49:08Z",
+  "is_verified": "not_verified_yet"
+}

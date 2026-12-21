@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1411.4982v4",
+  "arxiv_id_base": "1411.4982",
+  "version": 4,
+  "title": "Sample(x)=(a*x<=t) is a distinguisher with probability 1/8",
+  "authors": [
+    "Mikkel Thorup"
+  ],
+  "abstract": "A random sampling function Sample:U->{0,1} for a key universe U is a distinguisher with probability p if for any given assignment of values v(x) to the keys x in U, including at least one non-zero v(x)!=0, the sampled sum sum{ v(x) | x in U and Sample(x) } is non-zero with probability at least p. Here the key values may come from any commutative monoid (addition is commutative and associative and zero is neutral). Such distinguishers were introduced by Vazirani [PhD thesis 1986], and Naor and Naor used them for their small bias probability spaces [STOC'90]. Constant probability distinguishers are used for testing in contexts where the key values are not computed directly, yet where the sum is easily computed. A simple example is when we get a stream of key value pairs (x_1,v_1),(x_2,v_2),...,(x_n,v_n) where the same key may appear many times. The accumulated value of key x is v(x)=sum{v_i | x_i=x}. For space reasons, we may not be able to maintain v(x) for every key x, but the sampled sum is easily maintained as the single value sum{v_i | Sample(x_i)}. Here we show that when dealing with w-bit integers, if a is a uniform odd w-bit integer and t is a uniform w-bit integer, then Sample(x)=[ax mod 2^w <= t] is a distinguisher with probability 1/8. Working with standard units, that is, w=8, 16, 32, 64, we exploit that w-bit multiplication works modulo 2^w, discarding overflow automatically, and then the sampling decision is implemented by the C-code a*x<=t. Previous such samplers were much less computer friendly, e.g., the distinguisher of Naor and Naor [STOC'90] was more complicated and involved a 7-independent hash function.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2014-11-18T19:46:46Z",
+  "updated": "2015-08-02T02:02:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in different format in the proceedings of FOCS'15",
+  "abs_url": "https://arxiv.org/abs/1411.4982v4",
+  "pdf_url": "https://arxiv.org/pdf/1411.4982v4.pdf",
+  "html_url": "https://arxiv.org/abs/1411.4982v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:48:19Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.00996v2",
+  "arxiv_id_base": "2301.00996",
+  "version": 2,
+  "title": "Transactional Composition of Nonblocking Data Structures",
+  "authors": [
+    "Wentao Cai",
+    "Haosen Wen",
+    "Michael L. Scott"
+  ],
+  "abstract": "This paper introduces nonblocking transaction composition (NBTC), a new methodology for atomic composition of nonblocking operations on concurrent data structures. Unlike previous software transactional memory (STM) approaches, NBTC leverages the linearizability of existing nonblocking structures, reducing the number of memory accesses that must be executed together, atomically, to only one per operation in most cases (these are typically the linearizing instructions of the constituent operations). Our obstruction-free implementation of NBTC, which we call Medley, makes it easy to transform most nonblocking data structures into transactional counterparts while preserving their liveness and high concurrency. In our experiments, Medley outperforms Lock-Free Transactional Transform (LFTT), the fastest prior competing methodology, by 40--170%. The marginal overhead of Medley's transactional composition, relative to separate operations performed in succession, is roughly 2.2$\\times$. For persistent data structures, we observe that failure atomicity for transactions can be achieved \"almost for free\" with epoch-based periodic persistence. Toward that end, we integrate Medley with nbMontage, a general system for periodically persistent data structures. The resulting txMontage provides ACID transactions and achieves throughput up to two orders of magnitude higher than that of the OneFile persistent STM system.",
+  "categories": [
+    "cs.DC",
+    "cs.DS",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2023-01-03T08:12:57Z",
+  "updated": "2023-01-07T21:03:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2301.00996v2",
+  "pdf_url": "https://arxiv.org/pdf/2301.00996v2.pdf",
+  "html_url": "https://arxiv.org/abs/2301.00996v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:54:08Z",
+  "is_verified": "not_verified_yet"
+}

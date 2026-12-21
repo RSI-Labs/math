@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.07554v2",
+  "arxiv_id_base": "2311.07554",
+  "version": 2,
+  "title": "Fast and Space-Efficient Parallel Algorithms for Influence Maximization",
+  "authors": [
+    "Letong Wang",
+    "Xiangyun Ding",
+    "Yan Gu",
+    "Yihan Sun"
+  ],
+  "abstract": "Influence Maximization (IM) is a crucial problem in data science. The goal is to find a fixed-size set of highly-influential seed vertices on a network to maximize the influence spread along the edges. While IM is NP-hard on commonly-used diffusion models, a greedy algorithm can achieve $(1-1/e)$-approximation, repeatedly selecting the vertex with the highest marginal gain in influence as the seed. Due to theoretical guarantees, rich literature focuses on improving the performance of the greedy algorithm. To estimate the marginal gain, existing work either runs Monte Carlo (MC) simulations of influence spread or pre-stores hundreds of sketches (usually per-vertex information). However, these approaches can be inefficient in time (MC simulation) or space (storing sketches), preventing the ideas from scaling to today's large-scale graphs. This paper significantly improves the scalability of IM using two key techniques. The first is a sketch-compression technique for the independent cascading model on undirected graphs. It allows combining the simulation and sketching approaches to achieve a time-space tradeoff. The second technique includes new data structures for parallel seed selection. Using our new approaches, we implemented PaC-IM: Parallel and Compressed IM. We compare PaC-IM with state-of-the-art parallel IM systems on a 96-core machine with 1.5TB memory. PaC-IM can process large-scale graphs with up to 900M vertices and 74B edges in about 2 hours. On average across all tested graphs, our uncompressed version is 5--18$\\times$ faster and about 1.4$\\times$ more space-efficient than existing parallel IM systems. Using compression further saves 3.8$\\times$ space with only 70% overhead in time on average.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-11-13T18:48:57Z",
+  "updated": "2024-02-05T03:55:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2311.07554v2",
+  "pdf_url": "https://arxiv.org/pdf/2311.07554v2.pdf",
+  "html_url": "https://arxiv.org/abs/2311.07554v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:02:29Z",
+  "is_verified": "not_verified_yet"
+}

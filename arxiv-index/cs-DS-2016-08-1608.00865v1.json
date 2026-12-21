@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1608.00865v1",
+  "arxiv_id_base": "1608.00865",
+  "version": 1,
+  "title": "Sparse Suffix Tree Construction in Optimal Time and Space",
+  "authors": [
+    "Paweł Gawrychowski",
+    "Tomasz Kociumaka"
+  ],
+  "abstract": "Suffix tree (and the closely related suffix array) are fundamental structures capturing all substrings of a given text essentially by storing all its suffixes in the lexicographical order. In some applications, we work with a subset of $b$ interesting suffixes, which are stored in the so-called sparse suffix tree. Because the size of this structure is $Θ(b)$, it is natural to seek a construction algorithm using only $O(b)$ words of space assuming read-only random access to the text. We design a linear-time Monte Carlo algorithm for this problem, hence resolving an open question explicitly stated by Bille et al. [TALG 2016]. The best previously known algorithm by I et al. [STACS 2014] works in $O(n\\log b)$ time. Our solution proceeds in $n/b$ rounds; in the $r$-th round, we consider all suffixes starting at positions congruent to $r$ modulo $n/b$. By maintaining rolling hashes, we lexicographically sort all interesting suffixes starting at such positions, and then we merge them with the already considered suffixes. For efficient merging, we also need to answer LCE queries in small space. By plugging in the structure of Bille et al. [CPM 2015] we obtain $O(n+b\\log b)$ time complexity. We improve this structure, which implies a linear-time sparse suffix tree construction algorithm. We complement our Monte Carlo algorithm with a deterministic verification procedure. The verification takes $O(n\\sqrt{\\log b})$ time, which improves upon the bound of $O(n\\log b)$ obtained by I et al. [STACS 2014]. This is obtained by first observing that the pruning done inside the previous solution has a rather clean description using the notion of graph spanners with small multiplicative stretch. Then, we are able to decrease the verification time by applying difference covers twice. Combined with the Monte Carlo algorithm, this gives us an $O(n\\sqrt{\\log b})$-time and $O(b)$-space Las Vegas algorithm.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2016-08-02T15:25:52Z",
+  "updated": "2016-08-02T15:25:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1608.00865v1",
+  "pdf_url": "https://arxiv.org/pdf/1608.00865v1.pdf",
+  "html_url": "https://arxiv.org/abs/1608.00865v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:59:09Z",
+  "is_verified": "not_verified_yet"
+}

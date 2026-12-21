@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1006.4173v2",
+  "arxiv_id_base": "1006.4173",
+  "version": 2,
+  "title": "Better size estimation for sparse matrix products",
+  "authors": [
+    "Rasmus Resen Amossen",
+    "Andrea Campagna",
+    "Rasmus Pagh"
+  ],
+  "abstract": "We consider the problem of doing fast and reliable estimation of the number of non-zero entries in a sparse boolean matrix product. This problem has applications in databases and computer algebra. Let n denote the total number of non-zero entries in the input matrices. We show how to compute a 1 +- epsilon approximation (with small probability of error) in expected time O(n) for any epsilon > 4/\\sqrt[4]{z}. The previously best estimation algorithm, due to Cohen (JCSS 1997), uses time O(n/epsilon^2). We also present a variant using O(sort(n)) I/Os in expectation in the cache-oblivious model. In contrast to these results, the currently best algorithms for computing a sparse boolean matrix product use time omega(n^{4/3}) (resp. omega(n^{4/3}/B) I/Os), even if the result matrix has only z=O(n) nonzero entries. Our algorithm combines the size estimation technique of Bar-Yossef et al. (RANDOM 2002) with a particular class of pairwise independent hash functions that allows the sketch of a set of the form A x C to be computed in expected time O(|A|+|C|) and O(sort(|A|+|C|)) I/Os. We then describe how sampling can be used to maintain (independent) sketches of matrices that allow estimation to be performed in time o(n) if z is sufficiently large. This gives a simpler alternative to the sketching technique of Ganguly et al. (PODS 2005), and matches a space lower bound shown in that paper. Finally, we present experiments on real-world data sets that show the accuracy of both our methods to be significantly better than the worst-case analysis predicts.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2010-06-21T20:47:46Z",
+  "updated": "2011-02-22T19:26:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Corrected a number of mistakes and typos in the first version (also present in the version published at RANDOM 2010). Most importantly, the lower bound on the error epsilon is now a function of z rather than n",
+  "abs_url": "https://arxiv.org/abs/1006.4173v2",
+  "pdf_url": "https://arxiv.org/pdf/1006.4173v2.pdf",
+  "html_url": "https://arxiv.org/abs/1006.4173v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:29:59Z",
+  "is_verified": "not_verified_yet"
+}

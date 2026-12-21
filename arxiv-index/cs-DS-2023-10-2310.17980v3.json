@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2310.17980v3",
+  "arxiv_id_base": "2310.17980",
+  "version": 3,
+  "title": "Sketching and Streaming for Dictionary Compression",
+  "authors": [
+    "Ruben Becker",
+    "Matteo Canton",
+    "Davide Cenzato",
+    "Sung-Hwan Kim",
+    "Bojana Kodric",
+    "Nicola Prezza"
+  ],
+  "abstract": "We initiate the study of sub-linear sketching and streaming techniques for estimating the output size of common dictionary compressors such as Lempel-Ziv '77, the run-length Burrows-Wheeler transform, and grammar compression. To this end, we focus on a measure that has recently gained much attention in the information-theoretic community and which approximates up to a polylogarithmic multiplicative factor the output sizes of those compressors: the normalized substring complexity function $δ$. We present a data sketch of $O(ε^{-3}\\log n + ε^{-1}\\log^2 n)$ words that allows computing a multiplicative $(1\\pm ε)$-approximation of $δ$ with high probability, where $n$ is the string length. The sketches of two strings $S_1,S_2$ can be merged in $O(ε^{-1}\\log^2 n)$ time to yield the sketch of $\\{S_1,S_2\\}$, speeding up by orders of magnitude tasks such as the computation of all-pairs \\emph{Normalized Compression Distances} (NCD). If random access is available on the input, our sketch can be updated in $O(ε^{-1}\\log^2 n)$ time for each character right-extension of the string. This yields a polylogarithmic-space algorithm for approximating $δ$, improving exponentially over the working space of the state-of-the-art algorithms running in nearly-linear time. Motivated by the fact that random access is not always available on the input data, we then present a streaming algorithm computing our sketch in $O(\\sqrt n \\cdot \\log n)$ working space and $O(ε^{-1}\\log^2 n)$ worst-case delay per character. We show that an implementation of our streaming algorithm can estimate δ on a dataset of 189GB with a throughput of 203MB per minute while using only 5MB of RAM, and that our sketch speeds up the computation of all-pairs NCD distances by one order of magnitude, with applications to phylogenetic tree reconstruction.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-10-27T08:51:19Z",
+  "updated": "2024-08-19T09:26:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.17980v3",
+  "pdf_url": "https://arxiv.org/pdf/2310.17980v3.pdf",
+  "html_url": "https://arxiv.org/abs/2310.17980v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:02:02Z",
+  "is_verified": "not_verified_yet"
+}

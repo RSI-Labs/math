@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2104.05093v1",
+  "arxiv_id_base": "2104.05093",
+  "version": 1,
+  "title": "Load Balancing with Dynamic Set of Balls and Bins",
+  "authors": [
+    "Anders Aamand",
+    "Jakob Bæk Tejs Knudsen",
+    "Mikkel Thorup"
+  ],
+  "abstract": "In dynamic load balancing, we wish to distribute balls into bins in an environment where both balls and bins can be added and removed. We want to minimize the maximum load of any bin but we also want to minimize the number of balls and bins affected when adding or removing a ball or a bin. We want a hashing-style solution where we given the ID of a ball can find its bin efficiently. We are given a balancing parameter $c=1+ε$, where $ε\\in (0,1)$. With $n$ and $m$ the current numbers of balls and bins, we want no bin with load above $C=\\lceil c n/m\\rceil$, referred to as the capacity of the bins. We present a scheme where we can locate a ball checking $1+O(\\log 1/ε)$ bins in expectation. When inserting or deleting a ball, we expect to move $O(1/ε)$ balls, and when inserting or deleting a bin, we expect to move $O(C/ε)$ balls. Previous bounds were off by a factor $1/ε$. These bounds are best possible when $C=O(1)$ but for larger $C$, we can do much better: Let $f=εC$ if $C\\leq \\log 1/ε$, $f=ε\\sqrt{C}\\cdot \\sqrt{\\log(1/(ε\\sqrt{C}))}$ if $\\log 1/ε\\leq C<\\tfrac{1}{2ε^2}$, and $C=1$ if $C\\geq \\tfrac{1}{2ε^2}$. We show that we expect to move $O(1/f)$ balls when inserting or deleting a ball, and $O(C/f)$ balls when inserting or deleting a bin. For the bounds with larger $C$, we first have to resolve a much simpler probabilistic problem. Place $n$ balls in $m$ bins of capacity $C$, one ball at the time. Each ball picks a uniformly random non-full bin. We show that in expectation and with high probability, the fraction of non-full bins is $Θ(f)$. Then the expected number of bins that a new ball would have to visit to find one that is not full is $Θ(1/f)$. As it turns out, we obtain the same complexity in our more complicated scheme where both balls and bins can be added and removed.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-04-11T20:07:16Z",
+  "updated": "2021-04-11T20:07:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at STOC'21",
+  "abs_url": "https://arxiv.org/abs/2104.05093v1",
+  "pdf_url": "https://arxiv.org/pdf/2104.05093v1.pdf",
+  "html_url": "https://arxiv.org/abs/2104.05093v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:37:52Z",
+  "is_verified": "not_verified_yet"
+}

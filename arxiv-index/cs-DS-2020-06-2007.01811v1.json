@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.01811v1",
+  "arxiv_id_base": "2007.01811",
+  "version": 1,
+  "title": "JAMPI: efficient matrix multiplication in Spark using Barrier Execution Mode",
+  "authors": [
+    "Tamas Foldi",
+    "Chris von Csefalvay",
+    "Nicolas A. Perez"
+  ],
+  "abstract": "The new barrier mode in Apache Spark allows embedding distributed deep learning training as a Spark stage to simplify the distributed training workflow. In Spark, a task in a stage does not depend on any other tasks in the same stage, and hence it can be scheduled independently. However, several algorithms require more sophisticated inter-task communications, similar to the MPI paradigm. By combining distributed message passing (using asynchronous network IO), OpenJDK's new auto-vectorization and Spark's barrier execution mode, we can add non-map/reduce based algorithms, such as Cannon's distributed matrix multiplication to Spark. We document an efficient distributed matrix multiplication using Cannon's algorithm, which improves significantly on the performance of the existing MLlib implementation. Used within a barrier task, the algorithm described herein results in an up to 24 percent performance increase on a 10,000x10,000 square matrix with a significantly lower memory footprint. Applications of efficient matrix multiplication include, among others, accelerating the training and implementation of deep convolutional neural network based workloads, and thus such efficient algorithms can play a ground-breaking role in faster, more efficient execution of even the most complicated machine learning tasks.",
+  "categories": [
+    "cs.DC",
+    "cs.DS",
+    "stat.ML"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2020-06-27T17:31:23Z",
+  "updated": "2020-06-27T17:31:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2007.01811v1",
+  "pdf_url": "https://arxiv.org/pdf/2007.01811v1.pdf",
+  "html_url": "https://arxiv.org/abs/2007.01811v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:30:36Z",
+  "is_verified": "not_verified_yet"
+}

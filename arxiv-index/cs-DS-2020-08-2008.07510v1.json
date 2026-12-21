@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2008.07510v1",
+  "arxiv_id_base": "2008.07510",
+  "version": 1,
+  "title": "When Lipschitz Walks Your Dog: Algorithm Engineering of the Discrete Fréchet Distance under Translation",
+  "authors": [
+    "Karl Bringmann",
+    "Marvin Künnemann",
+    "André Nusser"
+  ],
+  "abstract": "Consider the natural question of how to measure the similarity of curves in the plane by a quantity that is invariant under translations of the curves. Such a measure is justified whenever we aim to quantify the similarity of the curves' shapes rather than their positioning in the plane, e.g., to compare the similarity of handwritten characters. Perhaps the most natural such notion is the (discrete) Fréchet distance under translation. Unfortunately, the algorithmic literature on this problem yields a very pessimistic view: On polygonal curves with $n$ vertices, the fastest algorithm runs in time $O(n^{4.667})$ and cannot be improved below $n^{4-o(1)}$ unless the Strong Exponential Time Hypothesis fails. Can we still obtain an implementation that is efficient on realistic datasets? Spurred by the surprising performance of recent implementations for the Fréchet distance, we perform algorithm engineering for the Fréchet distance under translation. Our solution combines fast, but inexact tools from continuous optimization (specifically, branch-and-bound algorithms for global Lipschitz optimization) with exact, but expensive algorithms from computational geometry (specifically, problem-specific algorithms based on an arrangement construction). We combine these two ingredients to obtain an exact decision algorithm for the Fréchet distance under translation. For the related task of computing the distance value up to a desired precision, we engineer and compare different methods. On a benchmark set involving handwritten characters and route trajectories, our implementation answers a typical query for either task in the range of a few milliseconds up to a second on standard desktop hardware. We believe that our implementation will enable the use of the Fréchet distance under translation in applications, whereas previous approaches would have been computationally infeasible.",
+  "categories": [
+    "cs.CG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2020-08-17T17:55:17Z",
+  "updated": "2020-08-17T17:55:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "A shorter version was accepted at ESA 2020",
+  "abs_url": "https://arxiv.org/abs/2008.07510v1",
+  "pdf_url": "https://arxiv.org/pdf/2008.07510v1.pdf",
+  "html_url": "https://arxiv.org/abs/2008.07510v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:32:22Z",
+  "is_verified": "not_verified_yet"
+}

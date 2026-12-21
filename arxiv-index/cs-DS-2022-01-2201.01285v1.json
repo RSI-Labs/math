@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2201.01285v1",
+  "arxiv_id_base": "2201.01285",
+  "version": 1,
+  "title": "Dynamic Suffix Array with Polylogarithmic Queries and Updates",
+  "authors": [
+    "Dominik Kempa",
+    "Tomasz Kociumaka"
+  ],
+  "abstract": "The suffix array $SA[1..n]$ of a text $T$ of length $n$ is a permutation of $\\{1,\\ldots,n\\}$ describing the lexicographical ordering of suffixes of $T$, and it is considered to be among of the most important data structures in string algorithms, with dozens of applications in data compression, bioinformatics, and information retrieval. One of the biggest drawbacks of the suffix array is that it is very difficult to maintain under text updates: even a single character substitution can completely change the contents of the suffix array. Thus, the suffix array of a dynamic text is modelled using suffix array queries, which return the value $SA[i]$ given any $i\\in[1..n]$. Prior to this work, the fastest dynamic suffix array implementations were by Amir and Boneh. At ISAAC 2020, they showed how to answer suffix array queries in $\\tilde{O}(k)$ time, where $k\\in[1..n]$ is a trade-off parameter, with $\\tilde{O}(\\frac{n}{k})$-time text updates. In a very recent preprint [2021], they also provided a solution with $O(\\log^5 n)$-time queries and $\\tilde{O}(n^{2/3})$-time updates. We propose the first data structure that supports both suffix array queries and text updates in $O({\\rm polylog}\\,n)$ time (achieving $O(\\log^4 n)$ and $O(\\log^{3+o(1)} n)$ time, respectively). Our data structure is deterministic and the running times for all operations are worst-case. In addition to the standard single-character edits (character insertions, deletions, and substitutions), we support (also in $O(\\log^{3+o(1)} n)$ time) the \"cut-paste\" operation that moves any (arbitrarily long) substring of $T$ to any place in $T$. We complement our structure by a hardness result: unless the Online Matrix-Vector Multiplication (OMv) Conjecture fails, no data structure with $O({\\rm polylog}\\,n)$-time suffix array queries can support the \"copy-paste\" operation in $O(n^{1-ε})$ time for any $ε>0$.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-01-04T18:28:45Z",
+  "updated": "2022-01-04T18:28:45Z",
+  "doi": "10.1145/3519935.3520061",
+  "journal_ref": null,
+  "comments": "83 pages",
+  "abs_url": "https://arxiv.org/abs/2201.01285v1",
+  "pdf_url": "https://arxiv.org/pdf/2201.01285v1.pdf",
+  "html_url": "https://arxiv.org/abs/2201.01285v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:45:12Z",
+  "is_verified": "not_verified_yet"
+}

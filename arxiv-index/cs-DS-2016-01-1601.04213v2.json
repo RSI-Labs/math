@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1601.04213v2",
+  "arxiv_id_base": "1601.04213",
+  "version": 2,
+  "title": "Partial-Match Queries with Random Wildcards: In Tries and Distributed Hash Tables",
+  "authors": [
+    "Junichiro Fukuyama"
+  ],
+  "abstract": "Consider an $m$-bit query $q$ to a bitwise trie $T$. A wildcard $*$ is an unspecified bit in $q$ for which the query asks the membership for both cases $*=0$ and $*=1$. It is common that such partial-match queries with wildcards are issued in tries. With uniformly random occurrences of $w$ wildcards in $q$ assumed, the obvious upper bound on the average number of traversal steps in $T$ is $2^w m$. We show that the average does not exceed \\[ \\frac{m+1}{w+1} \\left( 2^{w+2} - 2 w - 4 \\right) + m = O \\left( \\frac{2^w m}{w} \\right), \\] and equals the value exactly when $T$ includes all the $m$-bit keys as the worst case. Here the query $q$ performs with the naive backtracking algorithm in $T$. It is similarly shown that the average is $O \\left( \\frac{k^w m}{w} \\right)$ in a general trie of maximum out-degree $k$. Our analysis for tries is extended to a distributed hash table (DHT), which is among the most frequently used decentralized data structures in networking. We show, under a natural probabilistic assumption for the largest class of DHTs, that the average number of hops required by an $m$-bit query $q$ to a DHT $D$ with random $w$ wildcards meets the same asymptotic bound. As a result, $q$ is answered with average $O \\left( \\frac{2^w m}{w} \\right)$ hops rather than $Θ\\left( 2^w m \\right)$ in the four major DHTs Chord, Pastry, Tapestry and Kademlia. In addition, with a uniform key distribution for sufficiently many entries, we prove that a lookup request to the DHT Chord is answered correctly with $O(m)$ hops and probability $1 - 2^{-Ω(m)}$. To the author's knowledge, the probability $1 - 2^{-Ω(m)}$ of correct lookup in Chord has not been identified so far.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2016-01-16T21:35:36Z",
+  "updated": "2016-01-25T22:22:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1601.04213v2",
+  "pdf_url": "https://arxiv.org/pdf/1601.04213v2.pdf",
+  "html_url": "https://arxiv.org/abs/1601.04213v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:55:23Z",
+  "is_verified": "not_verified_yet"
+}

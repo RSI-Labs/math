@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2203.11190v2",
+  "arxiv_id_base": "2203.11190",
+  "version": 2,
+  "title": "Quadratic Speedups in Parallel Sampling from Determinantal Distributions",
+  "authors": [
+    "Nima Anari",
+    "Callum Burgess",
+    "Kevin Tian",
+    "Thuy-Duong Vuong"
+  ],
+  "abstract": "We study the problem of parallelizing sampling from distributions related to determinants: symmetric, nonsymmetric, and partition-constrained determinantal point processes, as well as planar perfect matchings. For these distributions, the partition function, a.k.a. the count, can be obtained via matrix determinants, a highly parallelizable computation; Csanky proved it is in NC. However, parallel counting does not automatically translate to parallel sampling, as classic reductions between the two are inherently sequential. We show that a nearly quadratic parallel speedup over sequential sampling can be achieved for all the aforementioned distributions. If the distribution is supported on subsets of size $k$ of a ground set, we show how to approximately produce a sample in $\\widetilde{O}(k^{\\frac{1}{2} + c})$ time with polynomially many processors for any constant $c>0$. In the two special cases of symmetric determinantal point processes and planar perfect matchings, our bound improves to $\\widetilde{O}(\\sqrt k)$ and we show how to sample exactly in these cases. As our main technical contribution, we fully characterize the limits of batching for the steps of sampling-to-counting reductions. We observe that only $O(1)$ steps can be batched together if we strive for exact sampling, even in the case of nonsymmetric determinantal point processes. However, we show that for approximate sampling, $\\widetildeΩ(k^{\\frac{1}{2}-c})$ steps can be batched together, for any entropically independent distribution, which includes all mentioned classes of determinantal point processes. Entropic independence and related notions have been the source of breakthroughs in Markov chain analysis in recent years, so we expect our framework to prove useful for distributions beyond those studied in this work.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-03-21T17:58:59Z",
+  "updated": "2023-04-28T06:02:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "33 pages, SPAA 2023",
+  "abs_url": "https://arxiv.org/abs/2203.11190v2",
+  "pdf_url": "https://arxiv.org/pdf/2203.11190v2.pdf",
+  "html_url": "https://arxiv.org/abs/2203.11190v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:46:57Z",
+  "is_verified": "not_verified_yet"
+}

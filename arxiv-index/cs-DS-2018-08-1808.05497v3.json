@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1808.05497v3",
+  "arxiv_id_base": "1808.05497",
+  "version": 3,
+  "title": "Perfect $L_p$ Sampling in a Data Stream",
+  "authors": [
+    "Rajesh Jayaram",
+    "David P. Woodruff"
+  ],
+  "abstract": "In this paper, we resolve the one-pass space complexity of $L_p$ sampling for $p \\in (0,2)$. Given a stream of updates (insertions and deletions) to the coordinates of an underlying vector $f \\in \\mathbb{R}^n$, a perfect $L_p$ sampler must output an index $i$ with probability $|f_i|^p/\\|f\\|_p^p$, and is allowed to fail with some probability $δ$. So far, for $p > 0$ no algorithm has been shown to solve the problem exactly using $\\text{poly}( \\log n)$-bits of space. In 2010, Monemizadeh and Woodruff introduced an approximate $L_p$ sampler, which outputs $i$ with probability $(1 \\pm ν)|f_i|^p /\\|f\\|_p^p$, using space polynomial in $ν^{-1}$ and $\\log(n)$. The space complexity was later reduced by Jowhari, Sağlam, and Tardos to roughly $O(ν^{-p} \\log^2 n \\log δ^{-1})$ for $p \\in (0,2)$, which tightly matches the $Ω(\\log^2 n \\log δ^{-1})$ lower bound in terms of $n$ and $δ$, but is loose in terms of $ν$. Given these nearly tight bounds, it is perhaps surprising that no lower bound exists in terms of $ν$---not even a bound of $Ω(ν^{-1})$ is known. In this paper, we explain this phenomenon by demonstrating the existence of an $O(\\log^2 n \\log δ^{-1})$-bit perfect $L_p$ sampler for $p \\in (0,2)$. This shows that $ν$ need not factor into the space of an $L_p$ sampler, which closes the complexity of the problem for this range of $p$. For $p=2$, our bound is $O(\\log^3 n \\log δ^{-1})$-bits, which matches the prior best known upper bound in terms of $n,δ$, but has no dependence on $ν$. For $p<2$, our bound holds in the random oracle model, matching the lower bounds in that model. Moreover, we show that our algorithm can be derandomized with only a $O((\\log \\log n)^2)$ blow-up in the space (and no blow-up for $p=2$). Our derandomization technique is general, and can be used to derandomize a large class of linear sketches.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2018-08-16T14:00:44Z",
+  "updated": "2019-11-11T14:22:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "An earlier version of this work appeared in FOCS 2018, but contained an error in the derandomization. In this version, we correct this issue, albeit with a (log log n)^2 -factor increase in the space required to derandomize the algorithm for p<2. Our results in the random oracle model and for p = 2 are unaffected. We also give alternative algorithms and additional applications.\"",
+  "abs_url": "https://arxiv.org/abs/1808.05497v3",
+  "pdf_url": "https://arxiv.org/pdf/1808.05497v3.pdf",
+  "html_url": "https://arxiv.org/abs/1808.05497v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:14:24Z",
+  "is_verified": "not_verified_yet"
+}

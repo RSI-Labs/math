@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.05438v1",
+  "arxiv_id_base": "2110.05438",
+  "version": 1,
+  "title": "Zero-CPU Collection with Direct Telemetry Access",
+  "authors": [
+    "Jonatan Langlet",
+    "Ran Ben Basat",
+    "Sivaramakrishnan Ramanathan",
+    "Gabriele Oliaro",
+    "Michael Mitzenmacher",
+    "Minlan Yu",
+    "Gianni Antichi"
+  ],
+  "abstract": "Programmable switches are driving a massive increase in fine-grained measurements. This puts significant pressure on telemetry collectors that have to process reports from many switches. Past research acknowledged this problem by either improving collectors' stack performance or by limiting the amount of data sent from switches. In this paper, we take a different and radical approach: switches are responsible for directly inserting queryable telemetry data into the collectors' memory, bypassing their CPU, and thereby improving their collection scalability. We propose to use a method we call \\emph{direct telemetry access}, where switches jointly write telemetry reports directly into the same collector's memory region, without coordination. Our solution, DART, is probabilistic, trading memory redundancy and query success probability for CPU resources at collectors. We prototype DART using commodity hardware such as P4 switches and RDMA NICs and show that we get high query success rates with a reasonable memory overhead. For example, we can collect INT path tracing information on a fat tree topology without a collector's CPU involvement while achieving 99.9\\% query success probability and using just 300 bytes per flow.",
+  "categories": [
+    "cs.NI",
+    "cs.DS",
+    "eess.SY"
+  ],
+  "primary_category": "cs.NI",
+  "published": "2021-10-11T17:28:12Z",
+  "updated": "2021-10-11T17:28:12Z",
+  "doi": "10.1145/3484266.3487366",
+  "journal_ref": null,
+  "comments": "To appear in ACM HotNets 2021",
+  "abs_url": "https://arxiv.org/abs/2110.05438v1",
+  "pdf_url": "https://arxiv.org/pdf/2110.05438v1.pdf",
+  "html_url": "https://arxiv.org/abs/2110.05438v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:42:28Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2301.05308v2",
+  "arxiv_id_base": "2301.05308",
+  "version": 2,
+  "title": "Incremental Dead State Detection in Logarithmic Time",
+  "authors": [
+    "Caleb Stanford",
+    "Margus Veanes"
+  ],
+  "abstract": "Identifying live and dead states in an abstract transition system is a recurring problem in formal verification; for example, it arises in our recent work on efficiently deciding regex constraints in SMT. However, state-of-the-art graph algorithms for maintaining reachability information incrementally (that is, as states are visited and before the entire state space is explored) assume that new edges can be added from any state at any time, whereas in many applications, outgoing edges are added from each state as it is explored. To formalize the latter situation, we propose guided incremental digraphs (GIDs), incremental graphs which support labeling closed states (states which will not receive further outgoing edges). Our main result is that dead state detection in GIDs is solvable in $O(\\log m)$ amortized time per edge for $m$ edges, improving upon $O(\\sqrt{m})$ per edge due to Bender, Fineman, Gilbert, and Tarjan (BFGT) for general incremental directed graphs. We introduce two algorithms for GIDs: one establishing the logarithmic time bound, and a second algorithm to explore a lazy heuristics-based approach. To enable an apples-to-apples experimental comparison, we implemented both algorithms, two simpler baselines, and the state-of-the-art BFGT baseline using a common directed graph interface in Rust. Our evaluation shows $110$-$530$x speedups over BFGT for the largest input graphs over a range of graph classes, random graphs, and graphs arising from regex benchmarks.",
+  "categories": [
+    "cs.DS",
+    "cs.FL"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-01-12T21:38:18Z",
+  "updated": "2023-05-29T05:17:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages + references",
+  "abs_url": "https://arxiv.org/abs/2301.05308v2",
+  "pdf_url": "https://arxiv.org/pdf/2301.05308v2.pdf",
+  "html_url": "https://arxiv.org/abs/2301.05308v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:54:08Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1703.01054v1",
+  "arxiv_id_base": "1703.01054",
+  "version": 1,
+  "title": "When Hashes Met Wedges: A Distributed Algorithm for Finding High Similarity Vectors",
+  "authors": [
+    "Aneesh Sharma",
+    "C. Seshadhri",
+    "Ashish Goel"
+  ],
+  "abstract": "Finding similar user pairs is a fundamental task in social networks, with numerous applications in ranking and personalization tasks such as link prediction and tie strength detection. A common manifestation of user similarity is based upon network structure: each user is represented by a vector that represents the user's network connections, where pairwise cosine similarity among these vectors defines user similarity. The predominant task for user similarity applications is to discover all similar pairs that have a pairwise cosine similarity value larger than a given threshold $τ$. In contrast to previous work where $τ$ is assumed to be quite close to 1, we focus on recommendation applications where $τ$ is small, but still meaningful. The all pairs cosine similarity problem is computationally challenging on networks with billions of edges, and especially so for settings with small $τ$. To the best of our knowledge, there is no practical solution for computing all user pairs with, say $τ= 0.2$ on large social networks, even using the power of distributed algorithms. Our work directly addresses this challenge by introducing a new algorithm --- WHIMP --- that solves this problem efficiently in the MapReduce model. The key insight in WHIMP is to combine the \"wedge-sampling\" approach of Cohen-Lewis for approximate matrix multiplication with the SimHash random projection techniques of Charikar. We provide a theoretical analysis of WHIMP, proving that it has near optimal communication costs while maintaining computation cost comparable with the state of the art. We also empirically demonstrate WHIMP's scalability by computing all highly similar pairs on four massive data sets, and show that it accurately finds high similarity pairs. In particular, we note that WHIMP successfully processes the entire Twitter network, which has tens of billions of edges.",
+  "categories": [
+    "cs.SI",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.SI",
+  "published": "2017-03-03T06:41:02Z",
+  "updated": "2017-03-03T06:41:02Z",
+  "doi": "10.1145/3038912.3052633",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1703.01054v1",
+  "pdf_url": "https://arxiv.org/pdf/1703.01054v1.pdf",
+  "html_url": "https://arxiv.org/abs/1703.01054v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:03:11Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2401.08015v1",
+  "arxiv_id_base": "2401.08015",
+  "version": 1,
+  "title": "Parallel $k$-Core Decomposition with Batched Updates and Asynchronous Reads",
+  "authors": [
+    "Quanquan C. Liu",
+    "Julian Shun",
+    "Igor Zablotchi"
+  ],
+  "abstract": "Maintaining a dynamic $k$-core decomposition is an important problem that identifies dense subgraphs in dynamically changing graphs. Recent work by Liu et al. [SPAA 2022] presents a parallel batch-dynamic algorithm for maintaining an approximate $k$-core decomposition. In their solution, both reads and updates need to be batched, and therefore each type of operation can incur high latency waiting for the other type to finish. To tackle most real-world workloads, which are dominated by reads, this paper presents a novel hybrid concurrent-parallel dynamic $k$-core data structure where asynchronous reads can proceed concurrently with batches of updates, leading to significantly lower read latencies. Our approach is based on tracking causal dependencies between updates, so that causally related groups of updates appear atomic to concurrent readers. Our data structure guarantees linearizability and liveness for both reads and updates, and maintains the same approximation guarantees as prior work. Our experimental evaluation on a 30-core machine shows that our approach reduces read latency by orders of magnitude compared to the batch-dynamic algorithm, up to a $\\left(4.05 \\cdot 10^{5}\\right)$-factor. Compared to an unsynchronized (non-linearizable) baseline, our read latency overhead is only up to a $3.21$-factor greater, while improving accuracy of coreness estimates by up to a factor of $52.7$.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-01-15T23:54:18Z",
+  "updated": "2024-01-15T23:54:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in PPoPP 2024",
+  "abs_url": "https://arxiv.org/abs/2401.08015v1",
+  "pdf_url": "https://arxiv.org/pdf/2401.08015v1.pdf",
+  "html_url": "https://arxiv.org/abs/2401.08015v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:03:52Z",
+  "is_verified": "not_verified_yet"
+}

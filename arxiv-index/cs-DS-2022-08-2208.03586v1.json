@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2208.03586v1",
+  "arxiv_id_base": "2208.03586",
+  "version": 1,
+  "title": "Implementing Window Functions in a Column-Store with Late Materialization (Extended Version)",
+  "authors": [
+    "Nadezhda Mukhaleva",
+    "Valentin Grigorev",
+    "George Chernishev"
+  ],
+  "abstract": "A window function is a generalization of the aggregation operation. Unlike aggregation, the cardinality of its output is always the same as the cardinality of input. That is, the semantics of this operator imply computing values for extra attributes for each row, depending on its context, either expressed by a sliding window or a previously evaluated row. Window functions are a very powerful tool, which is also popular among data analysts and supported by the majority of industrial DBMSes. It allows to gracefully express quite complex use-cases, such as running sums and averages, local maximum and minimum, and different types of ranking. Since they can be expressed without self-joins and correlated subqueries, their evaluation can be performed much more efficiently. In this paper we discuss an implementation of window functions inside a disk-based column-store with late materialization. Late materialization is a technique that aims to keep tuple reconstruction back from individual columns as long as possible. Initially popular in the late 00's, it is rarely considered nowadays. However, in case of window functions it allows to substantially lower memory footprint. Another contribution of this paper is the application of a segment tree to computing RANGE-based window functions.",
+  "categories": [
+    "cs.DB",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2022-08-06T21:28:54Z",
+  "updated": "2022-08-06T21:28:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2208.03586v1",
+  "pdf_url": "https://arxiv.org/pdf/2208.03586v1.pdf",
+  "html_url": "https://arxiv.org/abs/2208.03586v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:50:01Z",
+  "is_verified": "not_verified_yet"
+}

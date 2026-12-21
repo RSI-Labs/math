@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1707.02670v1",
+  "arxiv_id_base": "1707.02670",
+  "version": 1,
+  "title": "Accelerated Stochastic Power Iteration",
+  "authors": [
+    "Christopher De Sa",
+    "Bryan He",
+    "Ioannis Mitliagkas",
+    "Christopher Ré",
+    "Peng Xu"
+  ],
+  "abstract": "Principal component analysis (PCA) is one of the most powerful tools in machine learning. The simplest method for PCA, the power iteration, requires $\\mathcal O(1/Δ)$ full-data passes to recover the principal component of a matrix with eigen-gap $Δ$. Lanczos, a significantly more complex method, achieves an accelerated rate of $\\mathcal O(1/\\sqrtΔ)$ passes. Modern applications, however, motivate methods that only ingest a subset of available data, known as the stochastic setting. In the online stochastic setting, simple algorithms like Oja's iteration achieve the optimal sample complexity $\\mathcal O(σ^2/Δ^2)$. Unfortunately, they are fully sequential, and also require $\\mathcal O(σ^2/Δ^2)$ iterations, far from the $\\mathcal O(1/\\sqrtΔ)$ rate of Lanczos. We propose a simple variant of the power iteration with an added momentum term, that achieves both the optimal sample and iteration complexity. In the full-pass setting, standard analysis shows that momentum achieves the accelerated rate, $\\mathcal O(1/\\sqrtΔ)$. We demonstrate empirically that naively applying momentum to a stochastic method, does not result in acceleration. We perform a novel, tight variance analysis that reveals the \"breaking-point variance\" beyond which this acceleration does not occur. By combining this insight with modern variance reduction techniques, we construct stochastic PCA algorithms, for the online and offline setting, that achieve an accelerated iteration complexity $\\mathcal O(1/\\sqrtΔ)$. Due to the embarassingly parallel nature of our methods, this acceleration translates directly to wall-clock time if deployed in a parallel environment. Our approach is very general, and applies to many non-convex optimization problems that can now be accelerated using the same technique.",
+  "categories": [
+    "math.OC",
+    "cs.DS",
+    "cs.LG",
+    "math.NA",
+    "stat.ML"
+  ],
+  "primary_category": "math.OC",
+  "published": "2017-07-10T01:13:33Z",
+  "updated": "2017-07-10T01:13:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "37 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/1707.02670v1",
+  "pdf_url": "https://arxiv.org/pdf/1707.02670v1.pdf",
+  "html_url": "https://arxiv.org/abs/1707.02670v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:05:51Z",
+  "is_verified": "not_verified_yet"
+}

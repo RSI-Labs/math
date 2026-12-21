@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2308.16862v5",
+  "arxiv_id_base": "2308.16862",
+  "version": 5,
+  "title": "UltraLogLog: A Practical and More Space-Efficient Alternative to HyperLogLog for Approximate Distinct Counting",
+  "authors": [
+    "Otmar Ertl"
+  ],
+  "abstract": "Since its invention HyperLogLog has become the standard algorithm for approximate distinct counting. Due to its space efficiency and suitability for distributed systems, it is widely used and also implemented in numerous databases. This work presents UltraLogLog, which shares the same practical properties as HyperLogLog. It is commutative, idempotent, mergeable, and has a fast guaranteed constant-time insert operation. At the same time, it requires 28% less space to encode the same amount of distinct count information, which can be extracted using the maximum likelihood method. Alternatively, a simpler and faster estimator is proposed, which still achieves a space reduction of 24%, but at an estimation speed comparable to that of HyperLogLog. In a non-distributed setting where martingale estimation can be used, UltraLogLog is able to reduce space by 17%. Moreover, its smaller entropy and its 8-bit registers lead to better compaction when using standard compression algorithms. All this is verified by experimental results that are in perfect agreement with the theoretical analysis which also outlines potential for even more space-efficient data structures. A production-ready Java implementation of UltraLogLog has been released as part of the open-source Hash4j library.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-08-31T17:04:34Z",
+  "updated": "2024-06-09T07:46:36Z",
+  "doi": "10.14778/3654621.3654632",
+  "journal_ref": null,
+  "comments": "25 pages, extended version, accepted at VLDB 2024",
+  "abs_url": "https://arxiv.org/abs/2308.16862v5",
+  "pdf_url": "https://arxiv.org/pdf/2308.16862v5.pdf",
+  "html_url": "https://arxiv.org/abs/2308.16862v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:00:45Z",
+  "is_verified": "not_verified_yet"
+}

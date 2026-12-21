@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2112.10973v2",
+  "arxiv_id_base": "2112.10973",
+  "version": 2,
+  "title": "Minimizing Congestion for Balanced Dominators",
+  "authors": [
+    "Yosuke Mizutani",
+    "Annie Staker",
+    "Blair D. Sullivan"
+  ],
+  "abstract": "A primary challenge in metagenomics is reconstructing individual microbial genomes from the mixture of short fragments created by sequencing. Recent work leverages the sparsity of the assembly graph to find $r$-dominating sets which enable rapid approximate queries through a dominator-centric graph partition. In this paper, we consider two problems related to reducing uncertainty and improving scalability in this setting. First, we observe that nodes with multiple closest dominators necessitate arbitrary tie-breaking in the existing pipeline. As such, we propose finding $\\textit{sparse}$ dominating sets which minimize this effect via a new $\\textit{congestion}$ parameter. We prove minimizing congestion is NP-hard, and give an $\\mathcal{O}(\\sqrt{Δ^r})$ approximation algorithm, where $Δ$ is the max degree. To improve scalability, the graph should be partitioned into uniformly sized pieces, subject to placing vertices with a closest dominator. This leads to $\\textit{balanced neighborhood partitioning}$: given an $r$-dominating set, find a partition into connected subgraphs with optimal uniformity so that each vertex is co-assigned with some closest dominator. Using variance of piece sizes to measure uniformity, we show this problem is NP-hard iff $r$ is greater than $1$. We design and analyze several algorithms, including a polynomial-time approach which is exact when $r=1$ (and heuristic otherwise). We complement our theoretical results with computational experiments on a corpus of real-world networks showing sparse dominating sets lead to more balanced neighborhood partitionings. Further, on the metagenome $\\textsf{HuSB1}$, our approach maintains high query containment and similarity while reducing piece size variance.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-12-21T04:05:50Z",
+  "updated": "2022-07-01T07:59:59Z",
+  "doi": "10.1145/3534678.3539371",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2112.10973v2",
+  "pdf_url": "https://arxiv.org/pdf/2112.10973v2.pdf",
+  "html_url": "https://arxiv.org/abs/2112.10973v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:44:47Z",
+  "is_verified": "not_verified_yet"
+}

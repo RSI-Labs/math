@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2209.01623v2",
+  "arxiv_id_base": "2209.01623",
+  "version": 2,
+  "title": "Computing Generalized Convolutions Faster Than Brute Force",
+  "authors": [
+    "Barış Can Esmer",
+    "Ariel Kulik",
+    "Dániel Marx",
+    "Philipp Schepper",
+    "Karol Węgrzycki"
+  ],
+  "abstract": "In this paper, we consider a general notion of convolution. Let $D$ be a finite domain and let $D^n$ be the set of $n$-length vectors (tuples) of $D$. Let $f : D \\times D \\to D$ be a function and let $\\oplus_f$ be a coordinate-wise application of $f$. The $f$-Convolution of two functions $g,h : D^n \\to \\{-M,\\ldots,M\\}$ is $$(g \\otimes_f h)(\\textbf{v}) := \\sum_{\\substack{\\textbf{v}_g,\\textbf{v}_h \\in D^n\\\\ \\text{s.t. } \\textbf{v}_g \\oplus_f \\textbf{v}_h}} g(\\textbf{v}_g) \\cdot h(\\textbf{v}_h)$$ for every $\\textbf{v} \\in D^n$. This problem generalizes many fundamental convolutions such as Subset Convolution, XOR Product, Covering Product or Packing Product, etc. For arbitrary function $f$ and domain $D$ we can compute $f$-Convolution via brute-force enumeration in $\\widetilde{O}(|D|^{2n}\\mathrm{polylog}(M))$ time. Our main result is an improvement over this naive algorithm. We show that $f$-Convolution can be computed exactly in $\\widetilde{O}((c \\cdot |D|^2)^{n}\\mathrm{polylog}(M))$ for constant $c := 3/4$ when $D$ has even cardinality. Our main observation is that a \\emph{cyclic partition} of a function $f : D \\times D \\to D$ can be used to speed up the computation of $f$-Convolution, and we show that an appropriate cyclic partition exists for every $f$. Furthermore, we demonstrate that a single entry of the $f$-Convolution can be computed more efficiently. In this variant, we are given two functions $g,h : D^n \\to \\{-M,\\ldots,M\\}$ alongside with a vector $\\textbf{v} \\in D^n$ and the task of the $f$-Query problem is to compute integer $(g \\otimes_f h)(\\textbf{v})$. This is a generalization of the well-known Orthogonal Vectors problem. We show that $f$-Query can be computed in $\\widetilde{O}(|D|^{\\fracω{2} n}\\mathrm{polylog}(M))$ time, where $ω\\in [2,2.372)$ is the exponent of currently fastest matrix multiplication algorithm.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-09-04T13:54:49Z",
+  "updated": "2023-01-30T18:45:36Z",
+  "doi": "10.4230/LIPIcs.IPEC.2022.12",
+  "journal_ref": null,
+  "comments": "We improved constant c, 29 pages, 5 colored figures",
+  "abs_url": "https://arxiv.org/abs/2209.01623v2",
+  "pdf_url": "https://arxiv.org/pdf/2209.01623v2.pdf",
+  "html_url": "https://arxiv.org/abs/2209.01623v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:50:52Z",
+  "is_verified": "not_verified_yet"
+}

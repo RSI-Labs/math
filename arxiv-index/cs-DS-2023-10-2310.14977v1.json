@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2310.14977v1",
+  "arxiv_id_base": "2310.14977",
+  "version": 1,
+  "title": "Probabilistic Counting in Generalized Turnstile Models",
+  "authors": [
+    "Dingyu Wang"
+  ],
+  "abstract": "Traditionally in the turnstile model of data streams, there is a state vector $x=(x_1,x_2,\\ldots,x_n)$ which is updated through a stream of pairs $(i,k)$ where $i\\in [n]$ and $k\\in \\Z$. Upon receiving $(i,k)$, $x_i\\gets x_i + k$. A distinct count algorithm in the turnstile model takes one pass of the stream and then estimates $\\norm{x}_0 = |\\{i\\in[n]\\mid x_i\\neq 0\\}|$ (aka $L_0$, the Hamming norm). In this paper, we define a finite-field version of the turnstile model. Let $F$ be any finite field. Then in the $F$-turnstile model, for each $i\\in [n]$, $x_i\\in F$; for each update $(i,k)$, $k\\in F$. The update $x_i\\gets x_i+k$ is then computed in the field $F$. A distinct count algorithm in the $F$-turnstile model takes one pass of the stream and estimates $\\norm{x}_{0;F} = |\\{i\\in[n]\\mid x_i\\neq 0_F\\}|$. We present a simple distinct count algorithm, called $F$-\\pcsa{}, in the $F$-turnstile model for any finite field $F$. The new $F$-\\pcsa{} algorithm takes $m\\log(n)\\log (|F|)$ bits of memory and estimates $\\norm{x}_{0;F}$ with $O(\\frac{1}{\\sqrt{m}})$ relative error where the hidden constant depends on the order of the field. $F$-\\pcsa{} is straightforward to implement and has several applications in the real world with different choices of $F$. Most notably, it makes distinct count with deletions as simple as distinct count without deletions.",
+  "categories": [
+    "cs.DS",
+    "cs.DB",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-10-23T14:26:04Z",
+  "updated": "2023-10-23T14:26:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.14977v1",
+  "pdf_url": "https://arxiv.org/pdf/2310.14977v1.pdf",
+  "html_url": "https://arxiv.org/abs/2310.14977v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:01:36Z",
+  "is_verified": "not_verified_yet"
+}

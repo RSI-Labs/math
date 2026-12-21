@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1909.13670v4",
+  "arxiv_id_base": "1909.13670",
+  "version": 4,
+  "title": "RECIPE : Converting Concurrent DRAM Indexes to Persistent-Memory Indexes",
+  "authors": [
+    "Se Kwon Lee",
+    "Jayashree Mohan",
+    "Sanidhya Kashyap",
+    "Taesoo Kim",
+    "Vijay Chidambaram"
+  ],
+  "abstract": "We present Recipe, a principled approach for converting concurrent DRAM indexes into crash-consistent indexes for persistent memory (PM). The main insight behind Recipe is that isolation provided by a certain class of concurrent in-memory indexes can be translated with small changes to crash-consistency when the same index is used in PM. We present a set of conditions that enable the identification of this class of DRAM indexes, and the actions to be taken to convert each index to be persistent. Based on these conditions and conversion actions, we modify five different DRAM indexes based on B+ trees, tries, radix trees, and hash tables to their crash-consistent PM counterparts. The effort involved in this conversion is minimal, requiring 30-200 lines of code. We evaluated the converted PM indexes on Intel DC Persistent Memory, and found that they outperform state-of-the-art, hand-crafted PM indexes in multi-threaded workloads by up-to 5.2x. For example, we built P-CLHT, our PM implementation of the CLHT hash table by modifying only 30 LOC. When running YCSB workloads, P-CLHT performs up to 2.4x better than Cacheline-Conscious Extendible Hashing (CCEH), the state-of-the-art PM hash table.",
+  "categories": [
+    "cs.DC",
+    "cs.DB",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2019-09-23T02:21:18Z",
+  "updated": "2019-11-08T18:23:08Z",
+  "doi": "10.1145/3341301.3359635",
+  "journal_ref": null,
+  "comments": "3pages: Added one more reference",
+  "abs_url": "https://arxiv.org/abs/1909.13670v4",
+  "pdf_url": "https://arxiv.org/pdf/1909.13670v4.pdf",
+  "html_url": "https://arxiv.org/abs/1909.13670v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:23:22Z",
+  "is_verified": "not_verified_yet"
+}

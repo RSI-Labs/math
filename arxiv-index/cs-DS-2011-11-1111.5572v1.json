@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1111.5572v1",
+  "arxiv_id_base": "1111.5572",
+  "version": 1,
+  "title": "Faster and More Accurate Sequence Alignment with SNAP",
+  "authors": [
+    "Matei Zaharia",
+    "William J. Bolosky",
+    "Kristal Curtis",
+    "Armando Fox",
+    "David Patterson",
+    "Scott Shenker",
+    "Ion Stoica",
+    "Richard M. Karp",
+    "Taylor Sittler"
+  ],
+  "abstract": "We present the Scalable Nucleotide Alignment Program (SNAP), a new short and long read aligner that is both more accurate (i.e., aligns more reads with fewer errors) and 10-100x faster than state-of-the-art tools such as BWA. Unlike recent aligners based on the Burrows-Wheeler transform, SNAP uses a simple hash index of short seed sequences from the genome, similar to BLAST's. However, SNAP greatly reduces the number and cost of local alignment checks performed through several measures: it uses longer seeds to reduce the false positive locations considered, leverages larger memory capacities to speed index lookup, and excludes most candidate locations without fully computing their edit distance to the read. The result is an algorithm that scales well for reads from one hundred to thousands of bases long and provides a rich error model that can match classes of mutations (e.g., longer indels) that today's fast aligners ignore. We calculate that SNAP can align a dataset with 30x coverage of a human genome in less than an hour for a cost of $2 on Amazon EC2, with higher accuracy than BWA. Finally, we describe ongoing work to further improve SNAP.",
+  "categories": [
+    "cs.DS",
+    "q-bio.GN"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2011-11-23T17:46:03Z",
+  "updated": "2011-11-23T17:46:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1111.5572v1",
+  "pdf_url": "https://arxiv.org/pdf/1111.5572v1.pdf",
+  "html_url": "https://arxiv.org/abs/1111.5572v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:34:38Z",
+  "is_verified": "not_verified_yet"
+}

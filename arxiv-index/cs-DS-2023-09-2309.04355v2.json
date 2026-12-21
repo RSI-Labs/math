@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.04355v2",
+  "arxiv_id_base": "2309.04355",
+  "version": 2,
+  "title": "Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data",
+  "authors": [
+    "Skyler Ruiter",
+    "Seth Wolfgang",
+    "Marc Tunnell",
+    "Timothy Triche",
+    "Erin Carrier",
+    "Zachary DeBruine"
+  ],
+  "abstract": "Compressed Sparse Column (CSC) and Coordinate (COO) are popular compression formats for sparse matrices. However, both CSC and COO are general purpose and cannot take advantage of any of the properties of the data other than sparsity, such as data redundancy. Highly redundant sparse data is common in many machine learning applications, such as genomics, and is often too large for in-core computation using conventional sparse storage formats. In this paper, we present two extensions to CSC: (1) Value-Compressed Sparse Column (VCSC) and (2) Index- and Value-Compressed Sparse Column (IVCSC). VCSC takes advantage of high redundancy within a column to further compress data up to 3-fold over COO and 2.25-fold over CSC, without significant negative impact to performance characteristics. IVCSC extends VCSC by compressing index arrays through delta encoding and byte-packing, achieving a 10-fold decrease in memory usage over COO and 7.5-fold decrease over CSC. Our benchmarks on simulated and real data show that VCSC and IVCSC can be read in compressed form with little added computational cost. These two novel compression formats offer a broadly useful solution to encoding and reading redundant sparse data.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-09-08T14:24:40Z",
+  "updated": "2025-06-30T17:01:35Z",
+  "doi": "10.1109/BigData62323.2024.10825091",
+  "journal_ref": "2024 IEEE International Conference on Big Data (BigData), 2024, pp. 4952-4958",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2309.04355v2",
+  "pdf_url": "https://arxiv.org/pdf/2309.04355v2.pdf",
+  "html_url": "https://arxiv.org/abs/2309.04355v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:00:45Z",
+  "is_verified": "not_verified_yet"
+}

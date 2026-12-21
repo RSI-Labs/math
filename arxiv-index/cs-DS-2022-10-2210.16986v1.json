@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2210.16986v1",
+  "arxiv_id_base": "2210.16986",
+  "version": 1,
+  "title": "A Practical Distributed ADMM Solver for Billion-Scale Generalized Assignment Problems",
+  "authors": [
+    "Jun Zhou",
+    "Feng Qi",
+    "Zhigang Hua",
+    "Daohong Jian",
+    "Ziqi Liu",
+    "Hua Wu",
+    "Xingwen Zhang",
+    "Shuang Yang"
+  ],
+  "abstract": "Assigning items to owners is a common problem found in various real-world applications, for example, audience-channel matching in marketing campaigns, borrower-lender matching in loan management, and shopper-merchant matching in e-commerce. Given an objective and multiple constraints, an assignment problem can be formulated as a constrained optimization problem. Such assignment problems are usually NP-hard, so when the number of items or the number of owners is large, solving for exact solutions becomes challenging. In this paper, we are interested in solving constrained assignment problems with hundreds of millions of items. Thus, with just tens of owners, the number of decision variables is at billion-scale. This scale is usually seen in the internet industry, which makes decisions for large groups of users. We relax the possible integer constraint, and formulate a general optimization problem that covers commonly seen assignment problems. Its objective function is convex. Its constraints are either linear, or convex and separable by items. We study to solve our generalized assignment problems in the Bregman Alternating Direction Method of Multipliers (BADMM) framework where we exploit Bregman divergence to transform the Augmented Lagrangian into a separable form, and solve many subproblems in parallel. The entire solution can thus be implemented using a MapReduce-style distributed computation framework. We present experiment results on both synthetic and real-world datasets to verify its accuracy and scalability.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-10-24T06:08:52Z",
+  "updated": "2022-10-24T06:08:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2210.16986v1",
+  "pdf_url": "https://arxiv.org/pdf/2210.16986v1.pdf",
+  "html_url": "https://arxiv.org/abs/2210.16986v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:52:11Z",
+  "is_verified": "not_verified_yet"
+}

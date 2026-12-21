@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1811.01248v2",
+  "arxiv_id_base": "1811.01248",
+  "version": 2,
+  "title": "Compressed Multiple Pattern Matching",
+  "authors": [
+    "Dmitry Kosolobov",
+    "Nikita Sivukhin"
+  ],
+  "abstract": "Given $d$ strings over the alphabet $\\{0,1,\\ldots,σ{-}1\\}$, the classical Aho--Corasick data structure allows us to find all $occ$ occurrences of the strings in any text $T$ in $O(|T| + occ)$ time using $O(m\\log m)$ bits of space, where $m$ is the number of edges in the trie containing the strings. Fix any constant $\\varepsilon \\in (0, 2)$. We describe a compressed solution for the problem that, provided $σ\\le m^δ$ for a constant $δ< 1$, works in $O(|T| \\frac{1}{\\varepsilon} \\log\\frac{1}{\\varepsilon} + occ)$ time, which is $O(|T| + occ)$ since $\\varepsilon$ is constant, and occupies $mH_k + 1.443 m + \\varepsilon m + O(d\\log\\frac{m}{d})$ bits of space, for all $0 \\le k \\le \\max\\{0,α\\log_σm - 2\\}$ simultaneously, where $α\\in (0,1)$ is an arbitrary constant and $H_k$ is the $k$th-order empirical entropy of the trie. Hence, we reduce the $3.443m$ term in the space bounds of previously best succinct solutions to $(1.443 + \\varepsilon)m$, thus solving an open problem posed by Belazzougui. Further, we notice that $L = \\log\\binom{σ(m+1)}{m} - O(\\log(σm))$ is a worst-case space lower bound for any solution of the problem and, for $d = o(m)$ and constant $\\varepsilon$, our approach allows to achieve $L + \\varepsilon m$ bits of space, which gives an evidence that, for $d = o(m)$, the space of our data structure is theoretically optimal up to the $\\varepsilon m$ additive term and it is hardly possible to eliminate the term $1.443m$. In addition, we refine the space analysis of previous works by proposing a more appropriate definition for $H_k$. We also simplify the construction for practice adapting the fixed block compression boosting technique, then implement our data structure, and conduct a number of experiments showing that it is comparable to the state of the art in terms of time and is superior in space.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2018-11-03T17:06:18Z",
+  "updated": "2019-03-31T11:33:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 3 figures, 1 table",
+  "abs_url": "https://arxiv.org/abs/1811.01248v2",
+  "pdf_url": "https://arxiv.org/pdf/1811.01248v2.pdf",
+  "html_url": "https://arxiv.org/abs/1811.01248v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:15:42Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.14638v4",
+  "arxiv_id_base": "2410.14638",
+  "version": 4,
+  "title": "Bidirectional Dijkstra's Algorithm is Instance-Optimal",
+  "authors": [
+    "Bernhard Haeupler",
+    "Richard Hladík",
+    "Vaclav Rozhon",
+    "Robert E. Tarjan",
+    "Jakub Tětek"
+  ],
+  "abstract": "Although Dijkstra's algorithm has near-optimal time complexity for the problem of finding a shortest path from a given vertex $s$ to a given vertex $t$, in practice other algorithms are often superior on huge graphs. A prominent example is bidirectional search, which concurrently executes Dijkstra's algorithm forward from $s$ and backward from $t$, and stops when these executions meet. In this paper, we give a strong theoretical justification for the use of bidirectional search to find a shortest $st$-path. We prove that for weighted multigraphs, both directed and undirected, a careful implementation of bidirectional search is instance-optimal with respect to the number of edges it examines. That is, we prove that no correct algorithm can outperform our implementation of bidirectional search on any single instance by more than a constant factor. For unweighted graphs, we show that bidirectional breadth-first search is instance-optimal up to a factor of $O(Δ)$ where $Δ$ is the maximum degree of the graph. We also show that this is best possible.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-10-18T17:40:12Z",
+  "updated": "2026-09-17T13:55:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Fixed a one-line bug in the bidirectional search pseudocode where $μ$ was sometimes not updated, which caused the algorithm to sometimes run too long and not be instance-optimal (but still correct)",
+  "abs_url": "https://arxiv.org/abs/2410.14638v4",
+  "pdf_url": "https://arxiv.org/pdf/2410.14638v4.pdf",
+  "html_url": "https://arxiv.org/abs/2410.14638v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:10:42Z",
+  "is_verified": "not_verified_yet"
+}

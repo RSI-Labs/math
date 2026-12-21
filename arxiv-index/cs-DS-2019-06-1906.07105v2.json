@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.07105v2",
+  "arxiv_id_base": "1906.07105",
+  "version": 2,
+  "title": "Relaxing Concurrent Data-structure Semantics for Increasing Performance: A Multi-structure 2D Design Framework",
+  "authors": [
+    "Adones Rukundo",
+    "Aras Atalar",
+    "Philippas Tsigas"
+  ],
+  "abstract": "There has been a significant amount of work in the literature proposing semantic relaxation of concurrent data structures for improving scalability and performance. By relaxing the semantics of a data structure, a bigger design space, that allows weaker synchronization and more useful parallelism, is unveiled. Investigating new data structure designs, capable of trading semantics for achieving better performance in a monotonic way, is a major challenge in the area. We algorithmically address this challenge in this paper.To address this challenge, we present an efficient lock-free, concurrent data structure design framework for out-of-order semantic relaxation. Our framework introduces a new two dimensional algorithmic design, that uses multiple instances of an implementation of the given data structure. The first dimension of our design is the number of data structure instances onto which operations are spread to, in order to achieve increased parallelism through disjoint memory accesses. The second dimension is the number of consecutive operations of a single thread that can stay at the same data structure instance in order to benefit from data locality. Our design can flexibly explore this two-dimensional space to achieve the property of monotonically increasing throughput performance via relaxing concurrent data structure semantics within a tight deterministic relaxation bound, as we prove in the paper. We show how our framework can instantiate lock-free out-of-order queues, stacks, counters and dequeues. The experimental evaluation shows that our two-dimensional data structures: i) significantly outperform the respected previous proposed ones with respect to scalability and throughput performance and ii) monotonically increase throughput as relaxation increases.",
+  "categories": [
+    "cs.DS",
+    "cs.DC",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-06-17T16:13:15Z",
+  "updated": "2023-01-21T12:07:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1906.07105v2",
+  "pdf_url": "https://arxiv.org/pdf/1906.07105v2.pdf",
+  "html_url": "https://arxiv.org/abs/1906.07105v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:20:46Z",
+  "is_verified": "not_verified_yet"
+}

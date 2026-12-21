@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1803.10172v1",
+  "arxiv_id_base": "1803.10172",
+  "version": 1,
+  "title": "Distributed Adaptive Sampling for Kernel Matrix Approximation",
+  "authors": [
+    "Daniele Calandriello",
+    "Alessandro Lazaric",
+    "Michal Valko"
+  ],
+  "abstract": "Most kernel-based methods, such as kernel or Gaussian process regression, kernel PCA, ICA, or $k$-means clustering, do not scale to large datasets, because constructing and storing the kernel matrix $\\mathbf{K}_n$ requires at least $\\mathcal{O}(n^2)$ time and space for $n$ samples. Recent works show that sampling points with replacement according to their ridge leverage scores (RLS) generates small dictionaries of relevant points with strong spectral approximation guarantees for $\\mathbf{K}_n$. The drawback of RLS-based methods is that computing exact RLS requires constructing and storing the whole kernel matrix. In this paper, we introduce SQUEAK, a new algorithm for kernel approximation based on RLS sampling that sequentially processes the dataset, storing a dictionary which creates accurate kernel matrix approximations with a number of points that only depends on the effective dimension $d_{eff}(γ)$ of the dataset. Moreover since all the RLS estimations are efficiently performed using only the small dictionary, SQUEAK is the first RLS sampling algorithm that never constructs the whole matrix $\\mathbf{K}_n$, runs in linear time $\\widetilde{\\mathcal{O}}(nd_{eff}(γ)^3)$ w.r.t. $n$, and requires only a single pass over the dataset. We also propose a parallel and distributed version of SQUEAK that linearly scales across multiple machines, achieving similar accuracy in as little as $\\widetilde{\\mathcal{O}}(\\log(n)d_{eff}(γ)^3)$ time.",
+  "categories": [
+    "stat.ML",
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2018-03-27T16:39:00Z",
+  "updated": "2018-03-27T16:39:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Presented at AISTATS 2017",
+  "abs_url": "https://arxiv.org/abs/1803.10172v1",
+  "pdf_url": "https://arxiv.org/pdf/1803.10172v1.pdf",
+  "html_url": "https://arxiv.org/abs/1803.10172v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:10:47Z",
+  "is_verified": "not_verified_yet"
+}

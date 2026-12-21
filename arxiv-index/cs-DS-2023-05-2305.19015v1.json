@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2305.19015v1",
+  "arxiv_id_base": "2305.19015",
+  "version": 1,
+  "title": "Optimal energetic paths for electric cars",
+  "authors": [
+    "Dani Dorfman",
+    "Haim Kaplan",
+    "Robert E. Tarjan",
+    "Uri Zwick"
+  ],
+  "abstract": "A weighted directed graph $G=(V,A,c)$, where $A\\subseteq V\\times V$ and $c:A\\to R$, describes a road network in which an electric car can roam. An arc $uv$ models a road segment connecting the two vertices $u$ and $v$. The cost $c(uv)$ of an arc $uv$ is the amount of energy the car needs to traverse the arc. This amount may be positive, zero or negative. To make the problem realistic, we assume there are no negative cycles. The car has a battery that can store up to $B$ units of energy. It can traverse an arc $uv\\in A$ only if it is at $u$ and the charge $b$ in its battery satisfies $b\\ge c(uv)$. If it traverses the arc, it reaches $v$ with a charge of $\\min(b-c(uv),B)$. Arcs with positive costs deplete the battery, arcs with negative costs charge the battery, but not above its capacity of $B$. Given $s,t\\in V$, can the car travel from $s$ to $t$, starting at $s$ with an initial charge $b$, where $0\\le b\\le B$? If so, what is the maximum charge with which the car can reach $t$? Equivalently, what is the smallest $δ_{B,b}(s,t)$ such that the car can reach $t$ with a charge of $b-δ_{B,b}(s,t)$, and which path should the car follow to achieve this? We refer to $δ_{B,b}(s,t)$ as the energetic cost of traveling from $s$ to $t$. We let $δ_{B,b}(s,t)=\\infty$ if the car cannot travel from $s$ to $t$ starting with an initial charge of $b$. The problem of computing energetic costs is a strict generalization of the standard shortest paths problem. We show that the single-source minimum energetic paths problem can be solved using simple, but subtle, adaptations of the Bellman-Ford and Dijkstra algorithms. To make Dijkstra's algorithm work in the presence of negative arcs, but no negative cycles, we use a variant of the $A^*$ search heuristic. These results are explicit or implicit in some previous papers. We provide a simpler and unified description of these algorithms.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-05-30T13:13:38Z",
+  "updated": "2023-05-30T13:13:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages",
+  "abs_url": "https://arxiv.org/abs/2305.19015v1",
+  "pdf_url": "https://arxiv.org/pdf/2305.19015v1.pdf",
+  "html_url": "https://arxiv.org/abs/2305.19015v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:57:36Z",
+  "is_verified": "not_verified_yet"
+}

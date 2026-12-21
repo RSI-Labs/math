@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2312.08893v2",
+  "arxiv_id_base": "2312.08893",
+  "version": 2,
+  "title": "Solving Dense Linear Systems Faster Than via Preconditioning",
+  "authors": [
+    "Michał Dereziński",
+    "Jiaming Yang"
+  ],
+  "abstract": "We give a stochastic optimization algorithm that solves a dense $n\\times n$ real-valued linear system $Ax=b$, returning $\\tilde x$ such that $\\|A\\tilde x-b\\|\\leq ε\\|b\\|$ in time: $$\\tilde O((n^2+nk^{ω-1})\\log1/ε),$$ where $k$ is the number of singular values of $A$ larger than $O(1)$ times its smallest positive singular value, $ω< 2.372$ is the matrix multiplication exponent, and $\\tilde O$ hides a poly-logarithmic in $n$ factor. When $k=O(n^{1-θ})$ (namely, $A$ has a flat-tailed spectrum, e.g., due to noisy data or regularization), this improves on both the cost of solving the system directly, as well as on the cost of preconditioning an iterative method such as conjugate gradient. In particular, our algorithm has an $\\tilde O(n^2)$ runtime when $k=O(n^{0.729})$. We further adapt this result to sparse positive semidefinite matrices and least squares regression. Our main algorithm can be viewed as a randomized block coordinate descent method, where the key challenge is simultaneously ensuring good convergence and fast per-iteration time. In our analysis, we use theory of majorization for elementary symmetric polynomials to establish a sharp convergence guarantee when coordinate blocks are sampled using a determinantal point process. We then use a Markov chain coupling argument to show that similar convergence can be attained with a cheaper sampling scheme, and accelerate the block coordinate descent update via matrix sketching.",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "math.NA",
+    "math.OC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-12-14T12:53:34Z",
+  "updated": "2024-06-06T21:33:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "STOC 2024",
+  "abs_url": "https://arxiv.org/abs/2312.08893v2",
+  "pdf_url": "https://arxiv.org/pdf/2312.08893v2.pdf",
+  "html_url": "https://arxiv.org/abs/2312.08893v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:03:20Z",
+  "is_verified": "not_verified_yet"
+}

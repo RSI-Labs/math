@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.17840v3",
+  "arxiv_id_base": "2311.17840",
+  "version": 3,
+  "title": "Metric Embeddings Beyond Bi-Lipschitz Distortion via Sherali-Adams",
+  "authors": [
+    "Ainesh Bakshi",
+    "Vincent Cohen-Addad",
+    "Samuel B. Hopkins",
+    "Rajesh Jayaram",
+    "Silvio Lattanzi"
+  ],
+  "abstract": "Metric embeddings are a widely used method in algorithm design, where generally a ``complex'' metric is embedded into a simpler, lower-dimensional one. Historically, the theoretical computer science community has focused on bi-Lipschitz embeddings, which guarantee that every pairwise distance is approximately preserved. In contrast, alternative embedding objectives that are commonly used in practice avoid bi-Lipschitz distortion; yet these approaches have received comparatively less study in theory. In this paper, we focus on Multi-dimensional Scaling (MDS), where we are given a set of non-negative dissimilarities $\\{d_{i,j}\\}_{i,j\\in [n]}$ over $n$ points, and the goal is to find an embedding $\\{x_1,\\dots,x_n\\} \\subset R^k$ that minimizes $$\\textrm{OPT}=\\min_{x}\\mathbb{E}_{i,j\\in [n]}\\left(1-\\frac{\\|x_i - x_j\\|}{d_{i,j}}\\right)^2.$$ Despite its popularity, our theoretical understanding of MDS is extremely limited. Recently, Demaine et. al. (arXiv:2109.11505) gave the first approximation algorithm with provable guarantees for this objective, which achieves an embedding in constant dimensional Euclidean space with cost $\\textrm{OPT} +ε$ in $n^2\\cdot 2^{\\textrm{poly}(Δ/ε)}$ time, where $Δ$ is the aspect ratio of the input dissimilarities. For metrics that admit low-cost embeddings, $Δ$ scales polynomially in $n$. In this work, we give the first approximation algorithm for MDS with quasi-polynomial dependency on $Δ$: for constant dimensional Euclidean space, we achieve a solution with cost $O(\\log Δ)\\cdot \\textrm{OPT}^{Ω(1)}+ε$ in time $n^{O(1)} \\cdot 2^{\\text{poly}((\\log(Δ)/ε))}$. Our algorithms are based on a novel geometry-aware analysis of a conditional rounding of the Sherali-Adams LP Hierarchy, allowing us to avoid exponential dependency on the aspect ratio, which would typically result from this rounding.",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-11-29T17:42:05Z",
+  "updated": "2025-05-15T19:04:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "COLT 2025",
+  "abs_url": "https://arxiv.org/abs/2311.17840v3",
+  "pdf_url": "https://arxiv.org/pdf/2311.17840v3.pdf",
+  "html_url": "https://arxiv.org/abs/2311.17840v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:02:55Z",
+  "is_verified": "not_verified_yet"
+}

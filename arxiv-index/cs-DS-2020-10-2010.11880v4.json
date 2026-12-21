@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2010.11880v4",
+  "arxiv_id_base": "2010.11880",
+  "version": 4,
+  "title": "Fast Approximate CoSimRanks via Random Projections",
+  "authors": [
+    "Renchi Yang",
+    "Xiaokui Xiao"
+  ],
+  "abstract": "Given a graph $G$ with $n$ nodes and two nodes $u,v\\in G$, the {\\em CoSimRank} value $s(u,v)$ quantifies the similarity between $u$ and $v$ based on graph topology. Compared to SimRank, CoSimRank is shown to be more accurate and effective in many real-world applications, including synonym expansion, lexicon extraction, and entity relatedness in knowledge graphs. The computation of all pairwise CoSimRanks in $G$ is highly expensive and challenging. Existing solutions all focus on devising approximate algorithms for the computation of all pairwise CoSimRanks. To attain a desired absolute accuracy guarantee $ε$, the state-of-the-art approximate algorithm for computing all pairwise CoSimRanks requires $O(n^3\\log_2(\\ln(\\frac{1}ε)))$ time, which is prohibitively expensive even though $ε$ is large. In this paper, we propose \\rsim, a fast randomized algorithm for computing all pairwise CoSimRank values. The basic idea of \\rsim is to approximate the $n\\times n$ matrix multiplications in CoSimRank computation via random projection. Theoretically, \\rsim runs in $O(\\frac{n^2\\ln(n)}{ε^2}\\ln(\\frac{1}ε))$ time and meanwhile ensures an absolute error of at most $ε$ in each CoSimRank value in $G$ with a high probability. Extensive experiments using six real graphs demonstrate that \\rsim is more than orders of magnitude faster than the state of the art. In particular, on a million-edge Twitter graph, \\rsim answers the $ε$-approximate ($ε=0.1$) all pairwise CoSimRank query within 4 hours, using a single commodity server, while existing solutions fail to terminate within a day.",
+  "categories": [
+    "cs.SI",
+    "cs.DS"
+  ],
+  "primary_category": "cs.SI",
+  "published": "2020-10-22T17:17:28Z",
+  "updated": "2024-02-20T01:00:52Z",
+  "doi": "10.1007/978-3-030-90888-1_34",
+  "journal_ref": null,
+  "comments": "full version of the paper titled \"Fast Approximate All Pairwise CoSimRanks via Random Projection\" published at WISE 2021",
+  "abs_url": "https://arxiv.org/abs/2010.11880v4",
+  "pdf_url": "https://arxiv.org/pdf/2010.11880v4.pdf",
+  "html_url": "https://arxiv.org/abs/2010.11880v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:34:07Z",
+  "is_verified": "not_verified_yet"
+}

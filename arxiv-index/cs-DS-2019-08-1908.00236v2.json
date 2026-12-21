@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1908.00236v2",
+  "arxiv_id_base": "1908.00236",
+  "version": 2,
+  "title": "Distributed Data Summarization in Well-Connected Networks",
+  "authors": [
+    "Hsin-Hao Su",
+    "Hoa T. Vu"
+  ],
+  "abstract": "We study distributed algorithms for some fundamental problems in data summarization. Given a communication graph $G$ of $n$ nodes each of which may hold a value initially, we focus on computing $\\sum_{i=1}^N g(f_i)$, where $f_i$ is the number of occurrences of value $i$ and $g$ is some fixed function. This includes important statistics such as the number of distinct elements, frequency moments, and the empirical entropy of the data. In the CONGEST model, a simple adaptation from streaming lower bounds shows that it requires $\\tildeΩ(D+ n)$ rounds, where $D$ is the diameter of the graph, to compute some of these statistics exactly. However, these lower bounds do not hold for graphs that are well-connected. We give an algorithm that computes $\\sum_{i=1}^{N} g(f_i)$ exactly in $τ_G \\cdot 2^{O(\\sqrt{\\log n})}$ rounds where $τ_G$ is the mixing time of $G$. This also has applications in computing the top $k$ most frequent elements. We demonstrate that there is a high similarity between the GOSSIP model and the CONGEST model in well-connected graphs. In particular, we show that each round of the GOSSIP model can be simulated almost-perfectly in $\\tilde{O}(τ_G $ rounds of the CONGEST model. To this end, we develop a new algorithm for the GOSSIP model that $1\\pm ε$ approximates the $p$-th frequency moment $F_p = \\sum_{i=1}^N f_i^p$ in $\\tilde{O}(ε^{-2} n^{1-k/p})$ rounds, for $p \\geq2$, when the number of distinct elements $F_0$ is at most $O\\left(n^{1/(k-1)}\\right)$. This result can be translated back to the CONGEST model with a factor $\\tilde{O}(τ_G)$ blow-up in the number of rounds.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-08-01T07:05:02Z",
+  "updated": "2019-08-06T17:30:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Conference version to appear at DISC 2019",
+  "abs_url": "https://arxiv.org/abs/1908.00236v2",
+  "pdf_url": "https://arxiv.org/pdf/1908.00236v2.pdf",
+  "html_url": "https://arxiv.org/abs/1908.00236v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:22:03Z",
+  "is_verified": "not_verified_yet"
+}

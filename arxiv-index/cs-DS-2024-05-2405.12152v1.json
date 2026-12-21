@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.12152v1",
+  "arxiv_id_base": "2405.12152",
+  "version": 1,
+  "title": "A Nearly Quadratic Improvement for Memory Reallocation",
+  "authors": [
+    "Martin Farach-Colton",
+    "William Kuszmaul",
+    "Nathan Sheffield",
+    "Alek Westover"
+  ],
+  "abstract": "In the Memory Reallocation Problem a set of items of various sizes must be dynamically assigned to non-overlapping contiguous chunks of memory. It is guaranteed that the sum of the sizes of all items present at any time is at most a $(1-\\varepsilon)$-fraction of the total size of memory (i.e., the load-factor is at most $1-\\varepsilon$). The allocator receives insert and delete requests online, and can re-arrange existing items to handle the requests, but at a reallocation cost defined to be the sum of the sizes of items moved divided by the size of the item being inserted/deleted. The folklore algorithm for Memory Reallocation achieves a cost of $O(\\varepsilon^{-1})$ per update. In recent work at FOCS'23, Kuszmaul showed that, in the special case where each item is promised to be smaller than an $\\varepsilon^4$-fraction of memory, it is possible to achieve expected update cost $O(\\log\\varepsilon^{-1})$. Kuszmaul conjectures, however, that for larger items the folklore algorithm is optimal. In this work we disprove Kuszmaul's conjecture, giving an allocator that achieves expected update cost $O(\\varepsilon^{-1/2} \\operatorname*{polylog} \\varepsilon^{-1})$ on any input sequence. We also give the first non-trivial lower bound for the Memory Reallocation Problem: we demonstrate an input sequence on which any resizable allocator (even offline) must incur amortized update cost at least $Ω(\\log\\varepsilon^{-1})$. Finally, we analyze the Memory Reallocation Problem on a stochastic sequence of inserts and deletes, with random sizes in $[δ, 2 δ]$ for some $δ$. We show that, in this simplified setting, it is possible to achieve $O(\\log\\varepsilon^{-1})$ expected update cost, even in the ``large item'' parameter regime ($δ> \\varepsilon^4$).",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-05-20T16:27:25Z",
+  "updated": "2024-05-20T16:27:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "In Proceedings of the 36th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA'24)",
+  "abs_url": "https://arxiv.org/abs/2405.12152v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.12152v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.12152v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:07:04Z",
+  "is_verified": "not_verified_yet"
+}

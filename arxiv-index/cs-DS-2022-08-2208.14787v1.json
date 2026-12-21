@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2208.14787v1",
+  "arxiv_id_base": "2208.14787",
+  "version": 1,
+  "title": "Computing all-vs-all MEMs in run-length encoded collections of HiFi reads",
+  "authors": [
+    "Diego Díaz-Domínguez",
+    "Simon J. Puglisi",
+    "Leena Salmela"
+  ],
+  "abstract": "We describe an algorithm to find maximal exact matches (MEMs) among HiFi reads with homopolymer errors. The main novelty in our work is that we resort to run-length compression to help deal with errors. Our method receives as input a run-length-encoded string collection containing the HiFi reads along with their reverse complements. Subsequently, it splits the encoding into two arrays, one storing the sequence of symbols for equal-symbol runs and another storing the run lengths. The purpose of the split is to get the BWT of the run symbols and reorder their lengths accordingly. We show that this special BWT, as it encodes the HiFi reads and their reverse complements, supports bi-directional queries for the HiFi reads. Then, we propose a variation of the MEM algorithm of Belazzougui et al. (2013) that exploits the run-length encoding and the implicit bi-directional property of our BWT to compute approximate MEMs. Concretely, if the algorithm finds that two substrings, $a_1 \\ldots a_p$ and $b_1 \\ldots b_p$, have a MEM, then it reports the MEM only if their corresponding length sequences, $\\ell^{a}_1 \\ldots \\ell^{a}_p$ and $\\ell^{b}_1 \\ldots \\ell^{b}_p$, do not differ beyond an input threshold. We use a simple metric to calculate the similarity of the length sequences that we call the {\\em run-length excess}. Our technique facilitates the detection of MEMs with homopolymer errors as it does not require dynamic programming to find approximate matches where the only edits are the lengths of the equal-symbol runs. Finally, we present a method that relies on a geometric data structure to report the text occurrences of the MEMs detected by our algorithm.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-08-31T11:52:58Z",
+  "updated": "2022-08-31T11:52:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted in SPIRE'22",
+  "abs_url": "https://arxiv.org/abs/2208.14787v1",
+  "pdf_url": "https://arxiv.org/pdf/2208.14787v1.pdf",
+  "html_url": "https://arxiv.org/abs/2208.14787v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:50:52Z",
+  "is_verified": "not_verified_yet"
+}

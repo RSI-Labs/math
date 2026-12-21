@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1206.2523v3",
+  "arxiv_id_base": "1206.2523",
+  "version": 3,
+  "title": "Binary Jumbled String Matching for Highly Run-Length Compressible Texts",
+  "authors": [
+    "Golnaz Badkobeh",
+    "Gabriele Fici",
+    "Steve Kroon",
+    "Zsuzsanna Lipták"
+  ],
+  "abstract": "The Binary Jumbled String Matching problem is defined as: Given a string $s$ over $\\{a,b\\}$ of length $n$ and a query $(x,y)$, with $x,y$ non-negative integers, decide whether $s$ has a substring $t$ with exactly $x$ $a$'s and $y$ $b$'s. Previous solutions created an index of size O(n) in a pre-processing step, which was then used to answer queries in constant time. The fastest algorithms for construction of this index have running time $O(n^2/\\log n)$ [Burcsi et al., FUN 2010; Moosa and Rahman, IPL 2010], or $O(n^2/\\log^2 n)$ in the word-RAM model [Moosa and Rahman, JDA 2012]. We propose an index constructed directly from the run-length encoding of $s$. The construction time of our index is $O(n+ρ^2\\log ρ)$, where O(n) is the time for computing the run-length encoding of $s$ and $ρ$ is the length of this encoding---this is no worse than previous solutions if $ρ= O(n/\\log n)$ and better if $ρ= o(n/\\log n)$. Our index $L$ can be queried in $O(\\log ρ)$ time. While $|L|= O(\\min(n, ρ^{2}))$ in the worst case, preliminary investigations have indicated that $|L|$ may often be close to $ρ$. Furthermore, the algorithm for constructing the index is conceptually simple and easy to implement. In an attempt to shed light on the structure and size of our index, we characterize it in terms of the prefix normal forms of $s$ introduced in [Fici and Lipták, DLT 2011].",
+  "categories": [
+    "cs.DS",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2012-06-12T13:33:32Z",
+  "updated": "2013-05-31T17:32:12Z",
+  "doi": "10.1016/j.ipl.2013.05.007",
+  "journal_ref": "Information Processing Letters, 113: 604-608 (2013)",
+  "comments": "v2: only small cosmetic changes; v3: new title, weakened conjectures on size of Corner Index (we no longer conjecture it to be always linear in size of RLE); removed experimental part on random strings (these are valid but limited in their predictive power w.r.t. general strings); v3 published in IPL",
+  "abs_url": "https://arxiv.org/abs/1206.2523v3",
+  "pdf_url": "https://arxiv.org/pdf/1206.2523v3.pdf",
+  "html_url": "https://arxiv.org/abs/1206.2523v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:36:22Z",
+  "is_verified": "not_verified_yet"
+}

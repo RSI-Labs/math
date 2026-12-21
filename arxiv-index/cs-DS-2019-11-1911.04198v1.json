@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1911.04198v1",
+  "arxiv_id_base": "1911.04198",
+  "version": 1,
+  "title": "GraCT: A Grammar-based Compressed Index for Trajectory Data",
+  "authors": [
+    "Nieves R. Brisaboa",
+    "Adrián Gómez-Brandón",
+    "Gonzalo Navarro",
+    "José R. Paramá"
+  ],
+  "abstract": "We introduce a compressed data structure for the storage of free trajectories of moving objects (such as ships and planes) that efficiently supports various spatio-temporal queries. Our structure, dubbed GraCT, stores the absolute positions of all the objects at regular time intervals (snapshots) using a $k^2$-tree, which is a space- and time-efficient version of a region quadtree. Positions between snapshots are represented as logs of relative movements and compressed using Re-Pair, a grammar-based compressor. The nonterminals of this grammar are enhanced with MBR information to enable fast queries. The GraCT structure of a dataset occupies less than the raw data compressed with a powerful traditional compressor such as p7zip. Further, instead of requiring full decompression to access the data like a traditional compressor, GraCT supports direct access to object trajectories or to their position at specific time instants, as well as spatial range and nearest-neighbor queries on time instants and/or time intervals. Compared to traditional methods for storing and indexing spatio-temporal data, GraCT requires two orders of magnitude less space, and is competitive in query times. In particular, thanks to its compressed representation, the GraCT structure may reside in main memory in situations where any classical uncompressed index must resort to disk, thereby being one or two orders of magnitude faster.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-11-11T11:54:20Z",
+  "updated": "2019-11-11T11:54:20Z",
+  "doi": "10.1016/j.ins.2019.01.035",
+  "journal_ref": "Information Sciences, 2019, vol. 483, p. 106-135",
+  "comments": "This research has received funding from the European Union's Horizon 2020 research and innovation programme under the Marie Skłodowska-Curie Actions H2020-MSCA-RISE-2015 BIRDS GA No. 690941",
+  "abs_url": "https://arxiv.org/abs/1911.04198v1",
+  "pdf_url": "https://arxiv.org/pdf/1911.04198v1.pdf",
+  "html_url": "https://arxiv.org/abs/1911.04198v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:24:40Z",
+  "is_verified": "not_verified_yet"
+}

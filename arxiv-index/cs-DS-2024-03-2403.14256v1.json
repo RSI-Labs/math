@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.14256v1",
+  "arxiv_id_base": "2403.14256",
+  "version": 1,
+  "title": "Space-Efficient Indexes for Uncertain Strings",
+  "authors": [
+    "Esteban Gabory",
+    "Chang Liu",
+    "Grigorios Loukides",
+    "Solon P. Pissis",
+    "Wiktor Zuba"
+  ],
+  "abstract": "Strings in the real world are often encoded with some level of uncertainty. In the character-level uncertainty model, an uncertain string $X$ of length $n$ on an alphabet $Σ$ is a sequence of $n$ probability distributions over $Σ$. Given an uncertain string $X$ and a weight threshold $\\frac{1}{z}\\in(0,1]$, we say that pattern $P$ occurs in $X$ at position $i$, if the product of probabilities of the letters of $P$ at positions $i,\\ldots,i+|P|-1$ is at least $\\frac{1}{z}$. While indexing standard strings for online pattern searches can be performed in linear time and space, indexing uncertain strings is much more challenging. Specifically, the state-of-the-art index for uncertain strings has $\\mathcal{O}(nz)$ size, requires $\\mathcal{O}(nz)$ time and $\\mathcal{O}(nz)$ space to be constructed, and answers pattern matching queries in the optimal $\\mathcal{O}(m+|\\text{Occ}|)$ time, where $m$ is the length of $P$ and $|\\text{Occ}|$ is the total number of occurrences of $P$ in $X$. For large $n$ and (moderate) $z$ values, this index is completely impractical to construct, which outweighs the benefit of the supported optimal pattern matching queries. We were thus motivated to design a space-efficient index at the expense of slower yet competitive pattern matching queries. We propose an index of $\\mathcal{O}(\\frac{nz}{\\ell}\\log z)$ expected size, which can be constructed using $\\mathcal{O}(\\frac{nz}{\\ell}\\log z)$ expected space, and supports very fast pattern matching queries in expectation, for patterns of length $m\\geq \\ell$. We have implemented and evaluated several versions of our index. The best-performing version of our index is up to two orders of magnitude smaller than the state of the art in terms of both index size and construction space, while offering faster or very competitive query and construction times.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-03-21T09:29:18Z",
+  "updated": "2024-03-21T09:29:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to ICDE 2024. Abstract abridged to satisfy arXiv requirements",
+  "abs_url": "https://arxiv.org/abs/2403.14256v1",
+  "pdf_url": "https://arxiv.org/pdf/2403.14256v1.pdf",
+  "html_url": "https://arxiv.org/abs/2403.14256v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:05:32Z",
+  "is_verified": "not_verified_yet"
+}

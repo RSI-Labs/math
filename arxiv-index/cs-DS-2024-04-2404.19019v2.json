@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.19019v2",
+  "arxiv_id_base": "2404.19019",
+  "version": 2,
+  "title": "Optimal Parallel Algorithms for Dendrogram Computation and Single-Linkage Clustering",
+  "authors": [
+    "Laxman Dhulipala",
+    "Xiaojun Dong",
+    "Kishen N Gowda",
+    "Yan Gu"
+  ],
+  "abstract": "Computing a Single-Linkage Dendrogram (SLD) is a key step in the classic single-linkage hierarchical clustering algorithm. Given an input edge-weighted tree $T$, the SLD of $T$ is a binary dendrogram that summarizes the $n-1$ clusterings obtained by contracting the edges of $T$ in order of weight. Existing algorithms for computing the SLD all require $Ω(n\\log n)$ work where $n = |T|$. Furthermore, to the best of our knowledge no prior work provides a parallel algorithm obtaining non-trivial speedup for this problem. In this paper, we design faster parallel algorithms for computing SLDs both in theory and in practice based on new structural results about SLDs. In particular, we obtain a deterministic output-sensitive parallel algorithm based on parallel tree contraction that requires $O(n \\log h)$ work and $O(\\log^2 n \\log^2 h)$ depth, where $h$ is the height of the output SLD. We also give a deterministic bottom-up algorithm for the problem inspired by the nearest-neighbor chain algorithm for hierarchical agglomerative clustering, and show that it achieves $O(n\\log h)$ work and $O(h \\log n)$ depth. Our results are based on a novel divide-and-conquer framework for building SLDs, inspired by divide-and-conquer algorithms for Cartesian trees. Our new algorithms can quickly compute the SLD on billion-scale trees, and obtain up to 150x speedup over the highly-efficient Union-Find algorithm typically used to compute SLDs in practice.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-04-29T18:04:23Z",
+  "updated": "2024-05-12T16:56:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear at SPAA 2024",
+  "abs_url": "https://arxiv.org/abs/2404.19019v2",
+  "pdf_url": "https://arxiv.org/pdf/2404.19019v2.pdf",
+  "html_url": "https://arxiv.org/abs/2404.19019v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:06:41Z",
+  "is_verified": "not_verified_yet"
+}

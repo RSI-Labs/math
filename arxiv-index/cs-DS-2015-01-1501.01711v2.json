@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1501.01711v2",
+  "arxiv_id_base": "1501.01711",
+  "version": 2,
+  "title": "Frequent Directions : Simple and Deterministic Matrix Sketching",
+  "authors": [
+    "Mina Ghashami",
+    "Edo Liberty",
+    "Jeff M. Phillips",
+    "David P. Woodruff"
+  ],
+  "abstract": "We describe a new algorithm called Frequent Directions for deterministic matrix sketching in the row-updates model. The algorithm is presented an arbitrary input matrix $A \\in R^{n \\times d}$ one row at a time. It performed $O(d \\times \\ell)$ operations per row and maintains a sketch matrix $B \\in R^{\\ell \\times d}$ such that for any $k < \\ell$ $\\|A^TA - B^TB \\|_2 \\leq \\|A - A_k\\|_F^2 / (\\ell-k)$ and $\\|A - π_{B_k}(A)\\|_F^2 \\leq \\big(1 + \\frac{k}{\\ell-k}\\big) \\|A-A_k\\|_F^2 $ . Here, $A_k$ stands for the minimizer of $\\|A - A_k\\|_F$ over all rank $k$ matrices (similarly $B_k$) and $π_{B_k}(A)$ is the rank $k$ matrix resulting from projecting $A$ on the row span of $B_k$. We show both of these bounds are the best possible for the space allowed. The summary is mergeable, and hence trivially parallelizable. Moreover, Frequent Directions outperforms exemplar implementations of existing streaming algorithms in the space-error tradeoff.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2015-01-08T02:32:32Z",
+  "updated": "2015-04-21T16:17:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages , This paper contains Frequent Directions algorithm (see arXiv:1206.0594) and relative error bound on it (see arXiv:1307.7454)",
+  "abs_url": "https://arxiv.org/abs/1501.01711v2",
+  "pdf_url": "https://arxiv.org/pdf/1501.01711v2.pdf",
+  "html_url": "https://arxiv.org/abs/1501.01711v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:49:08Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "cs/0206009v2",
+  "arxiv_id_base": "cs/0206009",
+  "version": 2,
+  "title": "Implementation and complexity of the watershed-from-markers algorithm computed as a minimal cost forest",
+  "authors": [
+    "Petr Felkel",
+    "Mario Bruckwschwaiger",
+    "Rainer Wegenkittl"
+  ],
+  "abstract": "The watershed algorithm belongs to classical algorithms in mathematical morphology. Lotufo et al. published a principle of the watershed computation by means of an Image Foresting Transform (IFT), which computes a shortest path forest from given markers. The algorithm itself was described for a 2D case (image) without a detailed discussion of its computation and memory demands for real datasets. As IFT cleverly solves the problem of plateaus and as it gives precise results when thin objects have to be segmented, it is obvious to use this algorithm for 3D datasets taking in mind the minimizing of a higher memory consumption for the 3D case without loosing low asymptotical time complexity of O(m+C) (and also the real computation speed). The main goal of this paper is an implementation of the IFT algorithm with a priority queue with buckets and careful tuning of this implementation to reach as minimal memory consumption as possible. The paper presents five possible modifications and methods of implementation of the IFT algorithm. All presented implementations keep the time complexity of the standard priority queue with buckets but the best one minimizes the costly memory allocation and needs only 19-45% of memory for typical 3D medical imaging datasets. Memory saving was reached by an IFT algorithm simplification, which stores more elements in temporary structures but these elements are simpler and thus need less memory. The best presented modification allows segmentation of large 3D medical datasets (up to 512x512x680 voxels) with 12-or 16-bits per voxel on currently available PC based workstations.",
+  "categories": [
+    "cs.DS",
+    "cs.CG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2002-06-04T13:08:24Z",
+  "updated": "2002-06-06T09:02:21Z",
+  "doi": "10.1111/1467-8659.00495",
+  "journal_ref": "Computer Graphics Forum, Vol 20, No 3, 2001, Conference Issue, pages C-26 - C-35, ISSN 0167-7075",
+  "comments": "v1: 10 pages, 6 figures, 7 tables EUROGRAPHICS conference, Manchester, UK, 2001. v2: 12 pages, reformated for letter, corrected IFT to \"Image Foresting Tranform\"",
+  "abs_url": "https://arxiv.org/abs/cs/0206009v2",
+  "pdf_url": "https://arxiv.org/pdf/cs/0206009v2.pdf",
+  "html_url": "https://arxiv.org/abs/cs/0206009v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:21:50Z",
+  "is_verified": "not_verified_yet"
+}

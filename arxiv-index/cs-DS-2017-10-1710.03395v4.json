@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1710.03395v4",
+  "arxiv_id_base": "1710.03395",
+  "version": 4,
+  "title": "Efficient Dynamic Dictionary Matching with DAWGs and AC-automata",
+  "authors": [
+    "Diptarama Hendrian",
+    "Shunsuke Inenaga",
+    "Ryo Yoshinaka",
+    "Ayumi Shinohara"
+  ],
+  "abstract": "The dictionary matching is a task to find all occurrences of patterns in a set $D$ (called a dictionary) on a text $T$. The Aho-Corasick-automaton (AC-automaton) is a data structure which enables us to solve the dictionary matching problem in $O(d\\logσ)$ preprocessing time and $O(n\\logσ+occ)$ matching time, where $d$ is the total length of the patterns in $D$, $n$ is the length of the text, $σ$ is the alphabet size, and $occ$ is the total number of occurrences of all the patterns in the text. The dynamic dictionary matching is a variant where patterns may dynamically be inserted into and deleted from $D$. This problem is called semi-dynamic dictionary matching if only insertions are allowed. In this paper, we propose two efficient algorithms. For a pattern of length $m$, our first algorithm supports insertions in $O(m\\logσ+\\log d/\\log\\log d)$ time and pattern matching in $O(n\\logσ+occ)$ time for the semi-dynamic setting and supports both insertions and deletions in $O(σm+\\log d/\\log\\log d)$ time and pattern matching in $O(n(\\log d/\\log\\log d+\\logσ)+occ(\\log d/\\log\\log d))$ time for the dynamic setting by some modifications. This algorithm is based on the directed acyclic word graph. Our second algorithm, which is based on the AC-automaton, supports insertions in $O(m\\log σ+u_f+u_o)$ time for the semi-dynamic setting and supports both insertions and deletions in $O(σm+u_f+u_o)$ time for the dynamic setting, where $u_f$ and $u_o$ respectively denote the numbers of states in which the failure function and the output function need to be updated. This algorithm performs pattern matching in $O(n\\logσ+occ)$ time for both settings. Our algorithm achieves optimal update time for AC-automaton based methods over constant-size alphabets, since any algorithm which explicitly maintains the AC-automaton requires $Ω(m+u_f+u_o)$ update time.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2017-10-10T03:56:33Z",
+  "updated": "2019-02-21T03:29:53Z",
+  "doi": "10.1016/j.tcs.2018.04.016",
+  "journal_ref": null,
+  "comments": "20 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/1710.03395v4",
+  "pdf_url": "https://arxiv.org/pdf/1710.03395v4.pdf",
+  "html_url": "https://arxiv.org/abs/1710.03395v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:07:38Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2406.06821v1",
+  "arxiv_id_base": "2406.06821",
+  "version": 1,
+  "title": "Streaming Algorithms with Few State Changes",
+  "authors": [
+    "Rajesh Jayaram",
+    "David P. Woodruff",
+    "Samson Zhou"
+  ],
+  "abstract": "In this paper, we study streaming algorithms that minimize the number of changes made to their internal state (i.e., memory contents). While the design of streaming algorithms typically focuses on minimizing space and update time, these metrics fail to capture the asymmetric costs, inherent in modern hardware and database systems, of reading versus writing to memory. In fact, most streaming algorithms write to their memory on every update, which is undesirable when writing is significantly more expensive than reading. This raises the question of whether streaming algorithms with small space and number of memory writes are possible. We first demonstrate that, for the fundamental $F_p$ moment estimation problem with $p\\ge 1$, any streaming algorithm that achieves a constant factor approximation must make $Ω(n^{1-1/p})$ internal state changes, regardless of how much space it uses. Perhaps surprisingly, we show that this lower bound can be matched by an algorithm that also has near-optimal space complexity. Specifically, we give a $(1+\\varepsilon)$-approximation algorithm for $F_p$ moment estimation that uses a near-optimal $\\widetilde{\\mathcal{O}}_\\varepsilon(n^{1-1/p})$ number of state changes, while simultaneously achieving near-optimal space, i.e., for $p\\in[1,2]$, our algorithm uses $\\text{poly}\\left(\\log n,\\frac{1}{\\varepsilon}\\right)$ bits of space, while for $p>2$, the algorithm uses $\\widetilde{\\mathcal{O}}_\\varepsilon(n^{1-2/p})$ space. We similarly design streaming algorithms that are simultaneously near-optimal in both space complexity and the number of state changes for the heavy-hitters problem, sparse support recovery, and entropy estimation. Our results demonstrate that an optimal number of state changes can be achieved without sacrificing space complexity.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-06-10T22:09:42Z",
+  "updated": "2024-06-10T22:09:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "PODS 2024",
+  "abs_url": "https://arxiv.org/abs/2406.06821v1",
+  "pdf_url": "https://arxiv.org/pdf/2406.06821v1.pdf",
+  "html_url": "https://arxiv.org/abs/2406.06821v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:07:51Z",
+  "is_verified": "not_verified_yet"
+}

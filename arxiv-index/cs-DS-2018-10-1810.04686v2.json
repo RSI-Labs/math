@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.04686v2",
+  "arxiv_id_base": "1810.04686",
+  "version": 2,
+  "title": "Quantum adiabatic optimization without heuristics",
+  "authors": [
+    "Michael Jarret",
+    "Brad Lackey",
+    "Aike Liu",
+    "Kianna Wan"
+  ],
+  "abstract": "Quantum adiabatic optimization (QAO) is performed using a time-dependent Hamiltonian $H(s)$ with spectral gap $γ(s)$. Assuming the existence of an oracle $Γ$ such that $γ_\\min = Θ\\left(\\min_sΓ(s)\\right)$, we provide an algorithm that reliably performs QAO in time $O\\left(γ_\\min^{-1}\\right)$ with $O\\left(\\log(γ_\\min^{-1})\\right)$ oracle queries, where $γ_\\min = \\min_s γ(s)$. Our strategy is not heuristic and does not require guessing time parameters or annealing paths. Rather, our algorithm naturally produces an annealing path such that $\\|dH/ds\\| \\approx γ(s)$ and chooses its own runtime to be as close as possible to optimal while promising convergence to the ground state. We then demonstrate the feasibility of this approach in practice by explicitly constructing a gap oracle $Γ$ for the problem of finding the minimum point $m = \\mathrm{argmin}_u W(u)$ of the cost function $W:\\mathcal{V}\\longrightarrow [0,1]$, restricting ourselves to computational basis measurements and driving Hamiltonian $H(0)=I - |\\mathcal{V}|^{-1}\\sum_{u,v \\in \\mathcal{V}}\\vert{u}\\rangle\\langle{v}\\vert$. Requiring only that $W$ have a constant lower bound on its spectral gap and upper bound $κ$ on its spectral ratio, our QAO algorithm returns $m$ with probability $(1-ε)(1-e^{-1/ε})$ in time $\\widetilde{\\mathcal{O}}(ε^{-1}[\\sqrt{|\\mathcal{V}|} + (κ-1)^{2/3}|\\mathcal{V}|^{2/3}])$. This achieves a quantum advantage for all $κ$, and recovers Grover scaling up to logarithmic factors when $κ\\approx 1$. We implement the algorithm as a subroutine in an optimization procedure that produces $m$ with exponentially small failure probability and expected runtime $\\widetilde{\\mathcal{O}}(ε^{-1}[\\sqrt{|\\mathcal{V}|} + (κ-1)^{2/3}|\\mathcal{V}|^{2/3}])$ even when $κ$ is not known beforehand.",
+  "categories": [
+    "quant-ph",
+    "cs.DS"
+  ],
+  "primary_category": "quant-ph",
+  "published": "2018-10-10T18:01:02Z",
+  "updated": "2019-04-18T17:54:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "41 pages, 1 figure",
+  "abs_url": "https://arxiv.org/abs/1810.04686v2",
+  "pdf_url": "https://arxiv.org/pdf/1810.04686v2.pdf",
+  "html_url": "https://arxiv.org/abs/1810.04686v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:15:16Z",
+  "is_verified": "not_verified_yet"
+}

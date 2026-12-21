@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2109.13142v2",
+  "arxiv_id_base": "2109.13142",
+  "version": 2,
+  "title": "Accelerating LSM-Tree with the Dentry Management of File System",
+  "authors": [
+    "Yanpeng Hu",
+    "Chundong Wang"
+  ],
+  "abstract": "The log-structured merge tree (LSM-tree) gains wide popularity in building key-value (KV) stores. It employs logs to back up arriving KV pairs and maintains a few on-disk levels with exponentially increasing capacity limits, resembling a tiered tree-like structure. A level comprises SST files, each of which holds a sequence of sorted KV pairs. From time to time, LSM-tree redeploys KV pairs from a full level to the lower level by compaction, which merge-sorts and moves KV pairs among SST files, thereby incurring substantial disk I/Os. In this paper, we revisit the design of LSM-tree and find that organizing multiple KV pairs in an SST file entails the heavyweight redeployment of actual KV pairs in a compaction. Accordingly we revolutionize the organization of KV pairs by transforming an SST file of KV pairs to an SST directory, in which each KV pair makes into an independent KV file with the key and value as filename and main file contents, respectively. Moving KV pairs in a compaction converts to transferring directory entries (dentrys), which causes concretely fewer disk I/Os. This is the essence of our design named DeLSM. We build a prototype of DeLSM on LevelDB and evaluation results show that it significantly outperforms the state-of-the-art LSM-tree variants in different dimensions.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-09-27T15:57:24Z",
+  "updated": "2021-09-28T06:44:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages",
+  "abs_url": "https://arxiv.org/abs/2109.13142v2",
+  "pdf_url": "https://arxiv.org/pdf/2109.13142v2.pdf",
+  "html_url": "https://arxiv.org/abs/2109.13142v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:42:28Z",
+  "is_verified": "not_verified_yet"
+}

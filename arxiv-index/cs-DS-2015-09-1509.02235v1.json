@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1509.02235v1",
+  "arxiv_id_base": "1509.02235",
+  "version": 1,
+  "title": "Per-bucket concurrent rehashing algorithms",
+  "authors": [
+    "Anton Malakhov"
+  ],
+  "abstract": "This paper describes a generic algorithm for concurrent resizing and on-demand per-bucket rehashing for an extensible hash table. In contrast to known lock-based hash table algorithms, the proposed algorithm separates the resizing and rehashing stages so that they neither invalidate existing buckets nor block any concurrent operations. Instead, the rehashing work is deferred and split across subsequent operations with the table. The rehashing operation uses bucket-level synchronization only and therefore allows a race condition between lookup and moving operations running in different threads. Instead of using explicit synchronization, the algorithm detects the race condition and restarts the lookup operation. In comparison with other lock-based algorithms, the proposed algorithm reduces high-level synchronization on the hot path, improving performance, concurrency, and scalability of the table. The response time of the operations is also more predictable. The algorithm is compatible with cache friendly data layouts for buckets and does not depend on any memory reclamation techniques thus potentially achieving additional performance gain with corresponding implementations.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2015-09-08T00:59:04Z",
+  "updated": "2015-09-08T00:59:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The author is one of core developers of Intel Threading Building Blocks (TBB) and the algorithm discussed in the paper is implemented as tbb::concurrent_hash_map since TBB version 2.2. The paper compares it with tbb::concurrent_hash_map implementation available in TBB 2.1. This paper was written in 2011 for the last of 3 attempts to be accepted for a conference (PPoPP10, PPoPP11, and SPAA11)",
+  "abs_url": "https://arxiv.org/abs/1509.02235v1",
+  "pdf_url": "https://arxiv.org/pdf/1509.02235v1.pdf",
+  "html_url": "https://arxiv.org/abs/1509.02235v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:53:07Z",
+  "is_verified": "not_verified_yet"
+}

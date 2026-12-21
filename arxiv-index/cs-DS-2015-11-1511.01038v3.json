@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1511.01038v3",
+  "arxiv_id_base": "1511.01038",
+  "version": 3,
+  "title": "Efficient Algorithms with Asymmetric Read and Write Costs",
+  "authors": [
+    "Guy E. Blelloch",
+    "Jeremy T. Fineman",
+    "Phillip B. Gibbons",
+    "Yan Gu",
+    "Julian Shun"
+  ],
+  "abstract": "In several emerging technologies for computer memory (main memory), the cost of reading is significantly cheaper than the cost of writing. Such asymmetry in memory costs poses a fundamentally different model from the RAM for algorithm design. In this paper we study lower and upper bounds for various problems under such asymmetric read and write costs. We consider both the case in which all but $O(1)$ memory has asymmetric cost, and the case of a small cache of symmetric memory. We model both cases using the $(M,ω)$-ARAM, in which there is a small (symmetric) memory of size $M$ and a large unbounded (asymmetric) memory, both random access, and where reading from the large memory has unit cost, but writing has cost $ω\\gg 1$. For FFT and sorting networks we show a lower bound cost of $Ω(ωn\\log_{ωM} n)$, which indicates that it is not possible to achieve asymptotic improvements with cheaper reads when $ω$ is bounded by a polynomial in $M$. Also, there is an asymptotic gap (of $\\min(ω,\\log n)/\\log(ωM)$) between the cost of sorting networks and comparison sorting in the model. This contrasts with the RAM, and most other models. We also show a lower bound for computations on an $n\\times n$ diamond DAG of $Ω(ωn^2/M)$ cost, which indicates no asymptotic improvement is achievable with fast reads. However, we show that for the edit distance problem (and related problems), which would seem to be a diamond DAG, there exists an algorithm with only $O(ωn^2/(M\\min(ω^{1/3},M^{1/2})))$ cost. To achieve this we make use of a \"path sketch\" technique that is forbidden in a strict DAG computation. Finally, we show several interesting upper bounds for shortest path problems, minimum spanning trees, and other problems. A common theme in many of the upper bounds is to have redundant computation to tradeoff between reads and writes.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2015-11-03T19:18:55Z",
+  "updated": "2016-08-28T17:41:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1511.01038v3",
+  "pdf_url": "https://arxiv.org/pdf/1511.01038v3.pdf",
+  "html_url": "https://arxiv.org/abs/1511.01038v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:54:00Z",
+  "is_verified": "not_verified_yet"
+}

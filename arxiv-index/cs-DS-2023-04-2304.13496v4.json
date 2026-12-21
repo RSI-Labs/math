@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2304.13496v4",
+  "arxiv_id_base": "2304.13496",
+  "version": 4,
+  "title": "An Improved Modular Addition Checksum Algorithm",
+  "authors": [
+    "Philip Koopman"
+  ],
+  "abstract": "This paper introduces a checksum algorithm that provides a new point in the performance/complexity/effectiveness checksum tradeoff space. It has better fault detection properties than single-sum and dual-sum modular addition checksums. It is also simpler to compute efficiently than a cyclic redundancy check (CRC) due to exploiting commonly available hardware and programming language support for unsigned integer division. The key idea is to compute a single running sum, but introduce a left shift by the size (in bits) of the modulus before performing the modular reduction after each addition step. This approach provides a Hamming Distance of 3 for longer data word lengths than dual-sum approaches such as the Fletcher checksum. Moreover, it provides this capability using a single running sum that is only twice the size of the final computed check value, while providing fault detection capabilities even better than large-block variants of dual-sum approaches that require larger division operations. A variant that includes a parity bit achieves Hamming Distance 4 for the same size check value, approximating the fault detection capabilities of a good CRC for about half the data word length attainable by such a CRC.",
+  "categories": [
+    "cs.DS",
+    "cs.NI"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-04-26T12:43:49Z",
+  "updated": "2024-03-29T14:22:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 6 figures, example C source code",
+  "abs_url": "https://arxiv.org/abs/2304.13496v4",
+  "pdf_url": "https://arxiv.org/pdf/2304.13496v4.pdf",
+  "html_url": "https://arxiv.org/abs/2304.13496v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:56:43Z",
+  "is_verified": "not_verified_yet"
+}

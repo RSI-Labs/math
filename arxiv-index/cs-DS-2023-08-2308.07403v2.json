@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2308.07403v2",
+  "arxiv_id_base": "2308.07403",
+  "version": 2,
+  "title": "A fast algorithm for All-Pairs-Shortest-Paths suitable for neural networks",
+  "authors": [
+    "Zeyu Jing",
+    "Markus Meister"
+  ],
+  "abstract": "Given a directed graph of nodes and edges connecting them, a common problem is to find the shortest path between any two nodes. Here we show that the shortest path distances can be found by a simple matrix inversion: If the edges are given by the adjacency matrix $A_{ij}$ then with a suitably small value of $γ$ the shortest path distances are $$ D_{ij} = \\operatorname{ceil} \\left( \\log_γ {\\left[ {\\left({\\mathbf{I}}-γ{\\mathbf{A}}\\right)^{-1}} \\right]}_{ij} \\right)$$ We derive several graph-theoretic bounds on the value of $γ$, and explore its useful range with numerics on different graph types. Even when the distance function is not globally accurate across the entire graph, it still works locally to instruct pursuit of the shortest path. In this mode, it also extends to weighted graphs with positive edge weights. For a wide range of dense graphs this distance function is computationally faster than the best available alternative. Finally we show that this method leads naturally to a neural network solution of the all-pairs-shortest-path problem.",
+  "categories": [
+    "cs.DS",
+    "q-bio.NC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-08-06T05:43:24Z",
+  "updated": "2024-07-24T02:27:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 4 figures, see also https://github.com/markusmeister/APSP",
+  "abs_url": "https://arxiv.org/abs/2308.07403v2",
+  "pdf_url": "https://arxiv.org/pdf/2308.07403v2.pdf",
+  "html_url": "https://arxiv.org/abs/2308.07403v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:59:51Z",
+  "is_verified": "not_verified_yet"
+}

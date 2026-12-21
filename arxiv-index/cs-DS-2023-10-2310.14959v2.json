@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2310.14959v2",
+  "arxiv_id_base": "2310.14959",
+  "version": 2,
+  "title": "ShockHash: Near Optimal-Space Minimal Perfect Hashing Beyond Brute-Force",
+  "authors": [
+    "Hans-Peter Lehmann",
+    "Peter Sanders",
+    "Stefan Walzer"
+  ],
+  "abstract": "A minimal perfect hash function (MPHF) maps a set S of n keys to the first n integers without collisions. There is a lower bound of n*log(e)=1.44n bits needed to represent an MPHF. This can be reached by a brute-force algorithm that tries e^n hash function seeds in expectation and stores the first seed leading to an MPHF. The most space-efficient previous algorithms for constructing MPHFs all use such a brute-force approach as a basic building block. In this paper, we introduce ShockHash - Small, heavily overloaded cuckoo hash tables for minimal perfect hashing. ShockHash uses two hash functions h_0 and h_1, hoping for the existence of a function f : S->{0, 1} such that x -> h_{f(x)}(x) is an MPHF on S. It then uses a 1-bit retrieval data structure to store f using n + o(n) bits. In graph terminology, ShockHash generates n-edge random graphs until stumbling on a pseudoforest - where each component contains as many edges as nodes. Using cuckoo hashing, ShockHash then derives an MPHF from the pseudoforest in linear time. We show that ShockHash needs to try only about (e/2)^n=1.359^n seeds in expectation. This reduces the space for storing the seed by roughly n bits (maintaining the asymptotically optimal space consumption) and speeds up construction by almost a factor of 2^n compared to brute-force. Bipartite ShockHash reduces the expected construction time again to 1.166^n by maintaining a pool of candidate hash functions and checking all possible pairs. ShockHash as a building block within the RecSplit framework can be constructed up to 3 orders of magnitude faster than competing approaches. It can build an MPHF for 10 million keys with 1.489 bits per key in about half an hour. When instead using ShockHash after an efficient k-perfect hash function, it achieves space usage similar to the best competitors, while being significantly faster to construct and query.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-10-23T14:03:12Z",
+  "updated": "2024-06-05T06:48:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Expands arXiv:2310.14959v1 (Bipartite ShockHash) and contains content from arXiv:2308.09561v2 (Plain ShockHash). An earlier title of this article was \"Bipartite ShockHash: Pruning ShockHash Search for Efficient Perfect Hashing\". Now the article is a preprint of a journal version combining ShockHash and bipartite ShockHash",
+  "abs_url": "https://arxiv.org/abs/2310.14959v2",
+  "pdf_url": "https://arxiv.org/pdf/2310.14959v2.pdf",
+  "html_url": "https://arxiv.org/abs/2310.14959v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:01:36Z",
+  "is_verified": "not_verified_yet"
+}

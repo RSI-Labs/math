@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1612.07710v2",
+  "arxiv_id_base": "1612.07710",
+  "version": 2,
+  "title": "Set Similarity Search Beyond MinHash",
+  "authors": [
+    "Tobias Christiani",
+    "Rasmus Pagh"
+  ],
+  "abstract": "We consider the problem of approximate set similarity search under Braun-Blanquet similarity $B(\\mathbf{x}, \\mathbf{y}) = |\\mathbf{x} \\cap \\mathbf{y}| / \\max(|\\mathbf{x}|, |\\mathbf{y}|)$. The $(b_2, b_2)$-approximate Braun-Blanquet similarity search problem is to preprocess a collection of sets $P$ such that, given a query set $\\mathbf{q}$, if there exists $\\mathbf{x} \\in P$ with $B(\\mathbf{q}, \\mathbf{x}) \\geq b_1$, then we can efficiently return $\\mathbf{x}' \\in P$ with $B(\\mathbf{q}, \\mathbf{x}') > b_2$. We present a simple data structure that solves this problem with space usage $O(n^{1+ρ}\\log n + \\sum_{\\mathbf{x} \\in P}|\\mathbf{x}|)$ and query time $O(|\\mathbf{q}|n^ρ \\log n)$ where $n = |P|$ and $ρ= \\log(1/b_1)/\\log(1/b_2)$. Making use of existing lower bounds for locality-sensitive hashing by O'Donnell et al. (TOCT 2014) we show that this value of $ρ$ is tight across the parameter space, i.e., for every choice of constants $0 < b_2 < b_1 < 1$. In the case where all sets have the same size our solution strictly improves upon the value of $ρ$ that can be obtained through the use of state-of-the-art data-independent techniques in the Indyk-Motwani locality-sensitive hashing framework (STOC 1998) such as Broder's MinHash (CCS 1997) for Jaccard similarity and Andoni et al.'s cross-polytope LSH (NIPS 2015) for cosine similarity. Surprisingly, even though our solution is data-independent, for a large part of the parameter space we outperform the currently best data-dependent method by Andoni and Razenshteyn (STOC 2015).",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2016-12-22T17:22:23Z",
+  "updated": "2017-04-18T17:18:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The first arXiv version of this paper introduced an upper bound for Jaccard similarity search that was based on a miscalculation which led the authors to believe that the \"hardest instances\" for Jaccard similarity search using Chosen Path occurs when all sets have the same size. The question of which existing technique is better depends on set sizes and similarity thresholds (details in paper)",
+  "abs_url": "https://arxiv.org/abs/1612.07710v2",
+  "pdf_url": "https://arxiv.org/pdf/1612.07710v2.pdf",
+  "html_url": "https://arxiv.org/abs/1612.07710v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:01:51Z",
+  "is_verified": "not_verified_yet"
+}

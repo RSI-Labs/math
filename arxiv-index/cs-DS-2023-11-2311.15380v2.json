@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2311.15380v2",
+  "arxiv_id_base": "2311.15380",
+  "version": 2,
+  "title": "Grafite: Taming Adversarial Queries with Optimal Range Filters",
+  "authors": [
+    "Marco Costa",
+    "Paolo Ferragina",
+    "Giorgio Vinciguerra"
+  ],
+  "abstract": "Range filters allow checking whether a query range intersects a given set of keys with a chance of returning a false positive answer, thus generalising the functionality of Bloom filters from point to range queries. Existing practical range filters have addressed this problem heuristically, resulting in high false positive rates and query times when dealing with adversarial inputs, such as in the common scenario where queries are correlated with the keys. We introduce Grafite, a novel range filter that solves these issues with a simple design and clear theoretical guarantees that hold regardless of the input data and query distribution: given a fixed space budget of $B$ bits per key, the query time is $O(1)$, and the false positive probability is upper bounded by $\\ell/2^{B-2}$, where $\\ell$ is the query range size. Our experimental evaluation shows that Grafite is the only range filter to date to achieve robust and predictable false positive rates across all combinations of datasets, query workloads, and range sizes, while providing faster queries and construction times, and dominating all competitors in the case of correlated queries. As a further contribution, we introduce a very simple heuristic range filter whose performance on uncorrelated queries is very close to or better than the one achieved by the best heuristic range filters proposed in the literature so far.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-11-26T18:51:33Z",
+  "updated": "2024-03-19T15:40:57Z",
+  "doi": "10.1145/3639258",
+  "journal_ref": "Proceedings of the ACM on Management of Data, Volume 2, Issue 1 (2024), Article No. 3, pp 1-23",
+  "comments": "Accepted for publication in Proceedings of the ACM on Management of Data (SIGMOD 2024)",
+  "abs_url": "https://arxiv.org/abs/2311.15380v2",
+  "pdf_url": "https://arxiv.org/pdf/2311.15380v2.pdf",
+  "html_url": "https://arxiv.org/abs/2311.15380v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:02:55Z",
+  "is_verified": "not_verified_yet"
+}

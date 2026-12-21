@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1704.05682v1",
+  "arxiv_id_base": "1704.05682",
+  "version": 1,
+  "title": "m-Bonsai: a Practical Compact Dynamic Trie",
+  "authors": [
+    "Andreas Poyias",
+    "Simon J. Puglisi",
+    "Rajeev Raman"
+  ],
+  "abstract": "We consider the problem of implementing a space-efficient dynamic trie, with an emphasis on good practical performance. For a trie with $n$ nodes with an alphabet of size $σ$, the information-theoretic lower bound is $n \\log σ+ O(n)$ bits. The Bonsai data structure is a compact trie proposed by Darragh et al. (Softw., Pract. Exper. 23(3), 1993, p. 277-291). Its disadvantages include the user having to specify an upper bound $M$ on the trie size in advance (which cannot be changed easily after initalization), a space usage of $M \\log σ+ O(M \\log \\log M)$ (which is asymptotically non-optimal for smaller $σ$ or if $n \\ll M$) and a lack of support for deletions. It supports traversal and update operations in $O(1/ε)$ expected time (based on assumptions about the behaviour of hash functions), where $ε= (M-n)/M$ and has excellent speed performance in practice. We propose an alternative, m-Bonsai, that addresses the above problems, obtaining a trie that uses $(1+β) n (\\log σ+ O(1))$ bits in expectation, and supports traversal and update operations in $O(1/β)$ expected time and $O(1/β^2)$ amortized expected time, for any user-specified parameter $β> 0$ (again based on assumptions about the behaviour of hash functions). We give an implementation of m-Bonsai which uses considerably less memory and is slightly faster than the original Bonsai.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2017-04-19T10:45:05Z",
+  "updated": "2017-04-19T10:45:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Journal version of SPIRE 2015 paper by Poyias and Raman",
+  "abs_url": "https://arxiv.org/abs/1704.05682v1",
+  "pdf_url": "https://arxiv.org/pdf/1704.05682v1.pdf",
+  "html_url": "https://arxiv.org/abs/1704.05682v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:04:04Z",
+  "is_verified": "not_verified_yet"
+}

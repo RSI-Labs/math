@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1112.5153v3",
+  "arxiv_id_base": "1112.5153",
+  "version": 3,
+  "title": "Tight Bounds for Distributed Functional Monitoring",
+  "authors": [
+    "David P. Woodruff",
+    "Qin Zhang"
+  ],
+  "abstract": "We resolve several fundamental questions in the area of distributed functional monitoring, initiated by Cormode, Muthukrishnan, and Yi (SODA, 2008). In this model there are $k$ sites each tracking their input and communicating with a central coordinator that continuously maintain an approximate output to a function $f$ computed over the union of the inputs. The goal is to minimize the communication. We show the randomized communication complexity of estimating the number of distinct elements up to a $1+\\eps$ factor is $\\tildeΩ(k/\\eps^2)$, improving the previous $Ω(k + 1/\\eps^2)$ bound and matching known upper bounds up to a logarithmic factor. For the $p$-th frequency moment $F_p$, $p > 1$, we improve the previous $Ω(k + 1/\\eps^2)$ communication bound to $\\tildeΩ(k^{p-1}/\\eps^2)$. We obtain similar improvements for heavy hitters, empirical entropy, and other problems. We also show that we can estimate $F_p$, for any $p > 1$, using $\\tilde{O}(k^{p-1}\\poly(\\eps^{-1}))$ communication. This greatly improves upon the previous $\\tilde{O}(k^{2p+1}N^{1-2/p} \\poly(\\eps^{-1}))$ bound of Cormode, Muthukrishnan, and Yi for general $p$, and their $\\tilde{O}(k^2/\\eps + k^{1.5}/\\eps^3)$ bound for $p = 2$. For $p = 2$, our bound resolves their main open question. Our lower bounds are based on new direct sum theorems for approximate majority, and yield significant improvements to problems in the data stream model, improving the bound for estimating $F_p, p > 2,$ in $t$ passes from $\\tildeΩ(n^{1-2/p}/(\\eps^{2/p} t))$ to $\\tildeΩ(n^{1-2/p}/(\\eps^{4/p} t))$, giving the first bound for estimating $F_0$ in $t$ passes of $Ω(1/(\\eps^2 t))$ bits of space that does not use the gap-hamming problem.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2011-12-21T20:56:38Z",
+  "updated": "2013-06-12T05:24:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Added a formal embedding argument in Section 3.2.2. This embedding argument required some other changes in Section 3, causing us to relax the definition of k-GAP-MAJ to k-APPROX-SUM, which is a similar problem. We still use the original k-GAP_MAJ in Section 6.1. Section 4 also now has missing details regarding the predictor",
+  "abs_url": "https://arxiv.org/abs/1112.5153v3",
+  "pdf_url": "https://arxiv.org/pdf/1112.5153v3.pdf",
+  "html_url": "https://arxiv.org/abs/1112.5153v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:34:38Z",
+  "is_verified": "not_verified_yet"
+}

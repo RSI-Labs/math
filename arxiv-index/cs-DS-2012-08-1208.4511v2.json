@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1208.4511v2",
+  "arxiv_id_base": "1208.4511",
+  "version": 2,
+  "title": "Optimal Planar Range Skyline Reporting with Linear Space in External Memory",
+  "authors": [
+    "Yufei Tao",
+    "Jeonghun Yoon"
+  ],
+  "abstract": "Let P be a set of n points in R^2. Given a rectangle Q = [α_1, α_2] x [β_1, β_2], a range skyline query returns the maxima of the points in P \\cap Q. An important variant is the so-called top-open queries, where Q is a 3-sided rectangle whose upper edge is grounded at y = \\infty (that is, β_2 = \\infty). These queries are crucial in numerous database applications. In internal memory, extensive research has been devoted to designing data structures that can answer such queries efficiently. In contrast, currently there is no clear understanding about their exact complexities in external memory. This paper presents several structures of linear size for answering the above queries with the optimal I/O cost. We show that a top-open query can be solved in O(log_B(n) + k/B) I/Os, where B is the block size and k is the number of points in the query result. The query cost can be made O(log log_B(U) + k/B) when the data points lie in a U x U grid for some integer U >= n, and further lowered to O(1 + k/B) if U = O(n). The same efficiency also applies to 3-sided queries where Q is a right-open rectangle. However, the hardness of the problem increases if Q is a left- or bottom-open 3-sided rectangle. We prove that any linear-size structure must perform Ω((n/B)^\\eps + k/B) I/Os to solve such a query in the worst case, where \\eps > 0 can be an arbitrarily small constant. In fact, left- and right-open queries are just as difficult as general (4-sided) queries, for which we give a linear-size structure with query time O((n/B)^\\eps + k/B). Interestingly, this indicates that 4-sided range skyline queries have exactly the same hardness as 4-sided range reporting (where the goal is to report simply the whole P \\cap Q). That is, the skyline requirement does not alter the problem difficulty at all.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2012-08-22T14:35:06Z",
+  "updated": "2013-07-16T01:31:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This article, after a merge with an article by Casper Kejlberg-Rasmussen, Konstantinos Tsakalidis, and Kostas Tsichlas, has appeard in PODS'13. The merged article can be found at http://arxiv.org/abs/1306.2815",
+  "abs_url": "https://arxiv.org/abs/1208.4511v2",
+  "pdf_url": "https://arxiv.org/pdf/1208.4511v2.pdf",
+  "html_url": "https://arxiv.org/abs/1208.4511v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:37:14Z",
+  "is_verified": "not_verified_yet"
+}

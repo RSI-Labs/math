@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2402.08068v4",
+  "arxiv_id_base": "2402.08068",
+  "version": 4,
+  "title": "The Blocklace: A Byzantine-repelling and Universal Conflict-free Replicated Data Type",
+  "authors": [
+    "Paulo Sérgio Almeida",
+    "Ehud Shapiro"
+  ],
+  "abstract": "Conflict-free Replicated Data Types (CRDTs) are designed for replica convergence without global coordination or consensus. Recent work has achieved the same in a Byzantine environment, through DAG-like structures based on cryptographic hashes of content. The blocklace is a partially-ordered generalization of the blockchain in which each block has any finite number of signed hash pointers to preceding blocks. We show that the blocklace datatype, with the sole operation of adding a single block, is a CRDT: it is both a pure operation-based CRDT, with self-tagging; and a delta-state CRDT, under a slight generalization of the delta framework. Allowing arbitrary values as payload, the blocklace can also be seen as a universal Byzantine fault-tolerant implementation for arbitrary CRDTs, under the operation-based approach. Current approaches only care about CRDT convergence, being equivocation-tolerant (they do not detect or prevent equivocations), allowing a Byzantine node to cause an arbitrary amount of harm by polluting the CRDT state with an unbounded number of equivocations. We show that the blocklace can be used not only in an equivocation-tolerant way, but also so as to detect and eventually exclude Byzantine nodes, including equivocators, even under the presence of undetectable colluders. The blocklace CRDT protocol ensures that a Byzantine node may harm only a finite prefix of the computation.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-02-12T21:27:32Z",
+  "updated": "2025-01-22T09:44:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2402.08068v4",
+  "pdf_url": "https://arxiv.org/pdf/2402.08068v4.pdf",
+  "html_url": "https://arxiv.org/abs/2402.08068v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:04:18Z",
+  "is_verified": "not_verified_yet"
+}

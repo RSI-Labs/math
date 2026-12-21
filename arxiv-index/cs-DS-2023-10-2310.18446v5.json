@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2310.18446v5",
+  "arxiv_id_base": "2310.18446",
+  "version": 5,
+  "title": "A Novel Skip Orthogonal List for Dynamic Optimal Transport Problem",
+  "authors": [
+    "Xiaoyang Xu",
+    "Hu Ding"
+  ],
+  "abstract": "Optimal transport is a fundamental topic that has attracted a great amount of attention from the optimization community in the past decades. In this paper, we consider an interesting discrete dynamic optimal transport problem: can we efficiently update the optimal transport plan when the weights or the locations of the data points change? This problem is naturally motivated by several applications in machine learning. For example, we often need to compute the optimal transport cost between two different data sets; if some changes happen to a few data points, should we re-compute the high complexity cost function or update the cost by some efficient dynamic data structure? We are aware that several dynamic maximum flow algorithms have been proposed before, however, the research on dynamic minimum cost flow problem is still quite limited, to the best of our knowledge. We propose a novel 2D Skip Orthogonal List together with some dynamic tree techniques. Although our algorithm is based on the conventional simplex method, it can efficiently find the variable to pivot within expected $O(1)$ time, and complete each pivoting operation within expected $O(|V|)$ time where $V$ is the set of all supply and demand nodes. Since dynamic modifications typically do not introduce significant changes, our algorithm requires only a few simplex iterations in practice. So our algorithm is more efficient than re-computing the optimal transport cost that needs at least one traversal over all $|E| = O(|V|^2)$ variables, where $|E|$ denotes the number of edges in the network. Our experiments demonstrate that our algorithm significantly outperforms existing algorithms in the dynamic scenarios.",
+  "categories": [
+    "cs.DS",
+    "cs.AI",
+    "cs.CG",
+    "math.OC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-10-27T19:42:23Z",
+  "updated": "2024-01-27T04:06:15Z",
+  "doi": "10.1609/aaai.v38i18.30073",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.18446v5",
+  "pdf_url": "https://arxiv.org/pdf/2310.18446v5.pdf",
+  "html_url": "https://arxiv.org/abs/2310.18446v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:02:02Z",
+  "is_verified": "not_verified_yet"
+}

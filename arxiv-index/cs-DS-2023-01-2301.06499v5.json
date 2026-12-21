@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.06499v5",
+  "arxiv_id_base": "2301.06499",
+  "version": 5,
+  "title": "PROPAGATE: a seed propagation framework to compute Distance-based metrics on Very Large Graphs",
+  "authors": [
+    "Giambattista Amati",
+    "Antonio Cruciani",
+    "Daniele Pasquini",
+    "Paola Vocca",
+    "Simone Angelini"
+  ],
+  "abstract": "We propose PROPAGATE, a fast approximation framework to estimate distance-based metrics on very large graphs such as the (effective) diameter, the (effective) radius, or the average distance within a small error. The framework assigns seeds to nodes and propagates them in a BFS-like fashion, computing the neighbors set until we obtain either the whole vertex set (the diameter) or a given percentage (the effective diameter). At each iteration, we derive compressed Boolean representations of the neighborhood sets discovered so far. The PROPAGATE framework yields two algorithms: PROPAGATE-P, which propagates all the $s$ seeds in parallel, and PROPAGATE-s which propagates the seeds sequentially. For each node, the compressed representation of the PROPAGATE-P algorithm requires $s$ bits while that of PROPAGATE-S only $1$ bit. Both algorithms compute the average distance, the effective diameter, the diameter, and the connectivity rate within a small error with high probability: for any $\\varepsilon>0$ and using $s=Θ\\left(\\frac{\\log n}{\\varepsilon^2}\\right)$ sample nodes, the error for the average distance is bounded by $ξ= \\frac{\\varepsilon Δ}α$, the error for the effective diameter and the diameter are bounded by $ξ= \\frac{\\varepsilon}α$, and the error for the connectivity rate is bounded by $\\varepsilon$ where $Δ$ is the diameter and $α$ is a measure of connectivity of the graph. The time complexity is $\\mathcal{O}\\left(mΔ\\frac{\\log n}{\\varepsilon^2}\\right)$, where $m$ is the number of edges of the graph. The experimental results show that the PROPAGATE framework improves the current state of the art both in accuracy and speed. Moreover, we experimentally show that PROPAGATE-S is also very efficient for solving the All Pair Shortest Path problem in very large graphs.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-01-16T16:11:45Z",
+  "updated": "2023-08-21T19:31:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2301.06499v5",
+  "pdf_url": "https://arxiv.org/pdf/2301.06499v5.pdf",
+  "html_url": "https://arxiv.org/abs/2301.06499v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:54:08Z",
+  "is_verified": "not_verified_yet"
+}

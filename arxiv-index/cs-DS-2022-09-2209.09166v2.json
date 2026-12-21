@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2209.09166v2",
+  "arxiv_id_base": "2209.09166",
+  "version": 2,
+  "title": "Cache-Oblivious Representation of B-Tree Structures",
+  "authors": [
+    "Lukáš Ondráček",
+    "Ondřej Mička"
+  ],
+  "abstract": "We propose a general data structure CORoBTS for storing B-tree-like search trees dynamically in a cache-oblivious way combining the van Emde Boas memory layout with packed memory array. In the use of the vEB layout mostly search complexity was considered, so far. We show the complexity of depth-first search of a subtree and contiguous memory area and provide better insight into the relationship between positions of vertices in tree and in memory. We describe how to build an arbitrary tree in vEB layout if we can simulate its depth-first search. Similarly, we examine batch updates of packed memory array. In CORoBTS, the stored search tree has to satisfy that all leaves are at the same depth and vertices have arity between the chosen constants $a$ and $b$. The data structure allows searching with an optimal I/O complexity $\\mathcal{O}(\\log_B{N})$ and is stored in linear space. It provides operations for inserting and removing a subtree; both have an amortized I/O complexity $\\mathcal{O}(S\\cdot(\\log^2 N)/B + \\log_B N\\cdot\\log\\log S + 1)$ and amortized time complexity $\\mathcal{O}(S\\cdot\\log^2 N)$, where $S$ is the size of the subtree and $N$ the size of the whole stored tree. Rebuilding an existing subtree saves the multiplicative $\\mathcal{O}(\\log^2 N)$ in both complexities if the number of vertices on individual tree levels is not changed; it is paid only for the inserted/removed vertices otherwise. Modifying cache-oblivious partially persistent array proposed by Davoodi et al. [ESA, pages 296-308. Springer, 2014] to use CORoBTS improves its space complexity from $\\mathcal{O}(U^{\\log_2 3} + V \\log U)$ to $\\mathcal{O}(U + V \\log U)$, where $U$ is the maximal size of the array and $V$ is the number of versions; the data locality and I/O complexity of both present and persistent reads are kept unchanged; I/O complexity of writes is worsened by a polylogarithmic factor.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-09-19T16:35:28Z",
+  "updated": "2024-09-30T18:23:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "30 pages + 7 pages of algorithms, 9 figures; changes: paper structure improved, general (sub)tree (re)build added, DFS alg. simplified, build complexity lowered,",
+  "abs_url": "https://arxiv.org/abs/2209.09166v2",
+  "pdf_url": "https://arxiv.org/pdf/2209.09166v2.pdf",
+  "html_url": "https://arxiv.org/abs/2209.09166v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:51:18Z",
+  "is_verified": "not_verified_yet"
+}

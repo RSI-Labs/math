@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2111.12682v2",
+  "arxiv_id_base": "2111.12682",
+  "version": 2,
+  "title": "CQS: A Formally-Verified Framework for Fair and Abortable Synchronization",
+  "authors": [
+    "Nikita Koval",
+    "Dmitry Khalanskiy",
+    "Dan Alistarh"
+  ],
+  "abstract": "Writing concurrent code that is both correct and efficient is notoriously difficult. Thus, programmers often prefer to use synchronization abstractions, which render code simpler and easier to reason about. Despite a wealth of work on this topic, there is still a gap between the rich semantics provided by synchronization abstractions in modern programming languages -- specifically, \\emph{fair} FIFO ordering of synchronization requests and support for \\emph{abortable} operations -- and frameworks for implementing it correctly and efficiently. Supporting such semantics is critical given the rising popularity of constructs for asynchronous programming, such as coroutines, which abort frequently and are cheaper to suspend and resume compared to native threads. This paper introduces a new framework called \\texttt{CancellableQueueSynchronizer} (CQS), which enables simple yet efficient implementations of a wide range of fair and abortable synchronization primitives: mutexes, semaphores, barriers, count-down latches, and blocking pools. Our main contribution is algorithmic, as implementing both fairness and abortability efficiently at this level of generality is non-trivial. Importantly, all our algorithms, including the CQS framework and the primitives built on top of it, come with \\emph{formal proofs} in the Iris framework for Coq for many of their properties. These proofs are modular, so it is easy to show correctness for new primitives implemented on top of CQS. From a practical perspective, implementation of CQS for native threads on the JVM significantly improves Java's \\texttt{AbstractQueuedSynchronizer}, the only practical abstraction offering similar semantics. In sum, \\texttt{CancellableQueueSynchronizer} is the first framework to combine expressiveness with formal guarantees and solid practical performance.",
+  "categories": [
+    "cs.PL",
+    "cs.DS"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2021-11-22T20:38:11Z",
+  "updated": "2023-05-20T12:13:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "PLDI 2023",
+  "abs_url": "https://arxiv.org/abs/2111.12682v2",
+  "pdf_url": "https://arxiv.org/pdf/2111.12682v2.pdf",
+  "html_url": "https://arxiv.org/abs/2111.12682v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:43:52Z",
+  "is_verified": "not_verified_yet"
+}

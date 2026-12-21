@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2305.01087v1",
+  "arxiv_id_base": "2305.01087",
+  "version": 1,
+  "title": "An Update-intensive LSM-based R-tree Index",
+  "authors": [
+    "Jaewoo Shin",
+    "Jianguo Wang",
+    "Walid G. Aref"
+  ],
+  "abstract": "Many applications require update-intensive workloads on spatial objects, e.g., social-network services and shared-riding services that track moving objects. By buffering insert and delete operations in memory, the Log Structured Merge Tree (LSM) has been used widely in various systems because of its ability to handle write-heavy workloads. While the focus on LSM has been on key-value stores and their optimizations, there is a need to study how to efficiently support LSM-based {\\em secondary} indexes (e.g., location-based indexes) as modern, heterogeneous data necessitates the use of secondary indexes. In this paper, we investigate the augmentation of a main-memory-based memo structure into an LSM secondary index structure to handle update-intensive workloads efficiently. We conduct this study in the context of an R-tree-based secondary index. In particular, we introduce the LSM RUM-tree that demonstrates the use of an Update Memo in an LSM-based R-tree to enhance the performance of the R-tree's insert, delete, update, and search operations. The LSM RUM-tree introduces new strategies to control the size of the Update Memo to make sure it always fits in memory for high performance. The Update Memo is a light-weight in-memory structure that is suitable for handling update-intensive workloads without introducing significant overhead. Experimental results using real spatial data demonstrate that the LSM RUM-tree achieves up to 9.6x speedup on update operations and up to 2400x speedup on query processing over existing LSM R-tree implementations.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-05-01T20:50:31Z",
+  "updated": "2023-05-01T20:50:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2305.01087v1",
+  "pdf_url": "https://arxiv.org/pdf/2305.01087v1.pdf",
+  "html_url": "https://arxiv.org/abs/2305.01087v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:56:43Z",
+  "is_verified": "not_verified_yet"
+}

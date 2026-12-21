@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1909.06794v2",
+  "arxiv_id_base": "1909.06794",
+  "version": 2,
+  "title": "Run-Length Encoding in a Finite Universe",
+  "authors": [
+    "N. Jesper Larsson"
+  ],
+  "abstract": "Text compression schemes and compact data structures usually combine sophisticated probability models with basic coding methods whose average codeword length closely match the entropy of known distributions. In the frequent case where basic coding represents run-lengths of outcomes that have probability $p$, i.e. the geometric distribution $\\Pr(i)=p^i(1-p)$, a \\emph{Golomb code} is an optimal instantaneous code, which has the additional advantage that codewords can be computed using only an integer parameter calculated from $p$, without need for a large or sophisticated data structure. Golomb coding does not, however, gracefully handle the case where run-lengths are bounded by a known integer~$n$. In this case, codewords allocated for the case $i>n$ are wasted. While negligible for large $n$, this makes Golomb coding unattractive in situations where $n$ is recurrently small, e.g., when representing many short lists of integers drawn from limited ranges, or when the range of $n$ is narrowed down by a recursive algorithm. We address the problem of choosing a code for this case, considering efficiency from both information-theoretic and computational perspectives, and arrive at a simple code that allows computing a codeword using only $O(1)$ simple computer operations and $O(1)$ machine words. We demonstrate experimentally that the resulting representation length is very close (equal in a majority of tested cases) to the optimal Huffman code, to the extent that the expected difference is practically negligible. We describe efficient branch-free implementation of encoding and decoding.",
+  "categories": [
+    "cs.IT",
+    "cs.DS"
+  ],
+  "primary_category": "cs.IT",
+  "published": "2019-09-15T12:48:00Z",
+  "updated": "2019-10-01T05:13:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "SPIRE 2019",
+  "abs_url": "https://arxiv.org/abs/1909.06794v2",
+  "pdf_url": "https://arxiv.org/pdf/1909.06794v2.pdf",
+  "html_url": "https://arxiv.org/abs/1909.06794v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:23:22Z",
+  "is_verified": "not_verified_yet"
+}

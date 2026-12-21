@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2411.01090v1",
+  "arxiv_id_base": "2411.01090",
+  "version": 1,
+  "title": "An Implementation and Experimental Comparison of Dynamic Ordered Sets",
+  "authors": [
+    "Jordan Malek"
+  ],
+  "abstract": "It is becoming increasingly difficult to improve the performance of a a single process (thread) on a computer due to physical limitations. Modern systems use multi-core processors in which multiple processes (threads) may run concurrently. A lock-free data structure can allow these processes to communicate with each other without requiring mutual exclusion, and may increase the amount of work they may perform in parallel rather than sequentially, thus improving the performance of the system as a whole. This paper contains an implementation of Ko's Lock-Free Binary Trie, which stores a dynamic set of keys from an ordered universe. It supports insert, remove, search and predecessor operations. One novel component of this implementation is a lock-free linked list which allows multiple processes to attempt to insert the same node, but which prevents a node from being reinserted once it has been removed from the list. The final section of this paper contains an experimental comparison of this implementation against other data structures which implement the same abstract data type (ADT) as the lock-free trie. Analysis of these experiments reveal that the implementation of Ko's Trie performs better than existing theoretical implementations of this ADT when the universe of keys is large, when removes are rare and when the number of processes performing operations concurrently is low.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-11-02T00:28:30Z",
+  "updated": "2024-11-02T00:28:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 Chapters, 71 Pages",
+  "abs_url": "https://arxiv.org/abs/2411.01090v1",
+  "pdf_url": "https://arxiv.org/pdf/2411.01090v1.pdf",
+  "html_url": "https://arxiv.org/abs/2411.01090v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:11:32Z",
+  "is_verified": "not_verified_yet"
+}

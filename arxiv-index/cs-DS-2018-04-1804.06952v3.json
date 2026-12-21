@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1804.06952v3",
+  "arxiv_id_base": "1804.06952",
+  "version": 3,
+  "title": "Distributed Simulation and Distributed Inference",
+  "authors": [
+    "Jayadev Acharya",
+    "Clément L. Canonne",
+    "Himanshu Tyagi"
+  ],
+  "abstract": "Independent samples from an unknown probability distribution $\\bf p$ on a domain of size $k$ are distributed across $n$ players, with each player holding one sample. Each player can communicate $\\ell$ bits to a central referee in a simultaneous message passing model of communication to help the referee infer a property of the unknown $\\bf p$. What is the least number of players for inference required in the communication-starved setting of $\\ell<\\log k$? We begin by exploring a general \"simulate-and-infer\" strategy for such inference problems where the center simulates the desired number of samples from the unknown distribution and applies standard inference algorithms for the collocated setting. Our first result shows that for $\\ell<\\log k$ perfect simulation of even a single sample is not possible. Nonetheless, we present a Las Vegas algorithm that simulates a single sample from the unknown distribution using $O(k/2^\\ell)$ samples in expectation. As an immediate corollary, we get that simulate-and-infer attains the optimal sample complexity of $Θ(k^2/2^\\ellε^2)$ for learning the unknown distribution to total variation distance $ε$. For the prototypical testing problem of identity testing, simulate-and-infer works with $O(k^{3/2}/2^\\ellε^2)$ samples, a requirement that seems to be inherent for all communication protocols not using any additional resources. Interestingly, we can break this barrier using public coins. Specifically, we exhibit a public-coin communication protocol that performs identity testing using $O(k/\\sqrt{2^\\ell}ε^2)$ samples. Furthermore, we show that this is optimal up to constant factors. Our theoretically sample-optimal protocol is easy to implement in practice. Our proof of lower bound entails showing a contraction in $χ^2$ distance of product distributions due to communication constraints and may be of independent interest.",
+  "categories": [
+    "cs.DS",
+    "cs.DM",
+    "cs.IT",
+    "cs.LG",
+    "math.ST"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2018-04-19T00:34:15Z",
+  "updated": "2019-05-23T05:27:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This work is superseded by the more recent \"Inference under Information Constraints II: Communication Constraints and Shared Randomness\" (arXiv:1905.08302), by the same authors",
+  "abs_url": "https://arxiv.org/abs/1804.06952v3",
+  "pdf_url": "https://arxiv.org/pdf/1804.06952v3.pdf",
+  "html_url": "https://arxiv.org/abs/1804.06952v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:11:14Z",
+  "is_verified": "not_verified_yet"
+}

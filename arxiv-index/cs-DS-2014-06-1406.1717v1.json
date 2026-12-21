@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1406.1717v1",
+  "arxiv_id_base": "1406.1717",
+  "version": 1,
+  "title": "Median Filtering is Equivalent to Sorting",
+  "authors": [
+    "Jukka Suomela"
+  ],
+  "abstract": "This work shows that the following problems are equivalent, both in theory and in practice: - median filtering: given an $n$-element vector, compute the sliding window median with window size $k$, - piecewise sorting: given an $n$-element vector, divide it in $n/k$ blocks of length $k$ and sort each block. By prior work, median filtering is known to be at least as hard as piecewise sorting: with a single median filter operation we can sort $Θ(n/k)$ blocks of length $Θ(k)$. The present work shows that median filtering is also as easy as piecewise sorting: we can do median filtering with one piecewise sorting operation and linear-time postprocessing. In particular, median filtering can directly benefit from the vast literature on sorting algorithms---for example, adaptive sorting algorithms imply adaptive median filtering algorithms. The reduction is very efficient in practice---for random inputs the performance of the new sorting-based algorithm is on a par with the fastest heap-based algorithms, and for benign data distributions it typically outperforms prior algorithms. The key technical idea is that we can represent the sliding window with a pair of sorted doubly-linked lists: we delete items from one list and add items to the other list. Deletions are easy; additions can be done efficiently if we reverse the time twice: First we construct the full list and delete the items in the reverse order. Then we undo each deletion with Knuth's dancing links technique.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2014-06-06T15:54:03Z",
+  "updated": "2014-06-06T15:54:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "1 + 24 pages, 13 figures",
+  "abs_url": "https://arxiv.org/abs/1406.1717v1",
+  "pdf_url": "https://arxiv.org/pdf/1406.1717v1.pdf",
+  "html_url": "https://arxiv.org/abs/1406.1717v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:46:05Z",
+  "is_verified": "not_verified_yet"
+}

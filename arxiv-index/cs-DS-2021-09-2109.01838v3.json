@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2109.01838v3",
+  "arxiv_id_base": "2109.01838",
+  "version": 3,
+  "title": "RAMA: A Rapid Multicut Algorithm on GPU",
+  "authors": [
+    "Ahmed Abbas",
+    "Paul Swoboda"
+  ],
+  "abstract": "We propose a highly parallel primal-dual algorithm for the multicut (a.k.a. correlation clustering) problem, a classical graph clustering problem widely used in machine learning and computer vision. Our algorithm consists of three steps executed recursively: (1) Finding conflicted cycles that correspond to violated inequalities of the underlying multicut relaxation, (2) Performing message passing between the edges and cycles to optimize the Lagrange relaxation coming from the found violated cycles producing reduced costs and (3) Contracting edges with high reduced costs through matrix-matrix multiplications. Our algorithm produces primal solutions and lower bounds that estimate the distance to optimum. We implement our algorithm on GPUs and show resulting one to two orders-of-magnitudes improvements in execution speed without sacrificing solution quality compared to traditional sequential algorithms that run on CPUs. We can solve very large scale benchmark problems with up to $\\mathcal{O}(10^8)$ variables in a few seconds with small primal-dual gaps. Our code is available at https://github.com/pawelswoboda/RAMA.",
+  "categories": [
+    "cs.DC",
+    "cs.CV",
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2021-09-04T10:33:59Z",
+  "updated": "2022-03-11T15:28:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published in CVPR 2022",
+  "abs_url": "https://arxiv.org/abs/2109.01838v3",
+  "pdf_url": "https://arxiv.org/pdf/2109.01838v3.pdf",
+  "html_url": "https://arxiv.org/abs/2109.01838v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:42:00Z",
+  "is_verified": "not_verified_yet"
+}

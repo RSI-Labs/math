@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1804.03436v2",
+  "arxiv_id_base": "1804.03436",
+  "version": 2,
+  "title": "A Non-blocking Buddy System for Scalable Memory Allocation on Multi-core Machines",
+  "authors": [
+    "Romolo Marotta",
+    "Mauro Ianni",
+    "Alessandro Pellegrini",
+    "Andrea Scarselli",
+    "Francesco Quaglia"
+  ],
+  "abstract": "Common implementations of core memory allocation components, like the Linux buddy system, handle concurrent allocation/release requests by synchronizing threads via spin-locks. This approach is clearly not prone to scale with large thread counts, a problem that has been addressed in the literature by introducing layered allocation services or replicating the core allocators-the bottom most ones within the layered architecture. Both these solutions tend to reduce the pressure of actual concurrent accesses to each individual core allocator. In this article we explore an alternative approach to scalability of memory allocation/release, which can be still combined with those literature proposals. Conflict detection relies on conventional atomic machine instructions in the Read-Modify-Write (RMW) class. Furthermore, beyond improving scalability and performance, it can also avoid wasting clock cycles for spin-lock operations by threads that could in principle carry out their memory allocation/release in full concurrency. Thus, it is resilient to performance degradation---in face of concurrent accesses---independently of the current level of fragmentation of the handled memory blocks.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2018-04-10T10:25:16Z",
+  "updated": "2018-05-19T12:12:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1804.03436v2",
+  "pdf_url": "https://arxiv.org/pdf/1804.03436v2.pdf",
+  "html_url": "https://arxiv.org/abs/1804.03436v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:11:14Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2211.11009v2",
+  "arxiv_id_base": "2211.11009",
+  "version": 2,
+  "title": "Optimal resizable arrays",
+  "authors": [
+    "Robert E. Tarjan",
+    "Uri Zwick"
+  ],
+  "abstract": "A \\emph{resizable array} is an array that can \\emph{grow} and \\emph{shrink} by the addition or removal of items from its end, or both its ends, while still supporting constant-time \\emph{access} to each item stored in the array given its \\emph{index}. Since the size of an array, i.e., the number of items in it, varies over time, space-efficient maintenance of a resizable array requires dynamic memory management. A standard doubling technique allows the maintenance of an array of size~$N$ using only $O(N)$ space, with $O(1)$ amortized time, or even $O(1)$ worst-case time, per operation. Sitarski and Brodnik et al.\\ describe much better solutions that maintain a resizable array of size~$N$ using only $N+O(\\sqrt{N})$ space, still with $O(1)$ time per operation. Brodnik et al.\\ give a simple proof that this is best possible. We distinguish between the space needed for \\emph{storing} a resizable array, and accessing its items, and the \\emph{temporary} space that may be needed while growing or shrinking the array. For every integer $r\\ge 2$, we show that $N+O(N^{1/r})$ space is sufficient for storing and accessing an array of size~$N$, if $N+O(N^{1-1/r})$ space can be used briefly during grow and shrink operations. Accessing an item by index takes $O(1)$ worst-case time while grow and shrink operations take $O(r)$ amortized time. Using an exact analysis of a \\emph{growth game}, we show that for any data structure from a wide class of data structures that uses only $N+O(N^{1/r})$ space to store the array, the amortized cost of grow is $Ω(r)$, even if only grow and access operations are allowed. The time for grow and shrink operations cannot be made worst-case, unless $r=2$.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-11-20T15:57:02Z",
+  "updated": "2023-05-29T14:17:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preliminary version appeared in SOSA 2023. Section 6.3 revised",
+  "abs_url": "https://arxiv.org/abs/2211.11009v2",
+  "pdf_url": "https://arxiv.org/pdf/2211.11009v2.pdf",
+  "html_url": "https://arxiv.org/abs/2211.11009v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:53:05Z",
+  "is_verified": "not_verified_yet"
+}

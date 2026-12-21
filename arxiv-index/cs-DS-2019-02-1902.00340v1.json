@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1902.00340v1",
+  "arxiv_id_base": "1902.00340",
+  "version": 1,
+  "title": "Decentralized Stochastic Optimization and Gossip Algorithms with Compressed Communication",
+  "authors": [
+    "Anastasia Koloskova",
+    "Sebastian U. Stich",
+    "Martin Jaggi"
+  ],
+  "abstract": "We consider decentralized stochastic optimization with the objective function (e.g. data samples for machine learning task) being distributed over $n$ machines that can only communicate to their neighbors on a fixed communication graph. To reduce the communication bottleneck, the nodes compress (e.g. quantize or sparsify) their model updates. We cover both unbiased and biased compression operators with quality denoted by $ω\\leq 1$ ($ω=1$ meaning no compression). We (i) propose a novel gossip-based stochastic gradient descent algorithm, CHOCO-SGD, that converges at rate $\\mathcal{O}\\left(1/(nT) + 1/(T δ^2 ω)^2\\right)$ for strongly convex objectives, where $T$ denotes the number of iterations and $δ$ the eigengap of the connectivity matrix. Despite compression quality and network connectivity affecting the higher order terms, the first term in the rate, $\\mathcal{O}(1/(nT))$, is the same as for the centralized baseline with exact communication. We (ii) present a novel gossip algorithm, CHOCO-GOSSIP, for the average consensus problem that converges in time $\\mathcal{O}(1/(δ^2ω) \\log (1/ε))$ for accuracy $ε> 0$. This is (up to our knowledge) the first gossip algorithm that supports arbitrary compressed messages for $ω> 0$ and still exhibits linear convergence. We (iii) show in experiments that both of our algorithms do outperform the respective state-of-the-art baselines and CHOCO-SGD can reduce communication by at least two orders of magnitudes.",
+  "categories": [
+    "cs.LG",
+    "cs.DC",
+    "cs.DS",
+    "math.OC",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2019-02-01T14:11:20Z",
+  "updated": "2019-02-01T14:11:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1902.00340v1",
+  "pdf_url": "https://arxiv.org/pdf/1902.00340v1.pdf",
+  "html_url": "https://arxiv.org/abs/1902.00340v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:17:42Z",
+  "is_verified": "not_verified_yet"
+}

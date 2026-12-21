@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1711.08797v1",
+  "arxiv_id_base": "1711.08797",
+  "version": 1,
+  "title": "Practical Hash Functions for Similarity Estimation and Dimensionality Reduction",
+  "authors": [
+    "Søren Dahlgaard",
+    "Mathias Bæk Tejs Knudsen",
+    "Mikkel Thorup"
+  ],
+  "abstract": "Hashing is a basic tool for dimensionality reduction employed in several aspects of machine learning. However, the perfomance analysis is often carried out under the abstract assumption that a truly random unit cost hash function is used, without concern for which concrete hash function is employed. The concrete hash function may work fine on sufficiently random input. The question is if it can be trusted in the real world when faced with more structured input. In this paper we focus on two prominent applications of hashing, namely similarity estimation with the one permutation hashing (OPH) scheme of Li et al. [NIPS'12] and feature hashing (FH) of Weinberger et al. [ICML'09], both of which have found numerous applications, i.e. in approximate near-neighbour search with LSH and large-scale classification with SVM. We consider mixed tabulation hashing of Dahlgaard et al.[FOCS'15] which was proved to perform like a truly random hash function in many applications, including OPH. Here we first show improved concentration bounds for FH with truly random hashing and then argue that mixed tabulation performs similar for sparse input. Our main contribution, however, is an experimental comparison of different hashing schemes when used inside FH, OPH, and LSH. We find that mixed tabulation hashing is almost as fast as the multiply-mod-prime scheme ax+b mod p. Mutiply-mod-prime is guaranteed to work well on sufficiently random data, but we demonstrate that in the above applications, it can lead to bias and poor concentration on both real-world and synthetic data. We also compare with the popular MurmurHash3, which has no proven guarantees. Mixed tabulation and MurmurHash3 both perform similar to truly random hashing in our experiments. However, mixed tabulation is 40% faster than MurmurHash3, and it has the proven guarantee of good performance on all possible input.",
+  "categories": [
+    "stat.ML",
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2017-11-23T18:27:37Z",
+  "updated": "2017-11-23T18:27:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preliminary version of this paper will appear at NIPS 2017",
+  "abs_url": "https://arxiv.org/abs/1711.08797v1",
+  "pdf_url": "https://arxiv.org/pdf/1711.08797v1.pdf",
+  "html_url": "https://arxiv.org/abs/1711.08797v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:08:31Z",
+  "is_verified": "not_verified_yet"
+}

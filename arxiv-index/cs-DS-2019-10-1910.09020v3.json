@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1910.09020v3",
+  "arxiv_id_base": "1910.09020",
+  "version": 3,
+  "title": "SneakySnake: A Fast and Accurate Universal Genome Pre-Alignment Filter for CPUs, GPUs, and FPGAs",
+  "authors": [
+    "Mohammed Alser",
+    "Taha Shahroodi",
+    "Juan Gomez-Luna",
+    "Can Alkan",
+    "Onur Mutlu"
+  ],
+  "abstract": "Motivation: We introduce SneakySnake, a highly parallel and highly accurate pre-alignment filter that remarkably reduces the need for computationally costly sequence alignment. The key idea of SneakySnake is to reduce the approximate string matching (ASM) problem to the single net routing (SNR) problem in VLSI chip layout. In the SNR problem, we are interested in finding the optimal path that connects two terminals with the least routing cost on a special grid layout that contains obstacles. The SneakySnake algorithm quickly solves the SNR problem and uses the found optimal path to decide whether or not performing sequence alignment is necessary. Reducing the ASM problem into SNR also makes SneakySnake efficient to implement on CPUs, GPUs, and FPGAs. Results: SneakySnake significantly improves the accuracy of pre-alignment filtering by up to four orders of magnitude compared to the state-of-the-art pre-alignment filters, Shouji, GateKeeper, and SHD. For short sequences, SneakySnake accelerates Edlib (state-of-the-art implementation of Myers's bit-vector algorithm) and Parasail (state-of-the-art sequence aligner with a configurable scoring function), by up to 37.7x and 43.9x (>12x on average), respectively, with its CPU implementation, and by up to 413x and 689x (>400x on average), respectively, with FPGA and GPU acceleration. For long sequences, the CPU implementation of SneakySnake accelerates Parasail and KSW2 (sequence aligner of minimap2) by up to 979x (276.9x on average) and 91.7x (31.7x on average), respectively. As SneakySnake does not replace sequence alignment, users can still obtain all capabilities (e.g., configurable scoring functions) of the aligner of their choice, unlike existing acceleration efforts that sacrifice some aligner capabilities. Availability: https://github.com/CMU-SAFARI/SneakySnake",
+  "categories": [
+    "q-bio.GN",
+    "cs.AR",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "q-bio.GN",
+  "published": "2019-10-20T16:48:05Z",
+  "updated": "2020-11-23T20:38:49Z",
+  "doi": "10.1093/bioinformatics/btaa1015",
+  "journal_ref": "Bioinformatics, Apr 1;36(22-23):5282-5290, 2021",
+  "comments": "To appear in Bioinformatics",
+  "abs_url": "https://arxiv.org/abs/1910.09020v3",
+  "pdf_url": "https://arxiv.org/pdf/1910.09020v3.pdf",
+  "html_url": "https://arxiv.org/abs/1910.09020v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:24:14Z",
+  "is_verified": "not_verified_yet"
+}

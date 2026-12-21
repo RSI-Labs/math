@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1704.06710v3",
+  "arxiv_id_base": "1704.06710",
+  "version": 3,
+  "title": "Continuous monitoring of $\\ell_p$ norms in data streams",
+  "authors": [
+    "Jarosław Błasiok",
+    "Jian Ding",
+    "Jelani Nelson"
+  ],
+  "abstract": "In insertion-only streaming, one sees a sequence of indices $a_1, a_2, \\ldots, a_m\\in [n]$. The stream defines a sequence of $m$ frequency vectors $x^{(1)},\\ldots,x^{(m)}\\in\\mathbb{R}^n$ with $(x^{(t)})_i = |\\{j : j\\in[t], a_j = i\\}|$. That is, $x^{(t)}$ is the frequency vector after seeing the first $t$ items in the stream. Much work in the streaming literature focuses on estimating some function $f(x^{(m)})$. Many applications though require obtaining estimates at time $t$ of $f(x^{(t)})$, for every $t\\in[m]$. Naively this guarantee is obtained by devising an algorithm with failure probability $\\ll 1/m$, then performing a union bound over all stream updates to guarantee that all $m$ estimates are simultaneously accurate with good probability. When $f(x)$ is some $\\ell_p$ norm of $x$, recent works have shown that this union bound is wasteful and better space complexity is possible for the continuous monitoring problem, with the strongest known results being for $p=2$ [HTY14, BCIW16, BCINWW17]. In this work, we improve the state of the art for all $0<p<2$, which we obtain via a novel analysis of Indyk's $p$-stable sketch [Indyk06].",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2017-04-21T20:41:43Z",
+  "updated": "2017-11-09T04:42:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: Lemma 10 proof now correctly bounds q <= (1/eps)^{O(1/p}) instead of the previously erroneous 1/eps^4. All stated results still hold for p in (0,2] bounded away from zero",
+  "abs_url": "https://arxiv.org/abs/1704.06710v3",
+  "pdf_url": "https://arxiv.org/pdf/1704.06710v3.pdf",
+  "html_url": "https://arxiv.org/abs/1704.06710v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:04:04Z",
+  "is_verified": "not_verified_yet"
+}

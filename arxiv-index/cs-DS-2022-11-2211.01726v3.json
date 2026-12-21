@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2211.01726v3",
+  "arxiv_id_base": "2211.01726",
+  "version": 3,
+  "title": "SQUID: Faster Analytics via Sampled Quantile Estimation",
+  "authors": [
+    "Ran Ben-Basat",
+    "Gil Einziger",
+    "Wenchen Han",
+    "Bilal Tayh"
+  ],
+  "abstract": "Streaming algorithms are fundamental in the analysis of large and online datasets. A key component of many such analytic tasks is $q$-MAX, which finds the largest $q$ values in a number stream. Modern approaches attain a constant runtime by removing small items in bulk and retaining the largest $q$ items at all times. Yet, these approaches are bottlenecked by an expensive quantile calculation. This work introduces a quantile-sampling approach called SQUID and shows its benefits in multiple analytic tasks. Using this approach, we design a novel weighted heavy hitters data structure that is faster and more accurate than the existing alternatives. We also show SQUID's practicality for improving network-assisted caching systems with a hardware-based cache prototype that uses SQUID to implement the cache policy. The challenge here is that the switch's dataplane does not allow the general computation required to implement many cache policies, while its CPU is orders of magnitude slower. We overcome this issue by passing just SQUID's samples to the CPU, thus bridging this gap. In software implementations, we show that our method is up to 6.6x faster than the state-of-the-art alternatives when using real workloads. For switch-based caching, SQUID enables a wide spectrum of data-plane-based caching policies and achieves higher hit ratios than the state-of-the-art P4LRU.",
+  "categories": [
+    "cs.DS",
+    "cs.NI"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-11-03T11:35:02Z",
+  "updated": "2024-07-10T11:33:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at The 20th International Conference on emerging Networking EXperiments and Technologies (CoNEXT 2024)",
+  "abs_url": "https://arxiv.org/abs/2211.01726v3",
+  "pdf_url": "https://arxiv.org/pdf/2211.01726v3.pdf",
+  "html_url": "https://arxiv.org/abs/2211.01726v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:52:11Z",
+  "is_verified": "not_verified_yet"
+}

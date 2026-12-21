@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2112.06342v3",
+  "arxiv_id_base": "2112.06342",
+  "version": 3,
+  "title": "Faster-Than-Native Alternatives for x86 VP2INTERSECT Instructions",
+  "authors": [
+    "Guille Díez-Cañas"
+  ],
+  "abstract": "We present faster-than-native alternatives for the full AVX512-VP2INTERSECT instruction subset using basic AVX512F instructions. These alternatives compute only one of the output masks, which is sufficient for the typical case of computing the intersection of two sorted lists of integers, or computing the size of such an intersection. While the naïve implementation (compare the first input vector against all rotations of the second) is slower than the native instructions, we show that by rotating both the first and second operands at the same time there is a significant saving in the total number of vector rotations, resulting in the emulations being faster than the native instructions, for all instructions in the VP2INTERSECT subset. Additionally, the emulations can be easily extended to other types of inputs (e.g. packed vectors of 16-bit integers) for which native instructions are not available.",
+  "categories": [
+    "cs.DS",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-12-12T22:38:05Z",
+  "updated": "2022-04-16T13:10:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2112.06342v3",
+  "pdf_url": "https://arxiv.org/pdf/2112.06342v3.pdf",
+  "html_url": "https://arxiv.org/abs/2112.06342v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:44:20Z",
+  "is_verified": "not_verified_yet"
+}

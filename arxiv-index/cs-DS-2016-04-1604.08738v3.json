@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1604.08738v3",
+  "arxiv_id_base": "1604.08738",
+  "version": 3,
+  "title": "I/O-Efficient Generation of Massive Graphs Following the LFR Benchmark",
+  "authors": [
+    "Michael Hamann",
+    "Ulrich Meyer",
+    "Manuel Penschuck",
+    "Hung Tran",
+    "Dorothea Wagner"
+  ],
+  "abstract": "LFR is a popular benchmark graph generator used to evaluate community detection algorithms. We present EM-LFR, the first external memory algorithm able to generate massive complex networks following the LFR benchmark. Its most expensive component is the generation of random graphs with prescribed degree sequences which can be divided into two steps: the graphs are first materialized deterministically using the Havel-Hakimi algorithm, and then randomized. Our main contributions are EM-HH and EM-ES, two I/O-efficient external memory algorithms for these two steps. We also propose EM-CM/ES, an alternative sampling scheme using the Configuration Model and rewiring steps to obtain a random simple graph. In an experimental evaluation we demonstrate their performance; our implementation is able to handle graphs with more than 37 billion edges on a single machine, is competitive with a massive parallel distributed algorithm, and is faster than a state-of-the-art internal memory implementation even on instances fitting in main memory. EM-LFR's implementation is capable of generating large graph instances orders of magnitude faster than the original implementation. We give evidence that both implementations yield graphs with matching properties by applying clustering algorithms to generated instances. Similarly, we analyse the evolution of graph properties as EM-ES is executed on networks obtained with EM-CM/ES and find that the alternative approach can accelerate the sampling process.",
+  "categories": [
+    "cs.DS",
+    "cs.DC",
+    "cs.SI"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2016-04-29T08:56:11Z",
+  "updated": "2017-06-14T09:23:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 11 figures. We add the sampling of simple graphs using the Configuration Model followed by rewiring steps and experimental results regarding the mixing time of the sampling schemes",
+  "abs_url": "https://arxiv.org/abs/1604.08738v3",
+  "pdf_url": "https://arxiv.org/pdf/1604.08738v3.pdf",
+  "html_url": "https://arxiv.org/abs/1604.08738v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:57:08Z",
+  "is_verified": "not_verified_yet"
+}

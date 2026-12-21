@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2104.15003v5",
+  "arxiv_id_base": "2104.15003",
+  "version": 5,
+  "title": "Memory Bounds for Concurrent Bounded Queues",
+  "authors": [
+    "Vitaly Aksenov",
+    "Nikita Koval",
+    "Petr Kuznetsov",
+    "Anton Paramonov"
+  ],
+  "abstract": "Concurrent data structures often require additional memory for handling synchronization issues in addition to memory for storing elements. Depending on the amount of this additional memory, implementations can be more or less memory-friendly. A memory-optimal implementation enjoys the minimal possible memory overhead, which, in practice, reduces cache misses and unnecessary memory reclamation. In this paper, we discuss the memory-optimality of non-blocking bounded queues. Essentially, we investigate the possibility of constructing an implementation that utilizes a pre-allocated array to store elements and constant memory overhead, e.g., two positioning counters for enqueue(..) and dequeue() operations. Such an implementation can be readily constructed when the ABA problem is precluded, e.g., assuming that the hardware supports LL/SC instructions or all inserted elements are distinct. However, in the general case, we show that a memory-optimal non-blocking bounded queue incurs linear overhead in the number of concurrent processes. These results not only provide helpful intuition for concurrent algorithm developers but also open a new research avenue on the memory-optimality phenomenon in concurrent data structures.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2021-04-30T13:51:48Z",
+  "updated": "2024-01-16T15:33:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2104.15003v5",
+  "pdf_url": "https://arxiv.org/pdf/2104.15003v5.pdf",
+  "html_url": "https://arxiv.org/abs/2104.15003v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:38:21Z",
+  "is_verified": "not_verified_yet"
+}

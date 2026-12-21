@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1803.08777v1",
+  "arxiv_id_base": "1803.08777",
+  "version": 1,
+  "title": "Data Streams with Bounded Deletions",
+  "authors": [
+    "Rajesh Jayaram",
+    "David P. Woodruff"
+  ],
+  "abstract": "Two prevalent models in the data stream literature are the insertion-only and turnstile models. Unfortunately, many important streaming problems require a $Θ(\\log(n))$ multiplicative factor more space for turnstile streams than for insertion-only streams. This complexity gap often arises because the underlying frequency vector $f$ is very close to $0$, after accounting for all insertions and deletions to items. Signal detection in such streams is difficult, given the large number of deletions. In this work, we propose an intermediate model which, given a parameter $α\\geq 1$, lower bounds the norm $\\|f\\|_p$ by a $1/α$-fraction of the $L_p$ mass of the stream had all updates been positive. Here, for a vector $f$, $\\|f\\|_p = \\left (\\sum_{i=1}^n |f_i|^p \\right )^{1/p}$, and the value of $p$ we choose depends on the application. This gives a fluid medium between insertion only streams (with $α= 1$), and turnstile streams (with $α= \\text{poly}(n)$), and allows for analysis in terms of $α$. We show that for streams with this $α$-property, for many fundamental streaming problems we can replace a $O(\\log(n))$ factor in the space usage for algorithms in the turnstile model with a $O(\\log(α))$ factor. This is true for identifying heavy hitters, inner product estimation, $L_0$ estimation, $L_1$ estimation, $L_1$ sampling, and support sampling. For each problem, we give matching or nearly matching lower bounds for $α$-property streams. We note that in practice, many important turnstile data streams are in fact $α$-property streams for small values of $α$. For such applications, our results represent significant improvements in efficiency for all the aforementioned problems.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2018-03-23T13:03:24Z",
+  "updated": "2018-03-23T13:03:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear, PODS 2018",
+  "abs_url": "https://arxiv.org/abs/1803.08777v1",
+  "pdf_url": "https://arxiv.org/pdf/1803.08777v1.pdf",
+  "html_url": "https://arxiv.org/abs/1803.08777v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:10:47Z",
+  "is_verified": "not_verified_yet"
+}

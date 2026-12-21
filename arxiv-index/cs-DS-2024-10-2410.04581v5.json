@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.04581v5",
+  "arxiv_id_base": "2410.04581",
+  "version": 5,
+  "title": "Efficient Decrease-and-Conquer Linearizability Monitoring",
+  "authors": [
+    "Lee Zheng Han",
+    "Umang Mathur"
+  ],
+  "abstract": "Linearizability has become the de facto correctness specification for implementations of concurrent data structures. While formally verifying such implementations remains challenging, linearizability monitoring has emerged as a promising first step to rule out early problems in the development of custom implementations, and serves as a key component in approaches that stress test such implementations. In this work, we investigate linearizability monitoring -- check if an execution history of an implementation is linearizable. While this problem is intractable in general, a systematic understanding of when it becomes tractable has remained elusive. We revisit this problem and first present a unified `decrease-and-conquer' algorithmic framework for linearizability monitoring. At its heart, this framework asks to identify special linearizability-preserving values in a given history -- values whose presence yields an equilinearizable sub-history when removed, and whose absence indicates non-linearizability. We prove that a polynomial time algorithm for the problem of identifying linearizability-preserving values, yields a polynomial time algorithm for linearizability monitoring, while conversely, intractability of this problem implies intractability of the monitoring problem. We demonstrate our framework's effectiveness by instantiating it for several popular data types -- sets, stacks, queues and priority queues -- deriving polynomial time algorithms for each, with the unambiguity restriction, where each insertion to the underlying data structure adds a distinct value. We optimize these algorithms to achieve the optimal log-linear time complexity by amortizing the cost of solving sub-problems through efficient data structures. Our implementation and evaluation on publicly available implementations show that our approach scales to large histories and outperforms existing tools.",
+  "categories": [
+    "cs.PL",
+    "cs.DS",
+    "cs.LO",
+    "cs.SE"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2024-10-06T18:35:51Z",
+  "updated": "2025-08-25T10:38:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.04581v5",
+  "pdf_url": "https://arxiv.org/pdf/2410.04581v5.pdf",
+  "html_url": "https://arxiv.org/abs/2410.04581v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:10:17Z",
+  "is_verified": "not_verified_yet"
+}

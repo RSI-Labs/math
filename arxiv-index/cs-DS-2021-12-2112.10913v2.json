@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2112.10913v2",
+  "arxiv_id_base": "2112.10913",
+  "version": 2,
+  "title": "Accelerating Clique Counting in Sparse Real-World Graphs via Communication-Reducing Optimizations",
+  "authors": [
+    "Amogh Lonkar",
+    "Scott Beamer"
+  ],
+  "abstract": "Counting instances of specific subgraphs in a larger graph is an important problem in graph mining. Finding cliques of size k (k-cliques) is one example of this NP-hard problem. Different algorithms for clique counting avoid counting the same clique multiple times by pivoting or ordering the graph. Ordering-based algorithms include an ordering step to direct the edges in the input graph, and a counting step, which is dominated by building node or edge-induced subgraphs. Of the ordering-based algorithms, kClist is the state-of-the art algorithm designed to work on sparse real-world graphs. Despite its leading overall performance, kClist's vertex-parallel implementation does not scale well in practice on graphs with a few million vertices. We present CITRON (Clique counting with Traffic Reducing Optimizations) to improve the parallel scalability and thus overall performance of clique counting. We accelerate the ordering phase by abandoning kClist's sequential core ordering and using a parallelized degree ordering. We accelerate the counting phase with our reorganized subgraph data structures that reduce memory traffic to improve scaling bottlenecks. Our sorted, compact neighbor lists improve locality and communication efficiency which results in near-linear parallel scaling. CITRON significantly outperforms kClist while counting moderately sized cliques, and thus increases the size of graph practical for clique counting. We have recently become aware of ArbCount (arXiv:2002.10047), which often outperforms us. However, we believe that the analysis included in this paper will be helpful for anyone who wishes to understand the performance characteristics of k-clique counting.",
+  "categories": [
+    "cs.DS",
+    "cs.DC",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-12-21T00:07:52Z",
+  "updated": "2021-12-29T05:34:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2112.10913v2",
+  "pdf_url": "https://arxiv.org/pdf/2112.10913v2.pdf",
+  "html_url": "https://arxiv.org/abs/2112.10913v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:44:47Z",
+  "is_verified": "not_verified_yet"
+}

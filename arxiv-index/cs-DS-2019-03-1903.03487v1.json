@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1903.03487v1",
+  "arxiv_id_base": "1903.03487",
+  "version": 1,
+  "title": "Set CRDT com Múltiplas Políticas de Resolução de Conflitos",
+  "authors": [
+    "André Rijo",
+    "Carla Ferreira",
+    "Nuno Preguiça"
+  ],
+  "abstract": "Um CRDT é um tipo de dados que pode ser replicado e modificado concorrentemente sem coordenação, garantindo-se a convergência das réplicas através da resolução automática de conflitos. Cada CRDT implementa uma política específica para resolver conflitos. Por exemplo, um conjunto CRDT add-wins dá prioridade ao \"add\" aquando da execução concorrente de um \"add\" e \"rem\" do mesmo elemento. Em algumas aplicações pode ser necessário usar diferentes políticas para diferentes execuções de uma operação -- por exemplo, uma aplicação que utilize um conjunto CRDT add-wins pode querer que alguns \"removes\" ganhem sobre \"adds\" concorrentes. Neste artigo é apresentado e avaliado o desenho dum conjunto CRDT que implementa as semânticas referidas. --- Conflict-Free Replicated Data Types (CRDTs) allow objects to be replicated and concurrently modified without coordination. CRDTs solve conflicts automatically and provide eventual consistency. Typically each CRDT uses a specific policy for solving conflicts. For example, in an add-wins set CRDT, when an element is concurrently add and removed in different replicas, priority is given to add, i.e., the element stays in the set. Unfortunately, this may be inadequate for some applications - it may be desired to overrule the default policy for some operation executions. For example, an application using an add-wins set may want some removes to win over concurrent adds. This paper present the design of a set CRDT that implements such semantics.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-03-08T15:10:37Z",
+  "updated": "2019-03-08T15:10:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Article in Portuguese, accepted in the national informatics conference INForum 2018",
+  "abs_url": "https://arxiv.org/abs/1903.03487v1",
+  "pdf_url": "https://arxiv.org/pdf/1903.03487v1.pdf",
+  "html_url": "https://arxiv.org/abs/1903.03487v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:18:35Z",
+  "is_verified": "not_verified_yet"
+}

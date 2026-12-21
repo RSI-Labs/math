@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.03638v3",
+  "arxiv_id_base": "2112.03638",
+  "version": 3,
+  "title": "Scaling Structured Inference with Randomization",
+  "authors": [
+    "Yao Fu",
+    "John P. Cunningham",
+    "Mirella Lapata"
+  ],
+  "abstract": "Deep discrete structured models have seen considerable progress recently, but traditional inference using dynamic programming (DP) typically works with a small number of states (less than hundreds), which severely limits model capacity. At the same time, across machine learning, there is a recent trend of using randomized truncation techniques to accelerate computations involving large sums. Here, we propose a family of randomized dynamic programming (RDP) algorithms for scaling structured models to tens of thousands of latent states. Our method is widely applicable to classical DP-based inference (partition, marginal, reparameterization, entropy) and different graph structures (chains, trees, and more general hypergraphs). It is also compatible with automatic differentiation: it can be integrated with neural networks seamlessly and learned with gradient-based optimizers. Our core technique approximates the sum-product by restricting and reweighting DP on a small subset of nodes, which reduces computation by orders of magnitude. We further achieve low bias and variance via Rao-Blackwellization and importance sampling. Experiments over different graphs demonstrate the accuracy and efficiency of our approach. Furthermore, when using RDP for training a structured variational autoencoder with a scaled inference network, we achieve better test likelihood than baselines and successfully prevent posterior collapse. code at: https://github.com/FranxYao/RDP",
+  "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.DS",
+    "stat.AP",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2021-12-07T11:26:41Z",
+  "updated": "2022-07-24T16:33:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ICML 2022 camera ready",
+  "abs_url": "https://arxiv.org/abs/2112.03638v3",
+  "pdf_url": "https://arxiv.org/pdf/2112.03638v3.pdf",
+  "html_url": "https://arxiv.org/abs/2112.03638v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:44:20Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1909.10850v2",
+  "arxiv_id_base": "1909.10850",
+  "version": 2,
+  "title": "Dynamic Approximate Shortest Paths and Beyond: Subquadratic and Worst-Case Update Time",
+  "authors": [
+    "Jan van den Brand",
+    "Danupon Nanongkai"
+  ],
+  "abstract": "Consider the following distance query for an $n$-node graph $G$ undergoing edge insertions and deletions: given two sets of nodes $I$ and $J$, return the distances between every pair of nodes in $I\\times J$. This query is rather general and captures several versions of the dynamic shortest paths problem. In this paper, we develop an efficient $(1+ε)$-approximation algorithm for this query using fast matrix multiplication. Our algorithm leads to answers for some open problems for Single-Source and All-Pairs Shortest Paths (SSSP and APSP), as well as for Diameter, Radius, and Eccentricities. Below are some highlights. Note that all our algorithms guarantee worst-case update time and are randomized (Monte Carlo), but do not need the oblivious adversary assumption. Subquadratic update time for SSSP, Diameter, Centralities, ect.: When we want to maintain distances from a single node explicitly (without queries), a fundamental question is to beat trivially calling Dijkstra's static algorithm after each update, taking $Θ(n^2)$ update time on dense graphs. It was known to be improbable for exact algorithms and for combinatorial any-approximation algorithms to polynomially beat the $Ω(n^2)$ bound (under some conjectures) [Roditty, Zwick, ESA'04; Abboud, V. Williams, FOCS'14]. Our algorithm with $I=\\{s\\}$ and $J=V(G)$ implies a $(1+ε)$-approximation algorithm for this, guaranteeing $\\tilde O(n^{1.823}/ε^2)$ worst-case update time for directed graphs with positive real weights in $[1, W]$. With ideas from [Roditty, V. Williams, STOC'13], we also obtain the first subquadratic worst-case update time for $(5/3+ε)$-approximating the eccentricities and $(1.5+ε)$-approximating the diameter and radius for unweighted graphs (with small additive errors). [...]",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-09-24T12:51:57Z",
+  "updated": "2019-10-16T18:26:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in FOCS 2019",
+  "abs_url": "https://arxiv.org/abs/1909.10850v2",
+  "pdf_url": "https://arxiv.org/pdf/1909.10850v2.pdf",
+  "html_url": "https://arxiv.org/abs/1909.10850v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:23:22Z",
+  "is_verified": "not_verified_yet"
+}

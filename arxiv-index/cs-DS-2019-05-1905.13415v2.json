@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1905.13415v2",
+  "arxiv_id_base": "1905.13415",
+  "version": 2,
+  "title": "ParPaRaw: Massively Parallel Parsing of Delimiter-Separated Raw Data",
+  "authors": [
+    "Elias Stehle",
+    "Hans-Arno Jacobsen"
+  ],
+  "abstract": "Parsing is essential for a wide range of use cases, such as stream processing, bulk loading, and in-situ querying of raw data. Yet, the compute-intense step often constitutes a major bottleneck in the data ingestion pipeline, since parsing of inputs that require more involved parsing rules is challenging to parallelise. This work proposes a massively parallel algorithm for parsing delimiter-separated data formats on GPUs. Other than the state-of-the-art, the proposed approach does not require an initial sequential pass over the input to determine a thread's parsing context. That is, how a thread, beginning somewhere in the middle of the input, should interpret a certain symbol (e.g., whether to interpret a comma as a delimiter or as part of a larger string enclosed in double-quotes). Instead of tailoring the approach to a single format, we are able to perform a massively parallel FSM simulation, which is more flexible and powerful, supporting more expressive parsing rules with general applicability. Achieving a parsing rate of as much as 14.2 GB/s, our experimental evaluation on a GPU with 3584 cores shows that the presented approach is able to scale to thousands of cores and beyond. With an end-to-end streaming approach, we are able to exploit the full-duplex capabilities of the PCIe bus and hide latency from data transfers. Considering the end-to-end performance, the algorithm parses 4.8 GB in as little as 0.44 seconds, including data transfers.",
+  "categories": [
+    "cs.DB",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2019-05-31T05:04:39Z",
+  "updated": "2020-04-15T04:52:33Z",
+  "doi": "10.14778/3377369.3377372",
+  "journal_ref": "PVLDB, 13(5): 616-628, 2020",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1905.13415v2",
+  "pdf_url": "https://arxiv.org/pdf/1905.13415v2.pdf",
+  "html_url": "https://arxiv.org/abs/1905.13415v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:20:46Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.17226v2",
+  "arxiv_id_base": "2410.17226",
+  "version": 2,
+  "title": "Parallel Cluster-BFS and Applications to Shortest Paths",
+  "authors": [
+    "Letong Wang",
+    "Guy Blelloch",
+    "Yan Gu",
+    "Yihan Sun"
+  ],
+  "abstract": "Breadth-first Search (BFS) is one of the most important graph processing subroutines, especially for computing the unweighted distance. Many applications may require running BFS from multiple sources. Sequentially, when running BFS on a cluster of nearby vertices, a known optimization is using bit-parallelism. Given a subset of vertices with size $k$ and the distance between any pair of them is no more than $d$, BFS can be applied to all of them in total work $O(dm(k/w+1))$, where $w$ is the length of a word in bits and $m$ is the number of edges. We will refer to this approach as cluster-BFS (C-BFS). Such an approach has been studied and shown effective both in theory and in practice in the sequential setting. However, it remains unknown how this can be combined with thread-level parallelism. In this paper, we focus on designing efficient parallel C-BFS based on BFS to answer unweighted distance queries. Our solution combines the strengths of bit-level parallelism and thread-level parallelism, and achieves significant speedup over the plain sequential solution. We also apply our algorithm to real-world applications. In particular, we identified another application (landmark-labeling for the approximate distance oracle) that can take advantage of parallel C-BFS. Under the same memory budget, our new solution improves accuracy and/or time on all the 18 tested graphs.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-10-22T17:48:36Z",
+  "updated": "2024-10-27T07:28:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.17226v2",
+  "pdf_url": "https://arxiv.org/pdf/2410.17226v2.pdf",
+  "html_url": "https://arxiv.org/abs/2410.17226v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:11:06Z",
+  "is_verified": "not_verified_yet"
+}

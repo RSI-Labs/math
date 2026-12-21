@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2211.04986v1",
+  "arxiv_id_base": "2211.04986",
+  "version": 1,
+  "title": "Fast and Scalable Channels in Kotlin Coroutines",
+  "authors": [
+    "Nikita Koval",
+    "Dan Alistarh",
+    "Roman Elizarov"
+  ],
+  "abstract": "Asynchronous programming has gained significant popularity over the last decade: support for this programming pattern is available in many popular languages via libraries and native language implementations, typically in the form of coroutines or the async/await construct. Instead of programming via shared memory, this concept assumes implicit synchronization through message passing. The key data structure enabling such communication is the rendezvous channel. Roughly, a rendezvous channel is a blocking queue of size zero, so both send(e) and receive() operations wait for each other, performing a rendezvous when they meet. To optimize the message passing pattern, channels are usually equipped with a fixed-size buffer, so send(e)-s do not suspend and put elements into the buffer until its capacity is exceeded. This primitive is known as a buffered channel. This paper presents a fast and scalable algorithm for both rendezvous and buffered channels. Similarly to modern queues, our solution is based on an infinite array with two positional counters for send(e) and receive() operations, leveraging the unconditional Fetch-And-Add instruction to update them. Yet, the algorithm requires non-trivial modifications of this classic pattern, in order to support the full channel semantics, such as buffering and cancellation of waiting requests. We compare the performance of our solution to that of the Kotlin implementation, as well as against other academic proposals, showing up to 9.8x speedup. To showcase its expressiveness and performance, we also integrated the proposed algorithm into the standard Kotlin Coroutines library, replacing the previous channel implementations.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-11-09T16:03:11Z",
+  "updated": "2022-11-09T16:03:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2211.04986v1",
+  "pdf_url": "https://arxiv.org/pdf/2211.04986v1.pdf",
+  "html_url": "https://arxiv.org/abs/2211.04986v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:52:39Z",
+  "is_verified": "not_verified_yet"
+}

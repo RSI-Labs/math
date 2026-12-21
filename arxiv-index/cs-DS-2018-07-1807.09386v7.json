@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1807.09386v7",
+  "arxiv_id_base": "1807.09386",
+  "version": 7,
+  "title": "On the Randomized Complexity of Minimizing a Convex Quadratic Function",
+  "authors": [
+    "Max Simchowitz"
+  ],
+  "abstract": "Minimizing a convex, quadratic objective of the form $f_{\\mathbf{A},\\mathbf{b}}(x) := \\frac{1}{2}x^\\top \\mathbf{A} x - \\langle \\mathbf{b}, x \\rangle$ for $\\mathbf{A} \\succ 0 $ is a fundamental problem in machine learning and optimization. In this work, we prove gradient-query complexity lower bounds for minimizing convex quadratic functions which apply to both deterministic and \\emph{randomized} algorithms. Specifically, for $κ> 1$, we exhibit a distribution over $(\\mathbf{A},\\mathbf{b})$ with condition number $\\mathrm{cond}(\\mathbf{A}) \\le κ$, such that any \\emph{randomized} algorithm requires $Ω(\\sqrtκ)$ gradient queries to find a solution $\\hat x$ for which $\\|\\hat x - \\mathbf x_\\star\\| \\le ε_0\\|\\mathbf{x}_{\\star}\\|$, where $\\mathbf x_{\\star} = \\mathbf{A}^{-1}\\mathbf{b}$ is the optimal solution, and $ε_0$ a small constant. Setting $κ=1/ε$, this lower bound implies the minimax rate of $T = Ω(λ_1(\\mathbf{A})\\|\\mathbf x_\\star\\|^2/\\sqrtε)$ queries required to minimize an arbitrary convex quadratic function up to error $f(\\hat{x}) - f(\\mathbf x_\\star) \\le ε$. Our lower bound holds for a distribution derived from classical ensembles in random matrix theory, and relies on a careful reduction from adaptively estimating a planted vector $\\mathbf u$ in a deformed Wigner model. A key step in deriving sharp lower bounds is demonstrating that the optimization error $\\mathbf x_\\star - \\hat x$ cannot align too closely with $\\mathbf{u}$. To this end, we prove an upper bound on the cosine between $\\mathbf x_\\star - \\hat x$ and $\\mathbf u$ in terms of the MMSE of estimating the plant $\\mathbf u$ in a deformed Wigner model. We then bound the MMSE by carefully modifying a result due to Lelarge and Miolane 2016, which rigorously establishes a general replica-symmetric formula for planted matrix models.",
+  "categories": [
+    "cs.LG",
+    "cs.DS",
+    "math.OC",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2018-07-24T23:23:49Z",
+  "updated": "2019-04-16T08:11:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1807.09386v7",
+  "pdf_url": "https://arxiv.org/pdf/1807.09386v7.pdf",
+  "html_url": "https://arxiv.org/abs/1807.09386v7",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:13:56Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "1303.0328v6",
+  "arxiv_id_base": "1303.0328",
+  "version": 6,
+  "title": "Efficient long division via Montgomery multiply",
+  "authors": [
+    "Ernst W. Mayer"
+  ],
+  "abstract": "We present a novel right-to-left long division algorithm based on the Montgomery modular multiply, consisting of separate highly efficient loops with simply carry structure for computing first the remainder (x mod q) and then the quotient floor(x/q). These loops are ideally suited for the case where x occupies many more machine words than the divide modulus q, and are strictly linear time in the \"bitsize ratio\" lg(x)/lg(q). For the paradigmatic performance test of multiword dividend and single 64-bit-word divisor, exploitation of the inherent data-parallelism of the algorithm effectively mitigates the long latency of hardware integer MUL operations, as a result of which we are able to achieve respective costs for remainder-only and full-DIV (remainder and quotient) of 6 and 12.5 cycles per dividend word on the Intel Core 2 implementation of the x86_64 architecture, in single-threaded execution mode. We further describe a simple \"bit-doubling modular inversion\" scheme, which allows the entire iterative computation of the mod-inverse required by the Montgomery multiply at arbitrarily large precision to be performed with cost less than that of a single Newtonian iteration performed at the full precision of the final result. We also show how the Montgomery-multiply-based powering can be efficiently used in Mersenne and Fermat-number trial factorization via direct computation of a modular inverse power of 2, without any need for explicit radix-mod scalings.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2013-03-02T01:00:44Z",
+  "updated": "2016-08-21T00:59:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "23 pages; 8 tables v2: Tweak formatting, pagecount -= 2. v3: Fix incorrect powers of R in formulae [7] and [11] v4: Add Eldridge & Walter ref. v5: Clarify relation between Algos A/A',D and Hensel-div; clarify true-quotient mechanics; Add Haswell timings, refs to Agner Fog timings pdf and GMP asm-timings ref-page. v6: Remove stray +bw in MULL line of Algo D listing; add note re byte-LUT for qinv_0",
+  "abs_url": "https://arxiv.org/abs/1303.0328v6",
+  "pdf_url": "https://arxiv.org/pdf/1303.0328v6.pdf",
+  "html_url": "https://arxiv.org/abs/1303.0328v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:39:35Z",
+  "is_verified": "not_verified_yet"
+}

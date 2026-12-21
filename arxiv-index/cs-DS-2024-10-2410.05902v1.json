@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2410.05902v1",
+  "arxiv_id_base": "2410.05902",
+  "version": 1,
+  "title": "Mini-Batch Kernel $k$-means",
+  "authors": [
+    "Ben Jourdan",
+    "Gregory Schwartzman"
+  ],
+  "abstract": "We present the first mini-batch kernel $k$-means algorithm, offering an order of magnitude improvement in running time compared to the full batch algorithm. A single iteration of our algorithm takes $\\widetilde{O}(kb^2)$ time, significantly faster than the $O(n^2)$ time required by the full batch kernel $k$-means, where $n$ is the dataset size and $b$ is the batch size. Extensive experiments demonstrate that our algorithm consistently achieves a 10-100x speedup with minimal loss in quality, addressing the slow runtime that has limited kernel $k$-means adoption in practice. We further complement these results with a theoretical analysis under an early stopping condition, proving that with a batch size of $\\widetildeΩ(\\max \\{γ^{4}, γ^{2}\\} \\cdot ε^{-2})$, the algorithm terminates in $O(γ^2/ε)$ iterations with high probability, where $γ$ bounds the norm of points in feature space and $ε$ is a termination threshold. Our analysis holds for any reasonable center initialization, and when using $k$-means++ initialization, the algorithm achieves an approximation ratio of $O(\\log k)$ in expectation. For normalized kernels, such as Gaussian or Laplacian it holds that $γ=1$. Taking $ε= O(1)$ and $b=Θ(\\log n)$, the algorithm terminates in $O(1)$ iterations, with each iteration running in $\\widetilde{O}(k)$ time.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-10-08T10:59:14Z",
+  "updated": "2024-10-08T10:59:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: text overlap with arXiv:2304.00419",
+  "abs_url": "https://arxiv.org/abs/2410.05902v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.05902v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.05902v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:10:42Z",
+  "is_verified": "not_verified_yet"
+}

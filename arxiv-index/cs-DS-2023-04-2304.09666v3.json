@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2304.09666v3",
+  "arxiv_id_base": "2304.09666",
+  "version": 3,
+  "title": "List Defective Colorings: Distributed Algorithms and Applications",
+  "authors": [
+    "Marc Fuchs",
+    "Fabian Kuhn"
+  ],
+  "abstract": "The distributed coloring problem is at the core of the area of distributed graph algorithms and it is a problem that has seen tremendous progress over the last few years. Much of the remarkable recent progress on deterministic distributed coloring algorithms is based on two main tools: a) defective colorings in which every node of a given color can have a limited number of neighbors of the same color and b) list coloring, a natural generalization of the standard coloring problem that naturally appears when colorings are computed in different stages and one has to extend a previously computed partial coloring to a full coloring. In this paper, we introduce 'list defective colorings', which can be seen as a generalization of these two coloring variants. Essentially, in a list defective coloring instance, each node $v$ is given a list of colors $x_{v,1},\\dots,x_{v,p}$ together with a list of defects $d_{v,1},\\dots,d_{v,p}$ such that if $v$ is colored with color $x_{v, i}$, it is allowed to have at most $d_{v, i}$ neighbors with color $x_{v, i}$. We highlight the important role of list defective colorings by showing that faster list defective coloring algorithms would directly lead to faster deterministic $(Δ+1)$-coloring algorithms in the LOCAL model. Further, we extend a recent distributed list coloring algorithm by Maus and Tonoyan [DISC '20]. Slightly simplified, we show that if for each node $v$ it holds that $\\sum_{i=1}^p \\big(d_{v,i}+1)^2 > \\mathrm{deg}_G^2(v)\\cdot polylogΔ$ then this list defective coloring instance can be solved in a communication-efficient way in only $O(\\logΔ)$ communication rounds. This leads to the first deterministic $(Δ+1)$-coloring algorithm in the standard CONGEST model with a time complexity of $O(\\sqrtΔ\\cdot polylog Δ+\\log^* n)$, matching the best time complexity in the LOCAL model up to a $polylogΔ$ factor.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2023-04-19T13:52:47Z",
+  "updated": "2026-08-04T10:15:48Z",
+  "doi": "10.4230/LIPIcs.DISC.2023.22",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2304.09666v3",
+  "pdf_url": "https://arxiv.org/pdf/2304.09666v3.pdf",
+  "html_url": "https://arxiv.org/abs/2304.09666v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:56:43Z",
+  "is_verified": "not_verified_yet"
+}

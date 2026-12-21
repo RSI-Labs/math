@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1606.05973v1",
+  "arxiv_id_base": "1606.05973",
+  "version": 1,
+  "title": "A New Parallel Algorithm for Two-Pass Connected Component Labeling",
+  "authors": [
+    "Siddharth Gupta",
+    "Diana Palsetia",
+    "Md. Mostofa Ali Patwary",
+    "Ankit Agrawal",
+    "Alok Choudhary"
+  ],
+  "abstract": "Connected Component Labeling (CCL) is an important step in pattern recognition and image processing. It assigns labels to the pixels such that adjacent pixels sharing the same features are assigned the same label. Typically, CCL requires several passes over the data. We focus on two-pass technique where each pixel is given a provisional label in the first pass whereas an actual label is assigned in the second pass. We present a scalable parallel two-pass CCL algorithm, called PAREMSP, which employs a scan strategy and the best union-find technique called REMSP, which uses REM's algorithm for storing label equivalence information of pixels in a 2-D image. In the first pass, we divide the image among threads and each thread runs the scan phase along with REMSP simultaneously. In the second phase, we assign the final labels to the pixels. As REMSP is easily parallelizable, we use the parallel version of REMSP for merging the pixels on the boundary. Our experiments show the scalability of PAREMSP achieving speedups up to $20.1$ using $24$ cores on shared memory architecture using OpenMP for an image of size $465.20$ MB. We find that our proposed parallel algorithm achieves linear scaling for a large resolution fixed problem size as the number of processing elements are increased. Additionally, the parallel algorithm does not make use of any hardware specific routines, and thus is highly portable.",
+  "categories": [
+    "cs.DS",
+    "cs.CV",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2016-06-20T05:13:28Z",
+  "updated": "2016-06-20T05:13:28Z",
+  "doi": "10.1109/IPDPSW.2014.152",
+  "journal_ref": null,
+  "comments": "Parallel & Distributed Processing Symposium Workshops (IPDPSW), 2014",
+  "abs_url": "https://arxiv.org/abs/1606.05973v1",
+  "pdf_url": "https://arxiv.org/pdf/1606.05973v1.pdf",
+  "html_url": "https://arxiv.org/abs/1606.05973v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:58:17Z",
+  "is_verified": "not_verified_yet"
+}

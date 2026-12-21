@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2205.05649v2",
+  "arxiv_id_base": "2205.05649",
+  "version": 2,
+  "title": "Any-k Algorithms for Enumerating Ranked Answers to Conjunctive Queries",
+  "authors": [
+    "Nikolaos Tziavelis",
+    "Wolfgang Gatterbauer",
+    "Mirek Riedewald"
+  ],
+  "abstract": "We study ranked enumeration for Conjunctive Queries (CQs) where the answers are ordered by a given ranking function (e.g., an ORDER BY clause in SQL). We develop \"any-k\" algorithms, which, without knowing the number k of desired answers, push down the ranking into joins by carefully ordering the computation of intermediate tuples and avoiding materialization of join answers until they are needed. For this to be possible, the ranking function needs to obey a particular type of monotonicity. Supported ranking functions include the common sum-of-weights, where answers are compared by the sum of input-tuple weights, as well as any commutative selective dioid. Our results extend a well-known unranked-enumeration dichotomy, which states that only free-connex CQs are tractable (under certain hardness hypotheses and for CQs without self-joins). For this class of queries and with n denoting the size of the input, the data complexity of our ranked enumeration approach for the time to the kth CQ answer is O(n+klogk), which is only a logarithmic factor slower than the O(n+k) unranked-enumeration guarantee. A core insight of our work is that ranked enumeration for CQs is closely related to Dynamic Programming and the fundamental task of path enumeration in a weighted DAG. We uncover a previously unknown tradeoff: one any-k algorithm has lower complexity when the number of returned answers is small, the other when their number is large. This tradeoff is eliminated under a stricter monotonicity property that we define and exploit for a novel algorithm that asymptotically dominates all previously known alternatives, including Eppstein's algorithm for sum-of-weights path enumeration. We empirically demonstrate the findings of our theoretical analysis in an experimental study that highlights the superiority of our approach over the join-then-rank approach that existing database systems follow.",
+  "categories": [
+    "cs.DB",
+    "cs.DS",
+    "cs.LO"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2022-05-11T17:25:02Z",
+  "updated": "2023-10-12T21:46:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2205.05649v2",
+  "pdf_url": "https://arxiv.org/pdf/2205.05649v2.pdf",
+  "html_url": "https://arxiv.org/abs/2205.05649v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:47:49Z",
+  "is_verified": "not_verified_yet"
+}

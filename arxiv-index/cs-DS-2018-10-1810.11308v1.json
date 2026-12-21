@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1810.11308v1",
+  "arxiv_id_base": "1810.11308",
+  "version": 1,
+  "title": "Sub-O(log n) Out-of-Order Sliding-Window Aggregation",
+  "authors": [
+    "Kanat Tangwongsan",
+    "Martin Hirzel",
+    "Scott Schneider"
+  ],
+  "abstract": "Sliding-window aggregation summarizes the most recent information in a data stream. Users specify how that summary is computed, usually as an associative binary operator because this is the most general known form for which it is possible to avoid naively scanning every window. For strictly in-order arrivals, there are algorithms with $O(1)$ time per window change assuming associative operators. Meanwhile, it is common in practice for streams to have data arriving slightly out of order, for instance, due to clock drifts or communication delays. Unfortunately, for out-of-order streams, one has to resort to latency-prone buffering or pay $O(\\log n)$ time per insert or evict, where $n$ is the window size. This paper presents the design, analysis, and implementation of FiBA, a novel sliding-window aggregation algorithm with an amortized upper bound of $O(\\log d)$ time per insert or evict, where $d$ is the distance of the inserted or evicted value to the closer end of the window. This means $O(1)$ time for in-order arrivals and nearly $O(1)$ time for slightly out-of-order arrivals, with a smooth transition towards $O(\\log n)$ as $d$ approaches $n$. We also prove a matching lower bound on running time, showing optimality. Our algorithm is as general as the prior state-of-the-art: it requires associativity, but not invertibility nor commutativity. At the heart of the algorithm is a careful combination of finger-searching techniques, lazy rebalancing, and position-aware partial aggregates. We further show how to answer range queries that aggregate subwindows for window sharing. Finally, our experimental evaluation shows that FiBA performs well in practice and supports the theoretical findings.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2018-10-26T13:17:20Z",
+  "updated": "2018-10-26T13:17:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1810.11308v1",
+  "pdf_url": "https://arxiv.org/pdf/1810.11308v1.pdf",
+  "html_url": "https://arxiv.org/abs/1810.11308v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:15:42Z",
+  "is_verified": "not_verified_yet"
+}

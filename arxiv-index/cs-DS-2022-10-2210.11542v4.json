@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2210.11542v4",
+  "arxiv_id_base": "2210.11542",
+  "version": 4,
+  "title": "Sketching Meets Differential Privacy: Fast Algorithm for Dynamic Kronecker Projection Maintenance",
+  "authors": [
+    "Zhao Song",
+    "Xin Yang",
+    "Yuanyuan Yang",
+    "Lichen Zhang"
+  ],
+  "abstract": "Projection maintenance is one of the core data structure tasks. Efficient data structures for projection maintenance have led to recent breakthroughs in many convex programming algorithms. In this work, we further extend this framework to the Kronecker product structure. Given a constraint matrix $A$ of full row rank and a positive definite matrix $W\\in \\mathbb{R}^{n\\times n}$, we consider the task of maintaining the projection in the form of $B^\\top(BB^\\top)^{-1}B$, where $B=A(W\\otimes I)$ or $B=A(W^{1/2}\\otimes W^{1/2})$. At each iteration, the weight matrix $W$ receives a small change that keeps its eigenbasis fixed, and we receive a new vector $h$. The goal is to maintain the projection matrix and answer the query $B^\\top(BB^\\top)^{-1}Bh$ with good approximation guarantees. We design a dynamic data structure for this task, and it is robust against an adaptive adversary when each query uses a fresh sketching matrix. Its query time is below the $n^4$ time of multiplying a vector by the explicit projection matrix, while our bound on its amortized update time is not below $n^4$. Following the beautiful and pioneering work of [Beimel, Kaplan, Mansour, Nissim, Saranurak and Stemmer, STOC'22], we use tools from differential privacy to reduce the randomness that a set query data structure needs against an adaptive adversary, which improves its preprocessing and update time when the number of iterations exceeds the number of output coordinates.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2022-10-20T19:23:01Z",
+  "updated": "2026-11-26T06:08:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ICML 2023. Set query (Thm 6.2): per-coordinate samples fix the privacy proof and raise query time. Thm 1.2 restated (eigenvalue-wise guarantee, amortized update time, missing init term, dense $U$ allowed, range of $a$). Woodbury updates fixed. At $ω=2.25$ the amortized update bound is not $o(n^4)$, and the restored SDP solver (Thm C.1, slack diagonal in a given basis) does not beat [HJSTZ21]",
+  "abs_url": "https://arxiv.org/abs/2210.11542v4",
+  "pdf_url": "https://arxiv.org/pdf/2210.11542v4.pdf",
+  "html_url": "https://arxiv.org/abs/2210.11542v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:51:45Z",
+  "is_verified": "not_verified_yet"
+}

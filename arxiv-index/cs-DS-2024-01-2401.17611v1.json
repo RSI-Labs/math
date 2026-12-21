@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2401.17611v1",
+  "arxiv_id_base": "2401.17611",
+  "version": 1,
+  "title": "Estimating Diffusion Degree on Graph Streams",
+  "authors": [
+    "Vinit Ramesh Gore",
+    "Suman Kundu",
+    "Anggy Eka Pratiwi"
+  ],
+  "abstract": "The challenges of graph stream algorithms are twofold. First, each edge needs to be processed only once, and second, it needs to work on highly constrained memory. Diffusion degree is a measure of node centrality that can be calculated (for all nodes) trivially for static graphs using a single Breadth-First Search (BFS). However, keeping track of the Diffusion Degree in a graph stream is nontrivial. The memory requirement for exact calculation is equivalent to keeping the whole graph in memory. The present paper proposes an estimator (or sketch) of diffusion degree for graph streams. We prove the correctness of the proposed sketch and the upper bound of the estimated error. Given $ε, δ\\in (0,1)$, we achieve error below $ε(b_u-a_u)d_uλ$ in node $u$ with probability $1-δ$ by utilizing $O(n\\frac1{ε^2}\\log{\\frac1δ})$ space, where $b_u$ and $a_u$ are the maximum and minimum degrees of neighbors of $u$, $λ$ is diffusion probability, and $d_u$ is the degree of node $u$. With the help of this sketch, we propose an algorithm to extract the top-$k$ influencing nodes in the graph stream. Comparative experiments show that the spread of top-$k$ nodes by the proposed graph stream algorithm is equivalent to or better than the spread of top-$k$ nodes extracted by the exact algorithm.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-01-31T05:46:44Z",
+  "updated": "2024-01-31T05:46:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2401.17611v1",
+  "pdf_url": "https://arxiv.org/pdf/2401.17611v1.pdf",
+  "html_url": "https://arxiv.org/abs/2401.17611v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:04:18Z",
+  "is_verified": "not_verified_yet"
+}

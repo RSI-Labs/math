@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2305.06659v2",
+  "arxiv_id_base": "2305.06659",
+  "version": 2,
+  "title": "Optimal Algorithms for Bounded Weighted Edit Distance",
+  "authors": [
+    "Alejandro Cassis",
+    "Tomasz Kociumaka",
+    "Philip Wellnitz"
+  ],
+  "abstract": "The edit distance of two strings is the minimum number of insertions, deletions, and substitutions of characters needed to transform one string into the other. The textbook dynamic-programming algorithm computes the edit distance of two length-$n$ strings in $O(n^2)$ time, which is optimal up to subpolynomial factors under SETH. An established way of circumventing this hardness is to consider the bounded setting, where the running time is parameterized by the edit distance $k$. A celebrated algorithm by Landau and Vishkin (JCSS '88) achieves time $O(n + k^2)$, which is optimal as a function of $n$ and $k$. Most practical applications rely on a more general weighted edit distance, where each edit has a weight depending on its type and the involved characters from the alphabet $Σ$. This is formalized through a weight function $w : Σ\\cup\\{\\varepsilon\\}\\timesΣ\\cup\\{\\varepsilon\\}\\to\\mathbb{R}$ normalized so that $w(a,a)=0$ and $w(a,b)\\geq 1$ for all $a,b \\in Σ\\cup\\{\\varepsilon\\}$ with $a \\neq b$; the goal is to find an alignment of the two strings minimizing the total weight of edits. The $O(n^2)$-time algorithm supports this setting seamlessly, but only very recently, Das, Gilbert, Hajiaghayi, Kociumaka, and Saha (STOC '23) gave the first non-trivial algorithm for the bounded version, achieving time $O(n + k^5)$. While this running time is linear for $k\\le n^{1/5}$, it is still very far from the bound $O(n+k^2)$ achievable in the unweighted setting. In this paper, we essentially close this gap by showing both an improved $\\tilde O(n+\\sqrt{nk^3})$-time algorithm and, more surprisingly, a matching lower bound: Conditioned on the All-Pairs Shortest Paths (APSP) hypothesis, our running time is optimal for $\\sqrt{n}\\le k\\le n$ (up to subpolynomial factors). This is the first separation between the complexity of the weighted and unweighted edit distance problems.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-05-11T08:53:21Z",
+  "updated": "2023-10-24T12:59:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Shortened abstract for arXiv. Accepted to FOCS'23. Version 2: minor fixes and aesthetic changes",
+  "abs_url": "https://arxiv.org/abs/2305.06659v2",
+  "pdf_url": "https://arxiv.org/pdf/2305.06659v2.pdf",
+  "html_url": "https://arxiv.org/abs/2305.06659v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:57:09Z",
+  "is_verified": "not_verified_yet"
+}

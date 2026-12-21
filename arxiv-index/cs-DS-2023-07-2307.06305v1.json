@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2307.06305v1",
+  "arxiv_id_base": "2307.06305",
+  "version": 1,
+  "title": "Diagonally-Addressed Matrix Nicknack: How to improve SpMV performance",
+  "authors": [
+    "Jens Saak",
+    "Jonas Schulze"
+  ],
+  "abstract": "We suggest a technique to reduce the storage size of sparse matrices at no loss of information. We call this technique Diagonally-Adressed (DA) storage. It exploits the typically low matrix bandwidth of matrices arising in applications. For memory-bound algorithms, this traffic reduction has direct benefits for both uni-precision and multi-precision algorithms. In particular, we demonstrate how to apply DA storage to the Compressed Sparse Rows (CSR) format and compare the performance in computing the Sparse Matrix Vector (SpMV) product, which is a basic building block of many iterative algorithms. We investigate 1367 matrices from the SuiteSparse Matrix Collection fitting into the CSR format using signed 32 bit indices. More than 95% of these matrices fit into the DA-CSR format using 16 bit column indices, potentially after Reverse Cuthill-McKee (RCM) reordering. Using IEEE 754 double precision scalars, we observe a performance uplift of 11% (single-threaded) or 17.5% (multithreaded) on average when the traffic exceeds the size of the last-level CPU cache. The predicted uplift in this scenario is 20%. For traffic within the CPU's combined level 2 and level 3 caches, the multithreaded performance uplift is over 40% for a few test matrices.",
+  "categories": [
+    "math.NA",
+    "cs.DS",
+    "cs.PF"
+  ],
+  "primary_category": "math.NA",
+  "published": "2023-07-12T17:01:14Z",
+  "updated": "2023-07-12T17:01:14Z",
+  "doi": "10.1002/pamm.202300228",
+  "journal_ref": null,
+  "comments": "8 pages, 4 figures, 2 tables, submitted to PAMM",
+  "abs_url": "https://arxiv.org/abs/2307.06305v1",
+  "pdf_url": "https://arxiv.org/pdf/2307.06305v1.pdf",
+  "html_url": "https://arxiv.org/abs/2307.06305v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:59:00Z",
+  "is_verified": "not_verified_yet"
+}

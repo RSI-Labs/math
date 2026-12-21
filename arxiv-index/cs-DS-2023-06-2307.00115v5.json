@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2307.00115v5",
+  "arxiv_id_base": "2307.00115",
+  "version": 5,
+  "title": "A simpler and parallelizable $O(\\sqrt{\\log n})$-approximation algorithm for Sparsest Cut",
+  "authors": [
+    "Vladimir Kolmogorov"
+  ],
+  "abstract": "Currently, the best known tradeoff between approximation ratio and complexity for the Sparsest Cut problem is achieved by the algorithm in [Sherman, FOCS 2009]: it computes $O(\\sqrt{(\\log n)/\\varepsilon})$-approximation using $O(n^\\varepsilon\\log^{O(1)}n)$ maxflows for any $\\varepsilon\\in[Θ(1/\\log n),Θ(1)]$. It works by solving the SDP relaxation of [Arora-Rao-Vazirani, STOC 2004] using the Multiplicative Weights Update algorithm (MW) of [Arora-Kale, JACM 2016]. To implement one MW step, Sherman approximately solves a multicommodity flow problem using another application of MW. Nested MW steps are solved via a certain ``chaining'' algorithm that combines results of multiple calls to the maxflow algorithm. We present an alternative approach that avoids solving the multicommodity flow problem and instead computes ``violating paths''. This simplifies Sherman's algorithm by removing a need for a nested application of MW, and also allows parallelization: we show how to compute $O(\\sqrt{(\\log n)/\\varepsilon})$-approximation via $O(\\log^{O(1)}n)$ maxflows using $O(n^\\varepsilon)$ processors. We also revisit Sherman's chaining algorithm, and present a simpler version together with a new analysis.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-06-30T20:04:06Z",
+  "updated": "2025-07-10T09:23:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to Transactions on Algorithms (TALG). Preliminary version appeared in ACM Symposium on Parallelism in Algorithms and Architectures (SPAA 2024)",
+  "abs_url": "https://arxiv.org/abs/2307.00115v5",
+  "pdf_url": "https://arxiv.org/pdf/2307.00115v5.pdf",
+  "html_url": "https://arxiv.org/abs/2307.00115v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:58:32Z",
+  "is_verified": "not_verified_yet"
+}

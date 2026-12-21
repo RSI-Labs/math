@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1903.04650v3",
+  "arxiv_id_base": "1903.04650",
+  "version": 3,
+  "title": "Optimal (Randomized) Parallel Algorithms in the Binary-Forking Model",
+  "authors": [
+    "Guy E. Blelloch",
+    "Jeremy T. Fineman",
+    "Yan Gu",
+    "Yihan Sun"
+  ],
+  "abstract": "In this paper we develop optimal algorithms in the binary-forking model for a variety of fundamental problems, including sorting, semisorting, list ranking, tree contraction, range minima, and ordered set union, intersection and difference. In the binary-forking model, tasks can only fork into two child tasks, but can do so recursively and asynchronously. The tasks share memory, supporting reads, writes and test-and-sets. Costs are measured in terms of work (total number of instructions), and span (longest dependence chain). The binary-forking model is meant to capture both algorithm performance and algorithm-design considerations on many existing multithreaded languages, which are also asynchronous and rely on binary forks either explicitly or under the covers. In contrast to the widely studied PRAM model, it does not assume arbitrary-way forks nor synchronous operations, both of which are hard to implement in modern hardware. While optimal PRAM algorithms are known for the problems studied herein, it turns out that arbitrary-way forking and strict synchronization are powerful, if unrealistic, capabilities. Natural simulations of these PRAM algorithms in the binary-forking model (i.e., implementations in existing parallel languages) incur an $Ω(\\log n)$ overhead in span. This paper explores techniques for designing optimal algorithms when limited to binary forking and assuming asynchrony. All algorithms described in this paper are the first algorithms with optimal work and span in the binary-forking model. Most of the algorithms are simple. Many are randomized.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-03-11T23:19:43Z",
+  "updated": "2020-06-24T21:00:01Z",
+  "doi": "10.1145/3350755.3400227",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1903.04650v3",
+  "pdf_url": "https://arxiv.org/pdf/1903.04650v3.pdf",
+  "html_url": "https://arxiv.org/abs/1903.04650v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:18:35Z",
+  "is_verified": "not_verified_yet"
+}

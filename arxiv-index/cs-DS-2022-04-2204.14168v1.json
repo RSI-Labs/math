@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2204.14168v1",
+  "arxiv_id_base": "2204.14168",
+  "version": 1,
+  "title": "DePa: Simple, Provably Efficient, and Practical Order Maintenance for Task Parallelism",
+  "authors": [
+    "Sam Westrick",
+    "Larry Wang",
+    "Umut A. Acar"
+  ],
+  "abstract": "A number of problems in parallel computing require reasoning about the dependency structure in parallel programs. For example, dynamic race detection relies on efficient \"on-the-fly\" determination of dependencies between sequential and parallel tasks (e.g. to quickly determine whether or not two memory accesses occur in parallel). Several solutions to this \"parallel order maintenance\" problem has been proposed, but they all have several drawbacks, including lack of provable bounds, high asymptotic or practical overheads, and poor support for parallel execution. In this paper, we present a solution to the parallel order maintenance problem that is provably efficient, fully parallel, and practical. Our algorithm -- called DePa -- represents a computation as a graph and encodes vertices in the graph with two components: a dag-depth and a fork-path. In this encoding, each query requires $O(f/ω)$ work, where $f$ is the minimum dynamic nesting depth of the two vertices compared, and $ω$ is the word-size. In the common case (where $f$ is small, e.g., less than 100), each query requires only a single memory lookup and a small constant number of bitwise instructions. Furthermore, graph maintenance at forks and joins requires only constant work, resulting in no asymptotic impact on overall work and span. DePa is therefore work-efficient and fully parallel.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2022-04-29T15:42:33Z",
+  "updated": "2022-04-29T15:42:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2204.14168v1",
+  "pdf_url": "https://arxiv.org/pdf/2204.14168v1.pdf",
+  "html_url": "https://arxiv.org/abs/2204.14168v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:47:49Z",
+  "is_verified": "not_verified_yet"
+}

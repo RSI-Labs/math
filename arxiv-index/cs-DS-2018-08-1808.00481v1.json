@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1808.00481v1",
+  "arxiv_id_base": "1808.00481",
+  "version": 1,
+  "title": "Space Complexity of Implementing Large Shared Registers",
+  "authors": [
+    "Yuanhao Wei"
+  ],
+  "abstract": "We prove two new space lower bounds for the problem of implementing a large shared register using smaller physical shared registers. We focus on the case where both the implemented and physical registers are single-writer, which means they can be accessed concurrently by multiple readers but only by a single writer. To strengthen our lower bounds, we let the physical registers be atomic and we only require the implemented register to be regular. Furthermore, the lower bounds hold for obstruction-free implementations, which means they also hold for lock-free and wait-free implementations. If $m$ is the number values representable by the large register and $b$ is the number of values representable by each physical register, our first lower bound says that any obstruction-free implementation that has an invisible reader requires at least $\\lceil \\frac{m-1}{b-1} \\rceil$ physical registers. A reader is considered invisible if it never writes to shared registers. This lower bound is tight for the invisible reader case. We also prove a $\\lceil \\min(\\frac{m-1}{b-1}, r+\\frac{\\log{m}}{\\log{b}}) \\rceil$ space lower bound for the general case, which covers both visible and invisible readers. In this bound, $r$ represents the number of readers.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2018-08-01T18:00:50Z",
+  "updated": "2018-08-01T18:00:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1808.00481v1",
+  "pdf_url": "https://arxiv.org/pdf/1808.00481v1.pdf",
+  "html_url": "https://arxiv.org/abs/1808.00481v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:13:56Z",
+  "is_verified": "not_verified_yet"
+}

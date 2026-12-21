@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1911.01348v2",
+  "arxiv_id_base": "1911.01348",
+  "version": 2,
+  "title": "Nearly Optimal Static Las Vegas Succinct Dictionary",
+  "authors": [
+    "Huacheng Yu"
+  ],
+  "abstract": "Given a set $S$ of $n$ (distinct) keys from key space $[U]$, each associated with a value from $Σ$, the \\emph{static dictionary} problem asks to preprocess these (key, value) pairs into a data structure, supporting value-retrieval queries: for any given $x\\in [U]$, $\\mathtt{valRet}(x)$ must return the value associated with $x$ if $x\\in S$, or return $\\bot$ if $x\\notin S$. The special case where $|Σ|=1$ is called the \\emph{membership} problem. The \"textbook\" solution is to use a hash table, which occupies linear space and answers each query in constant time. On the other hand, the minimum possible space to encode all (key, value) pairs is only $\\mathtt{OPT}:= \\lceil\\lg_2\\binom{U}{n}+n\\lg_2|Σ|\\rceil$ bits, which could be much less. In this paper, we design a randomized dictionary data structure using $\\mathtt{OPT}+\\mathrm{poly}\\lg n+O(\\lg\\lg\\lg\\lg\\lg U)$ bits of space, and it has \\emph{expected constant} query time, assuming the query algorithm can access an external lookup table of size $n^{0.001}$. The lookup table depends only on $U$, $n$ and $|Σ|$, and not the input. Previously, even for membership queries and $U\\leq n^{O(1)}$, the best known data structure with constant query time requires $\\mathtt{OPT}+n/\\mathrm{poly}\\lg n$ bits of space (Pagh [Pag01] and Pǎtraşcu [Pat08]); the best-known using $\\mathtt{OPT}+n^{0.999}$ space has query time $O(\\lg n)$; the only known non-trivial data structure with $\\mathtt{OPT}+n^{0.001}$ space has $O(\\lg n)$ query time and requires a lookup table of size $\\geq n^{2.99}$ (!). Our new data structure answers open questions by Pǎtraşcu and Thorup [Pat08,Tho13]. We also present a scheme that compresses a sequence $X\\inΣ^n$ to its zeroth order (empirical) entropy up to $|Σ|\\cdot\\mathrm{poly}\\lg n$ extra bits, supporting decoding each $X_i$ in $O(\\lg |Σ|)$ expected time.",
+  "categories": [
+    "cs.DS",
+    "cs.IT"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2019-11-04T17:18:44Z",
+  "updated": "2020-08-31T15:06:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "preliminary version appeared in STOC'20",
+  "abs_url": "https://arxiv.org/abs/1911.01348v2",
+  "pdf_url": "https://arxiv.org/pdf/1911.01348v2.pdf",
+  "html_url": "https://arxiv.org/abs/1911.01348v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:24:40Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2410.07466v1",
+  "arxiv_id_base": "2410.07466",
+  "version": 1,
+  "title": "Skip Hash: A Fast Ordered Map Via Software Transactional Memory",
+  "authors": [
+    "Matthew Rodriguez",
+    "Vitaly Aksenov",
+    "Michael Spear"
+  ],
+  "abstract": "Scalable ordered maps must ensure that range queries, which operate over many consecutive keys, provide intuitive semantics (e.g., linearizability) without degrading the performance of concurrent insertions and removals. These goals are difficult to achieve simultaneously when concurrent data structures are built using only locks and compare-and-swap objects. However, recent innovations in software transactional memory (STM) allow programmers to assume that multi-word atomic operations can be fast and simple. This paper introduces the skip hash, a new ordered map designed around that assumption. It combines a skip list and a hash map behind a single abstraction, resulting in $O(1)$ overheads for most operations. The skip hash makes use of a novel range query manager -- again leveraging STM -- to achieve fast, linearizable range queries that do not inhibit scalability. In performance evaluation, we show that the skip hash outperforms the state of the art in almost all cases. This places the skip hash in the uncommon position of being both exceedingly fast and exceedingly simple.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-10-09T22:08:17Z",
+  "updated": "2024-10-09T22:08:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.07466v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.07466v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.07466v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:10:42Z",
+  "is_verified": "not_verified_yet"
+}

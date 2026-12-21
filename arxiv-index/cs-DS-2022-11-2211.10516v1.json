@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2211.10516v1",
+  "arxiv_id_base": "2211.10516",
+  "version": 1,
+  "title": "PIM-tree: A Skew-resistant Index for Processing-in-Memory",
+  "authors": [
+    "Hongbo Kang",
+    "Yiwei Zhao",
+    "Guy E. Blelloch",
+    "Laxman Dhulipala",
+    "Yan Gu",
+    "Charles McGuffey",
+    "Phillip B. Gibbons"
+  ],
+  "abstract": "The performance of today's in-memory indexes is bottlenecked by the memory latency/bandwidth wall. Processing-in-memory (PIM) is an emerging approach that potentially mitigates this bottleneck, by enabling low-latency memory access whose aggregate memory bandwidth scales with the number of PIM nodes. There is an inherent tension, however, between minimizing inter-node communication and achieving load balance in PIM systems, in the presence of workload skew. This paper presents PIM-tree, an ordered index for PIM systems that achieves both low communication and high load balance, regardless of the degree of skew in the data and the queries. Our skew-resistant index is based on a novel division of labor between the multi-core host CPU and the PIM nodes, which leverages the strengths of each. We introduce push-pull search, which dynamically decides whether to push queries to a PIM-tree node (CPU -> PIM-node) or pull the node's keys back to the CPU (PIM-node -> CPU) based on workload skew. Combined with other PIM-friendly optimizations (shadow subtrees and chunked skip lists), our PIM-tree provides high-throughput, (guaranteed) low communication, and (guaranteed) high load balance, for batches of point queries, updates, and range scans. We implement the PIM-tree structure, in addition to prior proposed PIM indexes, on the latest PIM system from UPMEM, with 32 CPU cores and 2048 PIM nodes. On workloads with 500 million keys and batches of one million queries, the throughput using PIM-trees is up to 69.7x and 59.1x higher than the two best prior methods. As far as we know these are the first implementations of an ordered index on a real PIM system.",
+  "categories": [
+    "cs.DB",
+    "cs.DC",
+    "cs.DS",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2022-11-18T21:56:52Z",
+  "updated": "2022-11-18T21:56:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2211.10516v1",
+  "pdf_url": "https://arxiv.org/pdf/2211.10516v1.pdf",
+  "html_url": "https://arxiv.org/abs/2211.10516v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:53:05Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2107.07347v2",
+  "arxiv_id_base": "2107.07347",
+  "version": 2,
+  "title": "Traversing the FFT Computation Tree for Dimension-Independent Sparse Fourier Transforms",
+  "authors": [
+    "Karl Bringmann",
+    "Michael Kapralov",
+    "Mikhail Makarov",
+    "Vasileios Nakos",
+    "Amir Yagudin",
+    "Amir Zandieh"
+  ],
+  "abstract": "We consider the well-studied Sparse Fourier transform problem, where one aims to quickly recover an approximately Fourier $k$-sparse vector $\\widehat{x} \\in \\mathbb{C}^{n^d}$ from observing its time domain representation $x$. In the exact $k$-sparse case the best known dimension-independent algorithm runs in near cubic time in $k$ and it is unclear whether a faster algorithm like in low dimensions is possible. Beyond that, all known approaches either suffer from an exponential dependence on the dimension $d$ or can only tolerate a trivial amount of noise. This is in sharp contrast with the classical FFT of Cooley and Tukey, which is stable and completely insensitive to the dimension of the input vector: its runtime is $O(N\\log N)$ in any dimension $d$ for $N=n^d$. Our work aims to address the above issues. First, we provide a translation/reduction of the exactly $k$-sparse FT problem to a concrete tree exploration task which asks to recover $k$ leaves in a full binary tree under certain exploration rules. Subsequently, we provide (a) an almost quadratic in $k$ time algorithm for this task, and (b) evidence that a strongly subquadratic time for Sparse FT via this approach is likely impossible. We achieve the latter by proving a conditional quadratic time lower bound on sparse polynomial multipoint evaluation (the classical non-equispaced sparse FT) which is a core routine in the aforementioned translation. Thus, our results combined can be viewed as an almost complete understanding of this approach, which is the only known approach that yields sublinear time dimension-independent Sparse FT algorithms. Subsequently, we provide a robustification of our algorithm, yielding a robust cubic time algorithm under bounded $\\ell_2$ noise. This requires proving new structural properties of the recently introduced adaptive aliasing filters combined with a variety of new techniques and ideas.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2021-07-15T14:01:15Z",
+  "updated": "2023-01-22T08:03:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2107.07347v2",
+  "pdf_url": "https://arxiv.org/pdf/2107.07347v2.pdf",
+  "html_url": "https://arxiv.org/abs/2107.07347v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T20:40:39Z",
+  "is_verified": "not_verified_yet"
+}

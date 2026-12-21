@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2311.03215v3",
+  "arxiv_id_base": "2311.03215",
+  "version": 3,
+  "title": "Quantum speedups for linear programming via interior point methods",
+  "authors": [
+    "Simon Apers",
+    "Sander Gribling"
+  ],
+  "abstract": "We describe a quantum algorithm based on an interior point method for solving a linear program with $n$ inequality constraints on $d$ variables. The algorithm explicitly returns a feasible solution that is $\\varepsilon$-close to optimal, and runs in time $\\sqrt{n} \\cdot \\mathrm{poly}(d,\\log(n),\\log(1/\\varepsilon))$ which is sublinear for tall linear programs (i.e., $n \\gg d$). Our algorithm speeds up the Newton step in the state-of-the-art interior point method of Lee and Sidford [FOCS '14]. This requires us to efficiently approximate the Hessian and gradient of the barrier function, and these are our main contributions. To approximate the Hessian, we describe a quantum algorithm for the \\emph{spectral approximation} of $A^T A$ for a tall matrix $A \\in \\mathbb R^{n \\times d}$. The algorithm uses leverage score sampling in combination with Grover search, and returns a $δ$-approximation by making $O(\\sqrt{nd}/δ)$ row queries to $A$. This generalizes an earlier quantum speedup for graph sparsification by Apers and de Wolf [FOCS '20]. To approximate the gradient, we use a recent quantum algorithm for multivariate mean estimation by Cornelissen, Hamoudi and Jerbi [STOC '22]. While a naive implementation introduces a dependence on the condition number of the Hessian, we avoid this by pre-conditioning our random variable using our quantum algorithm for spectral approximation.",
+  "categories": [
+    "quant-ph",
+    "cs.DS",
+    "math.OC"
+  ],
+  "primary_category": "quant-ph",
+  "published": "2023-11-06T16:00:07Z",
+  "updated": "2026-01-30T14:04:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "47 pages",
+  "abs_url": "https://arxiv.org/abs/2311.03215v3",
+  "pdf_url": "https://arxiv.org/pdf/2311.03215v3.pdf",
+  "html_url": "https://arxiv.org/abs/2311.03215v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:02:29Z",
+  "is_verified": "not_verified_yet"
+}

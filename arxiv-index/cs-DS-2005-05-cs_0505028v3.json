@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "cs/0505028v3",
+  "arxiv_id_base": "cs/0505028",
+  "version": 3,
+  "title": "A linear memory algorithm for Baum-Welch training",
+  "authors": [
+    "Istvan Miklos",
+    "Irmtraud M. Meyer"
+  ],
+  "abstract": "Background: Baum-Welch training is an expectation-maximisation algorithm for training the emission and transition probabilities of hidden Markov models in a fully automated way. Methods and results: We introduce a linear space algorithm for Baum-Welch training. For a hidden Markov model with M states, T free transition and E free emission parameters, and an input sequence of length L, our new algorithm requires O(M) memory and O(L M T_max (T + E)) time for one Baum-Welch iteration, where T_max is the maximum number of states that any state is connected to. The most memory efficient algorithm until now was the checkpointing algorithm with O(log(L) M) memory and O(log(L) L M T_max) time requirement. Our novel algorithm thus renders the memory requirement completely independent of the length of the training sequences. More generally, for an n-hidden Markov model and n input sequences of length L, the memory requirement of O(log(L) L^(n-1) M) is reduced to O(L^(n-1) M) memory while the running time is changed from O(log(L) L^n M T_max + L^n (T + E)) to O(L^n M T_max (T + E)). Conclusions: For the large class of hidden Markov models used for example in gene prediction, whose number of states does not scale with the length of the input sequence, our novel algorithm can thus be both faster and more memory-efficient than any of the existing algorithms.",
+  "categories": [
+    "cs.LG",
+    "cs.DS",
+    "q-bio.QM"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2005-05-11T16:45:58Z",
+  "updated": "2005-08-16T12:43:07Z",
+  "doi": null,
+  "journal_ref": "BMC Bioinformatics (2005) 6:231",
+  "comments": "14 pages, 1 figure version 2: fixed some errors, final version of paper",
+  "abs_url": "https://arxiv.org/abs/cs/0505028v3",
+  "pdf_url": "https://arxiv.org/pdf/cs/0505028v3.pdf",
+  "html_url": "https://arxiv.org/abs/cs/0505028v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:22:55Z",
+  "is_verified": "not_verified_yet"
+}

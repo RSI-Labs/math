@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.19457v1",
+  "arxiv_id_base": "2405.19457",
+  "version": 1,
+  "title": "Construction of a Byzantine Linearizable SWMR Atomic Register from SWSR Atomic Registers",
+  "authors": [
+    "Ajay D. Kshemkalyani",
+    "Manaswini Piduguralla",
+    "Sathya Peri",
+    "Anshuman Misra"
+  ],
+  "abstract": "The SWMR atomic register is a fundamental building block in shared memory distributed systems and implementing it from SWSR atomic registers is an important problem. While this problem has been solved in crash-prone systems, it has received less attention in Byzantine systems. Recently, Hu and Toueg gave such an implementation of the SWMR register from SWSR registers. While their definition of register linearizability is consistent with the definition of Byzantine linearizability of a concurrent history of Cohen and Keidar, it has these drawbacks. (1) If the writer is Byzantine, the register is linearizable no matter what values the correct readers return. (2) It ignores values written consistently by a Byzantine writer. We need a stronger notion of a {\\em correct write operation}. (3) It allows a value written to just one or a few readers' SWSR registers to be returned, thereby not validating the intention of the writer to write that value honestly. (4) Its notion of a ``current'' value returned by a correct reader is not related to the most recent value written by a correct write operation of a Byzantine writer. We need a more up to date version of the value that can be returned by a correct reader. In this paper, we give a stronger definition of a Byzantine linearizable register that overcomes the above drawbacks. Then we give a construction of a Byzantine linearizable SWMR atomic register from SWSR registers that meets our stronger definition. The construction is correct when $n>3f$, where $n$ is the number of readers, $f$ is the maximum number of Byzantine readers, and the writer can also be Byzantine. The construction relies on a public-key infrastructure.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-05-29T19:08:26Z",
+  "updated": "2024-05-29T19:08:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages",
+  "abs_url": "https://arxiv.org/abs/2405.19457v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.19457v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.19457v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:07:28Z",
+  "is_verified": "not_verified_yet"
+}

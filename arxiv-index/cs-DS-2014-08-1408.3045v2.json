@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1408.3045v2",
+  "arxiv_id_base": "1408.3045",
+  "version": 2,
+  "title": "Dynamic Integer Sets with Optimal Rank, Select, and Predecessor Search",
+  "authors": [
+    "Mihai Patrascu",
+    "Mikkel Thorup"
+  ],
+  "abstract": "We present a data structure representing a dynamic set S of w-bit integers on a w-bit word RAM. With |S|=n and w > log n and space O(n), we support the following standard operations in O(log n / log w) time: - insert(x) sets S = S + {x}. - delete(x) sets S = S - {x}. - predecessor(x) returns max{y in S | y< x}. - successor(x) returns min{y in S | y >= x}. - rank(x) returns #{y in S | y< x}. - select(i) returns y in S with rank(y)=i, if any. Our O(log n/log w) bound is optimal for dynamic rank and select, matching a lower bound of Fredman and Saks [STOC'89]. When the word length is large, our time bound is also optimal for dynamic predecessor, matching a static lower bound of Beame and Fich [STOC'99] whenever log n/log w=O(log w/loglog w). Technically, the most interesting aspect of our data structure is that it supports all the above operations in constant time for sets of size n=w^{O(1)}. This resolves a main open problem of Ajtai, Komlos, and Fredman [FOCS'83]. Ajtai et al. presented such a data structure in Yao's abstract cell-probe model with w-bit cells/words, but pointed out that the functions used could not be implemented. As a partial solution to the problem, Fredman and Willard [STOC'90] introduced a fusion node that could handle queries in constant time, but used polynomial time on the updates. We call our small set data structure a dynamic fusion node as it does both queries and updates in constant time.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2014-08-13T16:17:21Z",
+  "updated": "2014-10-27T12:53:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Presented with different formatting in Proceedings of the 55nd IEEE Symposium on Foundations of Computer Science (FOCS), 2014, pp. 166--175. The new version fixes a bug in one of the bounds stated for predecessor search, pointed out to me by Djamal Belazzougui",
+  "abs_url": "https://arxiv.org/abs/1408.3045v2",
+  "pdf_url": "https://arxiv.org/pdf/1408.3045v2.pdf",
+  "html_url": "https://arxiv.org/abs/1408.3045v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T19:46:58Z",
+  "is_verified": "not_verified_yet"
+}
