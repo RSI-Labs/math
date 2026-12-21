@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.13061v4",
+  "arxiv_id_base": "2506.13061",
+  "version": 4,
+  "title": "Fast Convergence for High-Order ODE Solvers in Diffusion Probabilistic Models",
+  "authors": [
+    "Daniel Zhengyu Huang",
+    "Jiaoyang Huang",
+    "Zhengjiang Lin"
+  ],
+  "abstract": "Diffusion probabilistic models generate samples by learning to reverse a noise-injection process that transforms data into noise. A key development is the reformulation of the reverse sampling process as a deterministic probability flow ordinary differential equation (ODE), which allows for efficient sampling using high-order numerical solvers. Unlike traditional time integrator analysis, the accuracy of this sampling procedure depends not only on numerical integration errors but also on the approximation quality and regularity of the learned score function, as well as their interaction. In this work, we present a rigorous convergence analysis of deterministic samplers derived from probability flow ODEs for general forward processes with arbitrary variance schedules. Specifically, we develop and analyze $p$-th order (exponential) Runge-Kutta schemes, under the practical assumption that the first and second derivatives of the learned score function are bounded. We prove that the total variation distance between the generated and target distributions can be bounded as \\begin{align*} O\\bigl(d^{\\frac{7}{4}}\\varepsilon_{\\text{score}}^{\\frac{1}{2}} +d(dH_{\\max})^p\\bigr), \\end{align*} where $\\varepsilon^2_{\\text{score}}$ denotes the $L^2$ error in the score function approximation, $d$ is the data dimension, and $H_{\\max}$ represents the maximum solver step size. Numerical experiments on benchmark datasets further confirm that the derivatives of the learned score function are bounded in practice.",
+  "categories": [
+    "cs.LG",
+    "math.CA",
+    "math.NA"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-06-16T03:09:25Z",
+  "updated": "2026-09-11T03:16:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "69 pages, 7 figures",
+  "abs_url": "https://arxiv.org/abs/2506.13061v4",
+  "pdf_url": "https://arxiv.org/pdf/2506.13061v4.pdf",
+  "html_url": "https://arxiv.org/abs/2506.13061v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T07:34:10Z",
+  "is_verified": "not_verified_yet"
+}
