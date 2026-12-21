@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.07572v3",
+  "arxiv_id_base": "2510.07572",
+  "version": 3,
+  "title": "An Anchor-and-Propagate Scheme for Certified $O(n^2)$ Computation of Shapley Vectors in Cooperative Product Games",
+  "authors": [
+    "Jesse D Wei",
+    "Guo Wei"
+  ],
+  "abstract": "For a general cooperative game, the Shapley values of the players need not be related, but for cooperative product games they are closely linked; identifying and exploiting these relations is one purpose of this study. We consider a network of \\(n\\) devices that participate independently with probabilities \\(p_1,\\dots,p_n\\), giving the plausibility game \\(T(S)=1-\\prod_{i\\in S}(1-p_i)\\), whose Shapley values are \\(φ_i=p_i\\int_0^1\\prod_{j\\ne i}(1-p_jt)\\,dt\\). Since \\(T=1-w\\) for the product game \\(w(S)=\\prod_{i\\in S}(1-p_i)\\), the results transfer to product games with factors in \\([0,1]\\). Our main contribution is an \\emph{anchor-and-propagate} scheme: once \\(φ_1\\) is computed exactly, the exact identities \\(φ_i=c_iφ_1+p_i(p_i-p_1)B_i\\) and \\(φ_i=φ_1+(p_i-p_1)J_i\\), with \\(c_i=p_i/p_1\\) and one-dimensional integrals \\(B_i\\le\\tfrac12J_i\\), give the remaining \\(n-1\\) values in \\(O(n)\\) total time with certified error bounds. For small \\(S_i=\\sum_{j\\ne1,i}p_j\\) we use a truncated Bonferroni expansion of \\(B_i\\); for large \\(S_i\\), a new estimator with relative error \\(O(m_i^2/S_i^2)\\), \\(m_i=\\max_{j\\ne1,i}p_j\\). The anchor is computed by Gauss--Legendre quadrature in \\(O(n^2)\\) operations or, without irrational nodes, exactly by polynomial expansion. The whole vector costs \\(\\tfrac32n^2+O(n)\\) operations, about half the exact baseline and less than QuadraSHAP. For \\(n=100\\), the scheme uses \\(1.8\\times10^4\\) operations with errors below \\(3.4\\times10^{-7}\\), within a certified bound of \\(2.1\\times10^{-6}\\); permutation sampling (Castro et al.) needs \\(4\\times10^7\\) operations for an error of \\(7.9\\times10^{-4}\\), controlled only in probability. We also give an anchor-free closed-form approximation with an explicit error bound, and a self-contained derivation of Shapley's formula using combinatorial identities and the Beta function.",
+  "categories": [
+    "cs.GT",
+    "cs.IT",
+    "math.PR"
+  ],
+  "primary_category": "cs.GT",
+  "published": "2025-10-08T21:33:59Z",
+  "updated": "2026-11-18T12:08:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "47 pages",
+  "abs_url": "https://arxiv.org/abs/2510.07572v3",
+  "pdf_url": "https://arxiv.org/pdf/2510.07572v3.pdf",
+  "html_url": "https://arxiv.org/abs/2510.07572v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:04:25Z",
+  "is_verified": "not_verified_yet"
+}

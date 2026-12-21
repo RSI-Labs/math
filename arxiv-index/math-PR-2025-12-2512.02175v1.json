@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.02175v1",
+  "arxiv_id_base": "2512.02175",
+  "version": 1,
+  "title": "Sampling on Metric Graphs",
+  "authors": [
+    "Rajat Vadiraj Dwaraknath",
+    "Lexing Ying"
+  ],
+  "abstract": "Metric graphs are structures obtained by associating edges in a standard graph with segments of the real line and gluing these segments at the vertices of the graph. The resulting structure has a natural metric that allows for the study of differential operators and stochastic processes on the graph. Brownian motions in these domains have been extensively studied theoretically using their generators. However, less work has been done on practical algorithms for simulating these processes. We introduce the first algorithm for simulating Brownian motions on metric graphs through a timestep splitting Euler-Maruyama-based discretization of their corresponding stochastic differential equation. By applying this scheme to Langevin diffusions on metric graphs, we also obtain the first algorithm for sampling on metric graphs. We provide theoretical guarantees on the number of timestep splittings required for the algorithm to converge to the underlying stochastic process. We also show that the exit probabilities of the simulated particle converge to the vertex-edge jump probabilities of the underlying stochastic differential equation as the timestep goes to zero. Finally, since this method is highly parallelizable, we provide fast, memory-aware implementations of our algorithm in the form of custom CUDA kernels that are up to ~8000x faster than a GPU implementation using PyTorch on simple star metric graphs. Beyond simple star graphs, we benchmark our algorithm on a real cortical vascular network extracted from a DuMuX tissue-perfusion model for tracer transport. Our algorithm is able to run stable simulations with timesteps significantly larger than the stable limit of the finite volume method used in DuMuX while also achieving speedups of up to ~1500x.",
+  "categories": [
+    "math.NA",
+    "cs.DC",
+    "cs.LG",
+    "math.PR"
+  ],
+  "primary_category": "math.NA",
+  "published": "2025-12-01T20:11:05Z",
+  "updated": "2025-12-01T20:11:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.02175v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.02175v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.02175v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:07:20Z",
+  "is_verified": "not_verified_yet"
+}

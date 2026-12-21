@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.19169v1",
+  "arxiv_id_base": "2602.19169",
+  "version": 1,
+  "title": "Virtual Parameter Sharpening: Dynamic Low-Rank Perturbations for Inference-Time Reasoning Enhancement",
+  "authors": [
+    "Saba Kublashvili"
+  ],
+  "abstract": "I introduce Virtual Parameter Sharpening (VPS), an inference-time technique that augments frozen transformer linear layers with dynamic, activation-conditioned low-rank perturbations. Unlike parameter-efficient fine-tuning methods such as LoRA, which learn static low-rank adapters, VPS constructs its perturbation factors on the fly from batch activation statistics and optional gradient signals, enabling test-time adaptation without persistent parameter updates. The perturbation takes the form Delta W = gamma * W^T V U^T W, where selector matrices U and V are constructed via sparse activation-guided selection or Sylvester-coupled regression. We provide a theoretical analysis of the perturbation's spectral properties and describe an adaptive policy system that modulates perturbation magnitude based on activation energy and token-level entropy. This system incorporates multi-objective verification with iterative refinement for tasks with ground-truth supervision. We present the complete algorithmic framework, analyze its mathematical foundations, and discuss the mechanisms by which activation-conditioned computation may enhance reasoning capabilities in large language models. Implementation and experimental code are available at https://github.com/Saba-Kublashvili/vps-virtual-parameter-synthesis .",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.MS",
+    "math.PR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-12-02T16:54:22Z",
+  "updated": "2025-12-02T16:54:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.19169v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.19169v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.19169v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:07:46Z",
+  "is_verified": "not_verified_yet"
+}

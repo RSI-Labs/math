@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.06039v2",
+  "arxiv_id_base": "2604.06039",
+  "version": 2,
+  "title": "Value Mirror Descent for Reinforcement Learning",
+  "authors": [
+    "Zhichao Jia",
+    "Guanghui Lan"
+  ],
+  "abstract": "Value iteration-type methods have been extensively studied for computing a nearly optimal value function in reinforcement learning (RL). Under a generative sampling model, these methods can achieve sharper sample complexity than policy optimization approaches, particularly in their dependence on the discount factor. In practice, they are often employed for offline training. In this paper, we consider discounted Markov decision processes with state space S, action space A, discount factor $γ\\in(0,1)$ and costs in $[0,1]$. We introduce a novel value optimization method, termed value mirror descent (VMD), which integrates mirror descent from convex optimization into the classical value iteration framework. In the deterministic setting with known transition kernels, we show that VMD converges linearly. For the stochastic setting with a generative model, we develop a stochastic variant, SVMD, which incorporates variance reduction commonly used in stochastic value iteration-type methods. For RL problems with general convex regularizers, SVMD attains a near-optimal sample complexity of $\\tilde{O}(|S||A|(1-γ)^{-3}ε^{-2})$. Moreover, we establish that the Bregman divergence between the generated and optimal policies remains bounded throughout the iterations, even under the presence of model misspecification. This property is absent in existing stochastic value iteration-type methods but is important for enabling effective online (continual) learning following offline training. Under a strongly convex regularizer, SVMD achieves sample complexity of $\\tilde{O}(|S||A|(1-γ)^{-5}ε^{-1})$, improving performance in the high-accuracy regime. Furthermore, we prove convergence of the generated policy to the optimal policy. Overall, the proposed method, its analysis, and the resulting guarantees, constitute new contributions to the RL and optimization literature.",
+  "categories": [
+    "math.OC",
+    "cs.LG",
+    "math.PR"
+  ],
+  "primary_category": "math.OC",
+  "published": "2026-04-07T16:34:16Z",
+  "updated": "2026-09-23T03:03:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.06039v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.06039v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.06039v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:15:30Z",
+  "is_verified": "not_verified_yet"
+}

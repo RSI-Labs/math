@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.09718v1",
+  "arxiv_id_base": "2605.09718",
+  "version": 1,
+  "title": "Learning stochastic multiscale models through normalizing flows",
+  "authors": [
+    "Anan Saha",
+    "Arnab Ganguly"
+  ],
+  "abstract": "Many systems in physics, engineering, and biology exhibit multiscale stochastic dynamics, where low-dimensional slow variables evolve under the influence of high-dimensional fast processes. In practice, observations are often limited to a single trajectory of the slow component, while the fast dynamics remain unobserved, making statistical learning challenging. Approaches based on partial differential equations (PDE), such as Fokker-Planck formulations, aim to characterize the evolution of probability densities, typically requiring dense space-time data or grid-based solvers. In contrast, we adopt a trajectory-based perspective and develop a data-driven framework for learning effective stochastic dynamics from a single observed path. We model the dynamics by coupled multiscale stochastic differential equations (SDEs) and first obtain a principled model reduction through stochastic averaging. Unlike generic model reduction techniques such as PCA, this respects the dynamical structure of the original system and explicitly incorporates the interaction between slow and fast scales. A central challenge, however, is that the reduced model depends on the invariant distribution of the fast process, which is a solution to an intractable and often unknown PDE. We introduce a novel learning framework that parameterizes the invariant distribution using normalizing flows, enabling expressive density modeling in the latent fast-variable space. The flow is trained end-to-end by optimizing a penalized likelihood objective induced by the reduced stochastic dynamics. Furthermore, we develop a Bayesian variational inference procedure for uncertainty quantification, employing a second normalizing flow to approximate the posterior distribution over model parameters. This yields a scalable approach to capturing epistemic uncertainty in multiscale systems.",
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.PR",
+    "math.ST"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2026-05-10T19:31:37Z",
+  "updated": "2026-05-10T19:31:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2605.09718v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.09718v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.09718v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:18:18Z",
+  "is_verified": "not_verified_yet"
+}

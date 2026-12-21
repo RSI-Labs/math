@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.05606v1",
+  "arxiv_id_base": "2605.05606",
+  "version": 1,
+  "title": "Variational Smoothing and Inference for SDEs from Sparse Data with Dynamic Neural Flows",
+  "authors": [
+    "Yu Wang",
+    "Arnab Ganguly"
+  ],
+  "abstract": "Stochastic differential equations (SDEs) provide a flexible framework for modeling temporal dynamics in partially observed systems. A central task is to calibrate such models from data, which requires inferring latent trajectories and parameters from sparse, noisy observations. Classical smoothing methods for this problem are often limited by path degeneracy and poor scalability. In this work, we developed a novel method based on characterization of the posterior SDE in terms of conditional backward-in-time score defined as the gradient of a function solving a Kolmogorov backward equation with multiplicative updates at observation times. We learn this conditional score using neural networks trained to satisfy both the governing PDE and the observation-induced jump conditions, thereby integrating continuous-time dynamics with discrete Bayesian updates. The resulting score induces a posterior SDE with the same diffusion coefficient but a modified drift, enabling efficient posterior trajectory sampling. We further derive a likelihood-based objective for learning the SDE parameters, yielding an evidence lower bound (ELBO) for joint state smoothing and parameter estimation. This leads to a variational EM-style procedure, where the neural conditional score is optimized to approximate the smoothing distribution, followed by a maximization step over the SDE parameters using samples from the induced posterior. Experiments on nonlinear systems demonstrate accurate and stable inference with a very few observations demonstrating significant improved scalability compared to classical MCMC methods.",
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.PR"
+  ],
+  "primary_category": "stat.ML",
+  "published": "2026-05-07T02:47:06Z",
+  "updated": "2026-05-07T02:47:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Yu Wang and Arnab Ganguly contributed equally to this work. Corresponding to Arnab Ganguly",
+  "abs_url": "https://arxiv.org/abs/2605.05606v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.05606v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.05606v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:17:54Z",
+  "is_verified": "not_verified_yet"
+}

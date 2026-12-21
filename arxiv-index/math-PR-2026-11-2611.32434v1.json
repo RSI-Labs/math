@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.32434v1",
+  "arxiv_id_base": "2611.32434",
+  "version": 1,
+  "title": "Computing expectations associated with McKean--Vlasov stochastic differential equations via probability-flow ordinary differential equations",
+  "authors": [
+    "Mathias Horres",
+    "Shyam Mohan Subbiah Pillai",
+    "Raúl Tempone"
+  ],
+  "abstract": "This work considers the numerical approximation of expectations of functionals of $d$-dimensional McKean--Vlasov stochastic differential equations (MV-SDEs) with random initial conditions. Standard numerical schemes employ a stochastic interacting particle system of $P$ coupled $d$-dimensional SDEs, whose empirical measure converges to the MV-SDE law. However, naive Euler--Maruyama Monte Carlo (MC) estimators based on particle systems achieve a computational complexity of $\\mathcal{O}\\left( \\text{TOL}^{-4} \\right)$ to satisfy a prescribed error tolerance TOL. To reduce this complexity, this work reformulates the associated nonlinear Fokker--Planck equation as a Liouville equation describing the evolution of the law of a deterministic mean-field ordinary differential equation (ODE) with random initial conditions, sharing the same marginal distributions as the original MV-SDE. The resulting mean-field ODE eliminates the need to approximate Itô integrals and permits the use of higher-order integration schemes in time and stochastic space. However, simulating trajectories requires the score function of the MV-SDE's marginal law, which is approximated using a statistical estimator based on a system of $P$ coupled $d$-dimensional ODEs. The proposed estimator combines randomized quasi-MC in the stochastic variables and Runge--Kutta integrators in time, with efficient score estimation. Under assumptions on weak-error and variance convergence, the resulting estimator achieves a computational complexity of $\\mathcal{O}\\left(\\text{TOL}^{-\\left(\\max\\{β/α,2\\} + 1/γ\\right)}\\right)$, where $α$ and $β$ denote, respectively, the weak-error and variance convergence rates with respect to $P$, and $γ$ is the order of the time-integration scheme.",
+  "categories": [
+    "math.NA",
+    "math.PR"
+  ],
+  "primary_category": "math.NA",
+  "published": "2026-11-24T11:34:45Z",
+  "updated": "2026-11-24T11:34:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.32434v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.32434v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.32434v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:38:46Z",
+  "is_verified": "not_verified_yet"
+}

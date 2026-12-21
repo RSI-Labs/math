@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.05558v1",
+  "arxiv_id_base": "2610.05558",
+  "version": 1,
+  "title": "An equality condition for the Dobrushin bound on attention rollout and how often it holds in trained transformers",
+  "authors": [
+    "Przemysław Rola"
+  ],
+  "abstract": "The Dobrushin coefficient of each attention-rollout factor satisfies $κ(\\frac12(I+A))\\le\\frac12(1+κ(A))$, and multiplying these inequalities over layers bounds the coefficient of the whole rollout. We characterise exactly when the layerwise bound is tight: equality holds if and only if some token pair attaining $κ(A)$ is mutually self-dominant - each of the two attends to itself at least as strongly as the other attends to it. The condition is far from automatic: uniformly random stochastic matrices satisfy it only 24-30% of the time. When tested on the head-averaged attention of each individual input and restricted to content tokens - image patches, words or tabular features, excluding cls, register and separator tokens - the condition holds for essentially every input at every layer of DINOv2 (three model sizes), RoBERTa and DistilBERT. In the supervised models DeiT-B and ViT-B/16 it holds for 91% and 64% of input-layer pairs respectively, with all failures occurring late in depth. In FT-Transformer trained on two standard tabular benchmarks it holds for only 11-44% of input-layer pairs. The special tokens account for almost all failures in DINOv2 and the language models: when they are included, the condition holds for only 82-97% of input-layer pairs.",
+  "categories": [
+    "cs.LG",
+    "math.PR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-10-04T21:46:59Z",
+  "updated": "2026-10-04T21:46:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 4 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2610.05558v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.05558v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.05558v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:32:08Z",
+  "is_verified": "not_verified_yet"
+}

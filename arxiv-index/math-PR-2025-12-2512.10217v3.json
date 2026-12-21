@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.10217v3",
+  "arxiv_id_base": "2512.10217",
+  "version": 3,
+  "title": "PANDAExpress: a Simpler and Faster PANDA Algorithm",
+  "authors": [
+    "Mahmoud Abo Khamis",
+    "Hung Q. Ngo",
+    "Dan Suciu"
+  ],
+  "abstract": "PANDA is a powerful generic algorithm for answering conjunctive queries (CQs) and disjunctive datalog rules (DDRs) given input degree constraints. In the special case where degree constraints are cardinality constraints and the query is Boolean, PANDA runs in $\\tilde O (N^{subw})$-time, where $N$ is the input size, and $subw$ is the submodular width of the query, a notion introduced by Daniel Marx (JACM 2013). When specialized to certain classes of sub-graph pattern finding problems, the $\\tilde O(N^{subw})$ runtime matches the optimal runtime possible, modulo some conjectures in fine-grained complexity (Bringmann and Gorbachev (STOC 25)). The PANDA framework is much more general, as it handles arbitrary input degree constraints, which capture common statistics and integrity constraints used in relational database management systems, it works for queries with free variables, and for both CQs and DDRs. The key weakness of PANDA is the large $polylog(N)$-factor hidden in the $\\tilde O(\\cdot)$ notation. This makes PANDA completely impractical, and fall short of what is achievable with specialized algorithms. This paper resolves this weakness with two novel ideas. First, we prove a new probabilistic inequality that upper-bounds the output size of DDRs under arbitrary degree constraints. Second, the proof of this inequality directly leads to a new algorithm named PANDAExpress that is both simpler and faster than PANDA. The novel feature of PANDAExpress is a new partitioning scheme that uses arbitrary hyperplane cuts instead of axis-parallel hyperplanes used in PANDA. These hyperplanes are dynamically constructed based on data-skewness statistics carefully tracked throughout the algorithm's execution. As a result, PANDAExpress removes the $polylog(N)$-factor from the runtime of PANDA, matching the runtimes of intricate specialized algorithms, while retaining all its generality and power.",
+  "categories": [
+    "cs.DB",
+    "cs.IT",
+    "math.PR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2025-12-11T02:08:02Z",
+  "updated": "2026-04-06T18:25:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.10217v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.10217v3.pdf",
+  "html_url": "https://arxiv.org/abs/2512.10217v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:08:11Z",
+  "is_verified": "not_verified_yet"
+}

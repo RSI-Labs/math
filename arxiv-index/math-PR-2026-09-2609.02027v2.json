@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.02027v2",
+  "arxiv_id_base": "2609.02027",
+  "version": 2,
+  "title": "Improving Hit Ratios in LLM Serving: From Descriptive Characterization to Prescriptive Optimization",
+  "authors": [
+    "Chutong Gao",
+    "David Simchi-Levi",
+    "Heyuan Yao"
+  ],
+  "abstract": "Workflows in modern large language model (LLM) serving systems exhibit prolonged conversations consisting of recursive prompts and responses. Due to the autoregressive nature of LLMs, a new response must be generated based on KV states of the entire conversation history. Therefore, the hit ratio, i.e., the fraction of KV caches reused directly from the memory among all KV caches in one conversation, is a crucial metric that governs the performance and economics of LLM serving. Describing the hit ratio as a function of system primitives is highly nontrivial due to the complex system dynamics; hence prescriptively optimizing the hit ratio is even more challenging. We approach the two problems by formulating the system as a stochastic multi-turn conversation model (MCM). We first characterize the hit ratio of the MCM under the widely used least-recently-used (LRU) policy through a mean-field framework. We prove that as the workflow arrival rate and the memory capacity scale proportionally, the hit ratio converges to an explicit limit. Our descriptive characterization reveals that LRU implicitly leads to a possibly suboptimal workflow quota allocation when the workflow is a mixture of heterogeneous classes. Therefore, we further propose a family of workflow-aware quota LRU (WAQ-LRU) policies that make quota allocation an explicit control decision, among which we identify the optimal quota vector, yielding a policy that dominates LRU in the mean-field limit. Experiments with Qwen3 models on Ascend NPUs fed by real-world conversation datasets validate our resulting hit ratio empirical estimator, and show substantial gains of WAQ-LRU over LRU in both hit ratio and time-to-first-token. Our results provide both descriptive and prescriptive insights into the understanding and improvement of multi-turn LLM serving.",
+  "categories": [
+    "cs.PF",
+    "math.PR"
+  ],
+  "primary_category": "cs.PF",
+  "published": "2026-09-02T02:57:16Z",
+  "updated": "2026-11-25T22:47:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.02027v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.02027v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.02027v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:27:16Z",
+  "is_verified": "not_verified_yet"
+}

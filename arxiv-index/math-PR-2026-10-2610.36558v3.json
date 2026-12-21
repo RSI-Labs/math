@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.36558v3",
+  "arxiv_id_base": "2610.36558",
+  "version": 3,
+  "title": "Holomorphic Cauchy Networks for Efficient Stationary Tail Computation in High-Dimensional Reflected Brownian Motions",
+  "authors": [
+    "Kehan Wang"
+  ],
+  "abstract": "Stationary tail computation for high-dimensional reflected Brownian motions (RBMs) remains computationally challenging. Building on NN4MGF's shared-coordinate basic-adjoint-relationship (BAR) framework, we develop Holomorphic Cauchy Networks (HCNs). Native complex-valued rational Cauchy subnetworks enforce holomorphicity on pole-free domains, removing sampled Cauchy-Riemann penalties and their input-derivative graphs. Exact origin anchoring and boundary-coordinate exclusion enforce structural identities, while anchored interactions represent dependent transforms. Under holomorphic-log assumptions, we establish simultaneous value and first-derivative approximation for the constrained architectures and a mixed-derivative lower bound for coordinate-only representations under nonzero cross-covariance. Closed-form real-axis derivatives and sequential backpropagation further control memory. On the same NVIDIA H100 NVL, the tested 30D HCN configuration uses approximately tenfold less peak allocated memory and has 9.7-fold lower mean update time than NN4MGF; extrapolation to the respective scheduled update counts gives a projected full-schedule update-time ratio of 58.2. With 64 million sampled base inputs per high-dimensional run, HCN reaches 50 dimensions on a laptop GPU with 6.367% mean relative error over thresholds 1 through 8. On the 2D Harrison non-product benchmark, the mean relative error is 1.422% for HCN and 6.684% for NN4MGF. On a 10D correlated RBM benchmark, HCN achieves 3.829% mean relative error over thresholds 1 through 8 against a simulation reference, compared with 19.386% for an independent-marginal baseline.",
+  "categories": [
+    "cs.LG",
+    "math.NA",
+    "math.PR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-10-27T03:05:32Z",
+  "updated": "2026-11-28T11:56:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 3 figures, 14 tables. In v3, we clarify the baseline comparisons in the abstract and identify the 50-dimensional product-form benchmark as an extension introduced in this work. Numerical results are unchanged. Code: https://github.com/KehanWang126/holomorphic-cauchy-networks-rbm",
+  "abs_url": "https://arxiv.org/abs/2610.36558v3",
+  "pdf_url": "https://arxiv.org/pdf/2610.36558v3.pdf",
+  "html_url": "https://arxiv.org/abs/2610.36558v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T07:35:01Z",
+  "is_verified": "not_verified_yet"
+}
