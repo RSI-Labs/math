@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.25628v1",
+  "arxiv_id_base": "2607.25628",
+  "version": 1,
+  "title": "Kernel-Checked Exclusions for the Erdős-Selfridge Odd Covering Problem: Any Odd Covering of $\\mathbb{Z}$ Has lcm Exceeding 10000",
+  "authors": [
+    "Ibrahim Mian",
+    "Shayaan Siddique"
+  ],
+  "abstract": "The Erdős-Selfridge odd covering problem (Erdős problem #7) asks whether a covering system of $\\mathbb{Z}$ exists whose moduli are all odd, distinct, and greater than 1. The problem is open. We present a Lean 4 formalization, checked end to end by the proof kernel, of the exclusion: any covering of $\\mathbb{Z}$ by finitely many congruence classes with distinct odd moduli > 1 has lcm of the moduli exceeding 10000. The proof composes a formalized density argument (a covering by divisors of $N$ exceeding 1 forces $2N \\le σ_1(N)$, so the lcm is abundant or perfect), a kernel-checked abundancy floor (no odd $N < 945$ qualifies), a family of Chinese-Remainder capacity certificates -- decidable per-$N$ arithmetic inequalities each refuting every covering with distinct moduli > 1 dividing that $N$ -- for all 23 odd abundant numbers below $10^4$, and a kernel-checked enumeration establishing that those 23 are the only odd non-deficient candidates. The result is transported to the official StrictCoveringSystem $\\mathbb{Z}$ formulation of Erdős #7 in google-deepmind/formal-conjectures, with a bidirectional periodicity bridge between coverings of $\\mathbb{Z}$ and finite checks over $\\mathbb{Z}/N\\mathbb{Z}$ suitable for consuming future SAT-style search output. All 63 published theorems depend on exactly propext, Classical.choice, and Quot.sound: no sorry, no native_decide, no solver in the trusted base. The mathematical content is known -- the density argument is folklore, and far larger uncertified classifications of covering numbers exist -- so the contribution is epistemic rather than mathematical: these exclusions are theorems of the Lean kernel, with an axiom gate enforced mechanically in continuous integration.",
+  "categories": [
+    "cs.LO",
+    "math.NT"
+  ],
+  "primary_category": "cs.LO",
+  "published": "2026-07-28T12:10:26Z",
+  "updated": "2026-07-28T12:10:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages. Lean 4 sources, certificates, and CI at https://github.com/ibrahimmian36/centurion",
+  "abs_url": "https://arxiv.org/abs/2607.25628v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.25628v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.25628v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T01:14:43Z",
+  "is_verified": "not_verified_yet"
+}
