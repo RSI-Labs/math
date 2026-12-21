@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.32528v2",
+  "arxiv_id_base": "2611.32528",
+  "version": 2,
+  "title": "The Min-Cut Formulation of Ollivier-Ricci Curvature",
+  "authors": [
+    "Giorgio Micaletto"
+  ],
+  "abstract": "Computing Ollivier-Ricci curvature normally requires a local distance matrix and a linear program per edge, prompting workarounds based on entropic regularization or combinatorial proxies. We show that exact curvature needs neither. For any one-step measures, the Kantorovich dual has an integral three-level optimum, reducing each edge to one minimum s-t cut on a distance-free network linear in the read adjacency lists. This solves instances requiring quadratically many distance queries in linear time, while a converse reduction shows that no exact algorithm can beat bipartite matching. Our solver is a median 6 times (up to 506 times) faster than distance construction plus $\\mathtt{POT}$'s C++ simplex, 441 times faster than $\\mathtt{GraphRicciCurvature}$, and 23 times faster than graph min-cost flow. The whole-graph times of $\\mathtt{POT}$ are estimated from a degree-stratified sample of edges, with every edge whose local distance matrix would exceed $5\\cdot 10^7$ entries counted at zero time, so up to sampling error they are lower bounds. Even given the distances, Sinkhorn iterations at $\\mathtt{GraphRicciCurvature}$'s regularization are a median 12 times slower, and combinatorial proxies alter edge rankings, missing the bulk of the most negatively curved ones.",
+  "categories": [
+    "cs.DS",
+    "math.CO"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-24T12:53:28Z",
+  "updated": "2026-12-02T00:38:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 5 figures, 12 tables. Code: https://github.com/GiorgioMB/orcut. Python package: https://pypi.org/project/faster-or-curvature/",
+  "abs_url": "https://arxiv.org/abs/2611.32528v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.32528v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.32528v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T13:56:54Z",
+  "is_verified": "not_verified_yet"
+}

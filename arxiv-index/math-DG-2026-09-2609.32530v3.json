@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.32530v3",
+  "arxiv_id_base": "2609.32530",
+  "version": 3,
+  "title": "Activation Flow: Manufacturing Activations for Steering by Lifting Logit Paths",
+  "authors": [
+    "Hong Kiat Tan",
+    "Linh Le",
+    "David Williams-King"
+  ],
+  "abstract": "Activation steering adds a direction to the residual stream of a language model, usually the difference between the mean activations recorded with and without a desired behavior. A sandbagging model deliberately underperforms, so the activations with the desired behavior cannot be recorded. We introduce Activation Flow (ActFlow), which manufactures these activations from $k$ correct labels without fine-tuning. ActFlow sets target logits that rank each labeled item's correct answer first, and moves the logits toward them along a straight line by adding one vector $x$ to all $k$ residual streams at one layer. We prove that the map from the residual stream to the logits is a submersion at a generic point, so the minimum-norm flow is unique and lands on the fiber of the target logits. We also introduce ActFlow$_5$, which instead keeps only the top five singular directions of the Jacobian at each step. We test both on three instruction-tuned models, each made to sandbag by a prompt, a password-locked LoRA, and RL. At $k=40$, ActFlow$_5$ raises the mean held-out ARC-Easy accuracy over the nine sandbagging models from $0.12$ to $0.82$, against $0.77$ for gradient descent, $0.68$ for the minimum-norm flow, and $0.91$ when the models are not sandbagging. Its vector $x$ has a smaller norm than that of gradient descent on eight of them, and its fit is about seven times faster. When the models are not sandbagging, ActFlow$_5$ lowers GSM8K accuracy by $0.10$, against $0.32$ and $0.38$ for two trained single-layer rank-one edits, and within a model an $x$ of larger norm does more damage.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "math.DG"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-09-26T12:12:04Z",
+  "updated": "2026-12-09T00:25:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages. Accepted as an extended abstract at the NeurIPS 2026 Workshop on Symmetry and Geometry in Neural Representations (NeurReps). See v2 for the earlier, longer version. Code: https://github.com/HK-Tan/actflow",
+  "abs_url": "https://arxiv.org/abs/2609.32530v3",
+  "pdf_url": "https://arxiv.org/pdf/2609.32530v3.pdf",
+  "html_url": "https://arxiv.org/abs/2609.32530v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T19:54:39Z",
+  "is_verified": "not_verified_yet"
+}

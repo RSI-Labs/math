@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.31955v1",
+  "arxiv_id_base": "2611.31955",
+  "version": 1,
+  "title": "A new angle on matrix-vector complexity",
+  "authors": [
+    "Cecilia Chen",
+    "Ethan N. W. Epperly",
+    "Michael W. Mahoney",
+    "Raphael A. Meyer",
+    "John Urschel"
+  ],
+  "abstract": "The theory of worst-case matrix-vector complexity has been useful for guiding the design of fast linear algebra algorithms. However, there is a large theory-practice gap in the study of *one-sided* methods, which use matrix-vector products with $\\mathbf{A}$ but not $\\mathbf{A}^\\top$. In practice, for fundamental problems like solving linear systems, one-sided methods like GMRES are often the fastest. By contrast, worst-case analysis often shows pessimistic results, for instance showing that one-sided methods cannot solve a linear system with ideal condition number 1 unless they read the whole matrix $\\mathbf{A}$. Such worst-case complexity results do not reflect real-world experience. To address this issue, this paper proposes a different theory of worst-case matrix-vector complexity that includes information on the positioning of the eigenvalues of $\\mathbf{A}$ *in the complex plane*. Specifically, we characterize the \"well-behavedness\" of a matrix $\\mathbf{A}$ through its *spectral condition number* $κ$ and its *angular eigenvalue gap $θ$*, the angle of the largest sector not containing an eigenvalue. Under these parameters, we show that the one-sided complexity of the linear system problem is $Θ(θ^{-2}κ^{π/θ})$. These results interpolate between known results for positive definite matrices ($θ= 2π$), symmetric indefinite matrices ($θ= π$), and general matrices ($θ= 0$). This provides a rigorous explanation for the success of one-sided methods in practice, as it shows that one-sided methods beat the \"optimal\" two-sided algorithm (CGN) when the eigenvalues of $\\mathbf{A}$ lie in less than half of the complex plane ($θ> π$). Our analysis relies on tools from numerical analysis, complex analysis, and information-theoretic complexity, and the results are presented in a modular way to facilitate future use.",
+  "categories": [
+    "cs.DS",
+    "math.CV",
+    "math.NA"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-24T05:01:35Z",
+  "updated": "2026-11-24T05:01:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.31955v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.31955v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.31955v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T16:33:18Z",
+  "is_verified": "not_verified_yet"
+}

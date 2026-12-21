@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2606.29176v1",
+  "arxiv_id_base": "2606.29176",
+  "version": 1,
+  "title": "Dead-Direction Conditioners: Gauge-Equivariant Preconditioning for Deep Networks",
+  "authors": [
+    "Tejas Pradeep Shirodkar"
+  ],
+  "abstract": "A deep network's loss is invariant to continuous symmetries of its parameters: the logit shift, the ReLU rescaling, the LayerNorm scale, the per-head attention rotation. Adam's per-coordinate preconditioner drifts along each symmetry orbit, which pulls the trajectory off the symmetry quotient where the optimization lives and blurs the singular-learning rate the quotient makes readable. We build DDC, a Dead-Direction Conditioner that lifts a base optimizer into a $G$-equivariant one: it conditions the optimizer's state in the orbit decomposition of a $G$-invariant metric, so the trajectory stays a preconditioned gradient flow on the quotient $\\barΘ= Θ/G$. The construction carries four architectural gauges (cross-entropy shift, ReLU and SwiGLU rescaling, LayerNorm and RMSNorm scale, and a per-head $O(d_{\\rm head})$ attention rotation matched to RoPE), proves exactly equivariant on an Adam base, and composes with a Muon base through a gauge-equivariant orthogonaliser. Respecting the symmetry changes both the minimum the optimizer reaches and what it leaves measurable there. On a language model trained past the point of fit, DDCAdam resists the over-training collapse AdamW falls into, holding a validation-train loss gap of 0.67 against 5.88, and reads the dead-direction rate in 32 of 65 layer-by-observable cells where AdamW reads it in 7. A vision transformer trained from scratch reaches lower validation loss (1.71 against 2.12) while compressing spare feed-forward capacity a matched AdamW leaves intact. On a Muon base, where the rotation gauge composes exactly, DDCMuon groks ten of eleven seeds at depth 24 that a plain Muon never reaches. Built into the optimizer, a network's gauge symmetry sharpens the minimum it finds and turns that minimum's geometry into something the trajectory can measure.",
+  "categories": [
+    "cs.LG",
+    "math.DG",
+    "math.OC",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-28T03:44:59Z",
+  "updated": "2026-06-28T03:44:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "69 pages, 28 figures, 9 tables. Builds the gauge-equivariant preconditioner left open in arXiv:2606.05957",
+  "abs_url": "https://arxiv.org/abs/2606.29176v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.29176v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.29176v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T19:49:07Z",
+  "is_verified": "not_verified_yet"
+}

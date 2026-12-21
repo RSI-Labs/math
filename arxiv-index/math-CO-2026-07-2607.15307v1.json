@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.15307v1",
+  "arxiv_id_base": "2607.15307",
+  "version": 1,
+  "title": "Shielded RL for Route-Charged Parity-Term Ordering in QEDA Phase Components",
+  "authors": [
+    "Owen Friedewald",
+    "Ali Shiri Sichani",
+    "Chi-Ren Shyu"
+  ],
+  "abstract": "Commuting phase terms in quantum electronic design automation (QEDA) placement circuits are logically invariant under reordering, yet their routed cost varies substantially after hardware mapping, since term order affects CNOT cancellation, interaction locality, and routing pressure. We cast parity/support phase-term ordering within a QEDA phase component as a shielded reinforcement-learning problem: a feasibility shield restricts each step to unemitted terms, so every trajectory is a valid permutation by construction, and an elite (cross-entropy-method) policy is trained against a route-charged proxy combining support-transition size and heavy-hex topology-distance features. We validate by direct Qiskit routing of logically equivalent circuits to a synthetic IBM-style heavy-hex map. On 36-term parity-walk components (50 term seeds x 2 transpiler seeds, statistics at the term-seed level), the per-instance learned ordering reduces mean routed CX to 336.0, a 5.7-12.2% paired reduction over 2-opt and simulated-annealing search at equal or greater proxy budget and 22.3% over the default construction order; routed-CX and routed-depth gains are significant after Bonferroni correction. Honest transfer audits show the proxy is predictive for the parity-walk component but not for extraction-heavy or token/permutation circuits, which require architecture-aware rewards, scoping the contribution accordingly.",
+  "categories": [
+    "quant-ph",
+    "math.CO"
+  ],
+  "primary_category": "quant-ph",
+  "published": "2026-07-15T00:08:45Z",
+  "updated": "2026-07-15T00:08:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.15307v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.15307v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.15307v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T13:41:34Z",
+  "is_verified": "not_verified_yet"
+}

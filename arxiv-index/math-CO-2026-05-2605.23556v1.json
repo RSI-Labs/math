@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.23556v1",
+  "arxiv_id_base": "2605.23556",
+  "version": 1,
+  "title": "Is Dimensionality a Barrier for Retrieval Models?",
+  "authors": [
+    "Kiril Bangachev",
+    "Guy Bresler",
+    "Jonathan Kogan",
+    "Yury Polyanskiy"
+  ],
+  "abstract": "Why does the low dimensionality of representations, typically $d\\approx 1000$, not prevent modern embedding-based retrieval models from scaling to billions, or even trillions, of data points? To answer this question, we study maximal-margin embeddings in the following retrieval model, classically studied in communication complexity [PS86] and more recently in embedding-based retrieval [WBNL26]. Let $A\\in \\{0,1\\}^{N\\times n}$ be a matrix indicating whether each of $N$ queries is relevant to each of $n$ documents. We are interested in the largest margin $m>0,$ denoted by $\\mathsf{m}^{\\mathsf{rd}}(d, A),$ for which there exist unit norm embeddings of the queries and documents $\\{U_j\\}_{j = 1}^N, \\{V_i\\}_{i = 1}^n$ with the following property. $\\langle U_j, V_i\\rangle \\ge m$ whenever $A_{ji} = 1$ and $\\langle U_j, V_i\\rangle \\le -m$ otherwise. A large margin is a key proxy for representation quality: it controls both robustness to perturbations and compositional generalization across queries. Our main theorem establishes that the best possible margin without a restriction on the dimension, $\\mathsf{m}^{\\mathsf{rd}}(+\\infty, A),$ can be nearly achieved in dimension $d = O(\\mathsf{m}^{\\mathsf{rd}}(+\\infty, A)^{-2}\\log n)$ which improves a theorem of [BDES02]. Together with a matching lower bound in Theorem 1.5, we conclude that when $A\\in \\{0,1\\}^{\\binom{n}{k}\\times n}$ is the matrix containing all possible $k$-sparse rows once, dimension $d = O(k\\log (n/k))$ is necessary and sufficient for the maximal possible margin $\\mathsf{m}^{\\mathsf{rd}}(+\\infty, A) = Θ(k^{-1/2})$ in this setting. This fully resolves the setup of [WBNL26]. We also give several constructions for large margins when $d = o(k\\log (n/k)).$ Finally, we empirically test the InfoNCE and sigmoid losses for producing large margin embeddings and demonstrate a clear advantage of the sigmoid loss.",
+  "categories": [
+    "cs.LG",
+    "cs.IR",
+    "math.CO"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-22T12:22:20Z",
+  "updated": "2026-05-22T12:22:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.23556v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.23556v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.23556v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T13:34:46Z",
+  "is_verified": "not_verified_yet"
+}
