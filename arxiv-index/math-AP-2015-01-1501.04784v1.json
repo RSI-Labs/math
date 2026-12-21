@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1501.04784v1",
+  "arxiv_id_base": "1501.04784",
+  "version": 1,
+  "title": "Global finite element matrix construction based on a CPU-GPU implementation",
+  "authors": [
+    "Francisco Javier Ramírez-Gil",
+    "Marcos de Sales Guerra Tsuzuki",
+    "Wilfredo Montealegre-Rubio"
+  ],
+  "abstract": "The finite element method (FEM) has several computational steps to numerically solve a particular problem, to which many efforts have been directed to accelerate the solution stage of the linear system of equations. However, the finite element matrix construction, which is also time-consuming for unstructured meshes, has been less investigated. The generation of the global finite element matrix is performed in two steps, computing the local matrices by numerical integration and assembling them into a global system, which has traditionally been done in serial computing. This work presents a fast technique to construct the global finite element matrix that arises by solving the Poisson's equation in a three-dimensional domain. The proposed methodology consists in computing the numerical integration, due to its intrinsic parallel opportunities, in the graphics processing unit (GPU) and computing the matrix assembly, due to its intrinsic serial operations, in the central processing unit (CPU). In the numerical integration, only the lower triangular part of each local stiffness matrix is computed thanks to its symmetry, which saves GPU memory and computing time. As a result of symmetry, the global sparse matrix also contains non-zero elements only in its lower triangular part, which reduces the assembly operations and memory usage. This methodology allows generating the global sparse matrix from any unstructured finite element mesh size on GPUs with little memory capacity, only limited by the CPU memory.",
+  "categories": [
+    "math.NA",
+    "cs.CE",
+    "cs.DC",
+    "cs.PF",
+    "math.AP"
+  ],
+  "primary_category": "math.NA",
+  "published": "2015-01-20T12:41:28Z",
+  "updated": "2015-01-20T12:41:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/1501.04784v1",
+  "pdf_url": "https://arxiv.org/pdf/1501.04784v1.pdf",
+  "html_url": "https://arxiv.org/abs/1501.04784v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-10T23:41:49Z",
+  "is_verified": "not_verified_yet"
+}
