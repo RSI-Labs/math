@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.01427v1",
+  "arxiv_id_base": "2607.01427",
+  "version": 1,
+  "title": "Robustifying Sparse Matrix Multiplication",
+  "authors": [
+    "Karl Bringmann",
+    "Nick Fischer",
+    "Vasileios Nakos"
+  ],
+  "abstract": "In the seminal sparse matrix multiplication problem the goal is to compute the product of two $n \\times n$ matrices when the matrices are sparse, i.e., when the number of nonzeros in the input matrices $m_{in}$ and/or the number of nonzeros in the output matrix $m_{out}$ are much smaller than $n^2$. In this paper, we explore the generalized problem of (approximately) computing the $k$ largest output entries, with an approximation error dependent solely on the smaller entries -- from the viewpoint of sparse recovery, this can be seen as a robust variant of sparse matrix multiplication. Despite the substantial research dedicated to sparse matrix multiplication, almost no existing algorithms are robust in this sense. The one exception is Pagh's algorithm in time $\\widetilde O(m_{in} + nk)$ [ITCS'12], and it remained open whether other algorithms can be similarly made robust. Our principal contribution is a black-box reduction from robust sparse matrix multiplication to conventional sparse matrix multiplication with only polylogarithmic overhead. Specifically, we show that any sparse matrix multiplication algorithm with running time $T(n, m_{in}, m_{out})$ can be transformed into a robust algorithm running in time $\\widetilde O(T(n, m_{in}, k))$. This reduction leverages an extensive toolkit from sparse recovery, and intriguingly, also involves solving a knapsack-type problem. By plugging in the state-of-the-art algorithm for sparse matrix multiplication by Abboud, Bringmann, Fischer, and Künnemann [SODA'24], we achieve significantly improved bounds such as $O((m_{in} + k)^{1.346})$. Notably, in the regime where $k \\geq m_{in}^{1.762}$, our reduction culminates in an almost-optimal $k^{1+o(1)}$-time algorithm.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-01T19:44:56Z",
+  "updated": "2026-07-01T19:44:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "accepted at ESA'26, 31 pages",
+  "abs_url": "https://arxiv.org/abs/2607.01427v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.01427v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.01427v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:28:21Z",
+  "is_verified": "not_verified_yet"
+}

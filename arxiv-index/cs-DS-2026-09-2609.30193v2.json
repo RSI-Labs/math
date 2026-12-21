@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.30193v2",
+  "arxiv_id_base": "2609.30193",
+  "version": 2,
+  "title": "Practical and Space-Efficient LZ77 and LZ Pre-Compression via String Synchronizing Sets",
+  "authors": [
+    "Jonas Ellert",
+    "Lukas Nalbach"
+  ],
+  "abstract": "The Lempel-Ziv (LZ77) factorization decomposes a text into the least possible number $z$ of phrases that each refer to an earlier occurrence. It is this phrase count, rather than the encoded size, that governs the size of LZ-based compressed indexes, and computing a factorization with few phrases is a time and space bottleneck in their construction. In practice, computing LZ77 quickly typically requires the suffix array. In theory, the exact LZ77 factorization, and a 3-approximation of it, can be computed more space-efficiently without the full suffix array [SPIRE 2023]. These algorithms have remained unimplemented, because two of their components resist a direct implementation: a lookup table that degenerates to patterns of length at most two for realistic inputs, and an orthogonal range reporting data structure that is impractical. We replace both, fine-tune every remaining stage, and obtain the first practical implementation, which runs in space close to the text rather than to the suffix array. On one thread, our 3-approximation factorizes 12-19x faster than the classical LPF algorithm while using 14x less memory; on 32 threads, even our exact algorithm is 1.4-2.9x faster than parallel LPF, at 9x less memory. In practice the approximation ratio stays far below 3. As a side result, passing only the perfect phrases of our 3-approximation to a downstream compressor yields a precompressor that is on par with the state of the art [Dinklage, SEA 2026] in compression ratio, and better in memory consumption and parallel throughput.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-24T17:33:32Z",
+  "updated": "2026-10-20T11:44:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 6 figures, 4 tables. Full version of the ALENEX 2027 paper",
+  "abs_url": "https://arxiv.org/abs/2609.30193v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.30193v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.30193v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:32:16Z",
+  "is_verified": "not_verified_yet"
+}

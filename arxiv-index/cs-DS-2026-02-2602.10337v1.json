@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.10337v1",
+  "arxiv_id_base": "2602.10337",
+  "version": 1,
+  "title": "Online Bisection with Ring Demands",
+  "authors": [
+    "Mateusz Basiak",
+    "Marcin Bienkowski",
+    "Guy Even",
+    "Agnieszka Tatarczuk"
+  ],
+  "abstract": "The online bisection problem requires maintaining a dynamic partition of $n$ nodes into two equal-sized clusters. Requests arrive sequentially as node pairs. If the nodes lie in different clusters, the algorithm pays unit cost. After each request, the algorithm may migrate nodes between clusters at unit cost per node. This problem models datacenter resource allocation where virtual machines must be assigned to servers, balancing communication costs against migration overhead. We study the variant where requests are restricted to edges of a ring network, an abstraction of ring-allreduce patterns in distributed machine learning. Despite this restriction, the problem remains challenging with an $Ω(n)$ deterministic lower bound. We present a randomized algorithm achieving $O(\\varepsilon^{-3} \\cdot \\log^2 n)$ competitive ratio using resource augmentation that allows clusters of size at most $(3/4 + \\varepsilon) \\cdot n$. Our approach formulates the problem as a metrical task system with a restricted state space. By limiting the number of cut-edges (i.e., ring edges between clusters) to at most $2k$, where $k = Θ(1/\\varepsilon)$, we reduce the state space from exponential to polynomial (i.e., $n^{O(k)}$). The key technical contribution is proving that this restriction increases cost by only a factor of $O(k)$. Our algorithm follows by applying the randomized MTS solution of Bubeck et al. [SODA 2019]. The best result to date for bisection with ring demands is the $O(n \\cdot \\log n)$-competitive deterministic online algorithm of Rajaraman and Wasim [ESA 2024] for the general setting. While prior work for ring-demands by Räcke et al. [SPAA 2023] achieved $O(\\log^3 n)$ for multiple clusters, their approach employs a resource augmentation factor of $2+\\varepsilon$, making it inapplicable to bisection.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-02-10T22:18:35Z",
+  "updated": "2026-02-10T22:18:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.10337v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.10337v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.10337v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:35Z",
+  "is_verified": "not_verified_yet"
+}

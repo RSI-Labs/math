@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.28819v1",
+  "arxiv_id_base": "2607.28819",
+  "version": 1,
+  "title": "A Matrix Factorization Approach in Turnstile Streaming",
+  "authors": [
+    "Jan Bulanek",
+    "Ravi Kumar",
+    "Raghu Meka",
+    "Jelani Nelson",
+    "Tamas Sarlos"
+  ],
+  "abstract": "We define the $M$-point query problem in data streams. Given a fixed matrix $M$, the goal is to maintain a vector $x$ under turnstile updates and answer each query $u$ with an estimate $\\widehat{y}_u$ satisfying $|y_u-\\widehat{y}_u| \\leq \\varepsilon \\|x\\|_1$, where $y=Mx$. We show that if $M$ admits a factorization $M=AB$, where $A$ and $B$ have space-efficient representations, then there is a streaming algorithm using $O(\\varepsilon^{-1}\\|A\\|_{2\\rightarrow\\infty}\\|B\\|_{1\\rightarrow 1}+(\\varepsilon^{-1}\\|A\\|_{\\infty\\rightarrow\\infty}\\|B\\|_{1\\rightarrow 1})^{2/3})$ words of memory. An important special case is the lower-triangular all-ones matrix, which corresponds to the quantiles problem with additive error $\\pm \\varepsilon n$, where $n$ is the database size. Our framework generalizes the dyadic approach of Cormode and Muthukrishnan (J. Algorithms, 2005) for turnstile quantiles, and simplifies and improves the analysis of the state-of-the-art dyadic CountSketch algorithms of Wang et al. (SIGMOD, 2013) and Luo et al. (VLDB, 2016). Our approach is also related to the matrix mechanism of Li et al. (VLDB J., 2015) in differential privacy: given a database $x\\in\\mathbb{R}^U$ and a matrix $M$, the mechanism outputs a private approximation to $Mx$, with the privacy-error tradeoff governed by a matrix factorization norm of $M$. We also improve the prior lower bound for quantiles with deletions, showing a memory lower bound of $Ω(\\varepsilon^{-1}\\log U)$ words. We also show any factorization has $\\|A\\|_{2\\rightarrow\\infty}\\|B\\|_{1\\rightarrow 1} = Ω((\\log^{1.5} U) / \\log\\log U)$. This lower bound is new, and shows that for quantiles, the dyadic CountSketch is nearly optimal amongst factorization-based approaches.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-30T20:21:49Z",
+  "updated": "2026-07-30T20:21:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.28819v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.28819v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.28819v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:29Z",
+  "is_verified": "not_verified_yet"
+}

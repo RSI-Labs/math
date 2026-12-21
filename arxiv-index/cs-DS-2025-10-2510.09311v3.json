@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2510.09311v3",
+  "arxiv_id_base": "2510.09311",
+  "version": 3,
+  "title": "Improved Extended Regular Expression Matching",
+  "authors": [
+    "Philip Bille",
+    "Inge Li Gørtz",
+    "Rikke Schjeldrup Jessen"
+  ],
+  "abstract": "An extended regular expression $R$ specifies a set of strings formed by characters from an alphabet combined with concatenation, union, intersection, complement, and star operators. Given an extended regular expression $R$ and a string $Q$, the extended regular expression matching problem is to decide if $Q$ matches any of the strings specified by $R$. Extended regular expression matching was introduced by Hopcroft and Ullman in the 1970s, who gave a simple dynamic programming solution using $O(n^3m)$ time and $O(n^2m)$ space, where $n$ is the length of $Q$ and $m$ is the length of $R$. The current state-of-the art solution, by Yamamoto and Miyazaki uses $O(\\frac{n^3k + n^2m}{w} + n + m)$ time and $O(\\frac{n^2k + nm}{w} + n + m)$ space, where $k$ is the number of negation and complement operators in $R$ and $w$ is the number of bits in a machine word. This roughly replaces the $m$ factor with $k$ in the dominant terms of both the space and time bounds of the classical Hopcroft and Ullman algorithm. In this paper, we present a new solution that solves extended regular expression matching in \\[ O\\left(n^ωk + \\frac{n^2m}{\\max(w/\\log w, \\log n)} + m\\right) \\] time and $O(\\frac{n^2 \\log k}{w} + n + m) = O(n^2 +m)$ space, where $ω\\approx 2.3716$ is the exponent of matrix multiplication. Essentially, this replaces the dominant $n^3k$ term with $n^ωk$ in the time bound, while simultaneously improving the $n^2k$ term in the space to $O(n^2)$. Our results are based on a surprisingly simple combination of techniques and insights, including a compact representation to store and efficiently combine substring matches, a clustering technique for parse trees of extended regular expressions, and a new efficient combination of finite automaton simulation with our substring match representation to speed up the classic dynamic programming solution.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-10-10T12:04:53Z",
+  "updated": "2026-08-06T09:13:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.09311v3",
+  "pdf_url": "https://arxiv.org/pdf/2510.09311v3.pdf",
+  "html_url": "https://arxiv.org/abs/2510.09311v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:20:24Z",
+  "is_verified": "not_verified_yet"
+}

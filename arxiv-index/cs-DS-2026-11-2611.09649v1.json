@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2611.09649v1",
+  "arxiv_id_base": "2611.09649",
+  "version": 1,
+  "title": "Parallel Algorithms for Higher-Order Temporal H-Index Computation",
+  "authors": [
+    "Lutz Oettershagen"
+  ],
+  "abstract": "Ranking vertices by importance is a fundamental task in network mining. The H-index provides such a ranking by asking how many neighbors are themselves well connected; its higher-order temporal variant recursively applies this idea over time-respecting neighborhoods in temporal networks. Scaling its computation is difficult because the existing streaming algorithm intertwines temporal processing with H-index order, incurring maximum-degree-dependent costs and exposing little parallelism. We show that the temporal dependencies can instead be resolved once: each edge's time-dependent lookup is mapped to a fixed successor position, turning every H-index order into a parallel gather followed by a segmented suffix-H computation. Based on this reformulation, we derive a linear-work suffix-H algorithm, a parallel multicore CPU implementation, degree-adaptive GPU kernels, and a multi-GPU scheme that exchanges only distinct remotely queried states. Experiments on synthetic and real-world temporal graphs show that the reformulation alone is substantially faster than the streaming algorithm, and that GPUs add order-round speedups exceeding an order of magnitude over our multicore implementation on synthetic inputs with up to one billion temporal edges. On a 636M-edge Reddit network, eight GPUs compute 128 orders in 3.6 s of round time, whereas the streaming algorithm does not finish within an hour even at order 8.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-06T15:59:48Z",
+  "updated": "2026-11-06T15:59:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.09649v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.09649v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.09649v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:35:47Z",
+  "is_verified": "not_verified_yet"
+}

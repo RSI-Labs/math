@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.23098v1",
+  "arxiv_id_base": "2607.23098",
+  "version": 1,
+  "title": "An Online Sparsification Algorithm from the Book",
+  "authors": [
+    "Gramoz Goranci",
+    "Rasmus Kyng",
+    "Maximilian Probst Gutenberg",
+    "Yibin Zhao",
+    "Gernot Zöcklein"
+  ],
+  "abstract": "In their seminal paper [Cohen et al., 2016], Cohen, Musco, and Pachocki proposed a natural and simple online spectral sparsification algorithm: rows $a_1, a_2, \\ldots \\in \\mathbb{R}^d$ of a matrix $A$ arrive one-by-one, and when row $a_i$ arrives, it is appended to sparsifier $\\tilde{A}$ (after appropriately reweighting it) with probability proportional to its current leverage score $$ τ^{\\mathrm{OL}}(a_i)=a_i^\\top(A_i^\\top A_i)^\\dagger a_i, \\text{ where }A_i = [a_1, a_2, \\ldots, a_i]^\\top $$ or otherwise discarded forever. For oblivious streams, they showed that this maintains a $(1\\pmε)$-spectral approximation $\\tilde{A}$ of every $A$ with $O(dε^{-2}\\log^2 d)$ many rows. A natural question is whether the same algorithm works for adaptive streams, where each row may depend on the algorithm's previous random choices. The original proof does not extend directly: it analyzes the process in isotropic position with respect to the final matrix $A$, which is not fixed in advance under adaptivity. As an extension of this proof framework remained elusive, various algorithmic variants have since been suggested. In this paper, we show that the original online leverage-score sampling algorithm is indeed robust to adaptive adversaries. Our main technical contribution is a Freedman-type matrix martingale inequality with an evolving isotropic map, allowing the isotropic map used in the concentration argument to change with the stream. As a consequence, this gives the first online sparsification algorithm for adaptive streams that yields a sparsifier of near-optimal size $O(d \\varepsilon^{-2}\\log^2 d)$ whose working memory is proportional to the size of the sparsifier. For the special case of spectral graph sparsification, we provide an implementation that additionally runs in time near-linear in the stream size.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-25T08:17:55Z",
+  "updated": "2026-07-25T08:17:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.23098v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.23098v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.23098v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:29Z",
+  "is_verified": "not_verified_yet"
+}

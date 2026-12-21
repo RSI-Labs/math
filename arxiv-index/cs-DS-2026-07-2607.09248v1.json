@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.09248v1",
+  "arxiv_id_base": "2607.09248",
+  "version": 1,
+  "title": "General Non-Clairvoyant KV-Cache Scheduling via Regime-Aware Routing",
+  "authors": [
+    "Yiding Feng",
+    "Siyu Liu",
+    "Zonghan Yang",
+    "Yuhao Zhang"
+  ],
+  "abstract": "We study non-clairvoyant scheduling for batched Large Language Model (LLM) inference under a hard Key-Value (KV) cache memory budget. Each request has a known prompt length but an unknown response length, and its memory footprint comprises a fixed prompt component together with a response component that grows with each decoded token. At each decoding round, the scheduler chooses a feasible batch of active requests; evicting a request discards its accumulated cache states, wasting prior computation. The goal is to minimize total completion time against the optimal clairvoyant schedule that knows all response lengths. We present the first constant-competitive algorithm for arbitrary prompt lengths and arbitrary response lengths with no additional assumptions. Rather than relying on a single universal scheduling policy, our algorithm is built on a novel regime-aware routing framework. Specialized sub-schedulers handle different memory-growth geometries, while a meta-scheduler time-shares the memory budget across them and dynamically routes each job as its execution progressively reveals its behavior. This framework also yields constant-competitive guarantees for makespan and for total completion time under online arrivals.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-10T09:52:11Z",
+  "updated": "2026-07-10T09:52:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.09248v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.09248v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.09248v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:28:44Z",
+  "is_verified": "not_verified_yet"
+}

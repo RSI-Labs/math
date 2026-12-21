@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2602.11029v4",
+  "arxiv_id_base": "2602.11029",
+  "version": 4,
+  "title": "Bounding the Average Move Structure Query for Faster and Smaller RLBWT Permutations",
+  "authors": [
+    "Nathaniel K. Brown",
+    "Ben Langmead"
+  ],
+  "abstract": "The move structure represents permutations with long contiguously permuted intervals in compressed space with optimal query time. They have become an important feature of compressed text indexes using space proportional to the number of Burrows-Wheeler Transform (BWT) runs, often applied in genomics. This is in thanks not only to theoretical improvements over past approaches, but great cache efficiency and average case query time in practice. This is true even without using the worst case guarantees provided by the interval splitting balancing of the original result. In this paper, we show that an even simpler type of splitting, length capping by truncating long intervals, bounds the average move structure query time to optimal whilst obtaining a superior construction time than the traditional approach. This also proves constant query time when amortized over a full traversal of a single cycle permutation from an arbitrary starting position. Such a scheme has surprising benefits both in theory and practice. For a move structure with $r$ runs over a domain $n$, we replace all $O(r \\log n)$-bit components to reduce the overall representation by $O(r \\log r)$-bits. The worst case query time is also improved to $O(\\log \\frac{n}{r})$ without balancing. An $O(r)$-time and $O(r)$-space construction lets us apply the method to run-length encoded BWT (RLBWT) permutations such as LF and $φ$ to obtain optimal-time algorithms for BWT inversion and suffix array (SA) enumeration in $O(r)$ additional working space. Finally, we introduce the Orbit library for move structure support, and use it to evaluate our splitting approach. Experiments find length capping construction is faster and uses less memory than balancing, with faster queries. We also see a space reduction in practice, with at least a $\\sim 40\\%$ disk size decrease for LF across large repetitive genomic collections.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-02-11T16:55:18Z",
+  "updated": "2026-04-24T18:26:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.11029v4",
+  "pdf_url": "https://arxiv.org/pdf/2602.11029v4.pdf",
+  "html_url": "https://arxiv.org/abs/2602.11029v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.19173v2",
+  "arxiv_id_base": "2503.19173",
+  "version": 2,
+  "title": "Graph neural networks extrapolate out-of-distribution for shortest paths",
+  "authors": [
+    "Robert R. Nerem",
+    "Samantha Chen",
+    "Sanjoy Dasgupta",
+    "Yusu Wang"
+  ],
+  "abstract": "Neural networks (NNs), despite their success and wide adoption, still struggle to extrapolate out-of-distribution (OOD), i.e., to inputs that are not well-represented by their training dataset. Addressing the OOD generalization gap is crucial when models are deployed in environments significantly different from the training set, such as applying Graph Neural Networks (GNNs) trained on small graphs to large, real-world graphs. One promising approach for achieving robust OOD generalization is the framework of neural algorithmic alignment, which incorporates ideas from classical algorithms by designing neural architectures that resemble specific algorithmic paradigms (e.g. dynamic programming). The hope is that trained models of this form would have superior OOD capabilities, in much the same way that classical algorithms work for all instances. We rigorously analyze the role of algorithmic alignment in achieving OOD generalization, focusing on graph neural networks (GNNs) applied to the canonical shortest path problem. We prove that GNNs, trained to minimize a sparsity-regularized loss over a small set of shortest path instances, exactly implement the Bellman-Ford (BF) algorithm for shortest paths. In fact, if a GNN minimizes this loss within an error of $ε$, it implements the BF algorithm with an error of $O(ε)$. Consequently, despite limited training data, these GNNs are guaranteed to extrapolate to arbitrary shortest-path problems, including instances of any size. Our empirical results support our theory by showing that NNs trained by gradient descent are able to minimize this loss and extrapolate in practice.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-03-24T21:52:05Z",
+  "updated": "2025-03-31T00:46:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.19173v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.19173v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.19173v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

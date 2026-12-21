@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.07368v1",
+  "arxiv_id_base": "2610.07368",
+  "version": 1,
+  "title": "Byzantine-Tolerant Causal Unicast with Constant Message Space Overhead",
+  "authors": [
+    "Purv Patel",
+    "Ajay D. Kshemkalyani"
+  ],
+  "abstract": "Causal message ordering provides essential semantics for distributed applications, yet ensuring it within an asynchronous system subject to Byzantine failures presents fundamental theoretical and practical challenges. Prior research establishes that algorithms cannot guarantee both strong safety and liveness without using cryptography under these conditions. Existing Byzantine-tolerant solutions make synchrony assumptions or suffer from $O(n)$ message space overheads and $O(n^2)$ message complexity, where $n$ is the number of processes in the system, or use cryptography, but may not guarantee strong safety. In this paper, we present a novel Byzantine-tolerant causal ordering algorithm that achieves an optimal $O(1)$ application message space overhead for point-to-point messages. Our approach uses a Sender Permission to Send (SPS) invariant and an \\textit{Isolated-Buffer Optimistic Model} for the memory management architecture. To circumvent Byzantine state-pinning and head-of-line blocking attacks, instead of unified causal buffers, we use isolated, per-peer queues equipped with event-driven \\textit{Cascading Space Evictions}. We formally prove that our algorithm guarantees system-wide liveness and satisfies a weakened causal safety abstraction called \\textit{Congestion-Relaxed Causal Delivery}. Under this model, weak causal safety is strictly preserved for all honest-to-honest communications unless extreme network latency or Byzantine withholding attacks exceed quantifiable local buffer capacities, forcing optimistic queue evictions. This formal guarantee successfully balances causal ordering with high throughput, constant message space overhead, low computational overhead, and strictly bounded local space.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-10-05T20:38:16Z",
+  "updated": "2026-10-05T20:38:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.07368v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.07368v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.07368v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:02Z",
+  "is_verified": "not_verified_yet"
+}

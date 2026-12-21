@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2604.25681v3",
+  "arxiv_id_base": "2604.25681",
+  "version": 3,
+  "title": "SimdQuickHeap: The QuickHeap Reconsidered",
+  "authors": [
+    "Johannes Breitling",
+    "Ragnar Groot Koerkamp",
+    "Marvin Williams"
+  ],
+  "abstract": "Priority queues are data structures that maintain a dynamic collection of elements and allow inserting new elements and removing the smallest element. The most widely known and used priority queue is likely the implicit binary heap, even though it has frequent cache misses and is hard to optimize using e.g. SIMD instructions. We introduce the SimdQuickHeap, a variant of the QuickHeap that was introduced by Navarro and Paredes in 2010. As suggested by the name, the data structure bears some similarity to QuickSort. We modify the data layout of the original QuickHeap to have all pivots adjacent in memory, with elements between consecutive pivots stored in dedicated buckets. This allows efficient SIMD implementations for both partitioning of buckets and scanning the list of pivots to find the bucket to append newly inserted elements to. The SimdQuickHeap has amortized expected complexity $O(\\log n)$ per operation, which improves to $O(\\frac 1W\\log n)$ in non-degenerate cases, where $W$ is the number of words in a SIMD register. In this case, the I/O-complexity is amortized $O(\\frac 1B)$ per push and $O(\\frac 1B \\log_2 \\frac nM)$ per pop. In synthetic benchmarks, the SimdQuickHeap is $1.2\\times$ to $1.7\\times$ as fast as the monotone radix heap, the next-best competitor, and $1.4\\times$ to $2.8\\times$ as fast as the superscalar sample queue, the fastest comparison-based priority queue. The SimdQuickHeap needs around $1.5\\log_2 n$ comparisons and $\\log_2 n$ nanoseconds per pair of push and pop operations. On graph benchmarks with Dijkstra's shortest path algorithm and Jarník-Prim's minimum spanning tree algorithm, the SimdQuickHeap is consistently the fastest.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-04-28T14:12:17Z",
+  "updated": "2026-08-27T11:00:33Z",
+  "doi": "10.4230/LIPIcs.ESA.2026.16",
+  "journal_ref": null,
+  "comments": "Update to match published ESA 2026 version; 19 pages; 6 figures",
+  "abs_url": "https://arxiv.org/abs/2604.25681v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.25681v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.25681v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:58Z",
+  "is_verified": "not_verified_yet"
+}

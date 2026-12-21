@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2605.16667v1",
+  "arxiv_id_base": "2605.16667",
+  "version": 1,
+  "title": "DialSort: Non-Comparative Integer Sorting via the Self-Indexing Principle: Architecture, Implementation, and Substrate-Aware Analysis",
+  "authors": [
+    "Alexander Narvaez"
+  ],
+  "abstract": "Sorting over bounded-universe integer keys has traditionally relied on counting sort and radix sort, both of which incur mandatory prefix-sum passes, auxiliary scatter buffers, or multiple permutation passes. This paper introduces DialSort, a non-comparative sorting architecture based on the self-indexing principle: each integer key simultaneously encodes its value and its canonical position in the ordered address space [0,U-1]. DialSort eliminates the prefix-sum pass entirely by treating the histogram H as the canonical ordered representation, not as an intermediate structure. To support parallel ingestion without serialization, we introduce the Conflict Resolution Network (CRN), a pipelined additive reduction tree that resolves concurrent writes using equality checks exclusively, with no magnitude comparisons. Formal proofs establish O(n+U) sequential and O(n/k + log k + U) parallel time bounds. A software prototype on an 8-thread Intel x86-64 achieves 39.77x speedup over std::sort and peak throughput of 115.9 M keys/s. Against Classic Counting Sort, DialSort wins 46 of 48 configurations. Against IPS4o, DialSort outperforms it in 24 of 48 sequential and 29 of 48 parallel configurations. Against ska_sort, it wins 46 of 48 configurations. All 208 benchmark configurations passed correctness verification. DialSort is not a universal replacement for comparison-based sorting, but a domain-specialized architecture for bounded-universe workloads where sorting reduces to a geometric read over memory. Benchmark source and five open interactive simulators are released alongside this paper.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-05-15T22:05:09Z",
+  "updated": "2026-05-15T22:05:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 14 figures, 15 tables. Source code, benchmarks, CSV datasets, and interactive simulators available at https://github.com/elmaestrotic/dsort",
+  "abs_url": "https://arxiv.org/abs/2605.16667v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.16667v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.16667v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:45Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.16488v3",
+  "arxiv_id_base": "2506.16488",
+  "version": 3,
+  "title": "Parallel Point-to-Point Shortest Paths and Batch Queries",
+  "authors": [
+    "Xiaojun Dong",
+    "Andy Li",
+    "Yan Gu",
+    "Yihan Sun"
+  ],
+  "abstract": "We propose Orionet, efficient parallel implementations of Point-to-Point Shortest Paths (PPSP) queries using bidirectional search (BiDS) and other heuristics, with an additional focus on batch PPSP queries. We present a framework for parallel PPSP built on existing single-source shortest paths (SSSP) frameworks by incorporating pruning conditions. As a result, we develop efficient parallel PPSP algorithms based on early termination, bidirectional search, A$^*$ search, and bidirectional A$^*$ all with simple and efficient implementations. We extend our idea to batch PPSP queries, which are widely used in real-world scenarios. We first design a simple and flexible abstraction to represent the batch so PPSP can leverage the shared information of the batch. Orionet formalizes the batch as a query graph represented by edges between queried sources and targets. In this way, we directly extended our PPSP framework to batched queries in a simple and efficient way. We evaluate Orionet on both single and batch PPSP queries using various graph types and distance percentiles of queried pairs, and compare it against two baselines, GraphIt and MBQ. Both of them support parallel single PPSP and A$^*$ using unidirectional search. On 14 graphs we tested, on average, our bidirectional search is 2.9$\\times$ faster than GraphIt, and 6.8$\\times$ faster than MBQ. Our bidirectional A$^*$ is 4.4$\\times$ and 6.2$\\times$ faster than the A$^*$ in GraphIt and MBQ, respectively. For batched PPSP queries, we also provide in-depth experimental evaluation, and show that Orionet provides strong performance compared to the plain solutions.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-06-19T17:31:37Z",
+  "updated": "2026-05-03T04:46:25Z",
+  "doi": "10.1145/3694906.3743311",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.16488v3",
+  "pdf_url": "https://arxiv.org/pdf/2506.16488v3.pdf",
+  "html_url": "https://arxiv.org/abs/2506.16488v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:11Z",
+  "is_verified": "not_verified_yet"
+}

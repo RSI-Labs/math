@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.15821v1",
+  "arxiv_id_base": "2612.15821",
+  "version": 1,
+  "title": "ExpressLists: Authenticated Back-Reference Proofs with Two Pointers per Node in $(1 + o(1))\\log_2 n$ Hops",
+  "authors": [
+    "Sergio Demian Lerner",
+    "Ariel Eitán Lerner"
+  ],
+  "abstract": "We study authenticated data structures over an append-only sequence of committed elements that support back-reference proofs: short, verifiable paths from any element back to any earlier one, using only two pointers per node, an immediate-predecessor pointer and a single skip pointer computed from the node's own index. Our main result is the ExpressList, in which every pair of the $n$ nodes is connected by a path of at most $\\log_2 n + 2\\sqrt{2\\log_2 n} + 3$ hops, i.e. $(1 + o(1))\\log_2 n$, against the $\\log_2 n$ counting lower bound for any two-pointer structure. It builds on the block jumplist, in which the nodes are grouped into blocks of $\\log_2 n$ nodes and the node at offset $k$ of a block jumps back $2^k$ blocks plus one node. This rule is the binary clockwise Papillon ring of Abraham, Malkhi and Manku, cut to a finite interval and authenticated with hash commitments. For the finite structure we prove the $2\\log_2 n - 1$ bound tight, determine exactly the sizes at which it holds, and give a planner that computes a shortest path from the two endpoint indices alone. The ExpressList turns a few offsets of each block into stations, whose skip pointer jumps over one group of offsets, so that a path can realign its endpoints' offsets almost for free. At $n = 2^{32}$ the worst case is 41 hops (43 with blocks of 32 nodes), against 63 for the block jumplist, at least 91 for Myers' applicative random-access stack, and 302 for Bitcoin Core's block-index skip pointers, whose worst case we determine exactly. We validate every claim exhaustively at small sizes and compute exact worst cases over all pairs up to $n = 2^{32}$. Finally, we discuss an application to BitVMX-style fraud proofs on Bitcoin.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-12-09T21:41:52Z",
+  "updated": "2026-12-09T21:41:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.15821v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.15821v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.15821v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:38:28Z",
+  "is_verified": "not_verified_yet"
+}

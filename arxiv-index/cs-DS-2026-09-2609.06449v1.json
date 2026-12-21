@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.06449v1",
+  "arxiv_id_base": "2609.06449",
+  "version": 1,
+  "title": "PACO: A Fully Cache-Oblivious Parallel FFT with One Global Redistribution",
+  "authors": [
+    "Shina Guo",
+    "Weiguo Gao",
+    "Yuan Tang"
+  ],
+  "abstract": "Fast Fourier transforms on parallel machines incur two forms of data movement: processor-local transfers through the memory hierarchy and global redistribution between processors. Four-step FFT organizations switch the active transform dimension with one global transpose-like exchange, but this alone does not yield cache-efficient local computation. Cache-oblivious FFTs achieve asymptotically optimal local memory traffic through recursive layout transformations, whose direct materialization can require extra data-rearrangement passes and global exchanges. We present PACO, a fully cache-oblivious parallel FFT framework that reconciles these objectives. PACO executes LocalFFT -> OneGlobalPermutation -> LocalFFT. Its local stages recursively partition both transform and batch dimensions without knowledge of the cache parameters. Rather than materializing the transpose-like layouts induced by this recursion, PACO defers them, showing that they compose into a base-b digit-reversal permutation that is fused with the redistribution already required to change the local transform dimension. The resulting middle stage is a perfectly balanced parallel cache-oblivious digit-reversal permutation in which each source-destination processor pair exchanges exactly $N/p^2$ elements. Under an exact base-b slab decomposition in a hybrid ideal-cache/BSP model, PACO computes an N-point DFT exactly with maximum per-processor work $Θ((N/p) \\log N)$ and maximum per-processor cache complexity $Θ((N/(pB))(1 + \\log_M N))$, using exactly one global redistribution round. PACO returns canonical logical DFT coefficients under a factor-swapped target slab ownership. The single redistribution is necessary under the stated no-replication ownership model, while its communication volume is optimal for the prescribed fused permutation and source-target slab distributions.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-06T07:49:01Z",
+  "updated": "2026-09-06T07:49:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 1 figure, with about 10 appendices as supplementary materials",
+  "abs_url": "https://arxiv.org/abs/2609.06449v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.06449v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.06449v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:05Z",
+  "is_verified": "not_verified_yet"
+}

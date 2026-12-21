@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.27462v1",
+  "arxiv_id_base": "2603.27462",
+  "version": 1,
+  "title": "RSR-core: A High-Performance Engine for Low-Bit Matrix-Vector Multiplication",
+  "authors": [
+    "Mohsen Dehghankar",
+    "Abolfazl Asudeh"
+  ],
+  "abstract": "Matrix-vector multiplication is a fundamental building block in neural networks, vector databases, and large language models, particularly during inference. As a result, efficient matrix-vector multiplication engines directly translate into more efficient inference. Recent work has explored low-bit quantization of model weights, where matrices are represented using binary (1-bit) or ternary (1.58-bit) values while activation is kept in higher precision. These representations enable efficient hardware-level computation. In parallel, algorithms such as Redundant Segment Reduction (RSR) provide theoretical guarantees for accelerating low-bit matrix-vector multiplication. However, existing implementations operate at the application level and cannot be efficiently integrated into hardware kernels, limiting practical performance. To bridge this gap, we present RSR-core, a high-performance engine that implements the RSR algorithm as optimized low-level kernels for both CPU and CUDA environments. RSR-core supports efficient matrix-vector multiplication for binary and ternary weight matrices and general vectors while enabling practical deployment of RSR algorithm in real inference pipelines. RSR-core is provided as a production-ready engine with HuggingFace integration for preprocessing low-bit models and running accelerated inference. Experimental results demonstrate significant performance improvements over baseline HuggingFace PyTorch multiplication, achieving up to 62x speedup on CPU and up to 1.9x speedup for token generation on CUDA for popular ternary LLMs. The source code is publicly available at https://github.com/UIC-InDeXLab/RSR-core.",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-03-29T00:55:14Z",
+  "updated": "2026-03-29T00:55:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.27462v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.27462v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.27462v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:11Z",
+  "is_verified": "not_verified_yet"
+}

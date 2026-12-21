@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.23999v2",
+  "arxiv_id_base": "2602.23999",
+  "version": 2,
+  "title": "GPU-Native Approximate Nearest Neighbor Search with IVF-RaBitQ: Fast Index Build and Search",
+  "authors": [
+    "Jifan Shi",
+    "Jianyang Gao",
+    "James Xia",
+    "Tamás Béla Fehér",
+    "Cheng Long"
+  ],
+  "abstract": "Approximate nearest neighbor search (ANNS) on GPUs is gaining increasing popularity for modern retrieval and recommendation workloads that operate over massive high-dimensional vectors. Graph-based indexes deliver high recall and throughput but incur heavy build-time and storage costs. In contrast, cluster-based methods build and scale efficiently yet often need many probes for high recall, straining memory bandwidth and compute. Aiming to simultaneously achieve fast index build, high-throughput search, high recall, and low storage requirement for GPUs, we present IVF-RaBitQ (GPU), a GPU-native ANNS solution that integrates the cluster-based method IVF with RaBitQ quantization into an efficient GPU index build/search pipeline. Specifically, for index build, we develop a scalable GPU-native RaBitQ quantization method that enables fast and accurate low-bit encoding at scale. For search, we develop GPU-native distance computation schemes for RaBitQ codes and a fused search kernel to achieve high throughput with high recall. With IVF-RaBitQ implemented and integrated into the NVIDIA cuVS Library, experiments on cuVS Bench across multiple datasets show that IVF-RaBitQ offers a strong performance frontier in recall, throughput, index build time, and storage footprint. For Recall approximately equal 0.95, IVF-RaBitQ achieves 3.0x higher QPS than the state-of-the-art graph-based method CAGRA, while also constructing indices 14.7x faster on average. Compared to the cluster-based method IVF-PQ, IVF-RaBitQ delivers on average over 4.5x higher throughput while avoiding accessing the raw vectors for reranking.",
+  "categories": [
+    "cs.DB",
+    "cs.DS",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-02-27T13:23:30Z",
+  "updated": "2026-08-28T14:04:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.23999v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.23999v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.23999v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:24:23Z",
+  "is_verified": "not_verified_yet"
+}

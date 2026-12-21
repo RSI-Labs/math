@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.11361v1",
+  "arxiv_id_base": "2605.11361",
+  "version": 1,
+  "title": "The tractability landscape of diffusion alignment: regularization, rewards, and computational primitives",
+  "authors": [
+    "Ankur Moitra",
+    "Andrej Risteski",
+    "Dhruv Rohatgi"
+  ],
+  "abstract": "Inference-time reward alignment asks how to turn a pre-trained diffusion model with base law $p$ into a sampler that favors a reward $r$ while remaining close to $p$. Since there is no canonical distributional distance for this closeness constraint, different choices lead to different \"reward-aligned\" laws and, just as importantly, different algorithmic problems. We develop a primitive-based approach to reward alignment: rather than assuming arbitrary reward-aligned laws can be sampled, we ask which simple algorithmic primitives suffice to implement alignment for non-trivial reward classes. If closeness is measured in KL distance, the target law is $q(x) \\propto p(x) \\exp(λ^{-1}r(x))$. For this setting, we show that linear exponential tilts of the form $q(x)\\propto p(x)\\exp(\\langle θ, x \\rangle)$ -- which according to recent work [MRR26] can be efficiently sampled from -- are a sufficient primitive for aligning to a very broad class of convex low-dimensional rewards. If closeness is measured in Wasserstein distance, the corresponding primitive is a proximal transport oracle: given $x$, solve $\\mbox{argmax}_y \\{r(y)- λc(x,y)\\}$. This oracle can be efficiently implemented for concave or low-dimensional Lipschitz rewards $r(x)=f(Ax)$. Together, these results illustrate that the choice of distribution distance for alignment affects the computational primitive and the tractable reward class.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-12T00:25:57Z",
+  "updated": "2026-05-12T00:25:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.11361v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.11361v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.11361v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:45Z",
+  "is_verified": "not_verified_yet"
+}

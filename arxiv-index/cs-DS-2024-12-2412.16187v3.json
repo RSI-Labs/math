@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.16187v3",
+  "arxiv_id_base": "2412.16187",
+  "version": 3,
+  "title": "HashEvict: A Pre-Attention KV Cache Eviction Strategy using Locality-Sensitive Hashing",
+  "authors": [
+    "Minghui Liu",
+    "Tahseen Rabbani",
+    "Tony O'Halloran",
+    "Ananth Sankaralingam",
+    "Mary-Anne Hartley",
+    "Furong Huang",
+    "Cornelia Fermüller",
+    "Yiannis Aloimonos"
+  ],
+  "abstract": "Transformer-based large language models (LLMs) use the key-value (KV) cache to significantly accelerate inference by storing the key and value embeddings of past tokens. However, this cache consumes significant GPU memory. In this work, we introduce HashEvict, an algorithm that uses locality-sensitive hashing (LSH) to compress the KV cache. HashEvict quickly locates tokens in the cache that are cosine dissimilar to the current query token. This is achieved by computing the Hamming distance between binarized Gaussian projections of the current token query and cached token keys, with a projection length much smaller than the embedding dimension. We maintain a lightweight binary structure in GPU memory to facilitate these calculations. Unlike existing compression strategies that compute attention to determine token retention, HashEvict makes these decisions pre-attention, thereby reducing computational costs. Additionally, HashEvict is dynamic - at every decoding step, the key and value of the current token replace the embeddings of a token expected to produce the lowest attention score. We demonstrate that HashEvict can compress the KV cache by 30%-70% while maintaining high performance across reasoning, multiple-choice, long-context retrieval and summarization tasks.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.DS",
+    "cs.PF"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-12-13T06:00:27Z",
+  "updated": "2025-06-04T22:37:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 6 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2412.16187v3",
+  "pdf_url": "https://arxiv.org/pdf/2412.16187v3.pdf",
+  "html_url": "https://arxiv.org/abs/2412.16187v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:12:44Z",
+  "is_verified": "not_verified_yet"
+}

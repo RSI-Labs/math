@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2412.11963v1",
+  "arxiv_id_base": "2412.11963",
+  "version": 1,
+  "title": "Approximating the Top Eigenvector in Random Order Streams",
+  "authors": [
+    "Praneeth Kacham",
+    "David P. Woodruff"
+  ],
+  "abstract": "When rows of an $n \\times d$ matrix $A$ are given in a stream, we study algorithms for approximating the top eigenvector of the matrix ${A}^TA$ (equivalently, the top right singular vector of $A$). We consider worst case inputs $A$ but assume that the rows are presented to the streaming algorithm in a uniformly random order. We show that when the gap parameter $R = σ_1(A)^2/σ_2(A)^2 = Ω(1)$, then there is a randomized algorithm that uses $O(h \\cdot d \\cdot \\operatorname{polylog}(d))$ bits of space and outputs a unit vector $v$ that has a correlation $1 - O(1/\\sqrt{R})$ with the top eigenvector $v_1$. Here $h$ denotes the number of \\emph{heavy rows} in the matrix, defined as the rows with Euclidean norm at least $\\|{A}\\|_F/\\sqrt{d \\cdot \\operatorname{polylog}(d)}$. We also provide a lower bound showing that any algorithm using $O(hd/R)$ bits of space can obtain at most $1 - Ω(1/R^2)$ correlation with the top eigenvector. Thus, parameterizing the space complexity in terms of the number of heavy rows is necessary for high accuracy solutions. Our results improve upon the $R = Ω(\\log n \\cdot \\log d)$ requirement in a recent work of Price and Xun (FOCS 2024). We note that the algorithm of Price and Xun works for arbitrary order streams whereas our algorithm requires a stronger assumption that the rows are presented in a uniformly random order. We additionally show that the gap requirements in their analysis can be brought down to $R = Ω(\\log^2 d)$ for arbitrary order streams and $R = Ω(\\log d)$ for random order streams. The requirement of $R = Ω(\\log d)$ for random order streams is nearly tight for their analysis as we obtain a simple instance with $R = Ω(\\log d/\\log\\log d)$ for which their algorithm, with any fixed learning rate, cannot output a vector approximating the top eigenvector $v_1$.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-12-16T16:45:16Z",
+  "updated": "2024-12-16T16:45:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "NeurIPS 2024",
+  "abs_url": "https://arxiv.org/abs/2412.11963v1",
+  "pdf_url": "https://arxiv.org/pdf/2412.11963v1.pdf",
+  "html_url": "https://arxiv.org/abs/2412.11963v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:12:44Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.04949v1",
+  "arxiv_id_base": "2607.04949",
+  "version": 1,
+  "title": "Sensitivity Sampling with Predictions for k-Means Clustering",
+  "authors": [
+    "Cristian Boldrin",
+    "Fabio Vandin"
+  ],
+  "abstract": "We study the problem of k-means clustering on large datasets. The state-of-the-art for the problem is given by coresets-based approaches, which build small weighted summaries of the input and derive approximate solutions with rigorous quality guarantees from them. One of the most popular and advanced approaches to derive coresets for k-means is sensitivity sampling. However, sensitivity sampling requires to compute the importance of each input point with respect to the whole dataset over all possible choices of centers. Since the exact computation of such quantities is unfeasible, current approaches work by approximating the sensitivity values. Nevertheless, the runtime of such approaches is still impractical for large datasets. In this work, we propose to reduce the runtime of sensitivity-based approaches for k-means by leveraging predictions to approximate the importance of input points. We first formally prove that current theoretical results on coresets construction via sensitivity sampling hold for coarser approximations of sensitivities compared to the one required by existing approaches. This implies that even fairly noisy predictors can be leveraged for sensitivity-sampling approaches. We then propose a natural predictor, which applies to the common scenario where clustering is performed (over time) on a sequence of datasets from the same problem. We prove that when the datasets in the sequence come from the same (unknown) distribution, centers resulting in a low error on one dataset can be used as predictions for sensitivity sampling in subsequent datasets, with guarantees on their quality. We perform an extensive experimental evaluation showing that our approach significantly improves, in terms of clustering cost vs runtime, over uniform sampling and state-of-the-art sensitivity sampling approaches when applied to sequences of datasets.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-07-06T11:24:56Z",
+  "updated": "2026-07-06T11:24:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ECML PKDD 2026",
+  "abs_url": "https://arxiv.org/abs/2607.04949v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.04949v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.04949v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:28:21Z",
+  "is_verified": "not_verified_yet"
+}

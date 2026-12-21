@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.26019v2",
+  "arxiv_id_base": "2604.26019",
+  "version": 2,
+  "title": "Converting an Integer to a Decimal String in Under Two Nanoseconds",
+  "authors": [
+    "Jaël Champagne Gareau",
+    "Daniel Lemire"
+  ],
+  "abstract": "Converting binary integers to variable-length decimal strings is a fundamental operation in computing. Conventional fast approaches rely on recursive division and small lookup tables. We propose a SIMD-based algorithm that leverages integer multiply-add instructions available on recent AMD and Intel processors. Our method eliminates lookup tables entirely and computes multiple quotients and remainders in parallel. Additionally, we introduce a dual-variant design with dynamic selection that adapts to input characteristics: a branch-heavy variant optimized for homogeneous digit-length distributions and a branch-light variant for heterogeneous datasets. Our single-core algorithm consistently outperforms all competing methods on all tested datasets, running up to 2x faster than the closest competitor and 2-4x faster than the C++ standard library function std::to_chars across tested workloads.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-04-28T18:01:46Z",
+  "updated": "2026-12-10T00:26:25Z",
+  "doi": "10.1002/spe.70079",
+  "journal_ref": "Software: Practice and Experience 56 (8), 2026",
+  "comments": "Software at https://github.com/fastfloat/int_serialization_benchmark",
+  "abs_url": "https://arxiv.org/abs/2604.26019v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.26019v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.26019v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:58Z",
+  "is_verified": "not_verified_yet"
+}

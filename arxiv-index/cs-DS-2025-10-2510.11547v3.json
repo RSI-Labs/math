@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2510.11547v3",
+  "arxiv_id_base": "2510.11547",
+  "version": 3,
+  "title": "Sublinear Algorithms for Estimating Single-Linkage Clustering Costs",
+  "authors": [
+    "Pan Peng",
+    "Christian Sohler",
+    "Yi Xu"
+  ],
+  "abstract": "Single-linkage clustering (SLC) is a fundamental method for hierarchical data analysis. In the distance setting, a $k$-clustering produced by SLC can be obtained by computing a minimum spanning tree (MST) and deleting its $k-1$ heaviest edges. This naturally induces a cost profile for the SLC hierarchy: for each $k\\in[n]$, we define $\\mathrm{cost}_k$ to be the weight of the resulting $k$-component spanning forest, equivalently, the minimum total weight of any spanning forest with exactly $k$ connected components. The corresponding \\emph{SLC cost profile} is $(\\mathrm{cost}_1,\\ldots,\\mathrm{cost}_n)$, and the scalar quantity $\\mathrm{cost}(G)=\\sum_{k=1}^{n}\\mathrm{cost}_k$ is the area under this profile. We study the problem of approximating these quantities in sublinear time. We assume that the input is a weighted graph $G$ of average degree $d$ with edge weights in $\\{1,\\dots,W\\}$, accessed through adjacency-list queries; missing edges are treated as having infinite distance. Our main result is a sampling-based algorithm that outputs a succinct sketch of the entire SLC cost profile in the distance setting. The algorithm runs in $\\widetilde{O}(d\\sqrt{W}/\\varepsilon^3)$ time and returns a sketch from which one can derive estimates $(\\widehat{\\mathrm{cost}}_1,\\ldots,\\widehat{\\mathrm{cost}}_n)$ satisfying $\\sum_{k=1}^{n}\\bigl|\\widehat{\\mathrm{cost}}_k-\\mathrm{cost}_k\\bigr| \\le \\varepsilon\\,\\mathrm{cost}(G)$. Thus, we obtain an $\\ell_1$ approximation to the full profile whose error is at most an $\\varepsilon$-fraction of the area under the true profile. In particular, this yields a $(1\\pm\\varepsilon)$-approximation to $\\mathrm{cost}(G)$ within the same running time. We also prove a nearly matching lower bound of $Ω(d\\sqrt{W}/\\varepsilon^2)$ queries for estimating $\\mathrm{cost}(G)$.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-10-13T15:48:48Z",
+  "updated": "2026-10-28T00:01:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by ESA 2026",
+  "abs_url": "https://arxiv.org/abs/2510.11547v3",
+  "pdf_url": "https://arxiv.org/pdf/2510.11547v3.pdf",
+  "html_url": "https://arxiv.org/abs/2510.11547v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:20:24Z",
+  "is_verified": "not_verified_yet"
+}

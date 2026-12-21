@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.16725v2",
+  "arxiv_id_base": "2604.16725",
+  "version": 2,
+  "title": "FliX: Flipped-Indexing for Scalable GPU Queries and Updates",
+  "authors": [
+    "Rosina Kharal",
+    "Trevor Brown",
+    "Justus Henneberg",
+    "Felix Schuhknecht"
+  ],
+  "abstract": "GPU concurrent data structures (CDSs) achieve very high read-only throughput, but fully dynamic updates on GPU-resident data remain challenging. Ordered CDSs (e.g., B-trees and LSM-trees) route operations through an index layer to a data layer of buckets. Maintaining and traversing that index under updates causes contention, warp divergence, and memory overhead. Hash tables avoid this cost but lose range and successor queries. We present FliX, a comparison-based flipped indexing strategy that eliminates the index layer. Instead of assigning a warp to each operation, FliX assigns a warp to each bucket. Each bucket then binary-searches a sorted batch for its operations, so one search replaces many index traversals and updates become simple. FliX reduces query latency by up to 6.5x versus a leading GPU B-tree and 1.5x versus the leading GPU LSM-tree. It delivers 4x higher throughput per memory footprint than ordered competitors and over 8x higher insertion throughput than the closest fully dynamic ordered baseline. It also matches or beats unordered GPU hash tables on point queries and deletions, so its ordering support comes at virtually no cost. FliX also supports fully concurrent execution of queries and updates. In an update-heavy mixed workload, it achieves 4.42x the throughput of a GPU hash table and 11.39s the throughput of a B-tree. Our results suggest that FliX can support fast queries, efficient updates, and memory reclamation on fully GPU-resident data while maintaining key order and allowing fully concurrent execution.",
+  "categories": [
+    "cs.DB",
+    "cs.DC",
+    "cs.DS",
+    "cs.ET"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-04-17T22:00:09Z",
+  "updated": "2026-11-24T07:15:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 13 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2604.16725v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.16725v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.16725v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:34Z",
+  "is_verified": "not_verified_yet"
+}

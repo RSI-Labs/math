@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.09157v2",
+  "arxiv_id_base": "2610.09157",
+  "version": 2,
+  "title": "Massively Parallel Algorithms for Huffman Coding",
+  "authors": [
+    "Masoud Seddighin",
+    "Saeed Seddighin"
+  ],
+  "abstract": "Huffman coding is one of the oldest and most fundamental problems in computer science. Given a string of length $\\TextLength$ over a general alphabet, the goal is to assign a binary codeword to each character so that no codeword is a prefix of another and the total encoded length of the string is minimized. Huffman coding is widely used in practical compression systems, including file compression. As modern datasets continue to grow, it is natural to study whether a Huffman code can be constructed efficiently in the massively parallel computation (\\MPC) model. The celebrated Huffman coding algorithm admits two straightforward \\MPC implementations: for any constant $ε\\in(0,1)$, one uses $O(\\TextLength^ε)$ memory per machine but requires $Θ(\\log \\TextLength)$ rounds, while the other runs in $O(1)$ rounds but requires $Θ(\\sqrt{\\TextLength})$ memory per machine. We give the first nontrivial \\MPC algorithm for Huffman coding that bypasses both limitations. For every constant $ε>0$, our algorithm uses $O_ε(\\log\\log \\TextLength)$ rounds and $\\softO(\\TextLength^ε)$ memory per machine, while its total memory and total computation are $\\softO(\\TextLength)$. {\\color{black}Although our framework is tailored to the \\MPC model, we show that it has applications in the \\PRAM setting as well. Specifically, we show that the same algorithm can be implemented in the \\PRAM model with total work close to linear. In particular, whenever the text length is at most $2^{O\\left(\\left(\\frac{\\log \\AlphabetSize}{\\log\\log \\AlphabetSize}\\right)^2\\right)}$ (slightly superpolynomial), where $\\AlphabetSize$ is the alphabet size, our parallel running time is asymptotically better than that of all previously known \\PRAM algorithms and is essentially optimal.}",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-06T22:00:32Z",
+  "updated": "2026-10-30T08:05:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.09157v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.09157v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.09157v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:25Z",
+  "is_verified": "not_verified_yet"
+}

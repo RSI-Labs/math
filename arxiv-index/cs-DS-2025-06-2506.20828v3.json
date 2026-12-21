@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.20828v3",
+  "arxiv_id_base": "2506.20828",
+  "version": 3,
+  "title": "Practical and Accurate Local Edge Differentially Private Graph Algorithms",
+  "authors": [
+    "Pranay Mundra",
+    "Charalampos Papamanthou",
+    "Julian Shun",
+    "Quanquan C. Liu"
+  ],
+  "abstract": "The rise of massive networks across diverse domains necessitates sophisticated graph analytics, often involving sensitive data and raising privacy concerns. This paper addresses these challenges using local differential privacy (LDP), which enforces privacy at the individual level, where no third-party entity is trusted, unlike centralized models that assume a trusted curator. We introduce novel LDP algorithms for two fundamental graph statistics: k-core decomposition and triangle counting. Our approach leverages input-dependent private graph properties, specifically the degeneracy and maximum degree of the graph, to improve theoretical utility. Unlike prior methods, our error bounds are determined by the maximum degree rather than the total number of edges, resulting in significantly tighter guarantees. For triangle counting, we improve upon the work of Imola, Murakami, and Chaudhury [USENIX Security `21, `22], which bounds error in terms of edge count. Instead, our algorithm achieves bounds based on graph degeneracy by leveraging a private out-degree orientation, a refined variant of Eden et al.'s randomized response technique [ICALP `23], and a novel analysis, yielding stronger guarantees than prior work. Beyond theoretical gains, we are the first to evaluate local DP algorithms in a distributed simulation, unlike prior work tested on a single processor. Experiments on real-world graphs show substantial accuracy gains: our k-core decomposition achieves errors within 3x of exact values, far outperforming the 131x error in the baseline of Dhulipala et al. [FOCS `22]. Our triangle counting algorithm reduces multiplicative approximation errors by up to six orders of magnitude, while maintaining competitive runtime.",
+  "categories": [
+    "cs.DS",
+    "cs.CR",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-25T20:54:07Z",
+  "updated": "2025-08-27T01:44:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in VLDB 2025",
+  "abs_url": "https://arxiv.org/abs/2506.20828v3",
+  "pdf_url": "https://arxiv.org/pdf/2506.20828v3.pdf",
+  "html_url": "https://arxiv.org/abs/2506.20828v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:11Z",
+  "is_verified": "not_verified_yet"
+}

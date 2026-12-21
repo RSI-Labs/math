@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.14734v6",
+  "arxiv_id_base": "2506.14734",
+  "version": 6,
+  "title": "Compressing Suffix Trees by Path Decompositions",
+  "authors": [
+    "Ruben Becker",
+    "Davide Cenzato",
+    "Travis Gagie",
+    "Sung-Hwan Kim",
+    "Ragnar Groot Koerkamp",
+    "Giovanni Manzini",
+    "Nicola Prezza"
+  ],
+  "abstract": "The suffix tree is arguably the most fundamental data structure on strings: introduced by Weiner (SWAT 1973) and McCreight (JACM 1976), it allows solving a myriad of computational problems on strings in linear time. Motivated by its large space usage, subsequent research focused first on reducing its size by a constant factor via Suffix Arrays, and later on reaching space proportional to the size of the compressed string. Modern compressed indexes, such as the $r$-index (Gagie et al., SODA 2018), fit in space proportional to $r$, the number of runs in the Burrows-Wheeler transform (a strong and universal repetitiveness measure). These advances, however, came with a price: while modern compressed indexes boast optimal bounds in the RAM model, they are often orders of magnitude slower than uncompressed counterparts in practice due to catastrophic cache locality. This reality gap highlights that Big-O complexity in the RAM model has become a misleading predictor of real-world performance, leaving a critical question unanswered: can we design compressed indexes that are efficient in the I/O model of computation? We answer this in the affirmative by introducing a new Suffix Array sampling technique based on particular path decompositions of the suffix tree. We prove that sorting the suffix tree leaves by specific priority functions induces a decomposition where the number of distinct paths (each corresponding to a string suffix) is bounded by $r$. This allows us to solve indexed pattern matching efficiently in the I/O model using a Suffix Array sample of size at most $r$, strictly improving upon the (tight) $2r$ bound of Suffixient Arrays, another recent compressed Suffix Array sampling technique.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-17T17:15:08Z",
+  "updated": "2026-05-05T22:17:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "accepted at ICALP 2026",
+  "abs_url": "https://arxiv.org/abs/2506.14734v6",
+  "pdf_url": "https://arxiv.org/pdf/2506.14734v6.pdf",
+  "html_url": "https://arxiv.org/abs/2506.14734v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:11Z",
+  "is_verified": "not_verified_yet"
+}

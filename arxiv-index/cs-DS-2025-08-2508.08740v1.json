@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.08740v1",
+  "arxiv_id_base": "2508.08740",
+  "version": 1,
+  "title": "Two for One, One for All: Deterministic LDC-based Robust Computation in Congested Clique",
+  "authors": [
+    "Keren Censor-Hillel",
+    "Orr Fischer",
+    "Ran Gelles",
+    "Pedro Soto"
+  ],
+  "abstract": "We design a deterministic compiler that makes any computation in the Congested Clique model robust to a constant fraction $α<1$ of adversarial crash faults. In particular, we show how a network of $n$ nodes can compute any circuit of depth $d$, width $ω$, and gate total fan $Δ$, in $d\\cdot\\lceil\\fracω{n^2}+\\fracΔ{n}\\rceil\\cdot 2^{O(\\sqrt{\\log{n}}\\log\\log{n})}$ rounds in such a faulty model. As a corollary, any $T$-round Congested Clique algorithm can be compiled into an algorithm that completes in $T^2 n^{o(1)}$ rounds in this model. Our compiler obtains resilience to node crashes by coding information across the network, where we leverage locally-decodable codes (LDCs) to maintain a low complexity overhead, as these allow recovering the information needed at each computational step by querying only small parts of the codeword. The main technical contribution is that because erasures occur in known locations, which correspond to crashed nodes, we can derandomize classical LDC constructions by deterministically selecting query sets that avoid sufficiently many erasures. Moreover, when decoding multiple codewords in parallel, our derandomization load-balances the queries per-node, thereby preventing congestion and maintaining a low round complexity. Deterministic decoding of LDCs presents a new challenge: the adversary can target precisely the (few) nodes that are queried for decoding a certain codeword. We overcome this issue via an adaptive doubling strategy: if a decoding attempt for a codeword fails, the node doubles the number of its decoding attempts. Similarly, when the adversary crashes the decoding node itself, we replace it dynamically with two other non-crashed nodes. By carefully combining these two doubling processes, we overcome the challenges posed by the combination of a deterministic LDC with a worst case pattern of crashes.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-08-12T08:33:28Z",
+  "updated": "2025-08-12T08:33:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.08740v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.08740v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.08740v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:18:47Z",
+  "is_verified": "not_verified_yet"
+}

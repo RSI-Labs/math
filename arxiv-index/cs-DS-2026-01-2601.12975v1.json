@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.12975v1",
+  "arxiv_id_base": "2601.12975",
+  "version": 1,
+  "title": "Kd-tree Based Wasserstein Distance Approximation for High-Dimensional Data",
+  "authors": [
+    "Kanata Teshigawara",
+    "Keisho Oh",
+    "Ken Kobayashi",
+    "Kazuhide Nakata"
+  ],
+  "abstract": "The Wasserstein distance is a discrepancy measure between probability distributions, defined by an optimal transport problem. It has been used for various tasks such as retrieving similar items in high-dimensional images or text data. In retrieval applications, however, the Wasserstein distance is calculated repeatedly, and its cubic time complexity with respect to input size renders it unsuitable for large-scale datasets. Recently, tree-based approximation methods have been proposed to address this bottleneck. For example, the Flowtree algorithm computes transport on a quadtree and evaluates cost using the ground metric, and clustering-tree approaches have been reported to achieve high accuracy. However, these existing trees often incur significant construction time for preprocessing, and crucially, standard quadtrees cannot grow deep enough in high-dimensional spaces, resulting in poor approximation accuracy. In this paper, we propose kd-Flowtree, a kd-tree-based Wasserstein distance approximation method that uses a kd-tree for data embedding. Since kd-trees can grow sufficiently deep and adaptively even in high-dimensional cases, kd-Flowtree is capable of maintaining good approximation accuracy for such cases. In addition, kd-trees can be constructed quickly than quadtrees, which contributes to reducing the computation time required for nearest neighbor search, including preprocessing. We provide a probabilistic upper bound on the nearest-neighbor search accuracy of kd-Flowtree, and show that this bound is independent of the dataset size. In the numerical experiments, we demonstrated that kd-Flowtree outperformed the existing Wasserstein distance approximation methods for retrieval tasks with real-world data.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-01-19T11:36:43Z",
+  "updated": "2026-01-19T11:36:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.12975v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.12975v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.12975v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:22:44Z",
+  "is_verified": "not_verified_yet"
+}

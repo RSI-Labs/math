@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2503.18397v6",
+  "arxiv_id_base": "2503.18397",
+  "version": 6,
+  "title": "${\\varepsilon}$-Cost Sharding: Scaling Hypergraph-Based Data Structures to Trillions of Keys",
+  "authors": [
+    "Sebastiano Vigna"
+  ],
+  "abstract": "We describe a simple yet very scalable implementation of static functions (VFunc) and of static filters (VFilter) based on hypergraphs. We introduce $\\varepsilon$-cost sharding, which makes it possible to build structures with trillions of keys while increasing the memory locality of hypergraph-based constructions. Unlike the commonly used HEM sharding method, $\\varepsilon$-cost sharding stores no additional information and introduces no dependencies in the computation chain; its only costs are a few arithmetic instructions and a relative increase $\\varepsilon$ in space usage. We apply $\\varepsilon$-cost sharding to the classical MWHC construction, but we obtain the best results with Dietzfelbinger and Walzer's fuse graphs. For large key sets, the resulting structures have an overhead of 10.5% over the information-theoretical lower bound, and a query time within a few nanoseconds of that of the unsharded version, which is the fastest hypergraph-based construction within the same space bounds. We contrast them with bumped ribbon constructions, which have almost optimal space usage, but slower sequential construction (although construction can be parallelized very efficiently) and, in general, slower queries. We also introduce PHunc, a static function that stores its values in an array indexed by the PHastR minimal perfect hash function: in all our experiments, the structure with the fastest queries among those that scale to large key sets in comparable space is one of VFunc, VFilter, and PHunc. We build a trillion-key 2-bit filter offline on a single machine in 78 ns/key, using little more memory than the filter itself. Finally, $\\varepsilon$-cost sharding and fuse graphs carry over with no effort to data structures that reduce to static functions, such as monotone minimal perfect hash functions and compressed static functions, with the fastest queries available.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-03-24T07:09:54Z",
+  "updated": "2026-11-30T10:47:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.18397v6",
+  "pdf_url": "https://arxiv.org/pdf/2503.18397v6.pdf",
+  "html_url": "https://arxiv.org/abs/2503.18397v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

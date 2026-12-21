@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2503.10416v1",
+  "arxiv_id_base": "2503.10416",
+  "version": 1,
+  "title": "Super-Linear Speedup by Generalizing Runtime Repeated Recursion Unfolding in Prolog",
+  "authors": [
+    "Thom Fruehwirth"
+  ],
+  "abstract": "Runtime repeated recursion unfolding was recently introduced as a just-in-time program transformation strategy that can achieve super-linear speedup. So far, the method was restricted to single linear direct recursive rules in the programming language Constraint Handling Rules (CHR). In this companion paper, we generalize the technique to multiple recursion and to multiple recursive rules and provide an implementation of the generalized method in the logic programming language Prolog. The basic idea of the approach is as follows: When a recursive call is encountered at runtime, the recursive rule is unfolded with itself and this process is repeated with each resulting unfolded rule as long as it is applicable to the current call. In this way, more and more recursive steps are combined into one recursive step. Then an interpreter applies these rules to the call starting from the most unfolded rule. For recursions which have sufficiently simplifyable unfoldings, a super-linear can be achieved, i.e. the time complexity is reduced. We implement an unfolder, a generalized meta-interpreter and a novel round-robin rule processor for our generalization of runtime repeated recursion unfolding with just ten clauses in Prolog. We illustrate the feasibility of our technique with worst-case time complexity estimates and benchmarks for some basic classical algorithms that achieve a super-linear speedup.",
+  "categories": [
+    "cs.PL",
+    "cs.DS",
+    "cs.PF",
+    "cs.SC"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2025-03-13T14:36:48Z",
+  "updated": "2025-03-13T14:36:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: substantial text overlap with arXiv:2307.02180",
+  "abs_url": "https://arxiv.org/abs/2503.10416v1",
+  "pdf_url": "https://arxiv.org/pdf/2503.10416v1.pdf",
+  "html_url": "https://arxiv.org/abs/2503.10416v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

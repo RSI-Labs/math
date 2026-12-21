@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.08671v3",
+  "arxiv_id_base": "2611.08671",
+  "version": 3,
+  "title": "Greedy BPE with Replacement Counts Achieves the Tight Approximation Ratio $(1-e^{-2})/2$",
+  "authors": [
+    "Kundan Baliga",
+    "Aiden Xie",
+    "Aditya Byju"
+  ],
+  "abstract": "Byte-Pair Encoding (BPE) builds the tokenisers of many language models by repeatedly merging a most frequent adjacent pair of symbols. Kozma and Voderholzer showed that $k$ greedy merges save, in the worst case, between $1/3$ and $(1-e^{-2})/2 \\approx 0.43233$ of what the best $k$ merges save, and asked for the exact constant. We resolve this question for the replacement-count rule they analyse. For every string and weighted word table, every budget $k$, and every tie-breaking rule, greedy saves at least $\\frac12(1-(1-2/k)^k)$ of the optimum. This establishes the exact worst-case approximation ratio $(1-e^{-2})/2$, approached as $k\\to\\infty$ but never attained. The proof is based on a shadow inequality: after $i$ greedy steps, the optimum is at most $2G_i+kg_{i+1}$, where $G_i$ is greedy's saving so far and $g_{i+1}$ its next gain. We also show that the worst-case ratio at budget $k$ exceeds the limiting constant by $Θ(k^{-1/2})$. For the overlapping-count rule used by deployed trainers, we prove a lower bound greater than $0.38954$ and an asymptotic upper bound of approximately $0.40407$; determining its exact constant remains open.",
+  "categories": [
+    "cs.DS",
+    "cs.CL"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-05T20:27:56Z",
+  "updated": "2026-11-23T19:14:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "58 pages. v3 supersedes v2 (0.391 bound), establishing the exact worst-case approximation ratio for replacement-count BPE, a finite-budget convergence result, and bounds for overlapping-count BPE. Code and certificates: https://doi.org/10.5281/zenodo.24451469",
+  "abs_url": "https://arxiv.org/abs/2611.08671v3",
+  "pdf_url": "https://arxiv.org/pdf/2611.08671v3.pdf",
+  "html_url": "https://arxiv.org/abs/2611.08671v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:35:47Z",
+  "is_verified": "not_verified_yet"
+}

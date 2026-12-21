@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.12211v3",
+  "arxiv_id_base": "2503.12211",
+  "version": 3,
+  "title": "Changing Base Without Losing Pace: A GPU-Efficient Alternative to MatMul in DNNs",
+  "authors": [
+    "Nir Ailon",
+    "Akhiad Bercovich",
+    "Yahel Uffenheimer",
+    "Omri Weinstein"
+  ],
+  "abstract": "Modern AI relies on huge matrix multiplications (MatMuls), whose computation poses a scalability problem for inference and training. We propose an alternative, GPU native bilinear operator to MatMuls in neural networks, which offers a three-way tradeoff between: speed, accuracy and parameter count. In particular, this operator requires substantially fewer FLOPs to evaluate ($\\ll n^3$), yet increases the parameter count compared to MatMul ($\\gg n^2$). We call this operator Strassen-Tile (STL). The key idea behind STL is a local learnable change-of-basis, applied on tiles of the weight and activation matrices, followed by an element-wise product between the tiles, implemented simultaneously via MatMul. The key technical question we study is how to optimize the change-of-basis of a given layer, which is a highly non-convex problem. We show that theory-backed initializations (inspired by fast matrix and polynomial multiplication) lead to substantially better accuracy than random SGD initialization. This phenomenon motivates further algorithmic study of STL optimization in DNNs. Our experiments demonstrate that STL can approximate 4x4 MatMul of tiles while reducing FLOPs by a factor of 2.66, and can improve Imagenet-1K accuracy of SoTA T2T-ViT-7 (4.3M parameters) while lowering FLOPs. Even with non-CUDA optimized PyTorch code, STL achieves wall-clock speedups in the compute-bound regime. These results, together with its theoretical grounds, suggest STL as a promising building block for scalable and cost-efficient AI.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-03-15T17:31:36Z",
+  "updated": "2025-10-21T08:15:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.12211v3",
+  "pdf_url": "https://arxiv.org/pdf/2503.12211v3.pdf",
+  "html_url": "https://arxiv.org/abs/2503.12211v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

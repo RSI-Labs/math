@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2611.26053v1",
+  "arxiv_id_base": "2611.26053",
+  "version": 1,
+  "title": "Guided Cuckoo Filter: Full-Pipeline Insertion Optimization",
+  "authors": [
+    "Min Liu"
+  ],
+  "abstract": "Cuckoo filters are widely deployed as space-efficient alternatives to Bloom filters, supporting fast lookups, insertions, and deletions. However, their insertion cost grows steeply at high load factors because the standard insertion procedure is entirely unguided: it places each fingerprint into whichever candidate bucket happens to be tried first, and when both candidates are full, it displaces a random victim in a random walk. These blind random choices occur at two distinct stages of the insertion pipeline, the initial placement decision and the eviction victim selection, yet each stage can be independently replaced with a guided, informed decision. We propose the \\emph{Guided Cuckoo Filter}, which optimizes the entire insertion pipeline by steering both stages. At the placement stage, the filter compares the occupancy of both candidate buckets and inserts into the less loaded one, applying the power-of-two-choice principle to reduce how often eviction chains are triggered. At the eviction stage, the filter preferentially displaces the most recently inserted element, whose alternate bucket carries latent randomness that shortens the resulting chain. Because these two guided decisions target orthogonal bottlenecks, eviction frequency and eviction chain length, their benefits compose multiplicatively. Experiments on cuckoo filters with $2^{22}$ slots confirm that the fully guided insertion reduces per-insertion kicks by up to $3.1\\times$ at 96\\% load and cumulative total kicks by 63\\% at the practical capacity ceiling of 95\\% load, with negligible computational overhead.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-19T12:59:28Z",
+  "updated": "2026-11-19T12:59:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.26053v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.26053v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.26053v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:36:58Z",
+  "is_verified": "not_verified_yet"
+}

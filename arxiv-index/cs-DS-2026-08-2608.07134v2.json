@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2608.07134v2",
+  "arxiv_id_base": "2608.07134",
+  "version": 2,
+  "title": "The Sync Heap: Delete First, Ask Questions Later",
+  "authors": [
+    "Benjamin Aram Berendsohn",
+    "Egor Gorbachev",
+    "László Kozma"
+  ],
+  "abstract": "Heaps (priority queues) are among the best-studied data structures in computer science. In this paper, we critically revisit the textbook assumption that in the comparison model at least one of the two standard heap operations of inserting an element and deleting the minimum must take logarithmic time. By decoupling the deletion itself from the act of revealing the identity of the deleted element to the user, we avoid the sorting barrier and obtain a novel trade-off between the complexities of heap operations. This shows that the logarithmic barrier is not inherently the cost of deleting the minimum but rather the information cost of immediately learning which element was deleted. In the special case when the user inspects the heap state only constantly many times, we show that both insertions and deletions can be supported in constant amortized time. As an application, this yields a runtime improvement from $\\mathcal{O}(n \\log n)$ to the optimal $\\mathcal{O}(n)$ for a textbook unit-time scheduling problem. We obtain our results by designing a new data structure, the sync heap, which gains speed by rearranging and compacting its operations until queries force it to synchronize and reveal its state. As a key component, we use the soft heap introduced by Chazelle as part of his minimum spanning tree algorithm. Our data structure is simple, comparison-based, and deterministic, and our results are asymptotically optimal.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-08-07T11:53:20Z",
+  "updated": "2026-10-15T12:29:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.07134v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.07134v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.07134v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:53Z",
+  "is_verified": "not_verified_yet"
+}

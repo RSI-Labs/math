@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.16194v2",
+  "arxiv_id_base": "2509.16194",
+  "version": 2,
+  "title": "Clustering with Set Outliers and Applications in Relational Clustering",
+  "authors": [
+    "Vaishali Surianarayanan",
+    "Neeraj Kumar",
+    "Stavros Sintos"
+  ],
+  "abstract": "We introduce and study the $k$-center clustering problem with set outliers, a natural and practical generalization of the classical $k$-center clustering with outliers. Instead of removing individual data points, our model allows discarding up to $z$ subsets from a given family of candidate outlier sets $\\mathcal{H}$. Given a metric space $(P,\\mathsf{dist})$, where $P$ is a set of elements and $\\mathsf{dist}$ a distance metric, a family of sets $\\mathcal{H}\\subseteq 2^P$, and parameters $k, z$, the goal is to compute a set of $k$ centers $S\\subseteq P$ and a family of $z$ sets $H\\subseteq \\mathcal{H}$ to minimize $\\max_{p\\in P\\setminus(\\bigcup_{h\\in H} h)} \\min_{s\\in S}\\mathsf{dist}(p,s)$. This abstraction captures structured noise common in database applications, such as faulty data sources or corrupted records in data integration and sensor systems. We present the first approximation algorithms for this problem in both general and geometric settings. Our methods provide tri-criteria approximations: selecting up to $2k$ centers and $2f z$ outlier sets (where $f$ is the maximum number of sets that a point belongs to), while achieving $O(1)$-approximation in clustering cost. In geometric settings, we leverage range and BBD trees to achieve near-linear time algorithms. In many real applications $f=1$. In this case we further improve the running time of our algorithms by constructing small \\emph{coresets}. We also provide a hardness result for the general problem showing that it is unlikely to get any sublinear approximation on the clustering cost selecting less than $f\\cdot z$ outlier sets. We demonstrate that this model naturally captures relational clustering with outliers: outliers are input tuples whose removal affects the join output. We provide approximation algorithms for both, establishing a tight connection between robust clustering and relational query evaluation.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-09-19T17:57:03Z",
+  "updated": "2025-12-22T16:57:30Z",
+  "doi": null,
+  "journal_ref": "PODS 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.16194v2",
+  "pdf_url": "https://arxiv.org/pdf/2509.16194v2.pdf",
+  "html_url": "https://arxiv.org/abs/2509.16194v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:19:36Z",
+  "is_verified": "not_verified_yet"
+}

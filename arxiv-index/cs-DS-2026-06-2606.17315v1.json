@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2606.17315v1",
+  "arxiv_id_base": "2606.17315",
+  "version": 1,
+  "title": "Space-Efficient Lock-Free Linear-Probing Hash Table",
+  "authors": [
+    "Hagit Attiya",
+    "Rotem Oshman",
+    "Noa Schiller"
+  ],
+  "abstract": "Linear probing is one of the simplest and most space-efficient approaches to hash table design, and is widely used in sequential settings due to its compact memory layout. However, designing a concurrent linear-probing hash table with strong liveness guarantees has proved difficult, and only a handful of such algorithms have been proposed, all of which either restrict concurrency or rely on large per-entry metadata, thereby compromising space efficiency. We present a lock-free linear-probing hash table with wait-free lookups that retains the core advantages of sequential linear probing while handling contention gracefully. Our design uses only a small amount of metadata per table entry: a constant number of additional bits when using LL/SC, or a logarithmic number of bits when using CAS. The algorithm is linearizable and lock-free, supports insert, delete, and wait-free lookup operations, and is able to safely reclaim space used by deleted elements without rebuilding the table. We analyze the amortized step complexity of our hash table assuming no concurrent insertions of the same key, and show that each operation has expected amortized step complexity matching that of sequential linear probing, up to the point contention per key.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-06-15T21:43:56Z",
+  "updated": "2026-06-15T21:43:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.17315v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.17315v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.17315v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:58Z",
+  "is_verified": "not_verified_yet"
+}

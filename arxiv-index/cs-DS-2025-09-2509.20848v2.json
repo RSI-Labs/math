@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.20848v2",
+  "arxiv_id_base": "2509.20848",
+  "version": 2,
+  "title": "Actively Learning Halfspaces without Synthetic Data",
+  "authors": [
+    "Hadley Black",
+    "Kasper Green Larsen",
+    "Arya Mazumdar",
+    "Barna Saha",
+    "Geelon So"
+  ],
+  "abstract": "In the classic point location problem, one is given an arbitrary dataset $X \\subset \\mathbb{R}^d$ of $n$ points with query access to an unknown halfspace $f : \\mathbb{R}^d \\to \\{0,1\\}$, and the goal is to learn the label of every point in $X$. This problem is extremely well-studied and a nearly-optimal $\\widetilde{O}(d \\log n)$ query algorithm is known due to Hopkins-Kane-Lovett-Mahajan (FOCS 2020). However, their algorithm is granted the power to query arbitrary points outside of $X$ (point synthesis), and in fact without this power there is an $Ω(n)$ query lower bound due to Dasgupta (NeurIPS 2004). In this work our goal is to design efficient algorithms for learning halfspaces without point synthesis. To circumvent the $Ω(n)$ lower bound, we consider learning halfspaces whose normal vectors come from a set of size $D$, and show tight bounds of $Θ(D + \\log n)$. As a corollary, we obtain an optimal $O(d + \\log n)$ query deterministic learner for axis-aligned halfspaces, closing a previous gap of $O(d \\log n)$ vs. $Ω(d + \\log n)$. In fact, our algorithm solves the more general problem of learning a Boolean function $f$ over $n$ elements which is monotone under at least one of $D$ provided orderings. Our technical insight is to exploit the structure in these orderings to perform a binary search in parallel rather than considering each ordering sequentially, and we believe our approach may be of broader interest. Furthermore, we use our exact learning algorithm to obtain nearly optimal algorithms for PAC-learning. We show that $O(\\min(D + \\log(1/\\varepsilon), 1/\\varepsilon) \\cdot \\log D)$ queries suffice to learn $f$ within error $\\varepsilon$, even in a setting when $f$ can be adversarially corrupted on a $c\\varepsilon$-fraction of points, for a sufficiently small constant $c$. This bound is optimal up to a $\\log D$ factor, including in the realizable setting.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-09-25T07:39:25Z",
+  "updated": "2026-06-26T19:24:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published in COLT 2026",
+  "abs_url": "https://arxiv.org/abs/2509.20848v2",
+  "pdf_url": "https://arxiv.org/pdf/2509.20848v2.pdf",
+  "html_url": "https://arxiv.org/abs/2509.20848v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:19:36Z",
+  "is_verified": "not_verified_yet"
+}

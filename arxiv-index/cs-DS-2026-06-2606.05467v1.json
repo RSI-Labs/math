@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.05467v1",
+  "arxiv_id_base": "2606.05467",
+  "version": 1,
+  "title": "The Cascade Log: Reference-Stable Windowing over Tiered Append Sequences",
+  "authors": [
+    "Faruk Alpay",
+    "Levent Sarioglu"
+  ],
+  "abstract": "A long-running append-mostly sequence, such as an edit log, event store, or versioned working set, is usually tiered into a bounded hot stratum and colder folded summaries. This saves memory but breaks stable references: a handle minted while a record is hot may later be resolved after the record has moved into a digest, after it has been superseded, or while a fold is in flight. We define the resulting cross-tier anomalies--dangling, stale, corrupt, and snapshot-skewed resolution--and present the Cascade Log, a reference-stable tiered append structure. The structure keeps a single persistent coalescing interval map over handles as the sole authority on each live version; folding a contiguous run replaces many singleton entries by one digest-backed interval node, and immutable roots provide snapshot tokens. Its cost is characterized by the fragmentation $A$, the number of index pieces, namely live handles plus maximal same-digest runs. The index uses $Θ(A)$ space, resolves a point in $O(\\log A)$, reports a $k$-handle range in $O(\\log A+k)$, and performs $a$ appends and $s$ supersedes in $O((a/B+s)\\log A)$ update work for fold block size $B$. Matching lower bounds show that $Ω(A)$ space and $Ω(\\log A+k)$ ordered range cost are unavoidable, and an adversary can force $A=Θ(s)$. Thus the index is sublinear on append-dominated histories and grows linearly only under fragmenting edits. A reference implementation and reproducible experiments to $10^6$ records validate the anomaly-freedom and the fragmentation bounds.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-06-03T21:46:34Z",
+  "updated": "2026-06-03T21:46:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "22 pages, 9 figures, 3 tables. Ancillary files provided: reference implementation, seeded workloads, benchmark harness, raw CSV results, and figure scripts",
+  "abs_url": "https://arxiv.org/abs/2606.05467v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.05467v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.05467v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:35Z",
+  "is_verified": "not_verified_yet"
+}

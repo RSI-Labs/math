@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.16144v1",
+  "arxiv_id_base": "2610.16144",
+  "version": 1,
+  "title": "Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management",
+  "authors": [
+    "Muntaser Syed",
+    "Ameerah Alsulami",
+    "Marius Silaghi"
+  ],
+  "abstract": "Serving stacks for large language models manage context through four recurring mechanisms: incremental edits to a growing context, branching and snapshotting for tree search, identification of reusable prefixes for KV-cache reuse, and encoding of repeated segments. Each mechanism is served today by a different specialist structure. We show that all four reduce to a single persistent weight-balanced rope whose every node carries a polynomial hash of its subtree over a Mersenne prime, so that the structure supports logarithmic edits and logarithmic verified content-identity queries at the same time. We validate each mechanism with pre-registered, replicated experiments, then compare against a deployed specialist per mechanism: the Ropey editing library, a faithful PagedAttention copy-on-write block table, and the vendored SGLang radix matcher. On workloads that interleave edits with identity queries, Hashrope is net-superior to Ropey by a factor that grows without bound (369.7x at one million characters). Against the radix matcher on a live vLLM stack serving Qwen2.5-7B-Instruct-1M on four A100 GPUs, Hashrope identifies a one-million-token shared prefix exactly and 1.20x faster, at a context length the dense engine cannot even prefill.",
+  "categories": [
+    "cs.DS",
+    "cs.CL"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-12T04:05:55Z",
+  "updated": "2026-10-12T04:05:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at IEEE ICTAI 2026 (full paper)",
+  "abs_url": "https://arxiv.org/abs/2610.16144v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.16144v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.16144v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:49Z",
+  "is_verified": "not_verified_yet"
+}

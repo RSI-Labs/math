@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.07515v1",
+  "arxiv_id_base": "2604.07515",
+  "version": 1,
+  "title": "Parallel Batch-Dynamic Maximal Independent Set",
+  "authors": [
+    "Guy Blelloch",
+    "Andrew Brady",
+    "Laxman Dhulipala",
+    "Jeremy Fineman",
+    "Jared Lo"
+  ],
+  "abstract": "We develop the first theoretically-efficient algorithm for maintaining the maximal independent set (MIS) of a graph in the parallel batch-dynamic setting. In this setting, a graph is updated with batches of edge insertions/deletions, and for each batch a parallel algorithm updates the maximal independent set to agree with the new graph. A batch-dynamic algorithm is considered efficient if it is work efficient (i.e., does no more asymptotic work than applying the updates sequentially) and has polylogarithmic depth (parallel time). In the sequential setting, the best known dynamic algorithms for MIS, by Chechik and Zhang (CZ) [FOCS19] and Behnezhad et al. (BDHSS) [FOCS19], take $O(\\log^4 n)$ time per update in expectation. For a batch of $b$ updates, our algorithm has $O(b \\log^3 n)$ expected work and polylogarithmic depth with high probability (whp). It therefore outperforms the best algorithm even in the sequential dynamic case ($b = 1)$. As with the sequential dynamic MIS algorithms of CZ and BDHSS, our solution maintains a lexicographically first MIS based on a random ordering of the vertices. Their analysis relied on a result of Censor-Hillel, Haramaty and Karnin [PODC16] that bounded the ``influence set\" for a single update, but surprisingly, the influence of a batch is not simply the union of the influence of each update therein. We therefore develop a new approach to analyze the influence set for a batch of updates. Our construction of the batch influence set is natural and leads to an arguably simpler analysis than prior work. We then instrument this construction to bound the work of our algorithm. To argue our depth is polylogarithmic, we prove that the number of subrounds our algorithm takes is the same as depth bounds on parallel static MIS.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-04-08T18:50:31Z",
+  "updated": "2026-04-08T18:50:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "35 pages",
+  "abs_url": "https://arxiv.org/abs/2604.07515v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.07515v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.07515v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:34Z",
+  "is_verified": "not_verified_yet"
+}

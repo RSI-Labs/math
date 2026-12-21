@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.02977v4",
+  "arxiv_id_base": "2505.02977",
+  "version": 4,
+  "title": "Tackling Parallelization Challenges of Randomized Preconditioners With Dependency Tracking",
+  "authors": [
+    "Tianyu Liang",
+    "Chao Chen",
+    "Yotam Yaniv",
+    "Hengrui Luo",
+    "David Tench",
+    "Xiaoye S. Li",
+    "Aydin Buluc",
+    "James Demmel",
+    "Jie Chen"
+  ],
+  "abstract": "Incomplete Cholesky (IC) preconditioners are the standard black-box, memory-efficient first resort for large graph Laplacian systems, but classical IC can break down on irregular graphs. Approximate Cholesky (AC) addresses this with randomized dropping that is provably breakdown-free. Its stochastic fill-in pattern, however, resists static parallelization, creating a \"setup bottleneck.\" We present ParAC, which parallelizes the sequential rchol algorithm on CPUs and GPUs using dynamic dependency tracking and architecture-aware memory management, without altering its numerics. Total time-to-solution speedups over deterministic IC reach $57.3\\times$ on CPU and $52.2\\times$ on GPU. Algebraic multigrid (AMG) remains preferable on structured PDE discretizations; on irregular graph Laplacians where AMG struggles, ParAC attains up to $7.2\\times$ and $6.0\\times$. On 200 adversarial SDD systems, ParAC converges on every instance, whereas the AMG solvers fail on 15 and 19, on CPU and GPU, respectively.",
+  "categories": [
+    "cs.DC",
+    "cs.DS",
+    "math.NA"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-05-05T19:06:45Z",
+  "updated": "2026-11-18T16:59:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2505.02977v4",
+  "pdf_url": "https://arxiv.org/pdf/2505.02977v4.pdf",
+  "html_url": "https://arxiv.org/abs/2505.02977v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:16:00Z",
+  "is_verified": "not_verified_yet"
+}

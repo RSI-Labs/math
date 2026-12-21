@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.01144v1",
+  "arxiv_id_base": "2505.01144",
+  "version": 1,
+  "title": "ConflictSync: Bandwidth Efficient Synchronization of Divergent State",
+  "authors": [
+    "Pedro Silva Gomes",
+    "Miguel Boaventura Rodrigues",
+    "Carlos Baquero"
+  ],
+  "abstract": "State-based Conflict-free Replicated Data Types (CRDTs) are widely used in distributed systems to ensure high availability without coordination. However, their naive synchronization strategy - transmitting the full state - incurs high communication costs. Existing optimizations like delta-CRDTs reduce this overhead but rely on external metadata that must be garbage collected to prevent unbounded growth, at the cost of full state transmissions after network partitions. This paper presents ConflictSync, the first digest-driven synchronization algorithm for state-based CRDTs. We reduce synchronization to the set reconciliation of irredundant join decompositions and build on existing work in rateless set reconciliation. To support CRDTs, we generalize set reconciliation to variable-sized elements, and further introduce a novel combination of Bloom filters with Rateless Invertible Bloom Lookup Tables to address inefficiencies at low similarity levels. Our evaluation shows that ConflictSync reduces total data transfer by up to 18 times compared to traditional state-based synchronization. Bloom filter prefiltering reduces overhead by up to 50% compared to pure rateless reconciliation at 0% similarity, while pure rateless reconciliation performs better above 93% similarity. We characterize the trade-off between similarity level and Bloom filter size, identifying optimal configurations for different synchronization scenarios. Although developed for CRDTs, ConflictSync applies to any synchronization problem where states can be decomposed into sets of constituent components, analogous to join decompositions, making it suitable for a wide range of distributed data models.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-05-02T09:44:00Z",
+  "updated": "2025-05-02T09:44:00Z",
+  "doi": "10.1145/3806077.3806697",
+  "journal_ref": "2026. Proceedings of the 13th International Workshop on Principles and Practice of Consistency for Distributed Data",
+  "comments": "Under submission",
+  "abs_url": "https://arxiv.org/abs/2505.01144v1",
+  "pdf_url": "https://arxiv.org/pdf/2505.01144v1.pdf",
+  "html_url": "https://arxiv.org/abs/2505.01144v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:16:00Z",
+  "is_verified": "not_verified_yet"
+}

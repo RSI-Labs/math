@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.41211v1",
+  "arxiv_id_base": "2610.41211",
+  "version": 1,
+  "title": "Random-Sign IBLTs: Calibration-Free Self-Sizing After Decoding Failure",
+  "authors": [
+    "Min Wu"
+  ],
+  "abstract": "We propose the random-sign Invertible Bloom Lookup Table (IBLT) for calibration-free self-sizing after decoding failure. In a two-round set reconciliation protocol, the receiver uses the failed first-round table to estimate an upper bound on the unknown difference size $d$ and size the second-round table. In standard IBLTs, failure selection couples the overlap bias with the sign composition of the set difference, making practical sizing depend on offline simulation calibration. A shared pseudorandom sign independent of the position mapping removes this dependence while preserving cell fields, field widths, and ideal peeling recovery. We prove exact unbiasedness on every fixed mapping, a Gaussian limit after failure for $d\\gg\\sqrt M$, and a discrete limit dominated by duplicate edge pairs at smaller scales, where $M$ is the number of cells. These results yield a Skellam upper-bound rule whose conditional miss rate is asymptotically at most the target risk, uniformly over all $d\\ge2$, without offline calibration. More than 500 million paired decoding trials and end-to-end protocol experiments support the design. For small differences, the Gaussian rule's conditional miss rate exceeds the target by more than a factor of 8. The Skellam rule meets the target within sampling error across all 189 tested load configurations. Total two-round communication approaches that of an oracle using the true $d$ in the same protocol. With fixed deployment parameters, precomputed table lookup reduces sizing to less than one microsecond, with total protocol time within 0.5 percent of the Gaussian rule.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-30T03:43:39Z",
+  "updated": "2026-10-30T03:43:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The implementation, frozen experimental configurations, and summary data are available at https://github.com/whitewum/random-sign-artifact",
+  "abs_url": "https://arxiv.org/abs/2610.41211v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.41211v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.41211v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:34:59Z",
+  "is_verified": "not_verified_yet"
+}

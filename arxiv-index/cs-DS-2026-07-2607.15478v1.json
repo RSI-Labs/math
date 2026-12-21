@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.15478v1",
+  "arxiv_id_base": "2607.15478",
+  "version": 1,
+  "title": "A Study of Parallelizable Alternatives to Dynamic Time Warping for Aligning Long Sequences",
+  "authors": [
+    "Daniel Yang",
+    "Thaxter Shaw",
+    "TJ Tsai"
+  ],
+  "abstract": "This article investigates several parallelizable alternatives to DTW for estimating the alignment between two long sequences. Whereas most previous work has focused on reducing the total computation and/or memory costs of DTW, our focus is instead on reducing wall clock time by utilizing common hardware like GPUs that are optimized for parallel processing. We propose and study four different parallelizable alignment algorithms: the first three algorithms compute approximations of DTW by breaking the pairwise cost matrix into rectangular regions and processing the regions in parallel, and the fourth algorithm computes an exact DTW alignment by processing the cost matrix along diagonals rather than rows or columns. We characterize the performance of our proposed alignment algorithms on an audio-audio alignment task, and we develop GPU-based implementations for the two best-performing algorithms, which we call weakly-ordered Segmental DTW (WSDTW) and Parallelized Diagonal DTW (ParDTW). Our experiments indicate that ParDTW is the most practical and useful of the four algorithms: it computes an exact DTW alignment and reduces runtime by 1.5 to 2 orders of magnitude on long sequences compared to current alternatives. We present a comprehensive evaluation and study of the alignment accuracy, runtime, and practical limitations of the proposed alignment algorithms.",
+  "categories": [
+    "cs.DS",
+    "cs.SD",
+    "eess.AS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-16T21:52:57Z",
+  "updated": "2026-07-16T21:52:57Z",
+  "doi": "10.1109/TASLP.2022.3180673",
+  "journal_ref": "IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 30, pp. 2117-2127, 2022",
+  "comments": "Published in IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "abs_url": "https://arxiv.org/abs/2607.15478v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.15478v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.15478v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:07Z",
+  "is_verified": "not_verified_yet"
+}

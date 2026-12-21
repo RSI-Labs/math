@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2602.05925v1",
+  "arxiv_id_base": "2602.05925",
+  "version": 1,
+  "title": "Adaptive Hashing: Faster Hash Functions with Fewer Collisions",
+  "authors": [
+    "Gábor Melis"
+  ],
+  "abstract": "Hash tables are ubiquitous, and the choice of hash function, which maps a key to a bucket, is key to their performance. We argue that the predominant approach of fixing the hash function for the lifetime of the hash table is suboptimal and propose adapting it to the current set of keys. In the prevailing view, good hash functions spread the keys ``randomly'' and are fast to evaluate. General-purpose ones (e.g. Murmur) are designed to do both while remaining agnostic to the distribution of the keys, which limits their bucketing ability and wastes computation. When these shortcomings are recognized, one may specify a hash function more tailored to some assumed key distribution, but doing so almost always introduces an unbounded risk in case this assumption does not bear out in practice. At the other, fully key-aware end of the spectrum, Perfect Hashing algorithms can discover hash functions to bucket a given set of keys optimally, but they are costly to run and require the keys to be known and fixed ahead of time. Our main conceptual contribution is that adapting the hash table's hash function to the keys online is necessary for the best performance, as adaptivity allows for better bucketing of keys \\emph{and} faster hash functions. We instantiate the idea of online adaptation with minimal overhead and no change to the hash table API. The experiments show that the adaptive approach marries the common-case performance of weak hash functions with the robustness of general-purpose ones.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-02-05T17:37:25Z",
+  "updated": "2026-02-05T17:37:25Z",
+  "doi": "10.5281/zenodo.10991321",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.05925v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.05925v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.05925v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:09Z",
+  "is_verified": "not_verified_yet"
+}

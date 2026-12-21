@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.14114v1",
+  "arxiv_id_base": "2507.14114",
+  "version": 1,
+  "title": "Weighted Matching in a Poly-Streaming Model",
+  "authors": [
+    "Ahammed Ullah",
+    "S. M. Ferdous",
+    "Alex Pothen"
+  ],
+  "abstract": "We introduce the poly-streaming model, a generalization of streaming models of computation in which $k$ processors process $k$ data streams containing a total of $N$ items. The algorithm is allowed $O\\left(f(k)\\cdot M_1\\right)$ space, where $M_1$ is either $o\\left(N\\right)$ or the space bound for a sequential streaming algorithm. Processors may communicate as needed. Algorithms are assessed by the number of passes, per-item processing time, total runtime, space usage, communication cost, and solution quality. We design a single-pass algorithm in this model for approximating the maximum weight matching (MWM) problem. Given $k$ edge streams and a parameter $\\varepsilon > 0$, the algorithm computes a $\\left(2+ε\\right)$-approximate MWM. We analyze its performance in a shared-memory parallel setting: for any constant $\\varepsilon > 0$, it runs in time $\\widetilde{O}\\left(L_{\\max}+n\\right)$, where $n$ is the number of vertices and $L_{\\max}$ is the maximum stream length. It supports $O\\left(1\\right)$ per-edge processing time using $\\widetilde{O}\\left(k\\cdot n\\right)$ space. We further generalize the design to hierarchical architectures, in which $k$ processors are partitioned into $r$ groups, each with its own shared local memory. The total intergroup communication is $\\widetilde{O}\\left(r \\cdot n\\right)$ bits, while all other performance guarantees are preserved. We evaluate the algorithm on a shared-memory system using graphs with trillions of edges. It achieves substantial speedups as $k$ increases and produces matchings with weights significantly exceeding the theoretical guarantee. On our largest test graph, it reduces runtime by nearly two orders of magnitude and memory usage by five orders of magnitude compared to an offline algorithm.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-07-18T17:44:40Z",
+  "updated": "2025-07-18T17:44:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "40 pages, ESA 2025",
+  "abs_url": "https://arxiv.org/abs/2507.14114v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.14114v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.14114v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:58Z",
+  "is_verified": "not_verified_yet"
+}

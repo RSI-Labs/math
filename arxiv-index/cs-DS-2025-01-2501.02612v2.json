@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2501.02612v2",
+  "arxiv_id_base": "2501.02612",
+  "version": 2,
+  "title": "Chameleon2++: An Efficient and Scalable Variant Of Chameleon Clustering",
+  "authors": [
+    "Priyanshu Singh",
+    "Kapil Ahuja"
+  ],
+  "abstract": "Hierarchical clustering remains a fundamental challenge in data mining, particularly when dealing with large-scale datasets where traditional approaches fail to scale effectively. Recent Chameleon-based algorithms - Chameleon2, M-Chameleon, and INNGS-Chameleon have proposed advanced strategies but they still suffer from $O(n^2)$ computational complexity, especially for large datasets. With Chameleon2 as the base algorithm, we introduce Chameleon2++ that addresses this challenge. Our algorithm has three parts. First, Graph Generation - we propose an approximate $k$-NN search instead of an exact one, specifically we integrate with the Annoy algorithm. This results in fast approximate nearest neighbor computation, significantly reducing the graph generation time. Second, Graph Partitioning - we propose use of a multi-level partitioning algorithm instead of a recursive bisection one. Specifically we adapt the hMETIS algorithm instead of the FM. This is because multi-level algorithms are robust to approximation introduced in the graph generation phase yielding higher-quality partitions, and that too with minimum configuration requirements. Third, Merging - we retain the flood fill heuristic that ensures connected balanced components in the partitions as well as efficient partition merging criteria leading to the final clusters. These enhancements reduce the overall time complexity to $O(n\\log n)$, achieving scalability. On real-world benchmark datasets used in prior Chameleon works, Chameleon2++ delivers an average of 4% improvement in clustering quality. This demonstrates that algorithmic efficiency and clustering quality can co-exist in large-scale hierarchical clustering.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-01-05T17:46:40Z",
+  "updated": "2025-10-05T15:42:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 Pages, 2 Figures, 5 Tables",
+  "abs_url": "https://arxiv.org/abs/2501.02612v2",
+  "pdf_url": "https://arxiv.org/pdf/2501.02612v2.pdf",
+  "html_url": "https://arxiv.org/abs/2501.02612v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:12Z",
+  "is_verified": "not_verified_yet"
+}

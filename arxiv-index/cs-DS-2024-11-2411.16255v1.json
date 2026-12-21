@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2411.16255v1",
+  "arxiv_id_base": "2411.16255",
+  "version": 1,
+  "title": "Scalable Fault-Tolerant MapReduce",
+  "authors": [
+    "Demian Hespe",
+    "Lukas Hübner",
+    "Charel Mercatoris",
+    "Peter Sanders"
+  ],
+  "abstract": "Supercomputers getting ever larger and energy-efficient is at odds with the reliability of the used hardware. Thus, the time intervals between component failures are decreasing. Contrarily, the latencies for individual operations of coarse-grained big-data tools grow with the number of processors. To overcome the resulting scalability limit, we need to go beyond the current practice of interoperation checkpointing. We give first results on how to achieve this for the popular MapReduce framework where huge multisets are processed by user-defined mapping and reducing functions. We observe that the full state of a MapReduce algorithm is described by its network communication. We present a low-overhead technique with no additional work during fault-free execution and the negligible expected relative communication overhead of $1/(p-1)$ on $p$ PEs. Recovery takes approximately the time of processing $1/p$ of the data on the surviving PEs. We achieve this by backing up self-messages and locally storing all messages sent through the network on the sending and receiving PEs until the next round of global communication. A prototypical implementation already indicates low overhead $<4\\,\\%$ during fault-free execution.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-11-25T10:17:49Z",
+  "updated": "2024-11-25T10:17:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2411.16255v1",
+  "pdf_url": "https://arxiv.org/pdf/2411.16255v1.pdf",
+  "html_url": "https://arxiv.org/abs/2411.16255v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:11:56Z",
+  "is_verified": "not_verified_yet"
+}

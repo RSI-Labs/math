@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.21016v1",
+  "arxiv_id_base": "2503.21016",
+  "version": 1,
+  "title": "History-Independent Concurrent Hash Tables",
+  "authors": [
+    "Hagit Attiya",
+    "Michael A. Bender",
+    "Martín Farach-Colton",
+    "Rotem Oshman",
+    "Noa Schiller"
+  ],
+  "abstract": "A history-independent data structure does not reveal the history of operations applied to it, only its current logical state, even if its internal state is examined. This paper studies history-independent concurrent dictionaries, in particular, hash tables, and establishes inherent bounds on their space requirements. This paper shows that there is a lock-free history-independent concurrent hash table, in which each memory cell stores two elements and two bits, based on Robin Hood hashing. Our implementation is linearizable, and uses the shared memory primitive LL/SC. The expected amortized step complexity of the hash table is $O(c)$, where $c$ is an upper bound on the number of concurrent operations that access the same element, assuming the hash table is not overpopulated. We complement this positive result by showing that even if we have only two concurrent processes, no history-independent concurrent dictionary that supports sets of any size, with wait-free membership queries and obstruction-free insertions and deletions, can store only two elements of the set and a constant number of bits in each memory cell. This holds even if the step complexity of operations on the dictionary is unbounded.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-03-26T22:04:41Z",
+  "updated": "2025-03-26T22:04:41Z",
+  "doi": "10.1145/3717823.3718283",
+  "journal_ref": "Proceedings of the 57th Annual ACM Symposium on Theory of Computing (STOC 2025)",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.21016v1",
+  "pdf_url": "https://arxiv.org/pdf/2503.21016v1.pdf",
+  "html_url": "https://arxiv.org/abs/2503.21016v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

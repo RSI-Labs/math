@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.41559v1",
+  "arxiv_id_base": "2611.41559",
+  "version": 1,
+  "title": "Quantum Speedups for Integer Linear Programming",
+  "authors": [
+    "Brandon Augustino",
+    "Shouvanik Chakrabarti"
+  ],
+  "abstract": "We give a quantum algorithm for integer linear programming (ILP), which, given a rational matrix $A$ with $n$ columns and a rational vector $b$, asks to find $x\\in\\mathbb{Z}^n$ with $Ax\\leq b$, or show that none exists. For input length $L$ and any fixed failure probability, it uses at most $2^{O(n)}(\\log(2n))^{n}\\operatorname{poly}(L)$ gates. To our knowledge, it is the first quantum algorithm in the literature to beat the best previously published classical worst-case bound for general ILP, $2^{O(n)}(\\log(2n))^{4n}\\operatorname{poly}(L)$, due to Reis and Rothvoss (FOCS 2023). Our algorithm searches the tree of their subspace-flatness recursion, using lattice sparsification to give each branch a short address, reversibly decodable without listing the others. We also improve the classical bound to $2^{O(n)}(\\log(2n))^{2n}\\operatorname{poly}(L)$: a rank-weighted variant of Dadush's Gaussian hyperplane descent, which needs no stable filtration, constructs subspaces along which the recursion branches only $O(\\log^2(2n))$ ways per dimension it removes, compared with $O(\\log^4(2n))$ for Reis and Rothvoss. The quantum speedup is thus quadratic up to $2^{O(n)}$ factors, and holds instance by instance. With high probability, the quantum gate count is at most $2^{O(n)}\\operatorname{poly}(L)$ times the square root of the time of the address-ordered depth-first classical reference run of the recursion, with our improved flatness routine and the same random setup. For bounded equation form $Ax=b$, $0\\leq x\\leq u$, with positive integer bounds $u_i$, a quantum algorithm uses at most $2^{O(n)}(\\prod_i\\log_2(u_i+1))^{1/2}\\operatorname{poly}(L)$ gates for feasibility and optimization, accelerating the algorithm of Dadush, Eisenbrand, and Rothvoss (Mathematical Programming, 2025).",
+  "categories": [
+    "quant-ph",
+    "cs.DS",
+    "math.OC"
+  ],
+  "primary_category": "quant-ph",
+  "published": "2026-11-30T16:29:57Z",
+  "updated": "2026-11-30T16:29:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.41559v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.41559v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.41559v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:37:43Z",
+  "is_verified": "not_verified_yet"
+}

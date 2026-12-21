@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.03311v1",
+  "arxiv_id_base": "2612.03311",
+  "version": 1,
+  "title": "Maintaining Superbubbles in Growing Pangenome Graphs using Incremental DFS",
+  "authors": [
+    "Jaibran Kundjee",
+    "Shahbaz Khan"
+  ],
+  "abstract": "Superbubbles are acyclic induced subgraphs of a directed graph with a single entry and exit vertex. They have applications in bioinformatics, ranging from error detection to representing variations, and occur naturally in assembly graphs of single genomes and pangenomes. Superbubbles can be computed in $O(m+n)$ time for a graph with $n$ vertices and $m$ edges. The growing study of pangenomes has generated interest in dynamic graph algorithms, since incorporating new genomes inserts vertices and edges into the pangenome graph. Recomputing from scratch requires $O(m^2)$ total time for $m$ edge insertions, or $O(mk)$ time for $k$ batches. We present the first incremental algorithm for maintaining superbubbles in directed acyclic graphs in $O(\\min\\{k,n\\} \\times m \\log Δ)$ total time for $m$ edge insertions in $k$ batches. At its core, our algorithm extends a classical algorithm to maintain a DFS tree of a DAG under edge insertions in $O(mn)$ time, and uses insights from its analysis to maintain the data structures required to compute superbubbles efficiently. This includes a modified binary search tree that avoids storing key values explicitly, which may be of independent interest. In practice, a heuristic further restricts recomputation to the region an update can affect. We evaluate our algorithms on pangenome graphs from the Human Pangenome Reference Consortium. Our approach improves over recomputation by $\\approx 7\\times$ for small and $\\approx 25\\times$ for medium graphs for edge updates, and by $\\approx 1.85\\times$ to $8.7\\times$ for batch updates. Compared to the standard tool BubbleGun, our approach is up to $837\\times$ faster end-to-end.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-12-02T07:22:51Z",
+  "updated": "2026-12-02T07:22:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.03311v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.03311v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.03311v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:37:43Z",
+  "is_verified": "not_verified_yet"
+}

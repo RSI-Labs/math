@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2605.10390v2",
+  "arxiv_id_base": "2605.10390",
+  "version": 2,
+  "title": "FractalSortCPU: Bandwidth-Efficient Compressed Radix Sort on CPU",
+  "authors": [
+    "Michael Dang'ana"
+  ],
+  "abstract": "Cloud database systems, particularly their middleware and query execution layers, use sorting as a core operation in query processing, indexing and join execution. Distribution-dependence and limited parallelism are key issues inherent in state-of-the-art radix sort which is preferred for large datasets due to performance advantages over comparison-based algorithms. Multi-pass bucketing, stochastic sampling and dependence graph structures are common solutions to these problems that incur the cost of data pre-processing and increased memory footprint hence they are less appropriate for large-scale workloads common in cloud environments. In-place radix sort schemes increase the number of passes as precision increases, which negatively impacts latency. Our work solves these problems by introducing a CPU-adapted histogram compression scheme for radix sorting for arbitrary-precision keys implemented on the CPU for increased accessibility, providing state-of-the-art execution time, while limiting histogram growth. Fully parallel key-based histogram updates eliminate the need for input bucketing and data pre-processing further lowering latency, mitigating distribution-dependence and reducing complexity. With a parallelized sorting architecture utilizing SIMD-accelerated operations for low latency, the algorithm demonstrates improvement over the state-of-the-art on the CPU, GPU, and FPGA by 6x, 3x and 2.5x in bandwidth efficiency on 512MB to 32GB data sets at 16-bit precision.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-05-11T11:35:23Z",
+  "updated": "2026-05-12T02:43:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 10 figures",
+  "abs_url": "https://arxiv.org/abs/2605.10390v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.10390v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.10390v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:45Z",
+  "is_verified": "not_verified_yet"
+}

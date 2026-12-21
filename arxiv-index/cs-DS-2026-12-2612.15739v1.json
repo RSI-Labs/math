@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2612.15739v1",
+  "arxiv_id_base": "2612.15739",
+  "version": 1,
+  "title": "SuccinctSortedArray: A Magnitude-Adaptive Data Structure for Large Arrays of Variable-Width Integers",
+  "authors": [
+    "Carolina Obreque",
+    "Héctor Ferrada",
+    "Cristóbal A. Navarro"
+  ],
+  "abstract": "Conventional fixed-width arrays store all elements using the bit width required by the largest value, wasting space under heterogeneous distributions such as Pareto or lognormal. We present SuccinctSortedArray, a dynamic sorted structure for unsigned integers of up to 256 bits, built from an unsorted array and storing each value using only the required bytes. Elements are grouped into equal-byte-width buckets, divided into bounded-size partitions with slack, localizing data movement during updates within a single partition. Construction with integrated sorting takes $\\mathcal{O}(n\\bar{w})$ time, where $\\bar{w}$ is the average byte-width. Membership queries take $\\mathcal{O}(\\log n_b)$ time for bucket size $n_b$. Indexed access takes $\\mathcal{O}(1)$ time with an up-to-date jump table and $\\mathcal{O}(\\log(n_b/P))$ otherwise. Updates take $\\mathcal{O}(\\log n_b + P + n_b/P^2)$ amortized time for partition size $P$, yielding $\\mathcal{O}(\\sqrt{n_b})$ for $P=Θ(\\sqrt{n_b})$. For 8-byte values (64 bits), our structure uses 75\\% less memory than a fixed-width vector under Pareto. Despite supporting updates, it uses less memory than the static compressed representations sdsl::dac\\_vector and sdsl::vlc\\_vector from $n=2^{18}$ onward across four distributions (Pareto, max skewed, byte-uniform, and fully uniform). At $n=2^{23}$, insertions and deletions cost 0.03--0.14\\% of those of a sorted std::vector and are comparable to std::multiset: up to $2.4\\times$ faster under skewed distributions and at most 14\\% slower under uniform ones. Indexed access is $5$--$23\\times$ slower than plain-array access. Under Pareto, construction is up to $5\\times$ faster than pdqsort for 24- and 32-byte values; specialized sorters are faster in most configurations for 8- and 16-byte values.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-12-09T19:53:53Z",
+  "updated": "2026-12-09T19:53:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 5 figures, 7 tables",
+  "abs_url": "https://arxiv.org/abs/2612.15739v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.15739v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.15739v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:38:28Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.19914v1",
+  "arxiv_id_base": "2609.19914",
+  "version": 1,
+  "title": "ZigZag Trie: A Novel Index for Contextual Queries",
+  "authors": [
+    "Ling Li",
+    "Daniel Gibney",
+    "Sharma V. Thankachan",
+    "Rahul Shah",
+    "Grigorios Loukides",
+    "Solon P. Pissis"
+  ],
+  "abstract": "There is increasing interest in queries about the context of a string $P$ in a longer text $T$, i.e., the set of all string pairs $(L,R)$, with $|L|=|R|=q$, for a given $q$, such that the string $LPR$ occurs in $T$. Such contextual queries are important in several domains but are challenging to answer efficiently. This is because the length of $T$ in applications is massive and existing indexes do not directly encode the context of a given $P$, which is key for answering retrieval queries efficiently. Our work introduces the ZigZag Trie (ZZT), a new full-text index to specifically address these challenges. This index reorganizes the text so that, for any $P$, all possible strings $L$ and $R$ growing symmetrically around $P$ are grouped into a common subtree of the index, allowing their efficient retrieval. We show how to construct the ZZT of $T$, which has size $\\mathcal{O}(n)$ where $n=|T|$, in $\\mathcal{O}(n\\log n)$ time and $\\mathcal{O}(n)$ space. On top of ZZT, we design specialized indexes that, for a query pattern $P$, answer four new types of contextual queries: (I) finding the longest string $LPR$ that occurs at least $τ$ times in $T$, for a fixed $τ$; (II) finding the longest string $LPR$ that occurs in at least $τ$ texts of a text collection, for a fixed $τ$; (III) reporting the total number of distinct contexts of $P$ in $T$; and (IV) retrieving, for a given $q$, the $k$ pairs $(L,R)$ of $P$ with the highest scores according to a given scoring function. Our indexes answer queries of type I, II, and III in optimal time, and of type IV in near-optimal time. Moreover, their size, construction space, and construction time are linear or near-linear in $n$, given ZZT. Using real billion-letter datasets, we show that our indexes answer queries orders of magnitude faster than baselines and perform similarly or better in index size and construction space and time.",
+  "categories": [
+    "cs.DS",
+    "cs.DB"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-17T08:54:17Z",
+  "updated": "2026-09-17T08:54:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "29 pages",
+  "abs_url": "https://arxiv.org/abs/2609.19914v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.19914v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.19914v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:53Z",
+  "is_verified": "not_verified_yet"
+}

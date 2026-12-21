@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.00146v1",
+  "arxiv_id_base": "2611.00146",
+  "version": 1,
+  "title": "FastHeapDict: Permanent Slot Indexing for Efficient Decrease-Key Operations in Indexed Priority Queues",
+  "authors": [
+    "Hojjat T. Goudarzi",
+    "Arash Torabi Goodarzi",
+    "Mohammad Amir Eshraghi"
+  ],
+  "abstract": "Efficient decrease-key support remains an important practical concern in priority queues used by shortest-path and graph-processing algorithms. Although duplicate-entry heaps avoid explicit decrease-key operations and are simple to implement, they may accumulate many stale entries when tentative priorities are repeatedly improved. This paper presents FastHeapDict, an indexed binary min-heap based on permanent slot indexing. Instead of repeatedly locating keys through hash-table lookups during heap repair, FastHeapDict assigns each key a stable integer slot and stores that slot directly in heap entries. As a result, position updates during sift-up and sift-down operations are performed through integer indexing while preserving the usual indexed-heap interface. We evaluate FastHeapDict in both Python and C++20 using Dijkstra's algorithm as the primary experimental workload. The benchmarks include constructed dense stress graphs, randomized dense graph variants, and comparisons against duplicate-entry heaps and existing priority-queue alternatives. Across the tested Python workloads, FastHeapDict consistently outperforms the duplicate-entry heapq baseline and the tested heapdict and pqdict implementations. In the C++20 implementation, FastHeapDict also achieves strong constant-factor improvements over std::priority_queue duplicates, std::set-based decrease-key, and std::multiset duplicates. These results indicate that permanent slot indexing can provide a compact and effective implementation strategy for indexed priority queues in workloads where priority updates are frequent.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-30T00:22:07Z",
+  "updated": "2026-10-30T00:22:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 8 figures. Preprint; Python and C++20 implementations. Source code and benchmark artifacts available at https://github.com/hojjatgoudarzi/FastHeapDict",
+  "abs_url": "https://arxiv.org/abs/2611.00146v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.00146v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.00146v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:34:59Z",
+  "is_verified": "not_verified_yet"
+}

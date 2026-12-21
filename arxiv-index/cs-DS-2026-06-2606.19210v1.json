@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.19210v1",
+  "arxiv_id_base": "2606.19210",
+  "version": 1,
+  "title": "Guarded Epoch Bloom Filters for Sliding-Window Membership",
+  "authors": [
+    "Faruk Alpay",
+    "Levent Sarioglu"
+  ],
+  "abstract": "Approximate membership queries in streams often need recent-window semantics rather than membership over all items ever seen. This paper studies guarded epoch Bloom filters, a sliding-window alternative to counting and stable Bloom filters. The structure partitions a fixed bit budget into rotating epochs, inserts only into the current epoch, clears whole segments at epoch boundaries, and keeps one additional guard epoch. This guard yields a deterministic live-window invariant: every item inserted in the last W positions remains represented, while rotation-induced stale retention is bounded by one epoch beyond the target window. We give the construction, prove its live-coverage and bounded-staleness properties, derive a false-positive approximation, and include a blocked variant that improves locality by confining probes to one block per epoch. Experiments cover 225 synthetic streaming configurations and 45 configurations from a timestamp-ordered web-server access-log stream. At 14 bits per live item, the guarded epoch filter reduces median synthetic false positives from 0.191 for a four-bit counting Bloom baseline to 0.02225 while preserving zero measured live-key false negatives. The method is not a replacement for exact deletion; it targets systems where bounded stale positives are acceptable but false negatives inside the live window are not.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-06-17T15:45:59Z",
+  "updated": "2026-06-17T15:45:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 1 table; ancillary files provided with code, tests, experiment scripts, CSV outputs, and validation logs",
+  "abs_url": "https://arxiv.org/abs/2606.19210v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.19210v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.19210v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:58Z",
+  "is_verified": "not_verified_yet"
+}

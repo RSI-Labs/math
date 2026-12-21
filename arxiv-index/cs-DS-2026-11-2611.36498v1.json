@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2611.36498v1",
+  "arxiv_id_base": "2611.36498",
+  "version": 1,
+  "title": "Highly Scalable Influence Maximization: All Marginal Gain Estimates for the Cost of One",
+  "authors": [
+    "Matic Požar"
+  ],
+  "abstract": "Influence maximization (IM) selects a small set of initially activated vertices to maximize expected influence spread in a network. Under the independent cascade (IC) model, IM is NP-hard, exact influence evaluation is \\#P-hard, and Monte Carlo estimation is expensive. While scalable IM research has largely focused on structural heuristics and reverse-reachability (RR) sampling, we demonstrate the competitiveness of analytical diffusion approximations. We develop a gradient-based framework that estimates all marginal influence gains simultaneously by differentiating analytical influence approximations. For fixed propagation horizons, this reduces candidate-scoring complexity from $O(n(n+m))$ to $O(n+m)$, where $n$ and $m$ denote the numbers of vertices and edges. Combined with proportional batching, this yields IM algorithms with time complexity $O((n+m)\\log(K+1))$, where $K$ is the seed budget. We also exploit the modularity of the ALE approximation to eliminate iterative seed selection. We evaluate our methods across 263 configurations, covering four synthetic network families and nine real-world networks with up to 2.39 million vertices and 30.62 million directed edges. Our IPL-based algorithm achieves a median influence shortfall of only $0.644\\%$ relative to the best observed completed method, outperforming SKIM in both influence and runtime in 231 of 263 configurations. Our DMP-based algorithm achieves a median speedup of $20\\times$ over completed IMM executions while generally maintaining comparable influence quality. ALE consistently runs in under one second and outperforms conventional structural heuristics and the tested OPIM-C-style and SUBSIM configurations in influence quality in most cases. These findings suggest that analytical IC approximations deserve greater attention in scalable IM research.",
+  "categories": [
+    "cs.SI",
+    "cs.DS"
+  ],
+  "primary_category": "cs.SI",
+  "published": "2026-11-26T18:05:21Z",
+  "updated": "2026-11-26T18:05:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.36498v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.36498v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.36498v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:37:21Z",
+  "is_verified": "not_verified_yet"
+}

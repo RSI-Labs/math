@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.12946v3",
+  "arxiv_id_base": "2608.12946",
+  "version": 3,
+  "title": "Efficient Randomized LL/SC that Preserves History Independence",
+  "authors": [
+    "Dante Bencivenga",
+    "Homa Habashi",
+    "Philipp Woelfel"
+  ],
+  "abstract": "We study the fundamental problem of implementing $m$ linearizable LL/SC objects with constant expected step complexity in a system of $n$ processes, using bounded base objects commonly available in hardware. Assuming that each process may have at most $τ$ outstanding LL() operations, the best known deterministic algorithm requires $Ω(n^2τ+ m)$ base objects (CAS objects and registers) [Blelloch and Wei, DISC 2020]. Previously, no comparable randomized algorithm was known. By employing randomization and FADD objects in addition to CAS objects, we obtain a space bound of $O(nτ+m)$ against the weak adaptive adversary. For $m=O(1)$ this matches a lower bound for algorithms using CAS objects and registers [Aghazadeh and Woelfel, PODC 2015]. In addition, our object can be employed by quiescently history-independent (QHI) algorithms: Whenever no operation on the object is pending and no process has an outstanding LL() operation, its internal memory state is uniquely determined by the values of the $m$ LL/SC objects. An important application is a recent QHI dynamic hashing algorithm, which uses $Θ(m)$ hardware LL/SC objects to maintain a hash table of size $m$ [Attiya, Bender, Farach-Colton, Oshman, and Schiller, STOC 2025]. But LL/SC is not available in hardware, and prior to our work no wait-free or efficient lock-free software implementation of LL/SC with similar properties was known. Our work demonstrates that one can actually implement the hashing algorithm on available hardware, without an asymptotic increase in step and space complexity, under the reasonable assumption that $m=Ω(n)$.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-08-13T08:21:30Z",
+  "updated": "2026-09-16T16:43:26Z",
+  "doi": "10.4230/LIPIcs.DISC.2026.12",
+  "journal_ref": "40th International Symposium on Distributed Computing (DISC 2026). Leibniz International Proceedings in Informatics (LIPIcs), Volume 397, pp. 12:1-12:24",
+  "comments": "Full version of the paper appearing in DISC 2026",
+  "abs_url": "https://arxiv.org/abs/2608.12946v3",
+  "pdf_url": "https://arxiv.org/pdf/2608.12946v3.pdf",
+  "html_url": "https://arxiv.org/abs/2608.12946v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:30:18Z",
+  "is_verified": "not_verified_yet"
+}

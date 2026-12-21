@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.06014v2",
+  "arxiv_id_base": "2605.06014",
+  "version": 2,
+  "title": "Quantizing With Randomized Hadamard Transforms: Efficient Heuristic Now Proven",
+  "authors": [
+    "Ran Ben-Basat",
+    "William Kuszmaul",
+    "Michael Mitzenmacher",
+    "Amit Portnoy",
+    "Shay Vargaftik"
+  ],
+  "abstract": "Uniform random rotations (URRs) are a common preprocessing step in modern quantization approaches used for gradient compression, inference acceleration, KV-cache compression, model weight quantization, and approximate nearest-neighbor search in vector databases. In practice, URRs are often replaced by randomized Hadamard transforms (RHTs), which preserve orthogonality while admitting fast implementations. The remaining issue is the performance for worst-case inputs. With a URR, each coordinate is distributed as a shifted beta distribution, which converges to a Gaussian distribution in high dimensions. Generally, one RHT is not suitable in the worst case, as individual coordinates can be far from these distributions. We show that after composing two RHTs on any $d$-sized input vector, the marginal distribution of every fixed coordinate of the normalized rotated vector is within $O(d^{-1/2})$ of a standard Gaussian both in Kolmogorov distance and in $1$-Wasserstein distance. We then plug these bounds into the analyses of modern compression schemes, namely DRIVE and QUIC-FL, and show that two RHTs achieve performance that asymptotically matches URRs. However, while two RHTs suffice for scalar quantization, they may be insufficient for Vector Quantization (VQ), which depends on the joint distribution across fixed-size blocks of coordinates (as opposed to only marginal distribution convergence for single coordinates). We prove that a composition of three RHTs leads to decaying coordinate covariance. This ensures that any fixed, bounded, multi-dimensional VQ codebook optimized for URRs has the same expected error when using three RHTs, up to an additive term that vanishes with the dimension. Finally, because practical inputs are rarely adversarial, we propose a linear-time $O(d)$ check on the input's moments to dynamically adapt the number of RHTs used at runtime to improve performance.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.DS",
+    "cs.NI"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-07T11:11:54Z",
+  "updated": "2026-11-02T15:05:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2605.06014v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.06014v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.06014v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:21Z",
+  "is_verified": "not_verified_yet"
+}

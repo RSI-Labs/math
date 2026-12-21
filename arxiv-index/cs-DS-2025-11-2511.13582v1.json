@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.13582v1",
+  "arxiv_id_base": "2511.13582",
+  "version": 1,
+  "title": "The Merkle Mountain Belt",
+  "authors": [
+    "Alfonso Cevallos",
+    "Robert Hambrock",
+    "Alistair Stewart"
+  ],
+  "abstract": "Merkle structures are widely used as commitment schemes: they allow a prover to publish a compact commitment to an ordered list $X$ of items, and then efficiently prove to a verifier that $x_i\\in X$ is the $i$-th item in it. We compare different Merkle structures and their corresponding properties as commitment schemes in the context of blockchain applications. Our primary goal is to speed up light client protocols so that, e.g., a user can verify a transaction efficiently from their smartphone. For instance, the Merkle Mountain Range (MMR) yields a succinct scheme: a light client synchronizing for the first time can do so with a complexity sublinear in $|X|$. On the other hand, the Merkle chain, traditionally used to commit to block headers, is not succinct, but it is incremental - a light client resynchronizing frequently can do so with constant complexity - and optimally additive - the structure can be updated in constant time when a new item is appended to list $X$. We introduce new Merkle structures, most notably the Merkle Mountain Belt (MMB), the first to be simultaneously succinct, incremental and optimally additive. A variant called UMMB is also asynchronous: a light client may continue to interact with the network even when out of sync with the public commitment. Our Merkle structures are slightly unbalanced, so that items recently appended to $X$ receive shorter membership proofs than older items. This feature reduces a light client's expected costs, in applications where queries are biased towards recently generated data.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-11-17T16:45:24Z",
+  "updated": "2025-11-17T16:45:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "36 pages, 15 figures, 5 tables, 1 algorithm",
+  "abs_url": "https://arxiv.org/abs/2511.13582v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.13582v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.13582v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:21:35Z",
+  "is_verified": "not_verified_yet"
+}

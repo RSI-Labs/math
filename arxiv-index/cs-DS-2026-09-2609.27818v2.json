@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2609.27818v2",
+  "arxiv_id_base": "2609.27818",
+  "version": 2,
+  "title": "Dense Interprocedural Dominance in Acyclic Graphs: Context Bounds and Compact Queries",
+  "authors": [
+    "Peisen Yao"
+  ],
+  "abstract": "Interprocedural dominance asks which program points every matched call-and-return execution must pass on its way to a target. An analysis that writes out immediate dominance pays for the transitive reduction of this order, the minimal dominator graph. Measured instances of that graph look near-linear, with edge-to-node ratios around 1.1--1.26~\\cite{DeSutter2007}, but no program property is known to force this: it is unclear which structural restrictions imply sparse output, and whether dense output also rules out cheap queries. This paper answers both through calling contexts. A static node stands for the group of its reachable configurations; write $κ$ for the largest group size and $α$ for how many nodes have more than one configuration. One context per node keeps the tree with $n-1$ edges. Two already allow $Θ(n^2)$ cover edges in a sparse, loop-free, recursion-free ICFG with total degree three, constant-size procedures, and logarithmic stack depth, while the reachable configuration graph itself stays linear, so the blowup comes from grouping, not from many configurations. Three keep $Θ(n^2)$ covers even when the explicit call/return graph is acyclic: all target-reaching runs visit the mandatory procedures in the same order, and extra runs that stop short of any target remove the comparabilities that would otherwise kill the covers. Complementing the lower bounds, $α$ ambiguous nodes admit at most $\\min\\{\\floor{n^2/4},(α+1)(n-1)\\}$ cover edges, with $Ω(αn)$ attainable at stack depth one. And for every ICFG with at most two contexts per node, deleting a context group reduces dominance to dual-failure reachability, giving $O(n)$-word, $O(1)$-query representation after polynomial preprocessing. Explicit cover size, context ambiguity, and query-space cost are three separate quantities.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-05T02:17:52Z",
+  "updated": "2026-09-24T02:59:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "We identified a substantive technical issue in the proof of the main theorem that affects several downstream results. Addressing the issue requires substantial reworking of the current technical development, so we are withdrawing the paper in its current form",
+  "abs_url": "https://arxiv.org/abs/2609.27818v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.27818v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.27818v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:05Z",
+  "is_verified": "not_verified_yet"
+}

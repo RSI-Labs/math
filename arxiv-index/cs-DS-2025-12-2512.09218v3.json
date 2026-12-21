@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2512.09218v3",
+  "arxiv_id_base": "2512.09218",
+  "version": 3,
+  "title": "Dynamic Graph Coloring: Sequential, Parallel, and Distributed",
+  "authors": [
+    "Mohsen Ghaffari",
+    "Jaehyun Koo"
+  ],
+  "abstract": "We present a simple randomized algorithm that can efficiently maintain a $(Δ+1)$ coloring as the graph undergoes edge insertion and deletion updates, where $Δ$ denotes an upper bound on the maximum degree. A key advantage is the algorithm's ability to process many updates simultaneously, which makes it naturally adaptable to parallel and distributed computations. Concretely, it gives a unified framework across the models, leading to the following results: - In the sequential setting, the algorithm processes each update in $O(1)$ expected time, worst-case. This matches and strengthens the results of Henzinger and Peng [TALG 2022] and Bhattacharya et al. [TALG 2022], who achieved an $O(1)$ bound but amortized over the sequence of updates (in expectation and with high probability, respectively), whose work improved the $O(\\log Δ)$ expected amortized bound of Bhattacharya et al. [SODA'18]. - In the parallel setting, the algorithm processes each batch of updates using $O(1)$ work per update in the batch in expectation, and in $\\text{poly}(\\log n)$ depth with high probability. This is, in a sense, an ideal parallelization of the above results. - In the distributed setting, the algorithm can maintain a coloring of the network graph as (potentially many) edges are added or deleted. The maintained coloring is always proper; it may become partial upon updates, i.e., some nodes may temporarily lose their colors, but quickly converges to a full, proper coloring. Concretely, each insertion and deletion causes at most $O(1)$ nodes to become uncolored, but this is resolved within $\\tilde{O}(\\log n)$ rounds with high probability (e.g., in the absence of further updates nearby--the precise guarantee is stronger, but technical). Importantly, the algorithm incurs only $O(1)$ expected message complexity and computation per update.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-12-10T01:02:20Z",
+  "updated": "2026-10-15T19:28:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "SODA 2027",
+  "abs_url": "https://arxiv.org/abs/2512.09218v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.09218v3.pdf",
+  "html_url": "https://arxiv.org/abs/2512.09218v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:22:00Z",
+  "is_verified": "not_verified_yet"
+}

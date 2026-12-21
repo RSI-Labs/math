@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2512.20962v1",
+  "arxiv_id_base": "2512.20962",
+  "version": 1,
+  "title": "Time-Bucketed Balance Records: Bounded-Storage Ephemeral Tokens for Resource-Constrained Systems",
+  "authors": [
+    "Shaun Scovil",
+    "Bhargav Chickmagalur Nanjundappa"
+  ],
+  "abstract": "Fungible tokens with time-to-live (TTL) semantics require tracking individual expiration times for each deposited unit. A naive implementation creates a new balance record per deposit, leading to unbounded storage growth and vulnerability to denial-of-service attacks. We present time-bucketed balance records, a data structure that bounds storage to O(k) records per account while guaranteeing that tokens never expire before their configured TTL. Our approach discretizes time into k buckets, coalescing deposits within the same bucket to limit unique expiration timestamps. We prove three key properties: (1) storage is bounded by k+1 records regardless of deposit frequency, (2) actual expiration time is always at least the configured TTL, and (3) adversaries cannot increase a victim's operation cost beyond O(k)[amortized] worst case. We provide a reference implementation in Solidity with measured gas costs demonstrating practical efficiency.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-12-24T05:38:08Z",
+  "updated": "2025-12-24T05:38:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 1 figure, 1 Algorithm, 3 Theorems",
+  "abs_url": "https://arxiv.org/abs/2512.20962v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.20962v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.20962v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:22:24Z",
+  "is_verified": "not_verified_yet"
+}

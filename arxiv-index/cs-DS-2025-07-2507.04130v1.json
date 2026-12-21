@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.04130v1",
+  "arxiv_id_base": "2507.04130",
+  "version": 1,
+  "title": "HiPerMotif: Novel Parallel Subgraph Isomorphism in Large-Scale Property Graphs",
+  "authors": [
+    "Mohammad Dindoost",
+    "Oliver Alvarado Rodriguez",
+    "Bartosz Bryg",
+    "Ioannis Koutis",
+    "David A. Bader"
+  ],
+  "abstract": "Subgraph isomorphism, essential for pattern detection in large-scale graphs, faces scalability challenges in attribute-rich property graphs used in neuroscience, systems biology, and social network analysis. Traditional algorithms explore search spaces vertex-by-vertex from empty mappings, leading to extensive early-stage exploration with limited pruning opportunities. We introduce HiPerMotif, a novel hybrid parallel algorithm that fundamentally shifts the search initialization strategy. After structurally reordering the pattern graph to prioritize high-degree vertices, HiPerMotif systematically identifies all possible mappings for the first edge (vertices 0,1) in the target graph, validates these edge candidates using efficient vertex and edge validators, and injects the validated partial mappings as states at depth 2. The algorithm then continues with traditional vertex-by-vertex exploration from these pre-validated starting points, effectively pruning the expensive early search tree branches while enabling natural parallelization over edge candidates. Our contributions include the edge-centric initialization paradigm with state injection, a structural reordering strategy achieving up to 5x speedup, rapid edge and vertex validators for attribute-rich graphs, and efficient parallel enumeration over target graph edges. Implemented in the open-source Arachne framework, HiPerMotif achieves up to 66x speedup over state-of-the-art baselines (VF2-PS, VF3P, Glasgow) on diverse datasets where baselines successfully complete execution. Additionally, HiPerMotif successfully processes massive datasets such as the H01 connectome with 147 million edges, which existing methods cannot handle due to memory constraints. Comprehensive evaluation across synthetic and real-world graphs demonstrates HiPerMotif's scalability, enabling advanced analysis in computational neuroscience and beyond.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-07-05T19:00:48Z",
+  "updated": "2025-07-05T19:00:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.04130v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.04130v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.04130v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:34Z",
+  "is_verified": "not_verified_yet"
+}

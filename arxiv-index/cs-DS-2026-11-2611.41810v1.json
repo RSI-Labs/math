@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.41810v1",
+  "arxiv_id_base": "2611.41810",
+  "version": 1,
+  "title": "Prism Tables: Improving Time-Memory Tradeoffs for Function Inversion",
+  "authors": [
+    "Moni Naor",
+    "Michael Sieradzki"
+  ],
+  "abstract": "We introduce prism tables, which improve the time-memory tradeoff for inverting a function $f\\colon[N]\\to[N]$ by a factor of $\\log N$. For a random function, it gives $TM^2=O(N^2/\\log N)$, the first asymptotic improvement on Hellman's classical 1980 tradeoff of $TM^2=O(N^2)$. Here $M$ counts the words of precomputed advice about $f$ and $T$ the expected number of online evaluations needed to find a preimage of a given challenge. For arbitrary functions the tradeoff becomes $TM^2=O(N^3q(f)/\\log N)$, where $q(f)$ is the collision probability of $f$, and $TM^3=O(N^3/\\log N)$ in the worst case. We give rainbow tables (Oechslin, 2003) the rigorous worst-case guarantees that Fiat and Naor established for Hellman's tables. Rather than relying on randomness assumptions, the tables use explicit pairwise independent functions, stored and counted as part of the advice. Following Fiat and Naor, we store images with many preimages separately and let the chains bypass them. Prism tables extend this rainbow construction by storing compact information that tells the online search whether it is on the right track or on a path leading nowhere. Concretely, we place a Bloom filter at $\\log N$ selected columns, each holding all the chain values in its column. The filters let the search identify and discard most wrong column (color) guesses well before the endpoint. This cuts the expected work on incorrect guesses, including false alarms, by a factor of $\\log N$, and with it the online cost. Since the filters have no false negatives, prism tables preserve the success probability of the underlying rainbow tables. The improvement is already visible in experiments on AES-based functions with $N\\approx 2^{20}$ to $2^{32}$: on average, prism tables used $1.92$ to $2.95\\times$ fewer online evaluations than rainbow tables at equal storage and similar success rate, with the gain growing like $\\log N$.",
+  "categories": [
+    "cs.CR",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-11-30T18:24:39Z",
+  "updated": "2026-11-30T18:24:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.41810v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.41810v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.41810v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:37:43Z",
+  "is_verified": "not_verified_yet"
+}

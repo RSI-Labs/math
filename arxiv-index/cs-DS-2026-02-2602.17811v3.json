@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.17811v3",
+  "arxiv_id_base": "2602.17811",
+  "version": 3,
+  "title": "Faster Parallel Batch-Dynamic Algorithms for Low Out-Degree Orientation",
+  "authors": [
+    "Guy Blelloch",
+    "Andrew Brady",
+    "Laxman Dhulipala",
+    "Jeremy Fineman",
+    "Kishen Gowda",
+    "Chase Hutton"
+  ],
+  "abstract": "A low out-degree orientation directs each edge of an undirected graph with the goal of minimizing the maximum out-degree of a vertex. In the parallel batch-dynamic setting, one can insert or delete batches of edges, and the goal is to process the entire batch in parallel with work per edge similar to that of a single sequential update and with span (or depth) for the entire batch that is polylogarithmic. In this paper we present work-efficient parallel batch-dynamic algorithms for maintaining a low out-degree orientation of an undirected graph, both in the amortized and worst-case settings. All results herein achieve polylogarithmic depth; the focus of this paper is on minimizing the work, which varies across results. In the amortized setting, we give a parallel batch-dynamic algorithm that maintains a $O(c)$-orientation in $O(\\log n)$ work per update in expectation, where $c$ is a known upper bound on the arboricity over the update sequence. Our algorithm has optimal work in expectation. This result is the parallelization of the classic dynamic orientation algorithm of Brodal and Fagerberg [WADS '99], and, in this setting, is a logarithmic factor faster than the best prior parallel amortized algorithm of Liu et al. [SPAA '22]. In the worst-case setting, we give an $O(c+\\log n)$-orientation with worst-case expected work per update $O(\\log n)$. This is work-efficient, matching the best known sequential dynamic work of Berglin and Brodal [Algorithmica '20], and implies the existence of an $O(c)$-orientation algorithm with $O(\\log^2 n)$ worst-case expected work per update. Both of our algorithms also have deterministic bounds with an additional logarithmic factor in the work. Similar to Berglin and Brodal, by adjusting the parameters of our worst-case algorithm, we achieve tradeoffs where the work is faster than $O(\\log n)$ in expectation per update but the max out-degree is worse.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-02-19T20:26:07Z",
+  "updated": "2026-10-25T22:30:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "44 pages. To appear in SODA27. Abstract shortened for arXiv requirements",
+  "abs_url": "https://arxiv.org/abs/2602.17811v3",
+  "pdf_url": "https://arxiv.org/pdf/2602.17811v3.pdf",
+  "html_url": "https://arxiv.org/abs/2602.17811v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:59Z",
+  "is_verified": "not_verified_yet"
+}

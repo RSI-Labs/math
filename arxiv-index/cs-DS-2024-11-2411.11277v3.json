@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2411.11277v3",
+  "arxiv_id_base": "2411.11277",
+  "version": 3,
+  "title": "Massively Parallel Maximum Coverage Revisited",
+  "authors": [
+    "Thai Bui",
+    "Hoa T. Vu"
+  ],
+  "abstract": "We study the maximum coverage problem in the massively parallel computation (MPC) model. Given $m$ subsets of a universe of $n$ elements, distributed among $m$ machines each with $\\tilde{O}(n)$ memory, the goal is to find $k$ sets whose union is as large as possible. We focus on the regime $k = Ω(m)$ and $m \\le n$. The $(1-1/e-ε)$-approximation algorithm of Assadi and Khanna uses $O(\\frac{1}ε\\log m)$ rounds, and it is unclear whether it can be implemented with $\\tilde{O}(n)$ memory per machine independent of $ε$. Our first result is a simple randomized $(1-1/e-ε)$-approximation algorithm that uses $O(1/ε^2)$ rounds, independent of $m$. For general $k$, it uses $O(\\frac{m}{k} \\cdot \\frac{1}{ε^2}\\log\\frac{em}{k})$ rounds. The algorithm first adds $εk/4$ uniformly random sets to the solution and removes the elements they cover. With high probability, every remaining element then belongs to only $O(\\frac{m \\log n}{εk})$ sets. It then simulates threshold greedy by routing the resulting sparse instance through a single machine. When every element belongs to at most $f$ sets, the same simulation gives a deterministic $(1-1/e-ε)$-approximation in $O((1+f/\\log n) \\cdot \\frac{1}ε\\log\\frac{k}ε)$ rounds, for any $k$. Finally, we show that solving the linear programming relaxation with the multiplicative weights update method gives a deterministic algorithm that estimates the optimal coverage to within $[(1-ε){OPT}, {OPT}/(1-1/e-ε)]$ in $O(1/ε^3 \\cdot \\log n \\cdot \\log m)$ rounds.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-11-18T04:33:34Z",
+  "updated": "2026-12-07T08:57:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Add a new $O(1/ε^2)$-round algorithm. Correct some literature comparisons in the conference version at SOFSEM 2025",
+  "abs_url": "https://arxiv.org/abs/2411.11277v3",
+  "pdf_url": "https://arxiv.org/pdf/2411.11277v3.pdf",
+  "html_url": "https://arxiv.org/abs/2411.11277v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:11:56Z",
+  "is_verified": "not_verified_yet"
+}

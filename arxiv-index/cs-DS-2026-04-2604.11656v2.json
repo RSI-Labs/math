@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2604.11656v2",
+  "arxiv_id_base": "2604.11656",
+  "version": 2,
+  "title": "Scalable Exact Hierarchical Agglomerative Clustering via Sparse Geographic Distance Graphs",
+  "authors": [
+    "Victor Maus",
+    "Vinicius Pozzobon Borin"
+  ],
+  "abstract": "Exact hierarchical agglomerative clustering (HAC) of large spatial datasets is limited in practice by the $\\mathcal{O}(n^2)$ time and memory required for the full pairwise distance matrix. We present GSHAC (Geographically Sparse Hierarchical Agglomerative Clustering), a system that makes exact HAC feasible at scales of millions of geographic features on a commodity workstation. GSHAC replaces the distance matrix with a sparse geographic distance graph containing only pairs within a user-specified geodesic bound $h_{\\max}$, constructed in $\\mathcal{O}(n \\cdot k)$ time via spatial indexing, where $k$ is the mean number of neighbors within $h_{\\max}$. Connected components of this graph define independent subproblems, and we prove that the resulting assignments are exact for all standard linkage methods at any cut height $h \\le h_{\\max}$. For single linkage, an MST-based path keeps memory at $\\mathcal{O}(n_k + m_k)$ per component. Applied to a global mining inventory ($n = 261{,}073$), the system completes in 12 s (109 MiB peak HAC memory) versus $\\approx 545$ GiB for the dense baseline. On a 2-million-point GeoNames sample, all tested thresholds completed in under 3 minutes with peak memory under 3 GiB. We provide a scikit-learn-compatible implementation for direct integration into GIS workflows.",
+  "categories": [
+    "cs.DS",
+    "cs.CG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-04-13T16:08:09Z",
+  "updated": "2026-11-03T12:49:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2604.11656v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.11656v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.11656v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:34Z",
+  "is_verified": "not_verified_yet"
+}

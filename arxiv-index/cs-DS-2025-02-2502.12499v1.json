@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.12499v1",
+  "arxiv_id_base": "2502.12499",
+  "version": 1,
+  "title": "GPU Memory Usage Optimization for Backward Propagation in Deep Network Training",
+  "authors": [
+    "Ding-Yong Hong",
+    "Tzu-Hsien Tsai",
+    "Ning Wang",
+    "Pangfeng Liu",
+    "Jan-Jan Wu"
+  ],
+  "abstract": "In modern Deep Learning, it has been a trend to design larger Deep Neural Networks (DNNs) for the execution of more complex tasks and better accuracy. On the other hand, Convolutional Neural Networks (CNNs) have become the standard method for most of computer vision tasks. However, the memory allocation for the intermediate data in convolution layers can cause severe memory pressure during model training. Many solutions have been proposed to resolve the problem. Besides hardware-dependent solutions, a general methodology rematerialization can reduce GPU memory usage by trading computation for memory efficiently. The idea is to select a set of intermediate results during the forward phase as checkpoints, and only save them in memory to reduce memory usage. The backward phase recomputes the intermediate data from the closest checkpoints in memory as needed. This recomputation increases execution time but saves memory by not storing all intermediate results in memory during the forward phase. In this paper, we will focus on efficiently finding the optimal checkpoint subset to achieve the least peak memory usage during the model training. We first describe the theoretical background of the training of a neural network using mathematical equations. We use these equations to identify all essential data required during both forward and backward phases to compute the gradient of weights of the model. We first identify the checkpoint selection problem and propose a dynamic programming algorithm with time complexity O(n3) to solve the problem of finding the optimal checkpoint subset. With extensive experiments, we formulate a more accurate description of the problem using our theoretical analysis and revise the objective function based on the tracing, and propose an O(n)-time algorithm for finding the optimal checkpoint subset.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-02-18T03:26:39Z",
+  "updated": "2025-02-18T03:26:39Z",
+  "doi": "10.1016/j.jpdc.2025.105053",
+  "journal_ref": null,
+  "comments": "To appear in JPDC 2025",
+  "abs_url": "https://arxiv.org/abs/2502.12499v1",
+  "pdf_url": "https://arxiv.org/pdf/2502.12499v1.pdf",
+  "html_url": "https://arxiv.org/abs/2502.12499v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:01Z",
+  "is_verified": "not_verified_yet"
+}

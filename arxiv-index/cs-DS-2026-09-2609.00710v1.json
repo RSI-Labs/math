@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.00710v1",
+  "arxiv_id_base": "2609.00710",
+  "version": 1,
+  "title": "Prediction-Assisted Pricing and Admission for LLM APIs with Stochastic Token Consumption",
+  "authors": [
+    "Patrick Wong"
+  ],
+  "abstract": "An LLM application often sells or internally allocates several service products: a small or premium model, a short or long token cap, and possibly multiple posted prices. The operational decision is not merely which model answers a prompt. A price changes purchase probability, a token cap changes both user value and the tail of resource consumption, and accepted requests compete for shared compute and premium-model capacity. Demand and output length are initially uncertain, while an offline model may provide useful but imperfect predictions. We formulate sequential pricing and admission with stochastic resource consumption. Each arriving request belongs to an observable segment. The platform chooses a product--price pair or makes no offer; purchase, revenue, and resource use are then random. An offline predictor supplies a uniform, validated error radius for every segment--product cell. We propose Prediction-Clipped UCB (PCUCB), which intersects the offline prediction interval with an online confidence interval, evaluates products using resource shadow prices, and reserves a sample-path envelope before commitment. The prior gives a fast start when accurate, while online learning protects the platform when predictions are coarse. The analysis is modular. On a simultaneous confidence event, regret against a buffered fluid benchmark is bounded by a pacing term plus the cumulative diameter of the intersected intervals. For $J$ segment-product cells and prediction radius $\\varepsilon$, this yields \\[ \\widetilde O\\left( \\sqrt{T}+(1+\\barΛ) \\min\\{T\\varepsilon,\\sqrt{JT}\\} \\right), \\] where $\\barΛ$ bounds operational shadow prices. Thus the algorithm smoothly interpolates between an almost full-information regime and learning from scratch. Hard feasibility holds on every sample path through reservation envelopes.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-01T04:40:34Z",
+  "updated": "2026-09-01T04:40:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.00710v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.00710v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.00710v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:05Z",
+  "is_verified": "not_verified_yet"
+}

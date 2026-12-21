@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2501.09293v8",
+  "arxiv_id_base": "2501.09293",
+  "version": 8,
+  "title": "Non-Splitting Coflow Scheduling with Provable Guarantees in Heterogeneous Parallel Networks",
+  "authors": [
+    "Chi-Yeh Chen"
+  ],
+  "abstract": "A coflow is a collection of parallel flows whose completion time is that of its last flow. Data centers increasingly operate several switching fabrics in parallel, combining Electronic Packet Switches (EPS) with Optical Circuit Switches (OCS) whose circuits are reconfigured either asynchronously (not-all-stop) or synchronously (all-stop). Existing approximation algorithms for hybrid EPS/OCS fabrics consider two cores and split flows across them, while existing non-splitting algorithms for multiple cores consider cores of a single type. This paper studies non-splitting coflow scheduling on $m \\ge 2$ heterogeneous cores of all three types, where every flow is transmitted through one core and a circuit may carry several flows. We formulate a linear program (LP) that charges reconfiguration delays per circuit, prove that it is a relaxation, and compute its optimal makespan bound exactly in polynomial time. A heavy-core rounding assigns flows to cores, and single-core schedulers order the traffic on each core. Let $τ$ be the maximum number of flows incident to a port. For the makespan, we prove bounds of $\\min\\{τ, m\\}$, $2\\min\\{τ, m\\}$, and $2\\min\\{2τ-1, m+τ-1, 2m\\}$ for EPS, not-all-stop OCS, and all-stop OCS cores; a hybrid network inherits the bound of its weakest core type, which is at most $4m$. For the total weighted coflow completion time, an interval-indexed LP and a group schedule yield $8R$ for zero and $8R+4$ for arbitrary release times, where $R \\le 8m$ is the per-group factor. We also show that assignment heuristics that ignore reconfiguration delays have unbounded ratios, and that our algorithms can be combined with any heuristic without losing their guarantees. In simulations, the LP-based schemes outperform schemes that ignore reconfiguration delays, and LP-Greedy matches reconfiguration-aware heuristics on average and does better on adversarial instances.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-01-16T05:01:22Z",
+  "updated": "2026-12-01T09:02:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "36 pages, 9 figures, 11 tables. Source code and raw simulation results are available as ancillary files",
+  "abs_url": "https://arxiv.org/abs/2501.09293v8",
+  "pdf_url": "https://arxiv.org/pdf/2501.09293v8.pdf",
+  "html_url": "https://arxiv.org/abs/2501.09293v8",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:12Z",
+  "is_verified": "not_verified_yet"
+}

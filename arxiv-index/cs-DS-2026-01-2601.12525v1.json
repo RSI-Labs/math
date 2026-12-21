@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2601.12525v1",
+  "arxiv_id_base": "2601.12525",
+  "version": 1,
+  "title": "Approximating splits for decision trees quickly in sparse data streams",
+  "authors": [
+    "Nikolaj Tatti"
+  ],
+  "abstract": "Decision trees are one of the most popular classifiers in the machine learning literature. While the most common decision tree learning algorithms treat data as a batch, numerous algorithms have been proposed to construct decision trees from a data stream. A standard training strategy involves augmenting the current tree by changing a leaf node into a split. Here we typically maintain counters in each leaf which allow us to determine the optimal split, and whether the split should be done. In this paper we focus on how to speed up the search for the optimal split when dealing with sparse binary features and a binary class. We focus on finding splits that have the approximately optimal information gain or Gini index. In both cases finding the optimal split can be done in $O(d)$ time, where $d$ is the number of features. We propose an algorithm that yields $(1 + α)$ approximation when using conditional entropy in amortized $O(α^{-1}(1 + m\\log d) \\log \\log n)$ time, where $m$ is the number of 1s in a data point, and $n$ is the number of data points. Similarly, for Gini index, we achieve $(1 + α)$ approximation in amortized $O(α^{-1} + m \\log d)$ time. Our approach is beneficial for sparse data where $m \\ll d$. In our experiments we find almost-optimal splits efficiently, faster than the baseline, overperforming the theoretical approximation guarantees.",
+  "categories": [
+    "cs.LG",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-01-18T18:19:28Z",
+  "updated": "2026-01-18T18:19:28Z",
+  "doi": "10.1137/1.9781611978520.69",
+  "journal_ref": "In Proceedings of the 2025 SIAM International Conference on Data Mining (SDM) (pp. 647-655) 2025",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.12525v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.12525v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.12525v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:22:44Z",
+  "is_verified": "not_verified_yet"
+}

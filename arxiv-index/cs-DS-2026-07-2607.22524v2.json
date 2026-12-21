@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.22524v2",
+  "arxiv_id_base": "2607.22524",
+  "version": 2,
+  "title": "Machine-Checked Arithmetic Bit Complexity of the Kannan-Bachem Smith Normal Form in Lean 4",
+  "authors": [
+    "Junye Ji"
+  ],
+  "abstract": "We formalize in Lean 4 the Kannan-Bachem Smith normal form algorithm for nonsingular square integer matrices. The program returns $S,U,U^{-1},V,V^{-1}$ and proves $UAV=S$, $U^{-1}SV^{-1}=A$, four inverse identities, the Smith divisibility conditions, and equality of $S$ with a canonical reference matrix. Stabilization terminates because each recursive pass strictly decreases the binary size of the active pivot; the outer algorithm recurses on the lower-right block. The computation also emits a flat trace of designated sign-magnitude arithmetic leaves. Branch conditions, quotients, Bezout data, and matrix entries are taken from the recorded primitive runs. Composite phases form their traces by concatenating the charge lists returned by the executed children. Verified self-delimiting codecs define the input and output sizes. Coefficient and work recurrences, closed by a kernel-checked polynomial-envelope calculus, give fixed polynomial bounds for both trace cost and the encoded length of the five output matrices. The theorem concerns these arithmetic primitives; structural operations and compiled Lean runtime are outside the model.",
+  "categories": [
+    "cs.LO",
+    "cs.DS",
+    "cs.SC"
+  ],
+  "primary_category": "cs.LO",
+  "published": "2026-07-24T17:56:21Z",
+  "updated": "2026-08-01T20:58:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages. Revised and streamlined exposition. Accompanying Lean 4 formalization: https://github.com/JJYYY-JJY/lean-normal-forms",
+  "abs_url": "https://arxiv.org/abs/2607.22524v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.22524v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.22524v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:29Z",
+  "is_verified": "not_verified_yet"
+}

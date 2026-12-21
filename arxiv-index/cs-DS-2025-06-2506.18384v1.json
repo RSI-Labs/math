@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.18384v1",
+  "arxiv_id_base": "2506.18384",
+  "version": 1,
+  "title": "Fully-Dynamic Parallel Algorithms for Single-Linkage Clustering",
+  "authors": [
+    "Quinten De Man",
+    "Laxman Dhulipala",
+    "Kishen N Gowda"
+  ],
+  "abstract": "Single-linkage clustering is a popular form of hierarchical agglomerative clustering (HAC) where the distance between two clusters is defined as the minimum distance between any pair of points across the two clusters. In single-linkage HAC, the output is typically the single-linkage dendrogram (SLD), which is the binary tree representing the hierarchy of clusters formed by iteratively contracting the two closest clusters. In the dynamic setting, prior work has only studied maintaining a minimum spanning forest over the data since single-linkage HAC reduces to computing the SLD on the minimum spanning forest of the data. In this paper, we study the problem of maintaining the SLD in the fully-dynamic setting. We assume the input is a dynamic forest $F$ (representing the minimum spanning forest of the data) which receives a sequence of edge insertions and edge deletions. To our knowledge, no prior work has provided algorithms to update an SLD asymptotically faster than recomputing it from scratch. All of our update algorithms are asymptotically faster than the best known static SLD computation algorithm, which takes $O(n \\log h)$ time where $h$ is the height of the dendrogram ($h \\leq n-1$). Furthermore, our algorithms are much faster in many cases, such as when $h$ is low. Our first set of results are an insertion algorithm in $O(h)$ time and a deletion algorithm in $O(h \\log (1+n/h))$ time. Next, we describe parallel and batch-parallel versions of these algorithms which are work-efficient or nearly work-efficient and have poly-logarithmic depth. Finally, we show how to perform insertions near-optimally in $O(c \\log(1+n/c))$ time, where $c$ is the number of structural changes in the dendrogram caused by the update, and give a work-efficient parallel version of this algorithm that has polylogarithmic depth.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-23T08:16:46Z",
+  "updated": "2025-06-23T08:16:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear at SPAA 2025",
+  "abs_url": "https://arxiv.org/abs/2506.18384v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.18384v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.18384v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:11Z",
+  "is_verified": "not_verified_yet"
+}

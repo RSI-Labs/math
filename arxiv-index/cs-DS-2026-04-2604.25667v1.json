@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.25667v1",
+  "arxiv_id_base": "2604.25667",
+  "version": 1,
+  "title": "Two Efficient Message-passing Exclusive Scan Algorithms",
+  "authors": [
+    "Jesper Larsson Träff"
+  ],
+  "abstract": "Parallel scan primitives compute element-wise inclusive or exclusive prefix sums of input vectors contributed by $p$ consecutively ranked processors under an associative, possibly expensive, binary operator $\\oplus$. In message-passing systems with bounded, one-ported communication capabilities, at least $\\lceil\\log_2 p\\rceil$ or $\\lceil\\log_2 (p-1)\\rceil$ send-receive communication rounds are required to perform the scans. While there are well-known, simple algorithms for the inclusive scan that solve the problem in $\\lceil\\log_2 p\\rceil$ send-receive communication rounds with $\\lceil\\log_2 p\\rceil$ applications of the $\\oplus$ operator, the exclusive scan is different and has been much less addressed. By considering natural invariants for the exclusive prefix sums problem, we present two different algorithms that are efficient in the number of communication rounds and in the number of applications of the $\\oplus$ operator. The first algorithm consists of an inclusive scan phase and an exclusive scan phase and trades the number of communication rounds against the number of applications of the $\\oplus$ operator. The smallest number of inclusive scan rounds with $q=\\lceil\\log_2 p\\rceil$ rounds in total is $q'\\geq q-\\log_2(2^q-p+1)$. The other algorithm is a modification of a round-optimal all-reduce algorithm, and the number of additional applications of the $\\oplus$ operator is dependent on the number of bits set (popcount of) in $p-1$. Both algorithms are relevant for small(er) input vectors where performance is dominated by the number of communication rounds. For large input vectors, other (pipelined, fixed-degree tree) algorithms must be used.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-04-28T14:01:31Z",
+  "updated": "2026-04-28T14:01:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "arXiv admin note: substantial text overlap with arXiv:2507.04785",
+  "abs_url": "https://arxiv.org/abs/2604.25667v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.25667v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.25667v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:58Z",
+  "is_verified": "not_verified_yet"
+}

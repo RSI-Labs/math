@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2501.12708v1",
+  "arxiv_id_base": "2501.12708",
+  "version": 1,
+  "title": "Making Temporal Betweenness Computation Faster and Restless",
+  "authors": [
+    "Filippo Brunelli",
+    "Pierluigi Crescenzi",
+    "Laurent Viennot"
+  ],
+  "abstract": "Buß et al [KDD 2020] recently proved that the problem of computing the betweenness of all nodes of a temporal graph is computationally hard in the case of foremost and fastest paths, while it is solvable in time O(n 3 T 2 ) in the case of shortest and shortest foremost paths, where n is the number of nodes and T is the number of distinct time steps. A new algorithm for temporal betweenness computation is introduced in this paper. In the case of shortest and shortest foremost paths, it requires O(n + M ) space and runs in time where M is the number of temporal edges, thus significantly improving the algorithm of Buß et al in terms of time complexity (note that T is usually large). Experimental evidence is provided that our algorithm performs between twice and almost 250 times better than the algorithm of Buß et al. Moreover, we were able to compute the exact temporal betweenness values of several large temporal graphs with over a million of temporal edges. For such size, only approximate computation was possible by using the algorithm of Santoro and Sarpe [WWW 2022]. Maybe more importantly, our algorithm extends to the case of restless walks (that is, walks with waiting constraints in each node), thus providing a polynomial-time algorithm (with complexity O(nM )) for computing the temporal betweenness in the case of several different optimality criteria. Such restless computation was known only for the shortest criterion (Rymar et al [JGAA 2023]), with complexity O(n 2 M T 2 ). We performed an extensive experimental validation by comparing different waiting constraints and different optimisation criteria. Moreover, as a case study, we investigate six public transit networks including Berlin, Rome, and Paris. Overall we find a general consistency between the different variants of betweenness centrality. However, we do measure a sensible influence of waiting constraints, and note some cases of low correlation for certain pairs of criteria in some networks.",
+  "categories": [
+    "cs.DS",
+    "cs.NI"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-01-22T08:24:22Z",
+  "updated": "2025-01-22T08:24:22Z",
+  "doi": "10.1145/3637528.3671825",
+  "journal_ref": "KDD '24: The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Aug 2024, Barcelona, Spain. pp.163-174",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.12708v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.12708v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.12708v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:12Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.12592v4",
+  "arxiv_id_base": "2603.12592",
+  "version": 4,
+  "title": "Early Pruning for Public Transport Routing",
+  "authors": [
+    "Andrii Rohovyi",
+    "Abdallah Abuaisha",
+    "Toby Walsh"
+  ],
+  "abstract": "Routing algorithms for public transport, particularly the widely used RAPTOR and its variants, often face performance bottlenecks during the transfer relaxation phase, especially on dense transfer graphs, when supporting unlimited transfers. This inefficiency arises from iterating over many potential inter-stop connections (walks, bikes, e-scooters, etc.). To maintain acceptable performance, practitioners often limit transfer distances or exclude certain transfer options, which can reduce path optimality and restrict the multimodal options presented to travellers. This paper introduces Early Pruning, a low-overhead technique that accelerates routing algorithms without compromising optimality. By pre-sorting transfer connections by duration and applying a pruning rule within the transfer loop, the method discards longer transfers at a stop once they cannot yield an earlier arrival than the current best solution. Early Pruning can be integrated with minimal changes to existing codebases and requires only a one-time preprocessing step. The technique preserves Pareto-optimality in extended-criteria settings whenever the additional optimization criteria are monotonically non-decreasing in transfer duration. Across multiple state-of-the-art RAPTOR-based solutions, including RAPTOR, ULTRA-RAPTOR, McRAPTOR, BM-RAPTOR, ULTRA-McRAPTOR, and UBM-RAPTOR and tested on the Switzerland and London transit networks, we achieved query time reductions of up to 57\\%. This approach provides a generalizable improvement to the efficiency of transit pathfinding algorithms.",
+  "categories": [
+    "cs.DS",
+    "cs.AI",
+    "cs.RO"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-03-13T02:49:32Z",
+  "updated": "2026-05-26T09:01:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.12592v4",
+  "pdf_url": "https://arxiv.org/pdf/2603.12592v4.pdf",
+  "html_url": "https://arxiv.org/abs/2603.12592v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:24:23Z",
+  "is_verified": "not_verified_yet"
+}

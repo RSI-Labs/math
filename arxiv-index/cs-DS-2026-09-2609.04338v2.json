@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.04338v2",
+  "arxiv_id_base": "2609.04338",
+  "version": 2,
+  "title": "Computing Lewis Weights to High Precision by Fixed-Point Iteration",
+  "authors": [
+    "Swati Padmanabhan"
+  ],
+  "abstract": "The $\\ell_p$-Lewis weights of a matrix are defined by a fixed-point equation. For $p<4$, Cohen and Peng [CP15] showed that iterating an equivalent rearrangement of this equation computes Lewis weights to high precision; for $p\\geq4$, prior high-precision methods instead use optimization-based approaches. We show that the direct Lewis fixed-point iteration, appearing in the thesis of Lee [Lee16], computes Lewis weights to high precision for every $p>2$. For a matrix $\\mathbf{A}\\in\\mathbb{R}^{m\\times n}$ partitioned into row blocks $\\mathbf{A}_{[1]},\\ldots,\\mathbf{A}_{[k]}$, we compute, for $p>2$, coordinatewise $\\varepsilon$-approximate $\\ell_p$ block Lewis weights in $O\\left(p\\log\\frac{p\\sqrt{\\sum_{i=1}^k\\operatorname{rank}(\\mathbf{A}_{[i]})}}{\\varepsilon}\\right)$ rounds of exact leverage-score-vector computations. For ordinary Lewis weights, this becomes $O\\left(p\\log\\frac{p\\sqrt{m}}{\\varepsilon}\\right)$, improving the $O\\left(p^2\\log(m/\\varepsilon)\\right)$ bound of Gribling, Sidford, and Zhang [GSZ26] for $p\\geq4$. Our guarantees also extend to approximate leverage-score computations. Our main observation is that each direct Lewis update contracts the KL divergence to the true weights by a factor of $1-\\frac{2}{p}$. We also give an alternate explanation of this contraction through volume sampling and entropic independence. Synthetic experiments closely match our predicted local contraction rates and iteration counts grow approximately linearly with $p$; real-data experiments illustrate the information-concentration tradeoff of finite-$p$ block Lewis designs.",
+  "categories": [
+    "cs.DS",
+    "math.NA"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-03T18:05:21Z",
+  "updated": "2026-10-20T17:55:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 8 figures; v2 primarily adds Theorem 1.5, concurrent work citation, and code for experiments",
+  "abs_url": "https://arxiv.org/abs/2609.04338v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.04338v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.04338v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:05Z",
+  "is_verified": "not_verified_yet"
+}

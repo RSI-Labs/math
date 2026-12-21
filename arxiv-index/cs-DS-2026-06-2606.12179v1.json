@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.12179v1",
+  "arxiv_id_base": "2606.12179",
+  "version": 1,
+  "title": "Nearly Instance Optimal Sparse Matrix Approximation from Matrix-Vector Products",
+  "authors": [
+    "Christoper Musco",
+    "Indu Ramesh"
+  ],
+  "abstract": "A large body of work studies the problem of learning an approximation to an implicit matrix $A\\in \\mathbb{R}^{m\\times n}$ that is only accessible implicitly via matrix-vector product queries (matvec queries) of the form ${x} \\rightarrow {A}{x}$ or ${x} \\rightarrow {A}^T{x}$. Of particular interest are methods that learn a near-optimal approximation with a fixed sparsity pattern. For example, we might want to learn a near-optimal diagonal, banded, or arrow-head approximation to an implicit matrix $A$. Naturally, the number of matvec queries required to solve this problem depends on the sparsity pattern, which can be encoded as a binary matrix ${S}\\in \\{0,1\\}^{m\\times n}$. The query complexity of previous algorithms scales with quantities like the total number of ones in ${S}$, its maximum column/row sparsity, or the chromatic number of a its \"conflict graph\". These quantities are incomparable: for a given ${S}$, parameterizing by one might yield lower query complexity than another. In this work, we unify and tighten these prior results by providing a nearly sharp characterization of the matvec query complexity of sparse matrix approximation. Generalizing a definition from graph algorithms, let the degeneracy, ${degen}({S})$, denote the smallest number $k$ so that, if we iteratively delete all rows and columns of ${S}$ with $\\leq k$ ones, we are left with an empty matrix. We show that a near-optimal approximation to $A$ with sparsity pattern $S$ can be learned with $\\tilde{O}({degen}({S}))$ matrix-vector product queries, and $Ω({degen}({S}))$ queries are necessary, for any sparsity pattern ${S}$. Moreover, unlike prior work based on graph coloring, all of our methods run in polynomial time.",
+  "categories": [
+    "cs.DS",
+    "math.NA"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-06-10T15:04:46Z",
+  "updated": "2026-06-10T15:04:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.12179v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.12179v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.12179v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2503.21222v2",
+  "arxiv_id_base": "2503.21222",
+  "version": 2,
+  "title": "A Quantum Constraint Generation Framework for Binary Linear Programs",
+  "authors": [
+    "András Czégel",
+    "Boglárka G. -Tóth"
+  ],
+  "abstract": "We propose a new approach to utilize quantum computers for binary linear programming (BLP), which can be extended to general integer linear programs (ILP). Quantum optimization algorithms, hybrid or quantum-only, are currently general purpose, standalone solvers for ILP. However, to consider them practically useful, we expect them to overperform the current state of the art classical solvers. That expectation is unfair to quantum algorithms: in classical ILP solvers, after many decades of evolution, many different algorithms work together as a robust machine to get the best result. This is the approach we would like to follow now with our quantum 'solver' solutions. In this study we wrap any suitable quantum optimization algorithm into a quantum informed classical constraint generation framework. First we relax our problem by dropping all constraints and encode it into an Ising Hamiltonian for the quantum optimization subroutine. Then, by sampling from the solution state of the subroutine, we obtain information about constraint violations in the initial problem, from which we decide which coupling terms we need to introduce to the Hamiltonian. The coupling terms correspond to the constraints of the initial binary linear program. Then we optimize over the new Hamiltonian again, until we reach a feasible solution, or other stopping conditions hold. Since one can decide how many constraints they add to the Hamiltonian in a single step, our algorithm is at least as efficient as the (hybrid) quantum optimization algorithm it wraps. We support our claim with results on small scale minimum cost exact cover problem instances.",
+  "categories": [
+    "cs.DS",
+    "quant-ph"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-03-27T07:24:33Z",
+  "updated": "2025-05-13T08:43:23Z",
+  "doi": "10.1140/epjqt/s40507-025-00364-z",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.21222v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.21222v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.21222v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

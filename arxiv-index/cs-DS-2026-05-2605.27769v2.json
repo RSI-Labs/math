@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.27769v2",
+  "arxiv_id_base": "2605.27769",
+  "version": 2,
+  "title": "Smoothed Score Queries and the Complexity of Sampling",
+  "authors": [
+    "Jingbo Liu"
+  ],
+  "abstract": "We study the query complexity of sampling from high-dimensional Gaussian distributions using gradient information. In the standard oracle model, exact gradients expose only matrix-vector products with the precision matrix, leading to polynomial approximation barriers and a characteristic $\\sqrtκ$ dependence on the known spectral range. We show that this barrier disappears when the sampler is allowed to query smoothed scores, namely gradients of the logarithms of the Gaussian-convolved densities. For a centered Gaussian target with precision matrix $Λ$, a smoothed-score query at noise level $τ$ gives access to the resolvent $(Λ+τ^{-1}I)^{-1}$. Combining geometrically spaced noise levels with sinc-quadrature rational approximation, we obtain a sampler with $q=O((\\logκ+\\log(e\\sqrt d/δ_{\\rm TV}))\\log(e\\sqrt d/δ_{\\rm TV}))$ smoothed-score queries for total variation error $δ_{\\rm TV}$, improving the condition-number dependence from $\\sqrtκ$ to logarithmic. We also study finite-bit gradient oracles. Using coordinatewise quantization of the transformed smoothed-score answers and a final dithering step, we obtain a sampling scheme whose total communicated gradient information is polylogarithmic in $κ$; in particular, for fixed dimension and accuracy, the bit complexity is $O(\\log^2κ)$. To complement these upper bounds, we introduce a channel-synthesis, or reverse-Shannon, converse technique for sampling lower bounds. This converts total-variation simulation guarantees into communication requirements and yields an $Ω(d\\logκ)$ bit lower bound for $d\\ge2$ and fixed total variation error below one, as $κ\\to\\infty$. Together, these results identify smoothed scores as a provably more informative oracle for sampling and give nearly matching upper and lower bounds for its finite-bit complexity.",
+  "categories": [
+    "cs.DS",
+    "cs.IT",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-05-26T23:38:20Z",
+  "updated": "2026-11-07T04:54:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "to appear in Neurips 2026",
+  "abs_url": "https://arxiv.org/abs/2605.27769v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.27769v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.27769v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:09Z",
+  "is_verified": "not_verified_yet"
+}

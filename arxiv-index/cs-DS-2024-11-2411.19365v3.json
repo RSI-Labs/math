@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2411.19365v3",
+  "arxiv_id_base": "2411.19365",
+  "version": 3,
+  "title": "Strong Linearizability without Compare&Swap: The Case of Bags",
+  "authors": [
+    "Faith Ellen",
+    "Gal Sela"
+  ],
+  "abstract": "Because strongly-linearizable objects provide stronger guarantees than linearizability, they serve as valuable building blocks for the design of concurrent data structures. Yet, many objects that have linearizable implementations from base objects weaker than compare&swap objects do not have strongly-linearizable implementations from the same base objects. We focus on one such object: the bag, a multiset from which processes can take unspecified elements. We present the first lock-free, strongly-linearizable implementation of a bag from interfering objects (specifically, registers, and test&set objects). This may be surprising, since there are provably no such implementations of stacks or queues. Since a bag can contain arbitrarily many elements, an unbounded amount of space must be used to implement it. Hence, it makes sense to also consider a bag with a bound on its capacity. However, like stacks and queues, a bag with capacity $b$ shared by more than $2b$ processes has no lock-free, strongly-linearizable implementation from interfering objects. If we further restrict a bounded bag so that only one process can insert into it, we are able to obtain a lock-free, strongly-linearizable implementation from $O(b + n)$ interfering objects, where $n$ is the number of processes. Our goal is to understand the circumstances under which strongly-linearizable implementations of bags exist and, more generally, to understand the power of interfering objects.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2024-11-28T20:36:16Z",
+  "updated": "2025-12-31T14:02:29Z",
+  "doi": "10.4230/LIPIcs.DISC.2025.29",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2411.19365v3",
+  "pdf_url": "https://arxiv.org/pdf/2411.19365v3.pdf",
+  "html_url": "https://arxiv.org/abs/2411.19365v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:12:20Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.09427v1",
+  "arxiv_id_base": "2609.09427",
+  "version": 1,
+  "title": "Approximate Nearest Neighbor in Ultra-High Dimensional $\\ell_\\infty$",
+  "authors": [
+    "Nathan White",
+    "Tian Zhang"
+  ],
+  "abstract": "We study the approximate nearest neighbor problem under $\\ell_\\infty$ in the ultra-high dimensional setting where the dimension $d$ is significantly larger than the number of points $n$. Thus, we desire data structures with no dependence on $d$ in the query time. [Herold-Nanongkai-Spoerhase-Varma-Wu, SoCG 2025] introduce this problem and give data structures in $\\ell_p$: for $p=1,2$, they give $(1+\\varepsilon)$-approximation data structures with space $\\tilde{O}(n\\log d/\\text{poly}(\\varepsilon))$ and query time $\\tilde{O}(n/\\text{poly}(\\varepsilon))$. Since any data structure must have query time $Ω(\\min \\{n,d\\})$, this query time is nearly tight. However, their results are inefficient for $\\ell_\\infty$, with query time $Ω(nd)$. In order to handle the challenges of $\\ell_\\infty$, we introduce a notion of subset embeddings, which embed points by simply selecting a subset of dimensions. In particular, we show one may preserve all pairwise distances of an $n$ point dataset up to a factor of $O(c)$ by computing distances on only $n^{1+1/c}$ coordinates. We also show a matching lower bound: for any $c > 1$, there exists a set of $n$ points in $\\mathbb{R}^{d}$ such that any subset embedding for the set with approximation $c$ must have at least $n^{1+Ω(1/c)}$ coordinates. Using our subset embeddings, we give data structures for approximate nearest neighbor in $\\ell_\\infty$ with space $O(n^2\\log d)$, query time $\\tilde{O}(n^{1+1/c})$, and approximation $O(c\\log\\log n)$ for any $c \\geq 1$. Finally, we give another data structure for the approximate nearest neighbor under $\\ell_\\infty$ with the same space and query time as our subset embedding approach, but with approximation $O(c^{\\log_2 3}) \\approx O(c^{1.58})$. This allows us to achieve $O(1)$-approximation with query time e.g.~$n^{1.01}$",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-08T20:25:08Z",
+  "updated": "2026-09-08T20:25:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.09427v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.09427v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.09427v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:30Z",
+  "is_verified": "not_verified_yet"
+}

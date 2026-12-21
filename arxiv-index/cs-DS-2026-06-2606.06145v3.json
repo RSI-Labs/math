@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2606.06145v3",
+  "arxiv_id_base": "2606.06145",
+  "version": 3,
+  "title": "Sliding-Window Quotas in Apache Hadoop YARN: Exact Admission and Flexible Placement",
+  "authors": [
+    "Ruize Zhao"
+  ],
+  "abstract": "A reservation in Apache Hadoop YARN can pass a quota of 600 MiB-hours even when a 24-hour window contains 720 MiB-hours of usage. YARN subtracts sampled prefixes to estimate the window total. This can also reject requests that fit, and adding demand can introduce a sample that reverses a rejection. We bound the peak error in both directions and implement an exact check that visits rate changes at either edge of the window. When the two policies see the same history in replays from two public job traces, they disagree on up to $13.3\\%$ of requests. Among requests both policies admit, the 95th-percentile latency of inserting a reservation into the plan is $39$--$47\\%$ of the sampled baseline. A separate linear scan finds all feasible integer starts for a single constant-demand stage. In a ResourceManager test, the default agent rejects a flexible request. The ResourceManager accepts the stage when submitted at a start found by the scan. In one replay, committing such retries reduces total admissions.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-06-04T13:22:11Z",
+  "updated": "2026-11-10T08:31:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2606.06145v3",
+  "pdf_url": "https://arxiv.org/pdf/2606.06145v3.pdf",
+  "html_url": "https://arxiv.org/abs/2606.06145v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:35Z",
+  "is_verified": "not_verified_yet"
+}

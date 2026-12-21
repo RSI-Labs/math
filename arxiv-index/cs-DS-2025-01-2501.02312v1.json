@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2501.02312v1",
+  "arxiv_id_base": "2501.02312",
+  "version": 1,
+  "title": "Efficient $d$-ary Cuckoo Hashing at High Load Factors by Bubbling Up",
+  "authors": [
+    "William Kuszmaul",
+    "Michael Mitzenmacher"
+  ],
+  "abstract": "A $d$-ary cuckoo hash table is an open-addressed hash table that stores each key $x$ in one of $d$ random positions $h_1(x), h_2(x), \\ldots, h_d(x)$. In the offline setting, where all items are given and keys need only be matched to locations, it is possible to support a load factor of $1 - ε$ while using $d = \\lceil \\ln ε^{-1} + o(1) \\rceil$ hashes. The online setting, where keys are moved as new keys arrive sequentially, has the additional challenge of the time to insert new keys, and it has not been known whether one can use $d = O(\\ln ε^{-1})$ hashes to support $\\poly(ε^{-1})$ expected-time insertions. In this paper, we introduce bubble-up cuckoo hashing, an implementation of $d$-ary cuckoo hashing that achieves all of the following properties simultaneously: (1) uses $d = \\lceil \\ln ε^{-1} + α\\rceil$ hash locations per item for an arbitrarily small positive constant $α$. (2) achieves expected insertion time $O(δ^{-1})$ for any insertion taking place at load factor $1 - δ\\le 1 - ε$. (3) achieves expected positive query time $O(1)$, independent of $d$ and $ε$. The first two properties give an essentially optimal value of $d$ without compromising insertion time. The third property is interesting even in the offline setting: it says that, even though \\emph{negative} queries must take time $d$, positive queries can actually be implemented in $O(1)$ expected time, even when $d$ is large.",
+  "categories": [
+    "cs.DS",
+    "math.CO"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-01-04T15:24:21Z",
+  "updated": "2025-01-04T15:24:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.02312v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.02312v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.02312v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:12Z",
+  "is_verified": "not_verified_yet"
+}

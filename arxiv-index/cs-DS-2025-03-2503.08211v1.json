@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2503.08211v1",
+  "arxiv_id_base": "2503.08211",
+  "version": 1,
+  "title": "Buffered Partially-Persistent External-Memory Search Trees",
+  "authors": [
+    "Gerth Stølting Brodal",
+    "Casper Moldrup Rysgaard",
+    "Rolf Svenning"
+  ],
+  "abstract": "We present an optimal partially-persistent external-memory search tree with amortized I/O bounds matching those achieved by the non-persistent $B^{\\varepsilon}$-tree by Brodal and Fagerberg [SODA 2003]. In a partially-persistent data structure each update creates a new version of the data structure, where all past versions can be queried, but only the current version can be updated. All operations should be efficient with respect to the size $N_v$ of the accessed version $v$. For any parameter $0<\\varepsilon<1$, our data structure supports insertions and deletions in amortized $O\\!\\left(\\frac{1}{\\varepsilon B^{1-\\varepsilon}}\\log_B N_v\\right)$ I/Os, where $B$ is the external-memory block size. It also supports successor and range reporting queries in amortized $O\\!\\left(\\frac{1}{\\varepsilon}\\log_B N_v+K/B\\right)$ I/Os, where $K$ is the number of values reported. The space usage of the data structure is linear in the total number of updates. We make the standard and minimal assumption that the internal memory has size $M \\geq 2B$. The previous state-of-the-art external-memory partially-persistent search tree by Arge, Danner and Teh [JEA 2003] supports all operations in worst-case $O\\!\\left(\\log_B N_v+K/B\\right)$ I/Os, matching the bounds achieved by the classical B-tree by Bayer and McCreight [Acta Informatica 1972]. Our data structure successfully combines buffering updates with partial persistence. The I/O bounds can also be achieved in the worst-case sense, by slightly modifying our data structure and under the requirement that the memory size $M = Ω\\!\\left(B^{1-\\varepsilon}\\log_2(\\max_v N_v)\\right)$. The worst-case result slightly improves the memory requirement over the previous ephemeral external-memory dictionary by Das, Iacono, and Nekrich (ISAAC 2022), who achieved matching worst-case I/O bounds but required $M=Ω\\!\\left(B\\log_B N\\right)$.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-03-11T09:24:48Z",
+  "updated": "2025-03-11T09:24:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.08211v1",
+  "pdf_url": "https://arxiv.org/pdf/2503.08211v1.pdf",
+  "html_url": "https://arxiv.org/abs/2503.08211v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:25Z",
+  "is_verified": "not_verified_yet"
+}

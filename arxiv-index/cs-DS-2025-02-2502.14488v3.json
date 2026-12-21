@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.14488v3",
+  "arxiv_id_base": "2502.14488",
+  "version": 3,
+  "title": "U-index: A Universal Indexing Framework for Matching Long Patterns",
+  "authors": [
+    "Lorraine A. K. Ayad",
+    "Gabriele Fici",
+    "Ragnar Groot Koerkamp",
+    "Grigorios Loukides",
+    "Rob Patro",
+    "Giulio Ermanno Pibiri",
+    "Solon P. Pissis"
+  ],
+  "abstract": "Text indexing is a fundamental and well-studied problem. Classic solutions either replace the original text with a compressed representation, e.g., the FM-index and its variants, or keep it uncompressed but attach some redundancy - an index - to accelerate matching. The former solutions thus retain excellent compressed space, but are slow in practice. The latter approaches, like the suffix array, instead sacrifice space for speed. We show that efficient text indexing can be achieved using just a small extra space on top of the original text, provided that the query patterns are sufficiently long. More specifically, we develop a new indexing paradigm in which a sketch of a query pattern is first matched against a sketch of the text. Once candidate matches are retrieved, they are verified using the original text. This paradigm is thus universal in the sense that it allows us to use any solution to index the sketched text, like a suffix array, FM-index, or r-index. We explore both the theory and the practice of this universal framework. With an extensive experimental analysis, we show that, surprisingly, universal indexes can be constructed much faster than their unsketched counterparts and take a fraction of the space, as a direct consequence of (i) having a lower bound on the length of patterns and (ii) working in sketch space. Furthermore, these data structures have the potential of retaining or even improving query time, because matching against the sketched text is faster and verifying candidates can be theoretically done in constant time per occurrence (or, in practice, by short and cache-friendly scans of the text). Finally, we discuss some important applications of this novel indexing paradigm to computational biology. We hypothesize that such indexes will be particularly effective when the queries are sufficiently long, and so demonstrate applications in long-read mapping.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-02-20T12:09:34Z",
+  "updated": "2025-05-27T12:05:04Z",
+  "doi": "10.4230/LIPIcs.SEA.2025.4",
+  "journal_ref": null,
+  "comments": "SEA-2025 version. 18 pages, 6 figures, code available at https://github.com/u-index/u-index-rs",
+  "abs_url": "https://arxiv.org/abs/2502.14488v3",
+  "pdf_url": "https://arxiv.org/pdf/2502.14488v3.pdf",
+  "html_url": "https://arxiv.org/abs/2502.14488v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:01Z",
+  "is_verified": "not_verified_yet"
+}

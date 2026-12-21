@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.26488v2",
+  "arxiv_id_base": "2608.26488",
+  "version": 2,
+  "title": "Cheaper by the Batch: Shared Traversal for Genotype Graph Editing",
+  "authors": [
+    "Aaron Li",
+    "Yifan Li",
+    "Drew DeHaas",
+    "Giulia Guidi"
+  ],
+  "abstract": "Updating a graph by inserting or replacing nodes while preserving semantics and reusing existing structure is a recurring computational problem. In population genetics, this problem arises in the genotype representation graph (GRG), a directed acyclic graph that losslessly encodes phased genetic variation across hundreds of thousands of samples by sharing subgraph structure for individual mutations. In a GRG, each mutation's carrier set is implicitly encoded as the set of leaf nodes reachable from the node it is assigned to. Updating a mutation is therefore a structural editing problem, and current approaches remap mutations individually. This paper introduces a batched mutation-remapping algorithm that replaces independent reuse-aware traversals with a single shared reverse-topological pass, identifying reuse candidates for an entire batch at once. The pass propagates compact bit-parallel per-mutation state and uses an adaptive sparse/dense carrier set representation spanning rare-to-common variant densities. Batching is the memory-scalable complement to split-based parallelism, which instead replicates graph and traversal state per worker. Our remapping is evaluated on a controlled update workload and on end-to-end allele polarization, a bulk carrier set update that is common in population genetic analysis. Our approach is up to 10.5$\\times$ faster than independent remapping while preserving exact carrier-set semantics.",
+  "categories": [
+    "cs.DS",
+    "q-bio.PE"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-08-27T00:23:13Z",
+  "updated": "2026-09-27T20:51:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2608.26488v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.26488v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.26488v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:30:42Z",
+  "is_verified": "not_verified_yet"
+}

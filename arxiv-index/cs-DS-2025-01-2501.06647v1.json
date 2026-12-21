@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.06647v1",
+  "arxiv_id_base": "2501.06647",
+  "version": 1,
+  "title": "TUCKET: A Tensor Time Series Data Structure for Efficient and Accurate Factor Analysis over Time Ranges",
+  "authors": [
+    "Ruizhong Qiu",
+    "Jun-Gi Jang",
+    "Xiao Lin",
+    "Lihui Liu",
+    "Hanghang Tong"
+  ],
+  "abstract": "Tucker decomposition has been widely used in a variety of applications to obtain latent factors of tensor data. In these applications, a common need is to compute Tucker decomposition for a given time range. Furthermore, real-world tensor time series are typically evolving in the time dimension. Such needs call for a data structure that can efficiently and accurately support range queries of Tucker decomposition and stream updates. Unfortunately, existing methods do not support either range queries or stream updates. This challenging problem has remained open for years prior to our work. To solve this challenging problem, we propose TUCKET, a data structure that can efficiently and accurately handle both range queries and stream updates. Our key idea is to design a new data structure that we call a stream segment tree by generalizing the segment tree, a data structure that was originally invented for computational geometry. For a range query of length $L$, our TUCKET can find $O(\\log L)$ nodes (called the hit set) from the tree and efficiently stitch their preprocessed decompositions to answer the range query. We also propose an algorithm to optimally prune the hit set via an approximation of subtensor decomposition. For the $T$-th stream update, our TUCKET modifies only amortized $O(1)$ nodes and only $O(\\log T)$ nodes in the worst case. Extensive evaluation demonstrates that our TUCKET consistently achieves the highest efficiency and accuracy across four large-scale datasets. Our TUCKET achieves at least 3 times lower latency and at least 1.4 times smaller reconstruction error than Zoom-Tucker on all datasets.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-01-11T22:01:12Z",
+  "updated": "2025-01-11T22:01:12Z",
+  "doi": "10.14778/3704965.3704980",
+  "journal_ref": null,
+  "comments": "Accepted at VLDB 2025",
+  "abs_url": "https://arxiv.org/abs/2501.06647v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.06647v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.06647v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:12Z",
+  "is_verified": "not_verified_yet"
+}

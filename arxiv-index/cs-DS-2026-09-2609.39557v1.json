@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2609.39557v1",
+  "arxiv_id_base": "2609.39557",
+  "version": 1,
+  "title": "Consensus for Compressed Static Functions",
+  "authors": [
+    "Dominik Rosch",
+    "Jonatan Ziegler"
+  ],
+  "abstract": "The Consensus technique marked a breakthrough in the construction of minimal perfect hash functions (MPHFs), reaching a linear tradeoff between construction time and space overhead relative to the optimum. Consensus provides a clever scheme to search for and encode seeds of tasks in random data structures. We apply Consensus to the related field of compressed static functions (CSFs). These data structures store a function $f: S \\to Σ$ such that querying a key $x \\in S$ returns $f(x)$ and querying $x \\not \\in S$ returns an arbitrary value. CSFs do not need to store the keys $S$ and only need space close to the zeroth-order empirical entropy of the multiset of values. Often, some values are much more common than others. In these cases, CSFs can use less space than their non-compressed counterparts. CSFs are a useful building block, for example in database design and bioinformatics. We introduce Consensus-CSF, which can reach arbitrarily close to the empirical entropy $n H_0$, with a construction time of $n \\exp(\\tilde{\\cal{O}} (\\sqrt{1 / δ}))$ for space usage of $n H_0 (1 + δ)$ when assuming some parameters of the value distribution to be constants. This tradeoff beats previously implemented approaches that can only reach some fixed threshold above the entropy lower bound. We enable Consensus in the setting of CSFs, which is less structured than MPHFs, with the introduction of task insertions. Our approach randomly distributes the keys into one-bit Consensus tasks and then strategically inserts additional tasks in places where the construction would get stuck otherwise. We provide an implemented version of our algorithm which reaches the same order of magnitude in space overhead as competitors but is not competitive in practice. Beyond these results, we present a new way to think and reason about Consensus, which may also be applied to other problems.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-30T11:54:54Z",
+  "updated": "2026-09-30T11:54:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 5 figures, with appendix",
+  "abs_url": "https://arxiv.org/abs/2609.39557v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.39557v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.39557v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:32:39Z",
+  "is_verified": "not_verified_yet"
+}

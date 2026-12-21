@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.12716v1",
+  "arxiv_id_base": "2602.12716",
+  "version": 1,
+  "title": "Online Flow Time Minimization with Gradually Revealed Jobs",
+  "authors": [
+    "Alexander Lindermayr",
+    "Guido Schäfer",
+    "Jens Schlöter",
+    "Leen Stougie"
+  ],
+  "abstract": "We consider the problem of online preemptive scheduling on a single machine to minimize the total flow time. In clairvoyant scheduling, where job processing times are revealed upon arrival, the Shortest Remaining Processing Time (SRPT) algorithm is optimal. In practice, however, exact processing times are often unknown. At the opposite extreme, non-clairvoyant scheduling, in which processing times are revealed only upon completion, suffers from strong lower bounds on the competitive ratio. This motivates the study of intermediate information models. We introduce a new model in which processing times are revealed gradually during execution. Each job consists of a sequence of operations, and the processing time of an operation becomes known only after the preceding one completes. This models many scheduling scenarios that arise in computing systems. Our main result is a deterministic $O(m^2)$-competitive algorithm, where $m$ is the maximum number of operations per job. More specifically, we prove a refined competitive ratio in $O(m_1 \\cdot m_2)$, where $m_1$ and $m_2$ are instance-dependent parameters describing the operation size structure. Our algorithm and analysis build on recent advancements in robust flow time minimization (SODA '26), where jobs arrive with estimated sizes. However, in our setting we have no bounded estimate on a job's processing time. Thus, we design a highly adaptive algorithm that gradually explores a job's operations while working on them, and groups them into virtual chunks whose size can be well-estimated. This is a crucial ingredient of our result and requires a much more careful analysis compared to the robust setting. We also provide lower bounds showing that our bounds are essentially best possible. For the special case of scheduling with uniform obligatory tests, we show that SRPT at the operation level is $2$-competitive, which is best possible.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-02-13T08:37:21Z",
+  "updated": "2026-02-13T08:37:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.12716v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.12716v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.12716v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:35Z",
+  "is_verified": "not_verified_yet"
+}

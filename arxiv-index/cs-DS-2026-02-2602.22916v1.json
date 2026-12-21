@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.22916v1",
+  "arxiv_id_base": "2602.22916",
+  "version": 1,
+  "title": "A Simple Distributed Deterministic Planar Separator",
+  "authors": [
+    "Yaseen Abd-Elhaleem",
+    "Michal Dory",
+    "Oren Weimann"
+  ],
+  "abstract": "A balanced separator of a graph $G$ is a set of vertices whose removal disconnects the graph into connected components that are a constant factor smaller than $G$. Lipton and Tarjan [FOCS'77] famously proved that every planar graph admits a balanced separator of size $O(\\sqrt{n})$, as well as a balanced separator of size $O(D)$ that is a simple path (where $D$ is $G$'s diameter). In the centralized setting, both separators can be found in linear time. In the distributed setting, $D$ is a universal lower bound for the round complexity of solving many optimization problems, so, separators of size $O(D)$ are preferable. It was not until [DISC'17] that a distributed algorithm was devised by Ghaffari and Parter to compute such an $O(D)$-size separator in $\\tilde O(D)$ rounds, by adapting the Lipton-Tarjan algorithm to the distributed model. Since then, this algorithm was used in several distributed algorithms for planar graphs, e.g., [GP, DISC'17], [LP, STOC'19], [AEDPW, PODC'25]. However, the algorithm is randomized, deeming the algorithms that use it to be randomized as well. Obtaining a deterministic algorithm remained an interesting open question until [PODC'25], when a (complex) deterministic separator algorithm was given by Jauregui, Montealegre and Rapaport. We present a much simpler deterministic separator algorithm with the same (near-optimal) $\\tilde O(D)$-round complexity. While previous works devised either complicated or randomized ways of transferring weights from vertices to faces of $G$, we show that a straightforward way also works: Each vertex simply transfers its weight to one arbitrary face it lies on. That's it! We note that a deterministic separator algorithm directly derandomizes the state-of-the-art distributed algorithms for classical problems on planar graphs such as single-source shortest-paths, maximum-flow, directed global min-cut, and reachability.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-02-26T12:05:21Z",
+  "updated": "2026-02-26T12:05:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, to appear in SIROCCO 2026",
+  "abs_url": "https://arxiv.org/abs/2602.22916v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.22916v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.22916v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:59Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.24417v1",
+  "arxiv_id_base": "2606.24417",
+  "version": 1,
+  "title": "cuSBF: A Minimizer-Aware Bloom Filter for Genomic Sequence Data on Modern GPUs",
+  "authors": [
+    "Tim Dortmann",
+    "Markus Vieth",
+    "Bertil Schmidt"
+  ],
+  "abstract": "Efficient genomic k-mer indexing depends on approximate membership query (AMQ) structures that must deliver high throughput, low false-positive rates (FPR), and modest memory footprints. The Super Bloom filter (SBF) is attractive for this scenario because minimizer-guided sharding and the Findere scheme exploit the redundancy of overlapping k-mers. However, those same features cause high per-k-mer compute cost, severe register pressure, and irregular memory accesses, which hinder an effective GPU implementation. We present cuSBF, an open-source, header-only CUDA library that implements SBF for sequence-native workloads. cuSBF's design merges sectorized shards, cooperative shared-memory tiling, warp-level shard sharing, and segmented warp reductions, turning super-k-mer locality into scalable GPU parallelism. Across real genomic workloads on RTX PRO 6000 Blackwell and GH200 systems, cuSBF achieves the highest throughput among all evaluated sequence-capable baselines. On the RTX PRO 6000, it surpasses the cuCollections blocked Bloom filter baseline by up to 9.1x for insertion and 7.7x for query, while reaching up to 92x and 234x speedups over the multi-threaded CPU Super Bloom reference implementation. It also outperforms GPU-based dynamic AMQs (Cuckoo, Two-Choice, Quotient filters) by 1.5-3400x depending on workload characteristics. A parameter sweep identifies (s = 28, m = 16, H = 4) as Pareto-optimal for k = 31, yielding significantly lower FPR than cuCollections at matched memory budgets. Crucially, cuSBF's architecture-aware design sustains 85% streaming multiprocessor utilization even for out-of-cache filters - proving that sequence locality, not raw bandwidth, is the key to GPU-accelerated genomic indexing.",
+  "categories": [
+    "cs.DC",
+    "cs.DS",
+    "q-bio.GN"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-06-23T10:53:34Z",
+  "updated": "2026-06-23T10:53:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.24417v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.24417v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.24417v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:58Z",
+  "is_verified": "not_verified_yet"
+}

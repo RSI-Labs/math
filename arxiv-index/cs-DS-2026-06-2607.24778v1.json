@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.24778v1",
+  "arxiv_id_base": "2607.24778",
+  "version": 1,
+  "title": "Warm-Start Interior-Point Methods for Online Second-Order Cone Programming",
+  "authors": [
+    "Krishna Harish"
+  ],
+  "abstract": "We analyze the computational complexity of solving a sequence of related second-order cone programs (SOCPs) whose right-hand-side data $b_t$ varies between rounds. The standard primal-dual interior-point algorithm solves each round at cost $\\tilde{O}(n^{2.5}\\log(1/ε))$ from a cold start. We show that when the per-round perturbation $\\|b_t - b_{t-1}\\|_2$ is bounded by a problem-specific threshold $δ$, Newton's method warm-started at the previous round's solution $x^*_{t-1}$ converges to $x^*_t$ to accuracy $ε$ in $O(\\log\\log(1/ε))$ iterations. Over $T$ rounds the total cost is $\\tilde{O}(n^{2.5}\\log(1/ε) + T n^2 \\log\\log(1/ε))$, compared to $\\tilde{O}(T n^{2.5}\\log(1/ε))$ for cold start at each round; the per-round speedup for large $T$ is $Θ(\\sqrt{n}\\,\\log(1/ε)/\\log\\log(1/ε))$. The argument combines an infinitesimal local-norm sensitivity bound on the central-path optimum, a self-concordant finite-difference corollary, and the standard quadratic-convergence basin of Newton's method on a self-concordant barrier. The local-norm formulation circumvents the rank-deficiency issues of Euclidean sensitivity bounds for fat constraint matrices. A multi-seed experiment on bounded SOCPs with $n=50$, $p=100$ confirms a 30-70x per-round speedup across the predicted regime.",
+  "categories": [
+    "cs.DS",
+    "math.OC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-06-17T02:34:52Z",
+  "updated": "2026-06-17T02:34:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 1 table",
+  "abs_url": "https://arxiv.org/abs/2607.24778v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.24778v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.24778v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:58Z",
+  "is_verified": "not_verified_yet"
+}

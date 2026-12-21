@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.05157v1",
+  "arxiv_id_base": "2509.05157",
+  "version": 1,
+  "title": "Efficient Contractions of Dynamic Graphs -- with Applications",
+  "authors": [
+    "Monika Henzinger",
+    "Evangelos Kosinas",
+    "Robin Münk",
+    "Harald Räcke"
+  ],
+  "abstract": "A non-trivial minimum cut (NMC) sparsifier is a multigraph $\\hat{G}$ that preserves all non-trivial minimum cuts of a given undirected graph $G$. We introduce a flexible data structure for fully dynamic graphs that can efficiently provide an NMC sparsifier upon request at any point during the sequence of updates. We employ simple dynamic forest data structures to achieve a fast from-scratch construction of the sparsifier at query time. Based on the strength of the adversary and desired type of time bounds, the data structure comes with different guarantees. Specifically, let $G$ be a fully dynamic simple graph with $n$ vertices and minimum degree $δ$. Then our data structure supports an insertion/deletion of an edge to/from $G$ in $n^{o(1)}$ worst-case time. Furthermore, upon request, it can return w.h.p. an NMC sparsifier of $G$ that has $O(n/δ)$ vertices and $O(n)$ edges, in $\\hat{O}(n)$ time. The probabilistic guarantees hold against an adaptive adversary. Alternatively, the update and query times can be improved to $\\tilde{O}(1)$ and $\\tilde{O}(n)$ respectively, if amortized-time guarantees are sufficient, or if the adversary is oblivious. We discuss two applications of our data structure. First, it can be used to efficiently report a cactus representation of all minimum cuts of a fully dynamic simple graph. Using the NMC sparsifier we can w.h.p. build this cactus in worst-case time $\\hat{O}(n)$ against an adaptive adversary. Second, our data structure allows us to efficiently compute the maximal $k$-edge-connected subgraphs of undirected simple graphs, by repeatedly applying a minimum cut algorithm on the NMC sparsifier. Specifically, we can compute w.h.p. the maximal $k$-edge-connected subgraphs of a simple graph with $n$ vertices and $m$ edges in $\\tilde{O}(m+n^2/k)$ time which is an improvement for $k = Ω(n^{1/8})$ and works for fully dynamic graphs.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-09-05T14:49:16Z",
+  "updated": "2025-09-05T14:49:16Z",
+  "doi": "10.4230/LIPIcs.ESA.2025.36",
+  "journal_ref": "33rd Annual European Symposium on Algorithms (ESA 2025). Leibniz International Proceedings in Informatics (LIPIcs), Volume 351, pp. 36:1-36:14",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.05157v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.05157v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.05157v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:19:12Z",
+  "is_verified": "not_verified_yet"
+}

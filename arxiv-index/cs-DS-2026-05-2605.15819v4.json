@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2605.15819v4",
+  "arxiv_id_base": "2605.15819",
+  "version": 4,
+  "title": "Faster PBWT prefix-array access via batching",
+  "authors": [
+    "Travis Gagie"
+  ],
+  "abstract": "The positional Burrows-Wheeler Transform (PBWT) is commonly used to store haplotype panels compactly in such a way that, given a query haplotype, we can quickly find the set-maximal exact matches (SMEMs) between the query and the haplotypes in a panel. There are generally two steps in this process: first we find the maximal substrings of the query that occur in the same positions in haplotypes in the panel and then, for each such substring, report the IDs of the haplotypes in the panel in which the substring occurs in the same position as in the query. Very recently, Bonizzoni, Gagie and Gao (2026) gave two time-space tradeoffs for the second step: they use either $O ((r + h) \\log n)$ bits and $O (\\log \\log_w \\min (h, \\ell) + k)$ time to report $k$ haplotype IDs, or $O (r \\log h + h \\log n)$ bits and $O (k \\log \\log_w h)$ time, where $r$ is the number of runs in the panel's PBWT, $h$, $\\ell$ and $n = h \\ell$ are the panel's height, length and size, respectively, and $w$ is the number of bits in a machine word. We observe here that if we can batch queries until we have found $r \\lg (h) / \\lg r$ such substrings, then for the second step we can easily use $O (r \\log h)$ bits and $O (r + K)$ total time to report all $K$ haplotype IDs, which is $O (\\log (r) / \\log h)$ amortized time for each haplotype ID, assuming the haplotypes in the panel are distinct. With that assumption, this is the same space bound as for Bonizzoni, Gagie and Gao's second tradeoff, with a time bound that is asymptotically smaller when $\\lg (r) / \\lg h \\in o (\\log \\log_w h)$. Compared to their first tradeoff, our space bound is smaller by a factor of about $\\lg (n) / \\lg h$ and our time bound is larger by a factor of at most $\\lg (r) / \\lg h$. Our approach is based on an algorithm for constructing the prefix arrays quickly from the PBWT, which may be of independent interest.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-05-15T10:18:25Z",
+  "updated": "2026-11-20T03:13:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.15819v4",
+  "pdf_url": "https://arxiv.org/pdf/2605.15819v4.pdf",
+  "html_url": "https://arxiv.org/abs/2605.15819v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:45Z",
+  "is_verified": "not_verified_yet"
+}

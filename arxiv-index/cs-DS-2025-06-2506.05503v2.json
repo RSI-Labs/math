@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.05503v2",
+  "arxiv_id_base": "2506.05503",
+  "version": 2,
+  "title": "On Differential Privacy for Adaptively Solving Search Problems via Sketching",
+  "authors": [
+    "Shiyuan Feng",
+    "Ying Feng",
+    "George Z. Li",
+    "Zhao Song",
+    "David P. Woodruff",
+    "Lichen Zhang"
+  ],
+  "abstract": "Recently differential privacy has been used for a number of streaming, data structure, and dynamic graph problems as a means of hiding the internal randomness of the data structure, so that multiple possibly adaptive queries can be made without sacrificing the correctness of the responses. Although these works use differential privacy to show that for some problems it is possible to tolerate $T$ queries using $\\widetilde{O}(\\sqrt{T})$ copies of a data structure, such results only apply to numerical estimation problems, and only return the cost of an optimization problem rather than the solution itself. In this paper, we investigate the use of differential privacy for adaptive queries to search problems, which are significantly more challenging since the responses to queries can reveal much more about the internal randomness than a single numerical query. We focus on two classical search problems: nearest neighbor queries and regression with arbitrary turnstile updates. We identify key parameters to these problems, such as the number of $c$-approximate near neighbors and the matrix condition number, and use different differential privacy techniques to design algorithms returning the solution vector with memory and time depending on these parameters. We give algorithms for each of these problems that achieve similar tradeoffs.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-05T18:40:33Z",
+  "updated": "2026-11-26T06:14:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ICML 2025. Adds missing hypotheses and fixes bounds in the main theorems, proves the sketching lemma per coordinate, fixes the regression privacy proof, deletes via stored sketches instead of fast matrix multiplication, proves $\\ell_p$ deletion for large $n$, proves terminal embeddings correct on sparse queries among any adaptive ones (no space gain over [CN21]), narrows the [KMS24] claim",
+  "abs_url": "https://arxiv.org/abs/2506.05503v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.05503v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.05503v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:16:47Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.01960v3",
+  "arxiv_id_base": "2604.01960",
+  "version": 3,
+  "title": "BBC: Improving Large-k Approximate Nearest Neighbor Search with a Bucket-based Result Collector",
+  "authors": [
+    "Ziqi Yin",
+    "Gao Cong",
+    "Kai Zeng",
+    "Jinwei Zhu",
+    "Bin Cui"
+  ],
+  "abstract": "Although Approximate Nearest Neighbor (ANN) search has been extensively studied, large-k ANN queries that aim to retrieve a large number of nearest neighbors remain underexplored, despite their numerous real-world applications. Existing ANN methods face significant performance degradation for such queries. In this work, we first investigate the reasons for the performance degradation of quantization-based ANN indexes: (1) the inefficiency of existing top-k collectors, which incurs significant overhead in candidate maintenance, and (2) the reduced pruning effectiveness of quantization methods, which leads to a costly re-ranking process. To address this, we propose a novel bucket-based result collector (BBC) to enhance the efficiency of existing quantization-based ANN indexes for large-k ANN queries. BBC introduces two key components: (1) a bucket-based result buffer that organizes candidates into buckets by their distances to the query. This design reduces ranking costs and improves cache efficiency, enabling high performance maintenance of a candidate superset and a lightweight final selection of top-k results. (2) two re-ranking algorithms tailored for different types of quantization methods, which accelerate their re-ranking process by reducing either the number of candidate objects to be re-ranked or cache misses. Extensive experiments on real-world datasets demonstrate that BBC accelerates existing quantization-based ANN methods by up to 3.8x at recall@k = 0.95 for large-k ANN queries.",
+  "categories": [
+    "cs.DB",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-04-02T12:22:38Z",
+  "updated": "2026-06-02T03:45:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.01960v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.01960v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.01960v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:11Z",
+  "is_verified": "not_verified_yet"
+}

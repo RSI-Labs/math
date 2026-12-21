@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.09756v4",
+  "arxiv_id_base": "2412.09756",
+  "version": 4,
+  "title": "Private Synthetic Data Generation in Bounded Memory",
+  "authors": [
+    "Rayne Holland",
+    "Seyit Camtepe",
+    "Chandra Thapa",
+    "Minhui Xue"
+  ],
+  "abstract": "We propose $\\mathtt{PrivHP}$, a lightweight synthetic data generator with \\textit{differential privacy} guarantees. $\\mathtt{PrivHP}$ uses a novel hierarchical decomposition that approximates the input's cumulative distribution function (CDF) in bounded memory. It balances hierarchy depth, noise addition, and pruning of low-frequency subdomains while preserving frequent ones. Private sketches estimate subdomain frequencies efficiently without full data access. A key feature is the pruning parameter $k$, which controls the trade-off between space and utility. We define the skew measure $\\mathtt{tail}_k$, capturing all but the top $k$ subdomain frequencies. Given a dataset $\\mathcal{X}$, $\\mathtt{PrivHP}$ uses $M=\\mathcal{O}(k\\log^2 |X|)$ space and, for input domain $Ω= [0,1]$, ensures $\\varepsilon$-differential privacy. It yields a generator with expected Wasserstein distance: \\[ \\mathcal{O}\\left(\\frac{\\log^2 M}{\\varepsilon n} + \\frac{||\\mathtt{tail}_k(\\mathcal{X})||_1}{M n}\\right) \\] from the empirical distribution. This parameterized trade-off offers a level of flexibility unavailable in prior work. We also provide interpretable utility bounds that account for hierarchy depth, privacy noise, pruning, and frequency estimation errors.",
+  "categories": [
+    "cs.CR",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-12-12T23:24:05Z",
+  "updated": "2025-12-09T06:36:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 Pages, 1 Table, 3 Figures, 3 Algorithms",
+  "abs_url": "https://arxiv.org/abs/2412.09756v4",
+  "pdf_url": "https://arxiv.org/pdf/2412.09756v4.pdf",
+  "html_url": "https://arxiv.org/abs/2412.09756v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:12:44Z",
+  "is_verified": "not_verified_yet"
+}

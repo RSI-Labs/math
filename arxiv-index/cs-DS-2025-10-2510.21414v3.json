@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.21414v3",
+  "arxiv_id_base": "2510.21414",
+  "version": 3,
+  "title": "Universal Maximum Likelihood (List) Decoding via Fast Vector-Matrix Multiplication",
+  "authors": [
+    "Hoang Ly",
+    "Emina Soljanin",
+    "Michael Schleppy"
+  ],
+  "abstract": "Maximum-likelihood (ML) decoding for arbitrary block codes remains fundamentally hard, with worst-case time complexity-measured by the total number of multiplications-being no better than straightforward exhaustive search, which requires $q^{k} n$ operations for an $[n,k]_q$ code. This paper introduces a simple, code-agnostic framework that reduces the worst-case complexity by a factor of $n$, down to $q^{k}$ operations, a highly desirable reduction in practice. The result holds for both linear and nonlinear block codes over general memoryless channels and under both hard-decision and soft-decision decoding. It naturally extends to intersymbol-interference (ISI) channels and ML list decoding with only a negligible increase in complexity. Our core insight is that, upon receipt of each sequence at the receiver, the conditional probability of that sequence for each codeword in the codebook (i.e., the \\emph{likelihood}) can be expressed as the inner product of two carefully constructed vectors -- the first depending on the received sequence, and the second on that codeword itself. As a result, evaluating the likelihoods for all codewords in the codebook reduces to a single vector-matrix multiplication, and ML decoding (MLD) becomes the simple task of picking the maximum entry in the resulting vector. The only non-trivial cost lies in the vector-matrix product. However, our matrix construction allows the use of the Mailman algorithm to reduce this cost. This time reduction is achieved at the cost of high space complexity, requiring $\\mathcal{O}(q^{k+1} n)$ space to store the pre-computed codebook matrix.",
+  "categories": [
+    "cs.IT",
+    "cs.DS"
+  ],
+  "primary_category": "cs.IT",
+  "published": "2025-10-24T12:55:50Z",
+  "updated": "2026-01-19T16:12:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Add in the Simulation section, and a few related references",
+  "abs_url": "https://arxiv.org/abs/2510.21414v3",
+  "pdf_url": "https://arxiv.org/pdf/2510.21414v3.pdf",
+  "html_url": "https://arxiv.org/abs/2510.21414v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:20:49Z",
+  "is_verified": "not_verified_yet"
+}

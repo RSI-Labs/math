@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.20107v3",
+  "arxiv_id_base": "2506.20107",
+  "version": 3,
+  "title": "LZBE: an LZ-style compressor supporting $O(\\log n)$-time random access",
+  "authors": [
+    "Hiroki Shibata",
+    "Yuto Nakashima",
+    "Yutaro Yamaguchi",
+    "Shunsuke Inenaga"
+  ],
+  "abstract": "An LZ-like factorization of a string divides it into factors, each being either a single character or a copy of a preceding substring. While grammar-based compression schemes support efficient random access with space linear in the compressed size, no comparable guarantees are known for general LZ-like factorizations. This limitation motivated restricted variants such as LZ-End [Kreft and Navarro, 2013] and height-bounded LZ (LZHB) [Bannai et al., 2024], which trade off some compression efficiency for faster access. In this paper, we introduce LZ-Begin-End (LZBE), a new LZ-like variant in which every copy factor must refer to a contiguous sequence of preceding factors. This structural restriction ensures that any context-free grammar can be transformed into an LZBE factorization of the same size. We further study the greedy LZBE factorization, which selects each copy factor to be as long as possible while processing the input from left to right, and show that it can be computed in linear time. Moreover, we exhibit a family of strings for which the greedy LZBE factorization is asymptotically smaller than the smallest grammar. These results demonstrate that the LZBE scheme is strictly more expressive than grammar-based compression in the worst case. To support fast queries, we propose a data structure for LZBE-compressed strings that permits O(log n)-time random access within space linear in the compressed size, where n is the length of the input string.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-25T03:42:40Z",
+  "updated": "2026-01-21T07:38:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to CPM 2026",
+  "abs_url": "https://arxiv.org/abs/2506.20107v3",
+  "pdf_url": "https://arxiv.org/pdf/2506.20107v3.pdf",
+  "html_url": "https://arxiv.org/abs/2506.20107v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:11Z",
+  "is_verified": "not_verified_yet"
+}

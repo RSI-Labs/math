@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2503.21733v1",
+  "arxiv_id_base": "2503.21733",
+  "version": 1,
+  "title": "Fully dynamic biconnectivity in $\\tilde{\\mathcal{O}}(\\log^2 n)$ time",
+  "authors": [
+    "Jacob Holm",
+    "Wojciech Nadara",
+    "Eva Rotenberg",
+    "Marek Sokołowski"
+  ],
+  "abstract": "We present a deterministic fully-dynamic data structure for maintaining information about the cut-vertices in a graph; i.e. the vertices whose removal would disconnect the graph. Our data structure supports insertion and deletion of edges, as well as queries to whether a pair of connected vertices are either biconnected, or can be separated by a cutvertex, and in the latter case we support access to separating cutvertices. All update operations are supported in amortized $O(\\log^2 n \\log^2 \\log n)$ time, and queries take worst-case $O(\\log n \\log^2 \\log n)$ time. Note that these time bounds match the current best for deterministic dynamic connectivity up to $\\log \\log n$ factors. We obtain our improved running time by a series of reductions from the original problem into well-defined data structure problems. While we do apply the well-known techniques for improving running time of two-edge connectivity [STOC'00, SODA'18], these techniques alone do not lead to an update time of $\\tilde{O}(\\log^3 n)$, let alone the $\\tilde{O}(\\log^2 n)$ we give as a final result. Our contributions include a formally defined transient expose operation, which can be thought of as a cheaper read-only expose operation on a top tree. For each vertex in the graph, we maintain a data structure over its neighbors, and in this data structure we apply biasing (twice) to save two $\\tilde{O}(\\log n)$ factors. One of these biasing techniques is a new biased disjoint sets data structure, which may be of independent interest. Moreover, in this neighborhood data structure, we facilitate that the vertex can select two VIP neighbors that get special treatment, corresponding to its potentially two neighbors on an exposed path, improving a $\\log n$-time operation down to constant time. It is this combination of VIP neighbors with the transient expose that saves an $\\tilde{O}(\\log n)$-factor from another bottleneck.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-03-27T17:47:18Z",
+  "updated": "2025-03-27T17:47:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.21733v1",
+  "pdf_url": "https://arxiv.org/pdf/2503.21733v1.pdf",
+  "html_url": "https://arxiv.org/abs/2503.21733v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

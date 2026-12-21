@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.21601v1",
+  "arxiv_id_base": "2605.21601",
+  "version": 1,
+  "title": "Near-Optimal Generalized Private Testing",
+  "authors": [
+    "Anamay Chaturvedi",
+    "Monika Henzinger",
+    "Jalaj Upadhyay"
+  ],
+  "abstract": "In differential privacy (DP), the generalized private testing problem was introduced by Liu and Talwar (STOC 2019). Given a dataset $X \\in \\mathcal{X}$ and a sequence of black-box $\\varepsilon_t$-DP mechanisms $M_t:\\mathcal{X}\\to\\{+1,-1\\}$, the analyst must accept the first mechanism whose success probability $p_t=\\Pr[M_t(X)=+1]$ exceeds a given threshold $p^*\\in(0,1)$, while achieving DP. Accuracy is measured by the gap between $p^*$ and a rejection threshold $\\bar{p}$, such that with probability $1-β$ for all $t\\geq1$, if $p_t\\leq\\bar{p}$, then $M_t$ is rejected, and if $p_t\\geq p^*$, then it is accepted. This generalizes the standard private testing problem, whose solution, the Sparse Vector Technique, is ubiquitous in DP. We introduce the Generalized Thresholding Mechanism (GTM) for generalized private testing. For $\\varepsilon>0$ and any sequence of $(\\varepsilon_t,δ_t)$-DP mechanisms $M_t$, the GTM is pure $\\varepsilon$-DP. For $θ>0$, $γ\\in(1,2]$, and $β\\in(0,1)$, $\\bar{p}_t=\\max(p^*/γΛ_t, 1 - γΛ_t(1-p^*))-δ_t/\\varepsilon_t$ for $Λ_t=(5t\\ln^3(t+2))^{(2+θ)\\varepsilon_t/\\varepsilon}(4/β)^{(3+θ+2/θ)\\varepsilon_t/\\varepsilon}$. With probability $1-β$, the number of evaluations of $M_t$ is at most $O((\\ln(t/β)/(γ-1)^2)\\max(Λ_t/p^*,(1-p^*)^{-1}))$ for all $t\\geq 1$. Our lower bounds prove near-optimality of our accuracy and sample complexity guarantees. Via the GTM, we give a black-box reduction for DP optimization from the continual observation (CO) setting to the batch setting. This gives us the first DP-CO algorithms for many maximization problems. Further, the GTM permits an adaptive choice of acceptance thresholds $(p^*_t)_{t\\geq1}$, addressing a challenge mentioned in prior work on using generalized private testing for hyperparameter optimization (Papernot and Steinke (ICLR 2022)).",
+  "categories": [
+    "cs.DS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-05-20T18:06:50Z",
+  "updated": "2026-05-20T18:06:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "67 pages, 3 tables",
+  "abs_url": "https://arxiv.org/abs/2605.21601v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.21601v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.21601v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:45Z",
+  "is_verified": "not_verified_yet"
+}

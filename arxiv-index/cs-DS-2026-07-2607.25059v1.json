@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.25059v1",
+  "arxiv_id_base": "2607.25059",
+  "version": 1,
+  "title": "Parallel Spectral Graph Sparsification via Low Diameter Decompositions",
+  "authors": [
+    "Yves Baumann",
+    "Gernot Zöcklein"
+  ],
+  "abstract": "We present a new solver-free parallel spectral sparsification algorithm for weighted graphs that relies only on parallel low-diameter decompositions and independent sampling. This yields the first algorithmic improvement over prior, solver-free parallel sparsification approaches since Koutis (2014) and, for the first time for a practical algorithm, eliminates any dependence on the target approximation accuracy $ε$ in the algorithm's work and depth. Our algorithm works by sub-sampling edges according to their robust connectivity, as introduced by Kapralov and Panigrahy (2012). We show how to estimate the robust connectivities of $G$ in an extremely simple manner: we create multiple random sub graphs $G_p$, where each edge in $G$ is sub-sampled independently with probability $p_e = \\min \\{w_e \\cdot p, 1\\}$. Then, we run a Low Diameter Decomposition in each of the graphs. If $u$ and $v$ often share a cluster in the LDDs, then this provides us with an upper bound on the robust connectivity of the edge $e = (u,v)$. Carefully invoking this procedure for $O(\\log n)$ different values of the probabilities $p$ then allows us to obtain sufficiently good estimates for sub-sampling. We additionally complement the theory with an experimental evaluation demonstrating strong performance across relevant graphs and sparsity regimes.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-27T20:42:27Z",
+  "updated": "2026-07-27T20:42:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "SPAA 2026",
+  "abs_url": "https://arxiv.org/abs/2607.25059v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.25059v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.25059v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:29Z",
+  "is_verified": "not_verified_yet"
+}

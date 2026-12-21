@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2506.13991v1",
+  "arxiv_id_base": "2506.13991",
+  "version": 1,
+  "title": "glass: ordered set data structure for client-side order books",
+  "authors": [
+    "Viktor Krapivensky"
+  ],
+  "abstract": "The \"ordered set\" abstract data type with operations \"insert\", \"erase\", \"find\", \"min\", \"max\", \"next\" and \"prev\" is ubiquitous in computer science. It is usually implemented with red-black trees, $B$-trees, or $B^+$-trees. We present our implementation of ordered set based on a trie. It only supports integer keys (as opposed to keys of any strict weakly ordered type) and is optimized for market data, namely for what we call sequential locality. The following is the list of what we believe to be novelties: * Cached path to exploit sequential locality, and fast truncation thereof on erase operation; * A hash table (or, rather, a cache table) with hard O(1) time guarantees on any operation to speed up key lookup (up to a pre-leaf node); * Hardware-accelerated \"find next/previous set bit\" operations with BMI2 instruction set extension on x86-64; * Order book-specific features: the preemption principle and the tree restructure operation that prevent the tree from consuming too much memory. We achieve the following speedups over C++'s standard std::map container: 6x-20x on modifying operations, 30x on lookup operations, 9x-15x on real market data, and a more modest 2x-3x speedup on iteration. In this paper, we discuss our implementation.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-16T20:46:20Z",
+  "updated": "2025-06-16T20:46:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.13991v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.13991v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.13991v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:11Z",
+  "is_verified": "not_verified_yet"
+}

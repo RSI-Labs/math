@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.16947v2",
+  "arxiv_id_base": "2608.16947",
+  "version": 2,
+  "title": "A Deterministic Constant-Competitive Algorithm for Dynamic Mixture-of-Experts Serving",
+  "authors": [
+    "Ian D'Ambrosio"
+  ],
+  "abstract": "Dynamic Mixture-of-Experts Serving allocates k replica GPUs among m experts as workloads change. At each round, the online algorithm sees the current workload, chooses integral replica counts, and pays bottleneck service cost plus replica movement. It does not know future workloads. Huang, Lou, and Xiao gave an O(sqrt(log k))-competitive randomized algorithm for this problem. We prove a deterministic O(1)-competitive algorithm. For every number of experts and every k>=1, the algorithm satisfies ALG_det <= 10 C_PB OPT + (5 C_PB + 8) k + 16, where C_PB is the absolute constant from Chasing Positive Bodies at resource augmentation one and covering sparsity two. Consequently, CR_det(k)<=10 C_PB for every k>=1, so CR_det(k)=Theta(1). The multiplicative factor does not depend on the number of experts, replica budget, horizon, or workload values. Thus randomization is not needed for the asymptotic guarantee. The proof has two layers. A finite tangent envelope, summable positive resets, and a nonexpansive balanced projection reduce reciprocal-max service costs to a deterministic exact-budget fractional path. A new deterministic rounding theorem converts every such path to integral allocations with service distortion three and movement bounded by the fractional movement plus 6k. The complete reduction, rounding theorem, causal composition, and quantified main theorem are machine-checked in Lean 4 relative to the positive-body result as the sole scientific source premise. The theorem concerns the allocation model above. It does not include network topology, shared-edge congestion, or routing decisions.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-08-15T03:51:27Z",
+  "updated": "2026-08-29T03:08:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages. This revision replaces the randomized integral bound with a deterministic constant-competitive theorem. Reproducibility archive: doi:10.5281/zenodo.22119372",
+  "abs_url": "https://arxiv.org/abs/2608.16947v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.16947v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.16947v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:30:18Z",
+  "is_verified": "not_verified_yet"
+}

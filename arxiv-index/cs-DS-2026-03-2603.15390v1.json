@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2603.15390v1",
+  "arxiv_id_base": "2603.15390",
+  "version": 1,
+  "title": "Hecate: A Modular Genomic Compressor",
+  "authors": [
+    "Kamila Szewczyk",
+    "Sven Rahmann"
+  ],
+  "abstract": "We present Hecate, a modular lossless genomic compression framework. It is designed around uncommon but practical source-coding choices. Unlike many single-method compressors, Hecate treats compression as a conditional coding problem over coupled FASTA/FASTQ streams (control, headers, nucleotides, case, quality, extras). It uses per-stream codecs under a shared indexed block container. Codecs include alphabet-aware packing with an explicit side channel for out-of-alphabet residues, an auxiliary-index Burrows-Wheeler pipeline with custom arithmetic coding, and a blockwise Markov mixture coder with explicit model-competition signaling. This architecture yields high throughput, exact random-access slicing, and referential mode through streamwise binary differencing. In a comprehensive benchmark suite, Hecate provides the best compression vs. speed trade-offs against state-of-the-art established tools (MFCompress, NAF, bzip3, AGC), with notably stronger behaviour on large genomes and high-similarity referential settings. For the same compression ratio, Hecate is 2 to 10 times faster. When given the same time budget as other algorithms, Hecate achieves up to 5% to 10% better compression.",
+  "categories": [
+    "cs.DS",
+    "q-bio.GN"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-03-16T15:06:28Z",
+  "updated": "2026-03-16T15:06:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.15390v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.15390v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.15390v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:24:47Z",
+  "is_verified": "not_verified_yet"
+}

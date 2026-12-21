@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.36778v2",
+  "arxiv_id_base": "2609.36778",
+  "version": 2,
+  "title": "XBDD: A Highly Optimized ROBDD with Per-Edge Variable-Flip Maps",
+  "authors": [
+    "Yinglong Gan",
+    "Jintao Yu",
+    "Shenggang Ying",
+    "Yusen Li",
+    "Xin Hong"
+  ],
+  "abstract": "The Reduced Ordered Binary Decision Diagram (ROBDD) is a canonical representation of Boolean functions and is widely used in tasks such as equivalence checking and satisfiability checking of combinational circuits. Classical ROBDD packages greatly improve the efficiency of building ROBDDs through a series of optimization techniques, and compress the node scale of the ROBDD through complement edges. However, existing implementations do not take into account the local polarity differences of isomorphic Boolean functions, and still produce a distinct node for each polarity combination, thereby causing an explosion in the number of nodes. This paper proposes XBDD, a highly optimized ROBDD that, on the basis of fully implementing complement edges and their accompanying engineering techniques, introduces a per-edge variable-flip map. XBDD attaches a flip map to each edge to indicate which input variables must be negated when that edge is followed. This allows nodes that differ only in local input polarities to be merged, further reducing the node count. For certain function families, this sharing even yields exponential compression. We also propose methods that use a bitmap and a map pool to substantially reduce the extra overhead brought by the map, and propose normalization and cofactor operators for the map. In addition, XBDD implements several other engineering optimizations to further improve both time and space efficiency. Experiments show that XBDD trades a controllable time cost for a significant space gain, validating the effectiveness of the per-edge variable-flip map.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-29T05:49:51Z",
+  "updated": "2026-10-02T08:08:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.36778v2",
+  "pdf_url": "https://arxiv.org/pdf/2609.36778v2.pdf",
+  "html_url": "https://arxiv.org/abs/2609.36778v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:32:39Z",
+  "is_verified": "not_verified_yet"
+}

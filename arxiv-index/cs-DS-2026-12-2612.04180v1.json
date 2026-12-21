@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.04180v1",
+  "arxiv_id_base": "2612.04180",
+  "version": 1,
+  "title": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
+  "authors": [
+    "Bin Sun",
+    "Jing Ye",
+    "Huawei Li"
+  ],
+  "abstract": "E-graph extraction requires an acyclic program, yet equality saturation naturally introduces cycles. Existing extractors either enforce acyclicity at additional solving cost or break cycles heuristically, potentially discarding optimal solutions. We show that not all e-graph cycles are equal. Some cycles can be eliminated losslessly by removing e-nodes that are intrinsically unrealizable (local-dead) or cannot participate in any legal extraction of the designated root (root-context-dead). The remaining cycles encode incompatible dependency orders among individually legal extractions, a property we call topological choice freedom. Breaking any such residual cycle through e-node deletion necessarily sacrifices a legal extraction. We formalize this distinction by establishing a bijection between legal DAG extractions and inclusion-minimal B-hyperpaths in a directed B-hypergraph, reducing dead-node identification to established hypernetwork problems. Local-dead e-nodes can be identified in polynomial time, while exact root-context analysis takes linear time on acyclic e-graphs but is NP-hard in general. Exhaustive validation on 1062 small e-graphs confirms that semantic pruning preserves every legal extraction. Across the 87 real e-graphs from the XEG evaluation, local-dead removal eliminates 8.2% of all e-nodes, and lossless pruning makes 12 of the 70 cyclic e-graphs entirely acyclic. Our implementation is publicly available at https://github.com/ZenuSunB/Eclear.git.",
+  "categories": [
+    "cs.PL",
+    "cs.DS"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-12-02T17:06:26Z",
+  "updated": "2026-12-02T17:06:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2612.04180v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.04180v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.04180v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:37:43Z",
+  "is_verified": "not_verified_yet"
+}

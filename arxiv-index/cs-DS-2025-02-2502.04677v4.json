@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.04677v4",
+  "arxiv_id_base": "2502.04677",
+  "version": 4,
+  "title": "LLM Query Scheduling with Prefix Reuse and Latency Constraints",
+  "authors": [
+    "Gregory Dexter",
+    "Shao Tang",
+    "Ata Fatahi Baarzi",
+    "Qingquan Song",
+    "Tejas Dharamsi",
+    "Aman Gupta"
+  ],
+  "abstract": "The efficient deployment of large language models (LLMs) in online settings requires optimizing inference performance under stringent latency constraints, particularly the time-to-first-token (TTFT) and time-per-output-token (TPOT). This paper focuses on the query scheduling problem for LLM inference with prefix reuse, a technique that leverages shared prefixes across queries to reduce computational overhead. Our work reveals previously unknown limitations of the existing first-come-first-serve (FCFS) and longest-prefix-match (LPM) scheduling strategies with respect to satisfying latency constraints. We present a formal theoretical framework for LLM query scheduling under RadixAttention, a prefix reuse mechanism that stores and reuses intermediate representations in a radix tree structure. Our analysis establishes the NP-hardness of the scheduling problem with prefix reuse under TTFT constraints and proposes a novel scheduling algorithm, $k$-LPM, which generalizes existing methods by balancing prefix reuse and fairness in query processing. Theoretical guarantees demonstrate that $k$-LPM achieves improved TTFT performance under realistic traffic patterns captured by a data generative model. Empirical evaluations in a realistic serving setting validates our findings, showing significant reductions in P99 TTFT compared to baseline methods.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-02-07T05:49:50Z",
+  "updated": "2026-11-21T20:18:23Z",
+  "doi": "10.52202/085713-3156",
+  "journal_ref": "Advances in Neural Information Processing Systems 38 (NeurIPS 2025)",
+  "comments": "Published in NeurIPS 2025 (main conference)",
+  "abs_url": "https://arxiv.org/abs/2502.04677v4",
+  "pdf_url": "https://arxiv.org/pdf/2502.04677v4.pdf",
+  "html_url": "https://arxiv.org/abs/2502.04677v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:36Z",
+  "is_verified": "not_verified_yet"
+}

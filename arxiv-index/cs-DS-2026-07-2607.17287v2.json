@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2607.17287v2",
+  "arxiv_id_base": "2607.17287",
+  "version": 2,
+  "title": "Compressed Inverse Suffix Arrays",
+  "authors": [
+    "Sharma V. Thankachan"
+  ],
+  "abstract": "The suffix array ($\\SA$) and inverse suffix array ($\\ISA$) are fundamental data structures in string algorithms. For a text $T[0 \\dd n)$ over an alphabet $[0 \\dd σ)$, explicitly storing either structure requires $Θ(n\\log n)$ bits, whereas the text itself requires only $n\\logσ$ bits. Classical compressed indexes, including the FM-index of Ferragina and Manzini [FOCS 2000] and the compressed suffix array of Grossi and Vitter [STOC 2000], reduce the space to $O(n\\logσ)$ bits while supporting both $\\SA$ and $\\ISA$ queries efficiently. Moreover, essentially all known approaches yield nearly identical space--time trade-offs for the two operations. This raises a natural question: \\emph{under the same asymptotic space bound, do $\\SA$ and $\\ISA$ queries have the same inherent query-time complexity?} We provide strong evidence that they do not. Achieving $\\log^{o(1)} n$ query time for $\\SA$ using $O(n\\logσ)$ bits would require a major breakthrough in computational geometry, by a straightforward consequence of a hardness result of Chien {\\it et al.} [Algorithmica 2015]. In contrast, we give a near-succinct encoding using $n\\logσ+o(n\\logσ)+O(n)$ bits that supports $t_{\\ISA}=O!\\left(τ+\\frac{\\log\\log n}{\\log\\logσ}\\right)$, where $τ=ω(1)$ can grow arbitrarily slowly, and $t_{\\SA}=O(t_{\\ISA}τ\\log_σ n)$. The leading $n\\logσ$ bits are used solely to store the text in packed form, enabling optimal-time substring extraction and efficient packed pattern searching. Building on Sadakane [SODA 2002], we also give a suffix-tree encoding auxiliary to the text that uses only $O(n\\log\\log\\logσ)$ bits and supports standard operations in polylogarithmic time. For growing alphabets, this auxiliary space is asymptotically smaller than the space required to store the text itself.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-19T15:08:17Z",
+  "updated": "2026-09-02T13:59:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in the Proceedings of the 67th IEEE Symposium on Foundations of Computer Science (FOCS 2026)",
+  "abs_url": "https://arxiv.org/abs/2607.17287v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.17287v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.17287v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:07Z",
+  "is_verified": "not_verified_yet"
+}

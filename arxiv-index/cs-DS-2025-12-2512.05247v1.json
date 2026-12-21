@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2512.05247v1",
+  "arxiv_id_base": "2512.05247",
+  "version": 1,
+  "title": "Incorporating indel channels into average-case analysis of seed-chain-extend",
+  "authors": [
+    "Spencer Gibson",
+    "Yun William Yu"
+  ],
+  "abstract": "Given a sequence $s_1$ of $n$ letters drawn i.i.d. from an alphabet of size $σ$ and a mutated substring $s_2$ of length $m < n$, we often want to recover the mutation history that generated $s_2$ from $s_1$. Modern sequence aligners are widely used for this task, and many employ the seed-chain-extend heuristic with $k$-mer seeds. Previously, Shaw and Yu showed that optimal linear-gap cost chaining can produce a chain with $1 - O\\left(\\frac{1}{\\sqrt{m}}\\right)$ recoverability, the proportion of the mutation history that is recovered, in $O\\left(mn^{2.43θ} \\log n\\right)$ expected time, where $θ< 0.206$ is the mutation rate under a substitution-only channel and $s_1$ is assumed to be uniformly random. However, a gap remains between theory and practice, since real genomic data includes insertions and deletions (indels), and yet seed-chain-extend remains effective. In this paper, we generalize those prior results by introducing mathematical machinery to deal with the two new obstacles introduced by indel channels: the dependence of neighboring anchors and the presence of anchors that are only partially correct. We are thus able to prove that the expected recoverability of an optimal chain is $\\ge 1 - O\\Bigl(\\frac{1}{\\sqrt{m}}\\Bigr)$ and the expected runtime is $O(mn^{3.15 \\cdot θ_T}\\log n)$, when the total mutation rate given by the sum of the substitution, insertion, and deletion mutation rates ($θ_T = θ_i + θ_d + θ_s$) is less than $0.159$.",
+  "categories": [
+    "cs.DS",
+    "q-bio.QM"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-12-04T20:51:20Z",
+  "updated": "2025-12-04T20:51:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages (10 page main text + 2 page biblio + 13 page appendix); conference submission",
+  "abs_url": "https://arxiv.org/abs/2512.05247v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.05247v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.05247v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:22:00Z",
+  "is_verified": "not_verified_yet"
+}

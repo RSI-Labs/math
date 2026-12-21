@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2611.15111v2",
+  "arxiv_id_base": "2611.15111",
+  "version": 2,
+  "title": "Speedup-Aware Rounding for Scheduling Malleable Tasks with Precedence Constraints",
+  "authors": [
+    "Chi-Yeh Chen"
+  ],
+  "abstract": "We study the scheduling of malleable tasks with precedence constraints on m identical processors to minimize the makespan, assuming that the processing time of a task does not increase and its work does not decrease with the number of processors, and that the work is a convex function of the processing time. The standard two-phase method solves a linear program, rounds the fractional processing times to allotments, caps the allotments at a threshold mu, and runs list scheduling. We propose speedup-aware rounding, which rounds a task to its slower allotment exactly when this allotment is at most a factor a slower than the fractional processing time. We determine the worst-case increase of the work under this rule exactly and show that no per-task rounding rule with time factor a does better. With mu = ceil(beta(a) m) the algorithm achieves the ratio 13(30+sqrt(493))/225 ~ 3.0162 for every m, improving the previous bound 2+sqrt(2) ~ 3.4142. For concave speedup functions, which include the roofline, communication, Amdahl and power-law models, the ratio becomes ~2.9739, improving the ratio ~3.2919 of Jansen and Zhang. With the path lemma of Jansen and Ohnesorge and a smaller cap, the same rounding guarantees (392+sqrt(80539))/225 ~ 3.0035 and ~2.9346 for concave speedup; both bounds are tight for the resulting algorithm. We also revisit the strictly decreasing case of our earlier work (Chen and Chu, 2013): the reported ratio 2.9549 relies on an invalid elimination step; with parameters chosen by the corrected analysis, the algorithm guarantees the ratio ~3.2919 of Jansen and Zhang. Finally, without convexity no per-task rounding improves the known time-work trade-off, and the analysis cannot go below (3+sqrt(5))/2.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-11T06:40:35Z",
+  "updated": "2026-12-07T06:44:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: adds Section 13, which applies Lemma 5 of the concurrent and independent work of Jansen and Ohnesorge (arXiv:2611.25953, ratio 2.8027) to speedup-aware rounding, giving the tight ratios (392+sqrt(80539))/225 ~ 3.0035 for convex work and ~2.9346 for concave speedup; minor corrections. 37 pages, ancillary files included",
+  "abs_url": "https://arxiv.org/abs/2611.15111v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.15111v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.15111v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:36:11Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2607.26530v1",
+  "arxiv_id_base": "2607.26530",
+  "version": 1,
+  "title": "When to Treeify Hash Table Buckets: A Reproducible C Study of List, Hybrid, and Red-Black Tree Chaining",
+  "authors": [
+    "Georgii Kashintsev"
+  ],
+  "abstract": "Practitioner summary. Do not copy Java's threshold of eight alone: when bins grow long, hybrid-batch (convert after load) still walks lists during insert, while hybrid-incremental (convert as soon as a bin hits k) matches always-tree. Prefer hybrid-incremental or always-tree for overloaded bins; reserve hybrid-batch for pure bulk load then query when chains stay short after resize. Hybrid-incremental approximates Java conversion timing, not a HashMap port. Lead metrics below are strcmp counts and heap - more stable than long-list wall-clock. When individual hash buckets grow long, linked-list separate chaining incurs linear per-bucket cost. We show that when conversion runs (hybrid-batch finalize vs. hybrid-incremental) dwarfs the choice of threshold k for C implementers. Using one C separate-chaining API, we compare policies under uniform-hash FNV (including a fixed-m probe at alpha ~ 122), forced-bucket chaining stress, and a moderate-load same-API scale run (alpha = 16). Under stress, list lookup averages ~31,250 comparisons vs ~15 once treeified; mid-load probes need ~37M comparisons under hybrid-batch vs ~46k under hybrid-incremental; final post-load comparisons converge (~15). Tree buckets use about 1.7x more heap than lists. Stress wall-clock for long lists is illustrative and run-noisy; we therefore headline comparisons and memory. Replaying real trigram posting-list lengths through the same policies yields the same ranking. At alpha ~ 122 without resize, some tree wins are really deferred rehash - resize first when m is simply too small.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-29T06:48:14Z",
+  "updated": "2026-07-29T06:48:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, tables in text. Intended submission: Software: Practice and Experience (Wiley). Source: https://github.com/rbtreechainingforhashtable/project (tag v0.0.1)",
+  "abs_url": "https://arxiv.org/abs/2607.26530v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.26530v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.26530v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:29Z",
+  "is_verified": "not_verified_yet"
+}

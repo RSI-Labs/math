@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2602.13484v1",
+  "arxiv_id_base": "2602.13484",
+  "version": 1,
+  "title": "How to Train Your Filter: Should You Learn, Stack or Adapt?",
+  "authors": [
+    "Diandre Miguel Sabale",
+    "Wolfgang Gatterbauer",
+    "Prashant Pandey"
+  ],
+  "abstract": "Filters are ubiquitous in computer science, enabling space-efficient approximate membership testing. Since Bloom filters were introduced in 1970, decades of work improved their space efficiency and performance. Recently, three new paradigms have emerged offering orders-of-magnitude improvements in false positive rates (FPRs) by using information beyond the input set: (1) learned filters train a model to distinguish (non)members, (2) stacked filters use negative workload samples to build cascading layers, and (3) adaptive filters update internal representation in response to false positive feedback. Yet each paradigm targets specific use cases, introduces complex configuration tuning, and has been evaluated in isolation. This results in unclear trade-offs and a gap in understanding how these approaches compare and when each is most appropriate. This paper presents the first comprehensive evaluation of learned, stacked, and adaptive filters across real-world datasets and query workloads. Our results reveal critical trade-offs: (1) Learned filters achieve up to 10^2 times lower FPRs but exhibit high variance and lack robustness under skewed or dynamic workloads. Critically, model inference overhead leads to up to 10^4 times slower query latencies than stacked or adaptive filters. (2) Stacked filters reliably achieve up to 10^3 times lower FPRs on skewed workloads but require workload knowledge. (3) Adaptive filters are robust across settings, achieving up to 10^3 times lower FPRs under adversarial queries without workload assumptions. Based on our analysis, learned filters suit stable workloads where input features enable effective model training and space constraints are paramount, stacked filters excel when reliable query distributions are known, and adaptive filters are most generalizable, providing robust theoretically bound guarantees even in dynamic or adversarial environments.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-02-13T21:41:44Z",
+  "updated": "2026-02-13T21:41:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.13484v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.13484v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.13484v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:35Z",
+  "is_verified": "not_verified_yet"
+}

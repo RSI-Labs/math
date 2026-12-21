@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.09589v1",
+  "arxiv_id_base": "2611.09589",
+  "version": 1,
+  "title": "Dual-Number Associative Arrays for One-Pass Provenance and Sensitivity",
+  "authors": [
+    "Timothy Habashy",
+    "Hayden Jananthan",
+    "Jeremy Kepner"
+  ],
+  "abstract": "Associative arrays and GraphBLAS express sparse computations as matrix operations over a chosen semiring, but the result normally contains only the ordinary value. We define a dual-number extension $D_k(S)=S\\ltimes S^k$ that carries this value together with $k$ independent auxiliary channels in the same computation. We prove that the construction is a split square-zero extension of any commutative semiring. Over min-plus, the auxiliary value is the weight of the shortest walk constrained to use the corresponding edge, excluding the weight of that edge. This gives an exact shortest-path membership test for that edge, although ties return the union of the edges on all optimal paths. We implement the min-plus construction using sparse \\texttt{python-graphblas} operations, with a fixpoint test that checks the value and auxiliary components together. We validate the implementation across 18,692 checks, including 2,825 tied target pairs. On random graphs with 100,000 vertices and 32 seed edges, the dual method is $3.39\\times$ faster than the sequential algorithm but $1.50\\times$ slower than a min-plus-specific batched method. This difference is largely explained by the dual method requiring $1.55\\times$ as many sweeps. Thus, the main contribution is a general algebraic approach with competitive sparse performance, rather than information that specialized min-plus algorithms cannot already compute.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-06T15:22:25Z",
+  "updated": "2026-11-06T15:22:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 1 figure",
+  "abs_url": "https://arxiv.org/abs/2611.09589v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.09589v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.09589v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:35:47Z",
+  "is_verified": "not_verified_yet"
+}

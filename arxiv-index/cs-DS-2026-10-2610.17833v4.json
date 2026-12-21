@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.17833v4",
+  "arxiv_id_base": "2610.17833",
+  "version": 4,
+  "title": "PHastR: Faster Minimal Perfect Hashing with Rotated Layouts",
+  "authors": [
+    "Sebastiano Vigna"
+  ],
+  "abstract": "We present PHastR, a minimal perfect hash function of the PHast family. Like PHast+, the fast-to-build variant of PHast, PHastR finds feasible seeds with bit-parallel operations: its seeds move keys along rings of slots, and to evaluate the seeds of a bucket it cyclically shifts, for each key, a word recording which slots of its ring are used. Unlike PHast+, however, it is almost immune to self-collisions, which make two keys of a bucket collide for (almost) all its seeds: more than a third of the buckets bumped by PHast+ with wrapping and multiplier 3 contain one. With 8-bit seeds, PHastR uses $1.94$ bits per key, essentially the same space as the best variant of PHast+ with wrapping, but it is built in $37\\%$ of the time, and its queries are $34\\%$ faster on $10^9$ keys, as it bumps $0.5\\%$ of the keys instead of $3.9\\%$; they are faster also than those of PHast, which takes almost thirteen times as long to build, and than those of PtrHash, which uses more than one bit per key more. With a larger expected bucket size PHastR comes within $0.02$ bits per key of the space of PHast, using $1.90$ bits per key, and its queries are still about as fast. Its construction also scales better with the number of threads: with all the threads of a 96-core machine it is more than two and a half times faster than that of PHast+. An offline construction built PHastR on a trillion keys in $9.3$ hours on a single machine. Finally, we argue that when each key can be placed only within a range of $W$ slots, every placement of $n$ random keys on $n$ slots, however found, must bump on large key sets a constant fraction of the keys: we derive an asymptotic lower bound of about $0.1/W$ on the expected value of this fraction, and we prove that, in a Poisson model, the best placement bumps about $1/2W$ of the keys, which is about one tenth of the keys bumped by PHastR.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-13T06:51:31Z",
+  "updated": "2026-11-17T05:55:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.17833v4",
+  "pdf_url": "https://arxiv.org/pdf/2610.17833v4.pdf",
+  "html_url": "https://arxiv.org/abs/2610.17833v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:49Z",
+  "is_verified": "not_verified_yet"
+}

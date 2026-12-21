@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.25912v1",
+  "arxiv_id_base": "2611.25912",
+  "version": 1,
+  "title": "Fast Computation of Lowest Common Ancestor in Version Control Commit Graph",
+  "authors": [
+    "Stepan Polokhin",
+    "Ruslan Savchenko",
+    "Yuriy Chernyshov"
+  ],
+  "abstract": "The problem of finding the lowest common ancestor in the commit graph arises when a user wants to merge two (or more) development branches: for example, to add their own development into a common branch. At that moment, the version control system must determine the merge base - the common ancestor of the latest commits of the branches, in order to show the mutual difference between the branches. The problem is complicated by the fact that the commit graph is not a tree but an arbitrary acyclic graph. Moreover, if there is no common ancestor, searching for one may require traversing the entire graph. Traversing a graph with several million vertices takes tens of seconds, which becomes noticeable to users. We show that the commit graph has additional structure - supporting branches - and that this can be used to speed up the algorithm. By extracting supporting branches, the graph can be preprocessed and the search for the lowest common ancestor can be significantly accelerated. Moreover, if removing the supporting branches decomposes the graph into connected components of bounded size, the lowest common ancestor query can be answered in time comparable to searching for a common ancestor within a single component only. We present an algorithm running in time $O(δ_Gm_c + n_s\\log^2 n_s + m_s\\log n_s)$ and requiring $O(d)$ preprocessed data per vertex, where $δ_G$ is the maximum out-degree of a vertex in $G$, $n_c$ and $m_c$ are the maximum numbers of vertices and edges in a connected component formed after removing the supporting branches, $n_s$ is the number of supporting branches, $m_s$ is the number of edges in the reachability graph between the supporting branches, and $d$ is the maximum number of supporting branches adjacent to any single component.",
+  "categories": [
+    "cs.DS",
+    "cs.SE"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-19T10:58:36Z",
+  "updated": "2026-11-19T10:58:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.25912v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.25912v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.25912v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:36:58Z",
+  "is_verified": "not_verified_yet"
+}

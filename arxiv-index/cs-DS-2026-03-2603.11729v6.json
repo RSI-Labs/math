@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.11729v6",
+  "arxiv_id_base": "2603.11729",
+  "version": 6,
+  "title": "Adapting Dijkstra for Buffers and Unlimited Transfers",
+  "authors": [
+    "Denys Katkalo",
+    "Andrii Rohovyi",
+    "Toby Walsh"
+  ],
+  "abstract": "In recent years, RAPTOR based algorithms have been considered the state-of-the-art for path-finding with unlimited transfers without preprocessing. However, this status largely stems from the evolution of routing research, where Dijkstra-based solutions were superseded by timetable-based algorithms without a systematic comparison. In this work, we revisit classical Dijkstra-based approaches for public transit routing with unlimited transfers and demonstrate that Time-Dependent Dijkstra (TD-Dijkstra) outperforms MR. However, efficient TD-Dijkstra implementations rely on filtering dominated connections during preprocessing, which assumes passengers can always switch to a faster connection. We show that this filtering is unsound when stops have buffer times, as it cannot distinguish between seated passengers who may continue without waiting and transferring passengers who must respect the buffer. To address this limitation, we introduce Transfer Aware Dijkstra (TAD), a modification that scans entire trip sequences rather than individual edges, correctly handling buffer times while maintaining performance advantages over MR. Our experiments on the London and Switzerland networks show that we can achieve more than a twofold speedup over MR while producing optimal results on both networks, with and without buffer times.",
+  "categories": [
+    "cs.DS",
+    "cs.AI",
+    "cs.RO"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-03-12T09:36:50Z",
+  "updated": "2026-06-15T12:53:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v4: clarified RAPTOR description in the Background section",
+  "abs_url": "https://arxiv.org/abs/2603.11729v6",
+  "pdf_url": "https://arxiv.org/pdf/2603.11729v6.pdf",
+  "html_url": "https://arxiv.org/abs/2603.11729v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:24:23Z",
+  "is_verified": "not_verified_yet"
+}

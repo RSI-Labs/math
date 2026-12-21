@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.15955v1",
+  "arxiv_id_base": "2502.15955",
+  "version": 1,
+  "title": "Compression Barriers for Autoregressive Transformers",
+  "authors": [
+    "Themistoklis Haris",
+    "Krzysztof Onak"
+  ],
+  "abstract": "A key limitation of autoregressive Transformers is the large memory needed at inference-time to cache all previous key-value (KV) embeddings. Prior works address this by compressing the KV cache, but often assume specific structural properties of the embeddings. This raises the following natural question: Can truly sublinear space utilization be achieved without such assumptions? In this work, we answer this question in the negative. Any algorithm for attention-based token generation must use $Θ(nd)$ space, where $n$ is the number of tokens generated so far and $d = Ω(\\log n)$ is the dimension of the KV embeddings. Our proof involves a reduction from a classic communication complexity problem and uses a randomized construction that leverages properties of projections in the spirit of the Johnson-Linderstrauss lemma. For the low-dimensional regime $d = o(\\log n)$, we show that any algorithm requires $Ω(d\\cdot e^d)$ space and prove, using tight bounds on covering numbers, that SubGen, proposed by Zandieh, Han, Mirrokni and Karbasi, matches this bound. Further, we investigate how sparsity assumptions enable token generation in truly sublinear space, presenting impossibility results and proposing a new KV cache compression algorithm for sliding window attention when the value cache outside the window is unmasked. Finally, we analyze token generation's time complexity, using an indistinguishability argument to prove that no non-adaptive algorithm can compute attention online in sublinear time for all tokens.",
+  "categories": [
+    "cs.DS",
+    "cs.AI",
+    "cs.CC",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-02-21T21:37:52Z",
+  "updated": "2025-02-21T21:37:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2502.15955v1",
+  "pdf_url": "https://arxiv.org/pdf/2502.15955v1.pdf",
+  "html_url": "https://arxiv.org/abs/2502.15955v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:01Z",
+  "is_verified": "not_verified_yet"
+}

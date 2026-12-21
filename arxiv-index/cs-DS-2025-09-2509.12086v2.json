@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.12086v2",
+  "arxiv_id_base": "2509.12086",
+  "version": 2,
+  "title": "SAQ: Pushing the Limits of Vector Quantization through Code Adjustment and Dimension Segmentation",
+  "authors": [
+    "Hui Li",
+    "Shiyuan Deng",
+    "Xiao Yan",
+    "Xiangyu Zhi",
+    "James Cheng"
+  ],
+  "abstract": "Approximate Nearest Neighbor Search (ANNS) plays a critical role in applications such as search engines, recommender systems, and RAG for LLMs. Vector quantization (VQ), a crucial technique for ANNS, is commonly used to reduce space overhead and accelerate distance computations. However, despite significant research advances, state-of-the-art VQ methods still face challenges in balancing encoding efficiency and quantization accuracy. To address these limitations, we propose a novel VQ method called SAQ. To improve accuracy, SAQ employs a new dimension segmentation technique to strategically partition PCA-projected vectors into segments along their dimensions. By prioritizing leading dimension segments with larger magnitudes, SAQ allocates more bits to high-impact segments, optimizing the use of the available space quota. An efficient dynamic programming algorithm is developed to optimize dimension segmentation and bit allocation, ensuring minimal quantization error. To speed up vector encoding, SAQ devises a code adjustment technique to first quantize each dimension independently and then progressively refine quantized vectors using a coordinate-descent-like approach to avoid exhaustive enumeration. Extensive experiments demonstrate SAQ's superiority over classical methods (e.g., PQ, PCA) and recent state-of-the-art approaches (e.g., LVQ, Extended RabitQ). SAQ achieves up to 80% reduction in quantization error and accelerates encoding speed by over 80x compared to Extended RabitQ.",
+  "categories": [
+    "cs.DB",
+    "cs.DS",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2025-09-15T16:14:05Z",
+  "updated": "2026-01-21T10:53:24Z",
+  "doi": "10.1145/3769824",
+  "journal_ref": null,
+  "comments": "13 pages, 12 figures, accepted by SIGMOD",
+  "abs_url": "https://arxiv.org/abs/2509.12086v2",
+  "pdf_url": "https://arxiv.org/pdf/2509.12086v2.pdf",
+  "html_url": "https://arxiv.org/abs/2509.12086v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:19:36Z",
+  "is_verified": "not_verified_yet"
+}

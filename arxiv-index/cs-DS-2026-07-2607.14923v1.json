@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.14923v1",
+  "arxiv_id_base": "2607.14923",
+  "version": 1,
+  "title": "Random Access to LZ-End: Faster and Deterministic",
+  "authors": [
+    "Itai Boneh",
+    "Paweł Gawrychowski"
+  ],
+  "abstract": "The LZ-End parsing of a length-$n$ string is a variation of Lempel-Ziv compression introduced by Kreft and Navarro [DCC 2010], motivated by the lack of a linear-size structure with $O(\\log n)$ access time for the classical variant. While the original paper was only able to provide efficient extraction from the phrase boundaries, recently Kempa and Saha [SODA 2022] established that, for a string $S$ whose LZ-End parsing consists of $z$ phrases, there exists a random access data structure that uses $O(z)$ space and guarantees $O(\\log^{4}n \\cdot \\log\\log n)$ query time. However, their proof does not yield an efficient construction algorithm, and their data structure is inherently randomized. We resolve both limitations by providing a deterministic, $O(z)$-space data structure that supports random access queries in polylogarithmic time and can be constructed in $O(z\\log^{2}(n/z))$ time directly from the LZ-End parsing. In addition to eliminating randomness and providing an efficient construction algorithm, the query time of our data structure is $O(\\log^{2}(n/z))$, significantly improving upon the query time of Kempa and Saha. We also show that our techniques can be used to support the more general substring-extraction. Namely, we present a data structure with the same space and the same construction time that given two indices $i$ and $j$, outputs $S[i..j]$ in $O(j-i+\\log^2\\frac{n}{z})$ time.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-16T12:40:38Z",
+  "updated": "2026-07-16T12:40:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.14923v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.14923v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.14923v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:07Z",
+  "is_verified": "not_verified_yet"
+}

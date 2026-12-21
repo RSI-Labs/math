@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.04244v1",
+  "arxiv_id_base": "2605.04244",
+  "version": 1,
+  "title": "Faster Iterative $φ$ Queries on the Positional BWT",
+  "authors": [
+    "Paola Bonizzoni",
+    "Travis Gagie",
+    "Younan Gao"
+  ],
+  "abstract": "The Positional Burrows-Wheeler Transform (PBWT) is a fundamental data structure for the efficient representation and analysis of large-scale haplotype panels. For a panel of $h$ sequences $\\{S_1, \\dots, S_h\\}$ over $m$ sites, a key operation is the $φ_j(i)$ query, which returns the haplotype index immediately preceding $S_i$ in co-lexicographic order at site $j$. Efficient support for $k$ iterative queries $φ^1, \\dots, φ^k$ is essential for haplotype matching and variation analysis. In this work, we introduce a simple and novel decomposition scheme that decomposes each haplotype row into sub-intervals, called refined segments, within which a haplotype's co-lexicographic predecessor for the sites remains unchanged. We show that refined segments satisfy two key properties: (i) each segment $[b,e]$ associated with $S_i$ overlaps with at most a constant number of segments of $S_{φ_e(i)}$, and (ii) the total number of segments is bounded by $O(\\tilde{r} + h)$, where $\\tilde{r}$ denotes the number of runs in the PBWT. Building on this decomposition, we present two space-time tradeoffs for supporting $k$ iterative $φ$ queries: (i) a structure using $O((\\tilde{r} + h)\\log n)$ bits of space that answers $k$ iterative queries in $O(\\log \\log_w \\min(m,h) + k)$ time, where $n = m \\cdot h$, and (ii) a more compact structure using $O(\\tilde{r} \\log h + h \\log n)$ bits of space that supports queries in $O(k \\log \\log_w h)$ time. Prior to our work, supporting these queries required $O((\\tilde{r} + h)\\log n)$ bits of space and $O(k \\cdot \\log \\log_w m)$ time. Our second tradeoff is expected to be effective in practice for modern genomic datasets, where the number $h$ of haplotypes is typically much smaller than the number $m$ of sites.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-05-05T19:31:05Z",
+  "updated": "2026-05-05T19:31:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.04244v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.04244v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.04244v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:26:21Z",
+  "is_verified": "not_verified_yet"
+}

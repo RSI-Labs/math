@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.38486v1",
+  "arxiv_id_base": "2611.38486",
+  "version": 1,
+  "title": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
+  "authors": [
+    "Liyang Zhu",
+    "Jonathan D. Jou",
+    "Allen C. McBride",
+    "Bruce R. Donald"
+  ],
+  "abstract": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Each residue conformation (RC) specifies an amino acid type and bounds on its side-chain dihedral angles. The partition functions sum Boltzmann weights over an RC assignment space that grows exponentially with the number of flexible residue positions. Furthermore, evaluating each assignment's energy requires expensive constrained local minimization to model the continuous side-chain flexibility for quantitative accuracy. We introduce PACK*, a randomized algorithm that formulates partition function evaluation as a statistical estimation problem to drastically reduce the number of expensive local minimizations. To estimate partition functions via importance sampling, we construct a cheaper distribution called the L-distribution, over RC assignments. Dynamic programming on the branch decomposition exactly computes its normalization constant and enables independent sampling for importance reweighting. PACK* learns the L-distribution and yields finite-sample confidence intervals for the partition functions. The probability of reporting a confidence interval that meets the user-specified accuracy $\\varepsilon$ but fails to contain the true partition function is at most $δ$. We compared PACK* with MARK*, the previous state-of-the-art algorithm for provable partition function approximation in ensemble-based protein design. Across 873 sequence evaluations for 36 protein--ligand complexes, Spearman correlations between PACK* and MARK* binding scores had a median of 0.996. In a comprehensive scaling benchmark of 136 protein design problems derived from 38 protein--ligand complexes, with increasing numbers of mutable and flexible residue positions, PACK* achieved speedups of up to three orders of magnitude over MARK*.",
+  "categories": [
+    "q-bio.BM",
+    "cs.DS",
+    "q-bio.QM"
+  ],
+  "primary_category": "q-bio.BM",
+  "published": "2026-11-28T03:48:39Z",
+  "updated": "2026-11-28T03:48:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.38486v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.38486v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.38486v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:37:21Z",
+  "is_verified": "not_verified_yet"
+}

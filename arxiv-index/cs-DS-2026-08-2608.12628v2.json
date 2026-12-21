@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.12628v2",
+  "arxiv_id_base": "2608.12628",
+  "version": 2,
+  "title": "The Cost of Changing Edges for Diameter Computation and More",
+  "authors": [
+    "Sam Hiken",
+    "Yael Kirkpatrick",
+    "Jakob Nogler",
+    "Virginia Vassilevska Williams"
+  ],
+  "abstract": "The sensitivity setting is a restricted setting for dynamic algorithms, particularly practical for scenarios where extensive preprocessing is feasible but responses to real-time modifications must be near-instantaneous before the data structure is eventually rebuilt. For graph problems, a sensitivity data structure is constructed with a preprocessing time P so that the following queries can be answered quickly, preferably in $O(1)$ time: given an edge $e$, return the answer to the problem on either $G \\setminus e$ (decremental) or $G \\cup e$ (incremental). We almost entirely settle the decremental setting for the diameter and eccentricities problems in a variety of approximation regimes by matching P to the static runtime while supporting $O(1)$-time queries, thereby improving upon all previous single-failure results [Biló, Cohen, Friedrich, Schirneck, MFCS 2021; Biló, Choudhary, Cohen, Friedrich, Krogmann, Schirneck, ICALP 2023, Algorithmica 2026]. More precisely: (1) We provide a tight reduction demonstrating that any exact distance sensitivity oracle can be used to efficiently solve decremental exact diameter and all-node eccentricities; (2) For the approximate setting, we match the runtime of all known static diameter algorithms across all sparsity settings, up to an additional $1+o(1)$ factor in approximation. Conversely, for the previously unexplored incremental setting of these problems: (3) We develop new lower bounds, demonstrating that no incremental algorithm can efficiently approximate diameter, radius, or eccentricity beyond a $5/3$ factor in undirected graphs or a $2$ factor in directed graphs; (4) We introduce two new instructive techniques and demonstrate how to utilize them to construct several new algorithms. Most notably, we develop incremental single-node eccentricity approximations for both directed and undirected graphs that match our new lower bounds.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-08-12T22:24:17Z",
+  "updated": "2026-10-10T13:20:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Corrected some errors and added an appendix with some (slight) improvement found by ChatGPT Astra for the reduction from decremental (exact) eccentries to DSOs. To appear at SODA 2027",
+  "abs_url": "https://arxiv.org/abs/2608.12628v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.12628v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.12628v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:30:18Z",
+  "is_verified": "not_verified_yet"
+}

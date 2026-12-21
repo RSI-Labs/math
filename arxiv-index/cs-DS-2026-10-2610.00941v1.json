@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.00941v1",
+  "arxiv_id_base": "2610.00941",
+  "version": 1,
+  "title": "Best of Two Worlds: Combining High and Low Resolution to Compute Viewsheds on terrains",
+  "authors": [
+    "Laura Toma"
+  ],
+  "abstract": "The viewshed of a point $v$ on a grid terrain $T$, viewshed$_T(v)$, is defined as the set of grid points in $T$ that are visible from $v$. We describe a novel algorithm for computing viewshed$_T(v)$ using a multi-resolution approach: Given a parameter $k >1$ that represents the block size, we create a grid $T'$ which is a lower-resolution version of $T$, such that each point in $T'$ corresponds to a block of $\\lceil \\sqrt k \\rceil $-by-$\\lceil \\sqrt k \\rceil$ points in $T$. The key of our approach is using $T'$ to speed up the computation of viewshed$_T(v)$ while not introducing approximation. We compute viewshed$_T(v)$ in two steps: First we compute the viewshed of $v$ on $T'$, while maintaining the invariant that any block in $T'$ that is labeled as invisible may not contain any visible points. Thus, the first step's role is to use $T'$ to filter out blocks in $T$ that are guaranteed to be invisible. The second step considers the blocks that were labeled as visible in $T'$ and computes the visibility of their points with full accuracy using the data in $T$. Overall the algorithm runs in $O(n + \\frac nk \\lg \\frac nk + k \\lg k + l \\cdot \\lg n)$, where $l$ is the total size of visible blocks in $T'$. When $k = Ω(1)$ and $l = o(n) $, the running time of our algorithm improves on the previous best bound of $O(n \\lg n)$. Our experimental results show the performance of the new algorithm in practice and a speedup of more than an order of magnitude compared to previous algorithms.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-01T02:17:13Z",
+  "updated": "2026-10-01T02:17:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages, 19 figures, short version appeared in Proc. ACM SIGSPATIAL GIS 2018",
+  "abs_url": "https://arxiv.org/abs/2610.00941v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.00941v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.00941v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:02Z",
+  "is_verified": "not_verified_yet"
+}

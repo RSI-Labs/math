@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2412.07093v2",
+  "arxiv_id_base": "2412.07093",
+  "version": 2,
+  "title": "Streaming Private Continual Counting via Binning",
+  "authors": [
+    "Joel Daniel Andersson",
+    "Rasmus Pagh"
+  ],
+  "abstract": "In differential privacy, $\\textit{continual observation}$ refers to problems in which we wish to continuously release a function of a dataset that is revealed one element at a time. The challenge is to maintain a good approximation while keeping the combined output over all time steps differentially private. In the special case of $\\textit{continual counting}$ we seek to approximate a sum of binary input elements. This problem has received considerable attention lately, in part due to its relevance in implementations of differentially private stochastic gradient descent. $\\textit{Factorization mechanisms}$ are the leading approach to continual counting, but the best such mechanisms do not work well in $\\textit{streaming}$ settings since they require space proportional to the size of the input. In this paper, we present a simple approach to approximating factorization mechanisms in low space via $\\textit{binning}$, where adjacent matrix entries with similar values are changed to be identical in such a way that a matrix-vector product can be maintained in sublinear space. Our approach has provable sublinear space guarantees for a class of lower triangular matrices whose entries are monotonically decreasing away from the diagonal. We show empirically that even with very low space usage we are able to closely match, and sometimes surpass, the performance of asymptotically optimal factorization mechanisms. Recently, and independently of our work, Dvijotham et al. have also suggested an approach to implementing factorization mechanisms in a streaming setting. Their work differs from ours in several respects: It only addresses factorization into $\\textit{Toeplitz}$ matrices, only considers $\\textit{maximum}$ error, and uses a different technique based on rational function approximation that seems less versatile than our binning approach.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-12-10T01:21:56Z",
+  "updated": "2025-03-06T16:14:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to SaTML 2025. Final version to appear on IEEE eXplore",
+  "abs_url": "https://arxiv.org/abs/2412.07093v2",
+  "pdf_url": "https://arxiv.org/pdf/2412.07093v2.pdf",
+  "html_url": "https://arxiv.org/abs/2412.07093v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:12:20Z",
+  "is_verified": "not_verified_yet"
+}

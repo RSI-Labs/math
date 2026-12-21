@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2602.03525v1",
+  "arxiv_id_base": "2602.03525",
+  "version": 1,
+  "title": "ZOR filters: fast and smaller than fuse filters",
+  "authors": [
+    "Antoine Limasset"
+  ],
+  "abstract": "Probabilistic membership filters support fast approximate membership queries with a controlled false-positive probability $\\varepsilon$ and are widely used across storage, analytics, networking, and bioinformatics \\cite{chang2008bigtable,dayan2018optimalbloom,broder2004network,harris2020improved,marchet2023scalable,chikhi2025logan,hernandez2025reindeer2}. In the static setting, state-of-the-art designs such as XOR and fuse filters achieve low overhead and very fast queries, but their peeling-based construction succeeds only with high probability, which complicates deterministic builds \\cite{graf2020xor,graf2022binary,ulrich2023taxor}. We introduce \\emph{ZOR filters}, a deterministic continuation of XOR/fuse filters that guarantees construction termination while preserving the same XOR-based query mechanism. ZOR replaces restart-on-failure with deterministic peeling that abandons a small fraction of keys, and restores false-positive-only semantics by storing the remainder in a compact auxiliary structure. In our experiments, the abandoned fraction drops below $1\\%$ for moderate arity (e.g., $N\\ge 5$), so the auxiliary handles a negligible fraction of keys. As a result, ZOR filters can achieve overhead within $1\\%$ of the information-theoretic lower bound $\\log_2(1/\\varepsilon)$ while retaining fuse-like query performance; the additional cost is concentrated on negative queries due to the auxiliary check. Our current prototype builds several-fold slower than highly optimized fuse builders because it maintains explicit incidence information during deterministic peeling; closing this optimisation gap is an engineering target.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-02-03T13:40:49Z",
+  "updated": "2026-02-03T13:40:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.03525v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.03525v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.03525v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:23:09Z",
+  "is_verified": "not_verified_yet"
+}

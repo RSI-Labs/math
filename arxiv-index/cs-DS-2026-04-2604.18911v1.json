@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.18911v1",
+  "arxiv_id_base": "2604.18911",
+  "version": 1,
+  "title": "Safety-Certified CRT Sparse FFT: $Ω(k^2)$ Lower Bound and $O(N \\log N)$ Worst-Case",
+  "authors": [
+    "Aaron R. Flouro",
+    "Shawn P. Chadwick"
+  ],
+  "abstract": "Computing Fourier transforms of k-sparse signals, where only k of N frequencies are non-zero, is fundamental in compressed sensing, radar, and medical imaging. While the Fast Fourier Transform (FFT) evaluates all N frequencies in $O(N \\log N)$ time, sufficiently sparse signals should admit sub-linear complexity in N. Existing sparse FFT algorithms using Chinese Remainder Theorem (CRT) reconstruction rely on moduli selection choices whose worst-case implications have not been fully characterized. This paper makes two contributions. First, we establish an $Ω(k^2)$ adversarial lower bound on candidate growth for CRT-based sparse FFT when moduli are not pairwise coprime (specifically when $m_3 \\mid m_1 m_2$), implying an $O(k^2 N)$ worst-case validation cost that can exceed dense FFT time. This vulnerability is practically relevant, since moduli must often divide N to avoid spectral leakage, in which case non-pairwise-coprime configurations can be unavoidable. Pairwise coprime moduli avoid the proven attack; whether analogous constructions exist for such moduli remains an open question. Second, we present a robustness framework that wraps a 3-view CRT sparse front end with lightweight certificates (bucket occupancy, candidate count) and an adaptive dense FFT fallback. For signals passing the certificates, the sparse path achieves $O(\\sqrt{N} \\log N + k N)$ complexity; when certificates detect collision risk, the algorithm reverts to $O(N \\log N)$ dense FFT, guaranteeing worst-case performance matching the classical bound.",
+  "categories": [
+    "eess.SP",
+    "cs.DS",
+    "cs.IT"
+  ],
+  "primary_category": "eess.SP",
+  "published": "2026-04-20T23:28:12Z",
+  "updated": "2026-04-20T23:28:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 1 figure, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2604.18911v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.18911v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.18911v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:25:58Z",
+  "is_verified": "not_verified_yet"
+}

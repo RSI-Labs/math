@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2611.17574v1",
+  "arxiv_id_base": "2611.17574",
+  "version": 1,
+  "title": "Fault Tolerant Coresets",
+  "authors": [
+    "Milind Prabhu",
+    "Chris Schwiegelshohn",
+    "Sudarshan Shyam"
+  ],
+  "abstract": "Coresets are small weighted summaries of large datasets that help quickly evaluate some loss objectives on the input dataset. We mainly focus on coresets for the $k$-means objective, where the cost of the input dataset with respect to a set of $k$ centers is the sum of squared distances from each point to its closest center. A $k$-means $\\varepsilon$-coreset $Ω$ satisfies $\\mathrm{cost}(P,S)=(1\\pm\\varepsilon)\\mathrm{cost}(Ω,S)$ for every set $S$ of $k$ centers, where $P$ denotes the input dataset. A long line of work has established near optimal $\\varepsilon$-coreset size bounds for $k$-means. A key assumption in these works is that the coreset remains intact after construction. The question we ask is the following: if an adversary corrupts at most $f$ weighted entries of an $\\varepsilon$-coreset, can we recover an $O(\\varepsilon)$-coreset via a decoding algorithm that is given only the corrupted coreset. This models situations where entries of the coreset can be corrupted during storage or transmission, and recovery must proceed without access to the original dataset. Our main result shows that increasing the usual coreset size by an additive $O(fk/\\varepsilon)$ yields a coreset that can be decoded into an $O(\\varepsilon)$-coreset after any $f$ adversarial corruptions. This bound is achieved by sensitivity sampling, a widely used method for constructing coresets. Our result is optimal in the sense that any fault tolerant coreset, whose decoding algorithm only keeps a subset of the points must also have size $Ω(fk/\\varepsilon)$. Our experiments demonstrate recovery under adversarial corruptions.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-12T22:53:56Z",
+  "updated": "2026-11-12T22:53:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "32 pages, 21 figures. NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2611.17574v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.17574v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.17574v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:36:35Z",
+  "is_verified": "not_verified_yet"
+}

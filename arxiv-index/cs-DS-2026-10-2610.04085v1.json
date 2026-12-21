@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2610.04085v1",
+  "arxiv_id_base": "2610.04085",
+  "version": 1,
+  "title": "Exact Optimal Transport by Matching",
+  "authors": [
+    "Dmitry Kamenetsky"
+  ],
+  "abstract": "Balanced discrete optimal transport between n sources and n targets of unit mass is exactly the minimum-cost assignment problem-a bipartite perfect matching-and is therefore solvable exactly by industrial matching engines in milliseconds to seconds. We ask when the exact approach beats the standard approximate alternatives, entropic Sinkhorn and its accelerated variant Greenkhorn, and make the sparse-exact side certified by a textbook LP dual-feasibility clip. Three contributions. (i) Measurement: on dense 2-D instances, exact matching (Jonker-Volgenant) is faster and strictly more accurate than either approximate method throughout the moderate-n regime (0.01 s at n=500 to 11.5 s at n=8000); reaching a 1% quality target on the same hardware requires roughly 10-80 min for Greenkhorn (factors 4e2-6e4 over exact; plain Sinkhorn is 20-650x slower still), a rough power-law projection beyond the measured range. Greenkhorn's measured speedup over plain Sinkhorn is only 1.0-1.5x on most converged cells. (ii) A simple kNN-pool gap certificate: given a pool matching and its Blossom dual, a one-pass O(n^2) clip produces a dense-feasible lower bound; combined with the Sinkhorn dual potential (valid at every iterate, not just at convergence), the bound is valid on all 45 measured configurations and tightens monotonically with k. (iii) A multi-robot task-allocation sanity check where the discrete plan is the deliverable: per-round exact assignment costs 0.1-68 ms, while a Sinkhorn-plus-hardening pipeline costs 0.12-15.9 s and accumulates 6-27% extra travel over 15 rounds. The Sinkhorn family's large-n dense regime is acknowledged and left untouched. Code, data, and results under MIT: https://github.com/dimkadimon/OT-Blossom.",
+  "categories": [
+    "cs.DS",
+    "cs.LG",
+    "cs.RO"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-02T21:46:52Z",
+  "updated": "2026-10-02T21:46:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "21 pages, 3 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2610.04085v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.04085v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.04085v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:02Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2610.35362v2",
+  "arxiv_id_base": "2610.35362",
+  "version": 2,
+  "title": "Computation-Friendly Compression of Matrices: Speeding up Linear and Boolean Algebra",
+  "authors": [
+    "Gonzalo Navarro"
+  ],
+  "abstract": "Large sparse matrices---adjacency matrices of web and social graphs, feature matrices of machine-learning pipelines, the relations of graph databases---are routinely compressed to save space. Classical compressors, however, force the matrix to be decompressed before it can be used, so the space savings often yield a computational overhead. A recent line of work studies \\emph{computation-friendly} compression: formats that are not only small, but let us carry out matrix--vector products, and in some cases matrix--matrix products, sums and closures, directly on the compressed representation {\\em in time proportional to that compressed size}. This survey organizes that literature around the kind of redundancy each format exploits: spatial clustering of the nonzeros ($k^2$-trees and their variants), similarity between rows (Boldi--Vigna-style referencing and set-difference compression), repeated substrings (grammar compression), and dense bipartite substructures (bicliques). For each family we describe the representation, the algorithms, the theoretical guarantees and the empirical performance. Further, we show that the last three families are instances of a single general scheme, which we call a {\\em sparse straight-line factorization} of the matrix, whose forward and backward substitutions evaluate right and left products in time proportional to the size of the representation, and that the product of two such factorizations is again one, which gives matrix--matrix products with a compressed output. We also relate the model to linear circuits, give simple recompression steps, and study the size of the smallest factorization: worst-case bounds, separations from each family, and parallelism. We close with a cross-family comparison and a list of open problems.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-26T12:50:22Z",
+  "updated": "2026-11-05T22:42:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2610.35362v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.35362v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.35362v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:34:36Z",
+  "is_verified": "not_verified_yet"
+}

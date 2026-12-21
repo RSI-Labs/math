@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.13306v1",
+  "arxiv_id_base": "2510.13306",
+  "version": 1,
+  "title": "Distributed Reductions for the Maximum Weight Independent Set Problem",
+  "authors": [
+    "Jannick Borowitz",
+    "Ernestine Großmann",
+    "Mattthias Schimek"
+  ],
+  "abstract": "Finding maximum-weight independent sets in graphs is an important NP-hard optimization problem. Given a vertex-weighted graph $G$, the task is to find a subset of pairwise non-adjacent vertices of $G$ with maximum weight. Most recently published practical exact algorithms and heuristics for this problem use a variety of data-reduction rules to compute (near-)optimal solutions. Applying these rules results in an equivalent instance of reduced size. An optimal solution to the reduced instance can be easily used to construct an optimal solution for the original input. In this work, we present the first distributed-memory parallel reduction algorithms for this problem, targeting graphs beyond the scale of previous sequential approaches. Furthermore, we propose the first distributed reduce-and-greedy and reduce-and-peel algorithms for finding a maximum weight independent set heuristically. In our practical evaluation, our experiments on up to $1024$ processors demonstrate good scalability of our distributed reduce algorithms while maintaining good reduction impact. Our asynchronous reduce-and-peel approach achieves an average speedup of $33\\times$ over a sequential state-of-the-art reduce-and-peel approach on 36 real-world graphs with a solution quality close to the sequential algorithm. Our reduce-and-greedy algorithms even achieve average speedups of up to $50\\times$ at the cost of a lower solution quality. Moreover, our distributed approach allows us to consider graphs with more than one billion vertices and 17 billion edges.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-10-15T08:52:44Z",
+  "updated": "2025-10-15T08:52:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.13306v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.13306v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.13306v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:20:24Z",
+  "is_verified": "not_verified_yet"
+}

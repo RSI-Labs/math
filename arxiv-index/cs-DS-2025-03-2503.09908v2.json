@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2503.09908v2",
+  "arxiv_id_base": "2503.09908",
+  "version": 2,
+  "title": "Parallel Batch-Dynamic Maximal Matching with Constant Work per Update",
+  "authors": [
+    "Guy E. Blelloch",
+    "Andrew C. Brady"
+  ],
+  "abstract": "We present a work optimal algorithm for parallel fully batch-dynamic maximal matching against an oblivious adversary. It processes batches of updates (either insertions or deletions of edges) in constant expected amortized work per edge update, and in $O(\\log^3 m)$ depth per batch whp, where $m$ is the maximum number of edges in the graph over time. This greatly improves on the recent result by Ghaffari and Trygub (2024) that requires $O(\\log^9 m)$ amortized work per update and $O(\\log^4 m )$ depth per batch, both whp. The algorithm can also be used for parallel batch-dynamic hyperedge maximal matching. For hypergraphs with rank $r$ (maximum cardinality of any edge) the algorithm supports batches of updates with $O(r^3)$ expected amortized work per edge update, and $O(\\log^3 m)$ depth per batch whp. Ghaffari and Trygub's parallel batch-dynamic algorithm on hypergraphs requires $O(r^8 \\log^9 m)$ amortized work per edge update whp. We leverage ideas from the prior algorithms but introduce substantial new ideas. Furthermore, our algorithm is relatively simple, perhaps even simpler than Assadi and Solomon's (2021) sequential dynamic hyperedge algorithm. We also present the first work-efficient algorithm for parallel static maximal matching on hypergraphs. For a hypergraph with total cardinality $m'$ (i.e., sum over the cardinality of each edge), the algorithm runs in $O(m')$ work in expectation and $O(\\log^2 m)$ depth whp. The algorithm also has some properties that allow us to use it as a subroutine in the dynamic algorithm to select random edges in the graph to add to the matching. With a standard reduction from set cover to hyperedge maximal matching, we give state of the art $r$-approximate static and batch-dynamic parallel set cover algorithms, where $r$ is the maximum frequency of any element, and batch-dynamic updates consist of adding or removing batches of elements.",
+  "categories": [
+    "cs.DS",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-03-12T23:56:53Z",
+  "updated": "2025-10-22T18:29:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 4 figures, 1 table. Presented at SPAA25",
+  "abs_url": "https://arxiv.org/abs/2503.09908v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.09908v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.09908v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:14:48Z",
+  "is_verified": "not_verified_yet"
+}

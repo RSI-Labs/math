@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2508.12536v5",
+  "arxiv_id_base": "2508.12536",
+  "version": 5,
+  "title": "jXBW: A Compressed Index Enabling Structure-Aware JSONL Retrieval for Structured RAG",
+  "authors": [
+    "Yasuo Tabei"
+  ],
+  "abstract": "Providing structured information to large language models (LLMs) has been shown to improve multi-step reasoning and factual accuracy (e.g., StructRAG, ICLR 2025; RAS, ICLR 2026); recent retrieval-augmented generation (RAG) systems reconstruct structure from retrieved text on every query. When the corpus is already structured, as in JSON Lines (JSONL), used for LLM prompts, chemical compounds, and geospatial objects, this per-query rebuilding can be replaced by direct structural retrieval. Its core operation is substructure search: finding all JSON objects in a collection that contain a given query tree. Existing approaches index each object separately, so index space and query time grow with collection size; XML-based engines add conversion overhead and semantic mismatches. We propose jXBW, a compressed index for fast substructure search over JSONL, combining three innovations: (i) a merged tree representation that consolidates repeated structures across objects, (ii) a succinct tree encoding based on the eXtended Burrows-Wheeler Transform (XBW), and (iii) a three-phase substructure search algorithm on this encoding. Together they achieve query-dependent complexity in compressed space: the search avoids a full scan of the collection, and its cost grows with the numbers of candidate matches and results. Experiments on seven real-world datasets, including PubChem (1 million compounds) and OpenStreetMap (6.6 million objects), show that jXBW outperforms the strongest tree-based baseline by 16x on the smallest dataset and by up to 2,800x on the largest, while the XML-based engine Saxon does not complete the 1,000-query workload on PubChem within 24 hours. jXBW brings substructure search over million-object JSONL collections into the sub-millisecond range.",
+  "categories": [
+    "cs.DB",
+    "cs.DS",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2025-08-18T00:14:24Z",
+  "updated": "2026-11-14T06:30:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Full version of a short paper accepted at IEEE BigData 2026",
+  "abs_url": "https://arxiv.org/abs/2508.12536v5",
+  "pdf_url": "https://arxiv.org/pdf/2508.12536v5.pdf",
+  "html_url": "https://arxiv.org/abs/2508.12536v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:18:47Z",
+  "is_verified": "not_verified_yet"
+}

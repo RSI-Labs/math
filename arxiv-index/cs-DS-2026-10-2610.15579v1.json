@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.15579v1",
+  "arxiv_id_base": "2610.15579",
+  "version": 1,
+  "title": "Approximation Algorithms for Dual-Memory Request Scheduling in Disaggregated LLM Inference",
+  "authors": [
+    "Xin Wang",
+    "Hong Shen",
+    "Hui Tian",
+    "Ye Tao"
+  ],
+  "abstract": "Disaggregated LLM inference executes the prefill and decode phases on separate resource pools, reducing interference between the two phases. However, this architecture introduces a coupled scheduling problem because a request that completes prefill retains its prompt KV cache in prefill memory until it is admitted to the decode pool. Prefill and decode admission decisions therefore jointly determine memory occupancy and request completion times. To the best of our knowledge, this problem lacks a formal formulation, and no approximation guarantees are known for request scheduling in disaggregated LLM inference. We formalize this setting as the dual-memory request scheduling (DMRS) problem, whose objective is to minimize the sum of request completion times, and prove that it is strongly NP-hard. We develop two deterministic polynomial-time approximation algorithms. The first applies to instances satisfying $α<1$ and $β<1$ and achieves an approximation ratio of $8+\\frac{4}{1-α}+\\frac{8}{1-β}$, where $α$ and $β$ are the maximum normalized prefill and peak decode memory demands among all requests, respectively. In particular, it yields a $32$-approximation when $α,β\\leq 1/2$. The second algorithm applies to all feasible instances and achieves a uniform $36$-approximation. Finally, evaluations on two H100 GPUs using trace-derived offline workloads show that the proposed algorithms reduce the sum of request completion times relative to multiple vLLM deployment baselines.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-11T12:49:58Z",
+  "updated": "2026-10-11T12:49:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "30 pages, 15 figures",
+  "abs_url": "https://arxiv.org/abs/2610.15579v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.15579v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.15579v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:33:26Z",
+  "is_verified": "not_verified_yet"
+}

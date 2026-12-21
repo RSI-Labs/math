@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.11409v1",
+  "arxiv_id_base": "2611.11409",
+  "version": 1,
+  "title": "Linear Set Reconciliation with $O(d)$ Additive Redundancy",
+  "authors": [
+    "Tianren Liu",
+    "Rui Xu",
+    "Tong Yang",
+    "Kangyang Zhou"
+  ],
+  "abstract": "In set reconciliation, two parties holding sets $A, B \\subseteq [n]$ with $|A \\triangle B| \\le d$ seek to recover their symmetric difference from short $\\mathbb{F}_2$-linear sketches, which is equivalent to recovering a $d$-sparse vector $x = \\mathbf{1}_{A \\triangle B} \\in \\mathbb{F}_2^n$ from its syndrome $Hx \\in \\mathbb{F}_2^m$. While the information-theoretic counting bound requires $L(n,d) := \\log \\sum_{i=0}^d \\binom{n}{i} = d\\log(n/d) + Θ(d)$ bits, existing polynomial-time schemes either use at least $d\\lceil\\log(n+1)\\rceil$ bits (algebraic sketches, leaving an $Ω(d\\log d)$-bit gap) or incur a multiplicative $(1+δ)L(n,d)$ overhead (peeling-based sketches), raising the question of whether $L(n,d) + O(d)$ bits is achievable with fast updates and decoding. We construct a public-coin randomized $\\mathbb{F}_2$-linear sketch of length $L(n,d) + O(d) + λ\\log^{O(1)} n$ that recovers each fixed input of weight at most $d$ with probability at least $1 - 2^{-λ}$, with $\\log^{O(1)} n$ update time and $d\\exp(O((\\log\\log n)^2)) = dn^{o(1)}$ worst-case decoding time. In particular, for $n \\le 2^{\\operatorname{polylog}(d)}$ and $λ\\le d^{1-Ω(1)}$, this achieves $L(n,d) + O(d)$ bits with $\\operatorname{polylog}(d)$ update time and $d^{1+o(1)}$ decoding time. Our construction encodes $d$ permuted rows via randomly scaled Pinsketch syndromes and sketches the resulting bit array column by column. Decoding columns sequentially from prefix predictions cancels recovered rows and exposes undecided rows as decoder-side hints, reducing each column to a hinted sparse recovery problem that we solve via a recursive sketch, HintSketch.",
+  "categories": [
+    "cs.DS",
+    "cs.IT"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-11-08T14:23:57Z",
+  "updated": "2026-11-08T14:23:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2611.11409v1",
+  "pdf_url": "https://arxiv.org/pdf/2611.11409v1.pdf",
+  "html_url": "https://arxiv.org/abs/2611.11409v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:36:11Z",
+  "is_verified": "not_verified_yet"
+}

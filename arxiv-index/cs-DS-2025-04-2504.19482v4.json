@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2504.19482v4",
+  "arxiv_id_base": "2504.19482",
+  "version": 4,
+  "title": "Dynamic r-index: An Updatable Self-Index in LCP-bounded Time",
+  "authors": [
+    "Takaaki Nishimoto",
+    "Yasuo Tabei"
+  ],
+  "abstract": "A self-index is a compressed data structure that supports locate queries -- reporting all positions where a given pattern occurs in a string while maintaining the string in compressed form. While many self-indexes have been proposed, developing dynamically updatable ones supporting string insertions and deletions remains a challenge. The r-index (Gagie et al., JACM'20) is a representative static self-index based on the run-length Burrows-Wheeler transform (RLBWT), designed for highly repetitive strings. We present the dynamic r-index, a dynamic extension of the r-index that achieves updates in LCP-bounded time. The dynamic r-index supports count queries in $O(m \\log r / \\log \\log r)$ time and locate queries in $O(m \\log r / \\log \\log r + \\mathsf{occ} \\log r)$ time, using $O(r)$ words of space, where $m$ is the length of a query with $\\mathsf{occ}$ occurrences and $r$ is the number of runs in the RLBWT. Crucially, update operations are supported in $O((m + L_{\\mathsf{max}}) \\log n)$ time for a substring of length $m$, where $L_{\\mathsf{max}}$ is the maximum LCP value; the average running time is $O((m + L_{\\mathsf{avg}}) \\log n)$, where $L_{\\mathsf{avg}}$ is the average LCP value. This LCP-bounded complexity is particularly advantageous for highly repetitive strings where LCP values are typically small. We experimentally demonstrate the practical efficiency of the dynamic r-index on various highly repetitive datasets.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-04-28T04:54:50Z",
+  "updated": "2025-10-29T06:24:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "I fixed the abstract so that it is now displayed correctly in Chrome",
+  "abs_url": "https://arxiv.org/abs/2504.19482v4",
+  "pdf_url": "https://arxiv.org/pdf/2504.19482v4.pdf",
+  "html_url": "https://arxiv.org/abs/2504.19482v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:16:00Z",
+  "is_verified": "not_verified_yet"
+}

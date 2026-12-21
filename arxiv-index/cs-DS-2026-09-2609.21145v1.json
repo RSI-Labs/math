@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.21145v1",
+  "arxiv_id_base": "2609.21145",
+  "version": 1,
+  "title": "Scaling Forced Alignment to End-User Devices",
+  "authors": [
+    "Lawry Sorenson",
+    "Michael Crandall",
+    "Eric K. Ringger",
+    "Stephen D. Richardson"
+  ],
+  "abstract": "The Viterbi algorithm has been previously used to perform forced alignment of audio to text to mine training data from online resources. However, many existing implementations have quadratic time and space complexity, scaling poorly to long input sequences. We propose two optimizations to address this issue. First, we apply the Hirschberg algorithm to perform the alignment in place using linear memory. Second, we model the alignment between speech and text as a constrained random walk, allowing us to prune the search space with arbitrary confidence while accounting for transcription errors. The Hirschberg optimization reduces memory usage from 140 GB to 5 MB for three-hour inputs while producing identical alignments in one-third the time of torchaudio when both run on a CPU. We achieve an additional 2x speedup with pruning on inputs longer than 20 minutes while preserving alignment accuracy in more than 98% of tested cases.",
+  "categories": [
+    "cs.CL",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-09-17T23:22:28Z",
+  "updated": "2026-09-17T23:22:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.21145v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.21145v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.21145v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:53Z",
+  "is_verified": "not_verified_yet"
+}

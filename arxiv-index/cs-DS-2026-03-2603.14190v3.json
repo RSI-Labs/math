@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.14190v3",
+  "arxiv_id_base": "2603.14190",
+  "version": 3,
+  "title": "Sublime: Sublinear Error & Space for Unbounded Skewed Streams",
+  "authors": [
+    "Navid Eslami",
+    "Ioana O. Bercea",
+    "Rasmus Pagh",
+    "Niv Dayan"
+  ],
+  "abstract": "Modern stream processing systems often need to track the frequency of distinct keys in a data stream in real-time. Since maintaining exact counts can require a prohibitive amount of memory, many applications rely on compact, probabilistic data structures known as frequency estimation sketches to approximate them. However, mainstream frequency estimation sketches fall short in two critical aspects. First, they are memory-inefficient under skewed workloads because they use uniformly-sized counters to count the keys, thus wasting memory on storing the leading zeros of many small counts. Second, their estimation error deteriorates at least linearly with the length of the stream--which may grow indefinitely--because they rely on a fixed number of counters. We present Sublime, a framework that generalizes frequency estimation sketches to address these challenges. To reduce memory footprint under skew, Sublime begins with short counters and dynamically elongates them as they overflow, storing their extensions within the same cache line. It employs efficient bit manipulation routines to quickly locate and access a counter's extensions. To maintain accuracy as the stream grows, Sublime also expands its number of counters at a configurable rate, exposing a new spectrum of accuracy-memory tradeoffs that applications can tune to their needs. We apply Sublime to both Count-Min Sketch and Count Sketch. Through theoretical analysis and empirical evaluation, we show that Sublime significantly improves accuracy and memory over the state of the art while maintaining competitive or superior performance.",
+  "categories": [
+    "cs.DS",
+    "cs.DB",
+    "cs.IT"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-03-15T02:57:17Z",
+  "updated": "2026-04-28T13:16:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages. 16 figures. 3 tables. Accepted to SIGMOD 2026",
+  "abs_url": "https://arxiv.org/abs/2603.14190v3",
+  "pdf_url": "https://arxiv.org/pdf/2603.14190v3.pdf",
+  "html_url": "https://arxiv.org/abs/2603.14190v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:24:23Z",
+  "is_verified": "not_verified_yet"
+}

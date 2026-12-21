@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.13051v1",
+  "arxiv_id_base": "2607.13051",
+  "version": 1,
+  "title": "Precomputing the Future-Offset Average in TriAttention",
+  "authors": [
+    "Amarnath Mukherjee"
+  ],
+  "abstract": "TriAttention is a recent method for shrinking the KV cache of long-reasoning LLMs: it scores each cached key by how much attention it is likely to receive and evicts the lowest-scoring ones. Because a key does not know how far away its future queries will sit, the score is averaged over a ladder of 17 possible future distances. We point out that this average is free: the future distance enters the score only through the position-dependent rotation, so the whole 17-fold average collapses--exactly, by a one-line algebraic identity--into a single per-band weight that is computed once, offline. Scoring a key then costs one evaluation instead of seventeen, with no change to which keys get pruned. The saving is modest and lives entirely in TriAttention's pruning-score computation, not in the attention kernel; we present it as a small, exact complement to their method, and we confirm the identity numerically.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-01T22:24:57Z",
+  "updated": "2026-07-01T22:24:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2607.13051v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.13051v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.13051v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:28:21Z",
+  "is_verified": "not_verified_yet"
+}

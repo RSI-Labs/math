@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2512.21967v1",
+  "arxiv_id_base": "2512.21967",
+  "version": 1,
+  "title": "BLEST: Blazingly Efficient BFS using Tensor Cores",
+  "authors": [
+    "Deniz Elbek",
+    "Kamer Kaya"
+  ],
+  "abstract": "Breadth-First Search (BFS) is a fundamental graph kernel that underpins a wide range of applications. While modern GPUs provide specialised Matrix-Multiply-Accumulate (MMA) units, e.g., Tensor Cores (TC), with extremely high throughput, they target dense operations, making it non-trivial to exploit them for irregular, unstructured graph computations. In particular, fully utilising them for a BFS requires an efficient mapping of the edge operations onto TCs while avoiding redundancy, load imbalance, and synchronisation. We present BLEST, a TC-accelerated framework that reformulates the pull-based BFS pipeline around a bitmap-oriented structure and a carefully engineered execution layout. BLEST introduces Binarised Virtual Slice Sets (BVSS) to enforce warp-level load balancing and to eliminate frontier-oblivious work assignment. To improve both memory efficiency and update locality across diverse graphs, we apply two complementary graph reordering strategies: a compression-oriented ordering for social-like graphs and a bandwidth-reducing ordering for non-social graphs. At the compute level, we develop a batched SpMSpV multiplication pattern that uses the bitwise TC tiles to handle dot products without wasting output entries, thereby reducing the number of required MMA calls. Finally, BLEST combines kernel fusion with a lazy vertex update scheme to reduce host-side synchronisation, mitigate atomic overheads, and improve cache locality. Experiments show that BLEST delivers, on average, $3.58\\times$, $4.64\\times$ and $4.9\\times$ speedup over BerryBees, Gunrock, and GSWITCH, respectively, across a broad set of real-world graphs.",
+  "categories": [
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-12-26T10:30:33Z",
+  "updated": "2025-12-26T10:30:33Z",
+  "doi": "10.1145/3797905.3800531",
+  "journal_ref": "Proceedings of the 40th ACM International Conference on Supercomputing (ICS '26), 2026, pp. 714-726",
+  "comments": "13 pages, 3 figures, 4 tables, 3 algorithms, 46 references",
+  "abs_url": "https://arxiv.org/abs/2512.21967v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.21967v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.21967v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:22:24Z",
+  "is_verified": "not_verified_yet"
+}

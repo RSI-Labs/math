@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.07073v2",
+  "arxiv_id_base": "2608.07073",
+  "version": 2,
+  "title": "Streaming Algorithms for Monotonicity Testing",
+  "authors": [
+    "Amir Azarmehr",
+    "Soheil Behnezhad",
+    "Lily Chung",
+    "Alma Ghafari",
+    "Jane Lange",
+    "Ronitt Rubinfeld"
+  ],
+  "abstract": "Consider a poset - or equivalently an $n$-vertex DAG $G=(V, E)$ - and a boolean function $f: V \\rightarrow \\{0, 1\\}$ on its vertex set. We say $f$ is monotone if $f(u) \\leq f(v)$ for all $(u, v) \\in E$. While there is extensive literature on the query complexity of testing monotonicity, we focus instead on the space complexity and initiate the study of this problem in the streaming setting. Namely, the edges of $G$ arrive in an arbitrary order, and the goal is to estimate distance to monotonicity of a given function $f$ using $\\widetilde{O}(n)$ space. Note that while this space allows receiving and storing $f$, it is much smaller than the input graph $G$ which could have up to $Ω(n^2)$ edges. Our main result is an algorithm that $(1+ε)$-approximates distance to monotonicity in $\\sqrt{n}^{1+o(1)}$ passes. We also prove that this is the best pass-complexity one can hope for, for any $O(1)$-approximation, short of improving the state-of-the-art streaming algorithm for $st$-reachability, which is a very well-studied problem. On the technical side, our algorithm approximates the size of maximum matching in (a subgraph of) the transitive closure of $G$. While the maximum matching problem has received significant attention in the streaming setting, the fact that we are computing it in the transitive closure requires very different ideas. In fact, a main contribution of our work is to connect sublinear time algorithms for estimating the maximum matching size to the streaming setting for the first time. While existing off-the-shelf sublinear time algorithms only result in an $n\\sqrt{n}^{1+o(1)}$ pass algorithm in our setting, we show how to significantly improve upon them by allowing stronger queries (such as vertex and subset queries) that can be implemented just as efficiently as more standard adjacency matrix and list queries for our problem.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-08-07T10:27:07Z",
+  "updated": "2026-09-09T18:07:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "42 pages, 1 figure",
+  "abs_url": "https://arxiv.org/abs/2608.07073v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.07073v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.07073v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:53Z",
+  "is_verified": "not_verified_yet"
+}

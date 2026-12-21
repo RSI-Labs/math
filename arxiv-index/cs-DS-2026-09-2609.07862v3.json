@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2609.07862v3",
+  "arxiv_id_base": "2609.07862",
+  "version": 3,
+  "title": "Parallelizing the Factorial Space: Multi-Core OpenMP Scaling and Scalable SIMD Acceleration of the Steinhaus-Johnson-Trotter Algorithm via Dual-Lane AVX2 Execution",
+  "authors": [
+    "Serge Melnikov"
+  ],
+  "abstract": "This paper presents a high-performance SIMD acceleration framework for the Steinhaus-Johnson-Trotter algorithm, targeted at modern x86-64 architectures using the AVX2 instruction set. By exploiting a novel combinatorial space partitioning combined with single-cycle vector byte shuffling ($\\texttt{\\_mm256\\_shuffle\\_epi8}$), our dual-lane vectorized implementation processes two independent, concurrent permutation streams within a single 256-bit YMM register under a uniform execution mask. Empirical evaluations demonstrate a $3\\times$ throughput increase over an optimized scalar baseline of Knuth's Algorithm P (accelerated by $3\\times$ via isolated sweeping branches) and outperform the recent Ring-Cascade algorithm by Yusheng Hu, completely avoiding store-forwarding stalls during hot loops. To scale this engine across multi-core processors, we extend the framework into a highly concurrent environment via OpenMP using a localized mathematical state decoder and macro-period loop scheduling. The parallel performance is shown to scale strictly and linearly with the number of active physical processor cores ($\\text{Speedup}(M) \\approx M$) due to a lock-free thread-local accumulation pipeline that eliminates false sharing. On a 6-core processor, the multi-threaded engine delivers a $5.25\\times$ throughput gain for $n=14$ ($3.25$ billion CPU cycles) and processes the massive $n=15$ space in just $16.0$ seconds, yielding a $5.25\\times$ speedup over the sequential vector baseline, while Hyper-Threading virtual cores yield zero additional throughput due to physical SIMD port saturation.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-07T18:21:01Z",
+  "updated": "2026-09-21T22:06:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Added extended framework with multi-core parallel execution via OpenMP, introduced dynamic state mapping and thread scalability benchmarks up to n=16. Cross-platform C source repository link updated",
+  "abs_url": "https://arxiv.org/abs/2609.07862v3",
+  "pdf_url": "https://arxiv.org/pdf/2609.07862v3.pdf",
+  "html_url": "https://arxiv.org/abs/2609.07862v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:31:30Z",
+  "is_verified": "not_verified_yet"
+}

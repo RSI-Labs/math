@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2501.00111v1",
+  "arxiv_id_base": "2501.00111",
+  "version": 1,
+  "title": "Binary Jumbled Indexing: Suffix tree histogram",
+  "authors": [
+    "Luís Cunha",
+    "Mário Medina"
+  ],
+  "abstract": "Given a binary string $ω$ over the alphabet $\\{0, 1\\}$, a vector $(a, b)$ is a Parikh vector if and only if a factor of $ω$ contains exactly $a$ occurrences of $0$ and $b$ occurrences of $1$. Answering whether a vector is a Parikh vector of $ω$ is known as the Binary Jumbled Indexing Problem (BJPMP) or the Histogram Indexing Problem. Most solutions to this problem rely on an $O(n)$ word-space index to answer queries in constant time, encoding the Parikh set of $ω$, i.e., all its Parikh vectors. Cunha et al. (Combinatorial Pattern Matching, 2017) introduced an algorithm (JBM2017), which computes the index table in $O(n+ρ^2)$ time, where $ρ$ is the number of runs of identical digits in $ω$, leading to $O(n^2)$ in the worst case. We prove that the average number of runs $ρ$ is $n/4$, confirming the quadratic behavior also in the average-case. We propose a new algorithm, SFTree, which uses a suffix tree to remove duplicate substrings. Although SFTree also has an average-case complexity of $Θ(n^2)$ due to the fundamental reliance on run boundaries, it achieves practical improvements by minimizing memory access overhead through vectorization. The suffix tree further allows distinct substrings to be processed efficiently, reducing the effective cost of memory access. As a result, while both algorithms exhibit similar theoretical growth, SFTree significantly outperforms others in practice. Our analysis highlights both the theoretical and practical benefits of the SFTree approach, with potential extensions to other applications of suffix trees.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2024-12-30T19:16:51Z",
+  "updated": "2024-12-30T19:16:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "An extended abstract of this work was presented in COCOON 2024",
+  "abs_url": "https://arxiv.org/abs/2501.00111v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.00111v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.00111v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:13:08Z",
+  "is_verified": "not_verified_yet"
+}

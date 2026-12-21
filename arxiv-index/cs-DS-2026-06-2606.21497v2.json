@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.21497v2",
+  "arxiv_id_base": "2606.21497",
+  "version": 2,
+  "title": "Breaking Chains with Trees: Model-Parallel Deep Learning with $\\mathcal{O}(\\log N)$ Time Complexity",
+  "authors": [
+    "Neeraj Mohan Sushma",
+    "Aditya Nagarsekar",
+    "Cabrel Teguemne Fokam",
+    "Robin Schiewer",
+    "Amit Kumar Pal",
+    "Anand Subramoney",
+    "David Kappel"
+  ],
+  "abstract": "Modern deep neural networks are trained using error backpropagation, which requires sequential forward and backward computations across network layers. As these networks become deeper, this introduces limitations, since layer-wise updates are strictly interdependent and cannot proceed in parallel. These constraints restrict training procedures to data-parallel schemes, thereby prohibiting model-parallel training. We propose TreeProp, an architecture-agnostic variational learning framework that organizes network layers into a tree-structured hierarchy. During training, TreeProp replaces sequential forward computations and backward gradient propagation with hierarchical computations. This allows intermediate representations and learning signals to be constructed in time complexity of $\\mathcal{O}(\\log N)$ for a network of $N$ layers. To the best of our knowledge, TreeProp is the first learning algorithm for deep neural networks with logarithmic parallel time complexity for both forward computation and backward gradient propagation during training. Furthermore, we show that multiple valid paths through the hierarchy exist, such that TreeProp implicitly learns subnetworks with different effective depths, but without additional training effort. We evaluate TreeProp on vision classification and autoregressive language modeling, matching the performance of conventional end-to-end training for a variety of tasks and outperforming previous contrastive training approaches. We further demonstrate the applicability of TreeProp to recurrent neural networks that otherwise rely on backpropagation through time.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.DS"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-19T14:44:07Z",
+  "updated": "2026-08-14T07:52:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "25 pages, 7 figures, 13 tables",
+  "abs_url": "https://arxiv.org/abs/2606.21497v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.21497v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.21497v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:58Z",
+  "is_verified": "not_verified_yet"
+}

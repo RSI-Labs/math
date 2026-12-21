@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.06349v1",
+  "arxiv_id_base": "2507.06349",
+  "version": 1,
+  "title": "Multi-Queue SSD I/O Modeling & Its Implications for Data Structure Design",
+  "authors": [
+    "Erin Ransom",
+    "Andrew Lim",
+    "Michael Mitzenmacher"
+  ],
+  "abstract": "Understanding the performance profiles of storage devices and how best to utilize them has always been non-trivial due to factors such as seek times, caching, scheduling, concurrent access, flash wear-out, and garbage collection. However, analytical frameworks that provide simplified abstractions of storage performance can still be accurate enough to evaluate external memory algorithms and data structures at the design stage. For example, the Disk Access Machine (DAM) model assumes that a storage device transfers data in fixed-size blocks of size B and that all transfers have unit latency. This abstraction is already sufficient to explain some of the benefits of data structures such as B-trees and Log-Structured Merge trees (LSM trees); however, storage technology advances have significantly reduced current models' accuracy and utility. This paper introduces the Multi-Queue Solid State Drive (MQSSD) model, a new storage abstraction. This model builds upon previous models and aims to more accurately represent the performance characteristics of modern storage hardware. We identify key performance-critical aspects of modern multi-queue solid-state drives on which we base our model and demonstrate these characteristics on actual hardware. We then show how our model can be applied to LSM-tree-based storage engines to optimize them for modern storage hardware. We highlight that leveraging concurrent access is crucial for fully utilizing the high throughput of multi-queue SSDs, enabling designs that may appear counterintuitive under traditional paradigms We then validate these insights through experiments using Facebook's LSM-tree-based key-value store, RocksDB. We conclude that the MQSSD model offers a more accurate abstraction of modern hardware than previous models, allowing for greater insight and optimization.",
+  "categories": [
+    "cs.DS",
+    "cs.AR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-07-08T19:20:30Z",
+  "updated": "2025-07-08T19:20:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.06349v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.06349v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.06349v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:17:34Z",
+  "is_verified": "not_verified_yet"
+}

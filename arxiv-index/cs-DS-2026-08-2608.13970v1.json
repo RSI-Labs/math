@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2608.13970v1",
+  "arxiv_id_base": "2608.13970",
+  "version": 1,
+  "title": "CavityRank: Zero-Extra-Byte Residual Routing for Cuckoo Filters",
+  "authors": [
+    "Yongjie Guan"
+  ],
+  "abstract": "Near capacity, a cuckoo filter may reject an insertion even though a legal placement still exists: the table remains structurally feasible, but a bounded policy fails to find an augmenting path. Random kick-out keeps each step cheap but leaves no persistent direction; breadth-first search recovers direction by expanding a frontier and maintaining table-scaled state. CavityRank exploits a resource already present in four-slot packed buckets. Lookup observes only the fingerprint multiset, so query-equivalent lane orders can encode two comparison bits without widening the 64-bit bucket or changing the two-bucket query. The bits form a four-level ordinal residual rank. Insertion follows a minimum-rank edge and re-encodes each modified bucket from its outgoing edges after relocation, propagating the rank actually realized by the packed word. An exact capacity-four orientation oracle separates structural infeasibility from bounded-search loss. In a paired 4,096-bucket XOR16 ladder, CR2 closes 86.47% of Random CF's oracle gap and CavityRank leaves 1.39% of that original gap. A canonical-tie CR2-versus-CavityRank ablation isolates the second implicit bit, which closes 89.95% and 90.69% of CR2's residual gap; the corresponding closures at 65,536 buckets are 83.95% and 84.27%. A separate packed implementation study at 64 MiB and 97.75% load records 42.53 logical reads per insertion, versus 62.67 for explicit labels and 355.74 for depth-10 BFS, with zero extra bytes per bucket and no table-scaled workspace. CavityRank therefore occupies a practical design point between unguided eviction and frontier search.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-08-14T05:31:51Z",
+  "updated": "2026-08-14T05:31:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 7 figures, 2 tables; Code: https://github.com/CodeBoy2006/cavityrank",
+  "abs_url": "https://arxiv.org/abs/2608.13970v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.13970v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.13970v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:30:18Z",
+  "is_verified": "not_verified_yet"
+}

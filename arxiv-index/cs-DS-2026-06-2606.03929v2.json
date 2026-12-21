@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.03929v2",
+  "arxiv_id_base": "2606.03929",
+  "version": 2,
+  "title": "Revisiting $O(n \\log \\log n)$ chaining for anchored edit distance",
+  "authors": [
+    "Nicola Rizzo",
+    "Ragnar Groot Koerkamp"
+  ],
+  "abstract": "Colinear chaining is a classical heuristic for sequence alignment: it enables scalable genome comparison and is a main component of many state-of-the-art read mappers based on seed-chain-extend. The earliest $O(n \\log \\log n)$ and $O(n \\log n)$ time algorithms by Eppstein et al. (J. ACM, 1992) chained $n$ fragments between two sequences $T$ and $Q$ while minimizing a gap cost based on the diagonal distance $Δ_{\\text{diag}}$ between consecutive fragments. They also forbid fragment overlaps, which are essential in current chaining formulations: in long-read mapping, overlaps improve sensitivity and avoid restrictions on the fragment class considered. Jain, Gibney, and Thankachan (J. Comput. Biol. 2022) recently combined a $Δ_{\\text{diag}} = |Δ_T -Δ_Q|$ overlap cost with the classic $L_\\infty = \\max(Δ_T , Δ_Q)$ gap cost that takes the maximum between the horizontal and vertical gap between the fragments and they proved that chaining under this cost model is equivalent to the anchored edit distance. We improve the existing $O(n \\log^3 n)$-time algorithm for anchored edit distance to $O(n \\log \\log n)$ time in $O(n)$ space, by combining the gap-cost computation of Chao and Miller (Algorithmica, 1995) with the overlap-cost computation of Baker and Giancarlo (ESA, 1998). By developing llchain, a simpler $O(n \\log n)$-time implementation of our method, we show how chaining algorithms that might have been recently overlooked by the bioinformatics community scale competitively to millions of fragments and large genomes. On average, llchain is $10\\times$ faster than other methods on instances with $3\\,000\\,000$ anchors, and over $2.3\\times$ faster on MEMs between HiFi reads and a reference human genome.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-06-02T17:18:53Z",
+  "updated": "2026-08-27T09:36:05Z",
+  "doi": "10.4230/LIPIcs.WABI.2026.13",
+  "journal_ref": null,
+  "comments": "20 pages; 5 figures; updated to match WABI 2026 published version apart from rotated table",
+  "abs_url": "https://arxiv.org/abs/2606.03929v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.03929v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.03929v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:27:09Z",
+  "is_verified": "not_verified_yet"
+}

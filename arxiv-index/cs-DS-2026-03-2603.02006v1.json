@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2603.02006v1",
+  "arxiv_id_base": "2603.02006",
+  "version": 1,
+  "title": "Kruskal-EDS: Edge Dynamic Stratification",
+  "authors": [
+    "Yves Mercadier"
+  ],
+  "abstract": "We introduce \\textbf{Kruskal-EDS} (\\emph{Edge Dynamic Stratification}), a distribution-adaptive variant of Kruskal's minimum spanning tree (MST) algorithm that replaces the mandatory $Θ(m\\log m)$ global sort with a three-phase procedure inspired by Birkhoff's ergodic theorem. In Phase 1, a sample of $\\sqrt{m}$ edges estimates the weight distribution in $Θ(\\sqrt{m}\\log m)$ time. In Phase 2, all $m$ edges are assigned to $k$ strata in $Θ(m\\log k)$ time via binary search on quantile boundaries -- no global sort. In Phase 3, strata are sorted and processed in order; execution halts as soon as $n{-}1$ MST edges are accepted. We prove an effective complexity of $Θ(m + p\\cdot(m/k)\\log(m/k))$, where $p \\leq k$ is the number of strata actually processed. On sparse graphs or heavy-tailed weight distributions, $p \\ll k$ and the algorithm achieves near-$Θ(m)$ behaviour. We further derive the optimal strata count $k^* = \\lceil\\sqrt{m/\\ln(m+1)}\\,\\rceil$, balancing partition overhead against intra-stratum sort cost. An extensive benchmark on 14 graph families demonstrates correctness on 12 test cases and practical speedups reaching $\\mathbf{10\\times}$ in wall-clock time and $\\mathbf{33\\times}$ in sort operations over standard Kruskal. A 3-dimensional TikZ visualisation of the complexity landscape illustrates the algorithm's adaptive behaviour as a function of graph density and weight distribution skewness.",
+  "categories": [
+    "cs.DS"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-03-02T15:55:12Z",
+  "updated": "2026-03-02T15:55:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.02006v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.02006v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.02006v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:24:23Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.27042v2",
+  "arxiv_id_base": "2607.27042",
+  "version": 2,
+  "title": "GPTQ-2D: Cubic-Time Two-Sided Adaptive Rounding",
+  "authors": [
+    "Jiale Chen",
+    "Torsten Hoefler",
+    "Dan Alistarh"
+  ],
+  "abstract": "Adaptive rounding methods such as GPTQ quantize the weights of a large language model (LLM) one at a time, propagating each rounding error to the weights not yet rounded. YAQA lowers the KL divergence from the original model with two-sided adaptive rounding under a Kronecker-factored Hessian, but its error feedback takes quartic work in the size of a square layer. We present GPTQ-2D, which provably computes the same rounding with cubic work, while still rounding the entries of each anti-diagonal in parallel. Its GPU implementation uses two levels of blocking to improve hardware utilization. We also extend the algorithm to Hessians with any number of Kronecker factors. In our experiments, GPTQ-2D is as accurate as YAQA and cuts the time to quantize Llama-3.1-70B-Instruct on a single NVIDIA RTX A6000 GPU from 8.6 days to 1.6 hours. Source code is available at https://github.com/IST-DASLab/GPTQ-2D.",
+  "categories": [
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-07-29T15:34:00Z",
+  "updated": "2026-11-05T16:44:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.27042v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.27042v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.27042v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T21:29:29Z",
+  "is_verified": "not_verified_yet"
+}
