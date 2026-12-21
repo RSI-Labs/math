@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2610.31419v1",
+  "arxiv_id_base": "2610.31419",
+  "version": 1,
+  "title": "A hybrid finite-volume scheme with learned rational reconstructions and exact nonlocal fluxes for the space-fractional Burgers equation",
+  "authors": [
+    "Zeyuan Song",
+    "Zheyu Jiang"
+  ],
+  "abstract": "On coarse grids, fronts of fractional conservation laws can be narrower than one cell, while the flux through each face depends on the whole domain. For the forced space-fractional Burgers equation, we write the finite-volume defect exactly, with the Riesz flux acting as a nonlocal interface flux. Our proposed closure, NRC, is decoder-only, since the encoder is the exact cell-average projection and a small network only maps cell averages to a sub-cell reconstruction. The decoder adds rational atoms with learned complex poles to a trigonometric histopolant, preserves every cell average, and has closed-form advective and Riesz fluxes. We prove that the scheme conserves mass for every value of the weights and that the learned sub-grid flux has a dipole tail. On 64 cells, NRC reaches a median test error of 0.0308% over three seeds, against 0.431% for WENO5-Z and 0.153% for a black-box flux correction. Ablations show that the exact global operator, the projection and the sub-grid Riesz flux carry most of this gain, and most sub-cell fronts carry a deep learned pole within a quarter cell. NRC keeps its advantage over WENO5-Z under shifts of the order and the forcing and, when trained on several diffusivities, under the tested diffusivity shifts by factors from 0.6 to 2.5 in the median over seeds. From 32 to 128 cells, NRC stays an order of magnitude more accurate than WENO5-Z on the same grid. This gain lies in accuracy per degree of freedom and in an interpretable closure.",
+  "categories": [
+    "math.AP"
+  ],
+  "primary_category": "math.AP",
+  "published": "2026-10-22T15:20:07Z",
+  "updated": "2026-10-22T15:20:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "98 pages",
+  "abs_url": "https://arxiv.org/abs/2610.31419v1",
+  "pdf_url": "https://arxiv.org/pdf/2610.31419v1.pdf",
+  "html_url": "https://arxiv.org/abs/2610.31419v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T04:14:49Z",
+  "is_verified": "not_verified_yet"
+}

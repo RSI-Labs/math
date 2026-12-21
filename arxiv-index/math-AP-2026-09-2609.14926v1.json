@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.14926v1",
+  "arxiv_id_base": "2609.14926",
+  "version": 1,
+  "title": "Linearized PINN with pretrained nonlinear layers",
+  "authors": [
+    "Wenhao Chen",
+    "Alexandre M. Tartakovsky"
+  ],
+  "abstract": "We propose a linearized Physics-Informed Neural Network (lPINN), a reduced-order neural basis method for forward and inverse differential equations. In an offline stage, lPINN learns operator-compatible continuous neural basis functions from an ensemble of numerical solutions. The basis functions are differentiable through automatic differentiation and are pretrained using solution data together with either derivative information or physics residuals. For each new problem instance, the basis functions are frozen and the solution is obtained by minimizing the governing-equation residual together with applicable initial, boundary, regularization, and observational terms. Unlike surrogate and operator-learning methods, the training data define the trial space offline, while the instance-specific solution is computed online by enforcing the governing physics. Relative to vanilla PINNs, lPINN pretrains the nonlinear hidden-layer representation offline and performs online inference only in the final linear layer. We evaluate lPINN on forward and inverse problems for the advection-diffusion equation, Burgers' equation, and the nonlinear pendulum equation. Compared with vanilla PINNs, lPINN achieves lower solution and parameter errors while reducing online inference times by approximately one to more than three orders of magnitude, with the largest gains generally observed for limited residual or measurement data. Cross-resolution experiments show that the learned continuous representation can be evaluated on finer meshes without retraining and with nearly unchanged accuracy.",
+  "categories": [
+    "math.AP",
+    "cs.LG"
+  ],
+  "primary_category": "math.AP",
+  "published": "2026-09-14T02:18:00Z",
+  "updated": "2026-09-14T02:18:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.14926v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.14926v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.14926v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T04:07:28Z",
+  "is_verified": "not_verified_yet"
+}

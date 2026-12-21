@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.01218v1",
+  "arxiv_id_base": "2609.01218",
+  "version": 1,
+  "title": "Projection-based low-rank assembly in IgA",
+  "authors": [
+    "Tom-Christian Riemer",
+    "Martin Stoll"
+  ],
+  "abstract": "Isogeometric Analysis (IgA) uses the same spline functions to represent the computational domain and to approximate the solution. This allows exact geometry descriptions, but the resulting mass and stiffness matrices are expensive to assemble and to store, especially in three dimensions. We present a projection-based low-rank approach for assembling the mass and stiffness tensors of orientation-preserving tensor-product B-spline geometries. For the mass tensor, we exploit the polynomial structure of the determinant of the Jacobian of the geometry map and represent it in reduced spline product spaces by univariate coefficient transfer operators; with exact quadrature and without truncation, the resulting low-rank tensor is an exact reformulation of the standard Galerkin mass tensor. For the stiffness tensor, we split the rational weight function into a polynomial numerator, again represented in reduced spline product spaces, and the reciprocal determinant, which is in general not a spline function and is therefore approximated by an $L^2$-projection onto a tensor-product spline space. Both constructions are carried out entirely in the tensor-train (TT) format, with the projection system solved by the alternating minimal energy (AMEn) method, so that full high-order coefficient tensors are never formed and the multidimensional integrals reduce to univariate integrals and contracted products. The method is implemented in MATLAB using GeoPDEs and the TT-Toolbox. Numerical experiments show that it is competitive with full assembly and with the interpolation-based low-rank method, and that it applies in two situations in which interpolation is problematic: a singular interpolation system and nearly singular geometries. The construction is restricted to orientation-preserving tensor-product B-spline geometries and does not cover NURBS.",
+  "categories": [
+    "math.NA",
+    "math.AP"
+  ],
+  "primary_category": "math.NA",
+  "published": "2026-09-01T13:22:02Z",
+  "updated": "2026-09-01T13:22:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.01218v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.01218v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.01218v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T04:05:02Z",
+  "is_verified": "not_verified_yet"
+}

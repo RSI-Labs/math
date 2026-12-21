@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.13600v1",
+  "arxiv_id_base": "2612.13600",
+  "version": 1,
+  "title": "An Efficient FFT--Woodbury Shifted Interface Method for Robin Interfaces on Unfitted Cartesian Grids",
+  "authors": [
+    "Cheng-Hau Yang",
+    "Mark C. Messner",
+    "Tianchen Hu"
+  ],
+  "abstract": "Voxel-based fast Fourier transform (FFT) methods enable efficient simulations of complex microstructures on structured grids, but conventional formulations cannot readily accommodate discontinuous interface jumps requiring independent one-sided traces. We address this limitation through an FFT-accelerated finite-volume Shifted Interface Method (FFT-Woodbury SIM) for scalar conduction problems on unfitted Cartesian grids. To preserve second-order local flux accuracy under interface shifting, a two-stage, one-sided quadratic patch recovery reconstructs independent field traces and true-normal fluxes at the physical interface, combines them into a weighted shared Robin flux, and transfers the resulting one-sided fluxes to Cartesian surrogate facets through a flux-constrained fit. This couples the two grains through a consistent weighted Robin relation without boundary-fitted meshing or variational gap integrals. The nodal finite-volume discretization yields a structured Cartesian Laplacian plus a correction supported only on interface-adjacent rows. A fast discrete sine transform inverts the base operator, while GMRES solves the resulting reduced capacitance system, whose size scales with interface-adjacent rather than bulk unknowns. In manufactured-solution tests on oblique bicrystals, Voronoi networks with triple junctions, and 3D interfaces, the volume-normalized nodal $L^2$ error decreases at approximately second order under grid refinement. A 15-grain polycrystal further demonstrates applicability to complex microstructures, validated against an independent interface-fitted finite element method (IFM) reference using continuous linear grainwise basis functions. Across all 2D and 3D benchmarks considered, FFT-Woodbury SIM achieves smaller errors or reference-relative discrepancies at lower serial assembly-plus-solve cost than the tested IFM discretizations.",
+  "categories": [
+    "math.NA",
+    "cs.CE",
+    "math.AP"
+  ],
+  "primary_category": "math.NA",
+  "published": "2026-12-08T17:58:07Z",
+  "updated": "2026-12-08T17:58:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.13600v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.13600v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.13600v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T04:24:22Z",
+  "is_verified": "not_verified_yet"
+}

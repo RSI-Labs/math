@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2607.07538v2",
+  "arxiv_id_base": "2607.07538",
+  "version": 2,
+  "title": "Avoiding unsafe sets when training with Langevin Dynamics",
+  "authors": [
+    "Adam M. Oberman"
+  ],
+  "abstract": "Training a model with noisy gradient descent can be idealized as overdamped Langevin dynamics, and a natural safety question is to bound the probability $ν_t(\\mathcal{A}_H) = \\mathbb{P}(Q_t \\in \\mathcal{A}_H)$ that the trajectory lies in a designated failure region $\\mathcal{A}_H$. We study this for a smooth, strongly convex loss in $d$ dimensions, with $\\mathcal{A}_H$ separated from the minimizer by an energy gap. At the end of training, the equilibrium mass $π(\\mathcal{A}_H)$ is exponentially small in $d$, with a complementary energy-barrier rate when the noise is small. Along the trajectory, a shape-free bound $ν_t(\\mathcal{A}_H) \\le π(\\mathcal{A}_H)(1 + \\sqrt{χ_0^2/π(\\mathcal{A}_H)}\\,e^{-mt})$ shows the in-set probability relaxes to (twice) the static value after a burn-in of order $d$, using only the global spectral gap $m$. A worked Ornstein-Uhlenbeck example shows this burn-in is necessary: an angular slice of the equilibrium shell can transiently swell by a factor exponential in $d$, though its equilibrium mass is tiny. To rule this out we introduce a local relaxation rate, defined through the spectral measure of the region's centered indicator rather than a Dirichlet-form Rayleigh quotient. For geometrically isolated regions this rate exceeds the global one, shrinking the burn-in, and with a maximum-principle ceiling it caps the trajectory probability uniformly in time. Strong convexity sets how fast training relaxes, but the shape of the unsafe set decides whether the trajectory bulges through it on the way to equilibrium.",
+  "categories": [
+    "cs.LG",
+    "math.AP",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-07-08T15:36:45Z",
+  "updated": "2026-07-15T17:21:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v2: expanded and revised; 21 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2607.07538v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.07538v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.07538v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T03:58:32Z",
+  "is_verified": "not_verified_yet"
+}

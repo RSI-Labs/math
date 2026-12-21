@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.05458v1",
+  "arxiv_id_base": "2609.05458",
+  "version": 1,
+  "title": "Assessing Nonlinear Elimination Preconditioning for Trust-Region Phase-Field Fracture",
+  "authors": [
+    "Tianchen Hu"
+  ],
+  "abstract": "Each quasi-static load step of phase-field fracture is a bound-constrained minimization of a nonconvex, coupled displacement-damage energy under an irreversibility bound on the damage. Monolithic Newton stalls once the nonlinearity localizes at the advancing crack front, and staggered (alternate-minimization) schemes converge slowly there. We present an on-demand nonlinear-elimination preconditioned trust-region Newton method: an energy Steihaug-Toint trust region, a primal-dual active set for irreversibility, and a bound-constrained field-split sweep that eliminates an algebraically-identified \"hard set\" spanning both fields before each step. The elimination is applied on demand -- triggered by the coupled Newton's own stalling and otherwise skipped -- so the method reduces to monolithic Newton at no surcharge where the step is already healthy. We find the robustness to come from the energy trust region: with that globalization fixed, monolithic Newton already completes every loading history without cutbacks, where residual-merit Newton death-spirals, alternate minimization stalls, and the full-field sweep loses robustness. Against that well-globalized baseline, the on-demand elimination cuts outer nonlinear iterations by 19-25% (brittle) and 17% (ductile), with always-on elimination reaching 26-28% and about $39\\%$ at the ductile nucleation step. Measured machine-independently, as a full-mesh-equivalent assembly-work proxy rather than wall-clock, it is competitive with -- not faster than -- monolithic Newton (within about 10%), whereas an always-on sweep adds up to 30%. Nonlinear elimination is thus an iteration-reduction mechanism whose overhead the on-demand gate bounds, with no demonstrated total-work advantage over well-globalized monolithic Newton.",
+  "categories": [
+    "cs.CE",
+    "math.AP",
+    "math.NA"
+  ],
+  "primary_category": "cs.CE",
+  "published": "2026-08-09T19:17:00Z",
+  "updated": "2026-08-09T19:17:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.05458v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.05458v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.05458v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T04:02:21Z",
+  "is_verified": "not_verified_yet"
+}
