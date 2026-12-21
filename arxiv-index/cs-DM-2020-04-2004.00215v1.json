@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2004.00215v1",
+  "arxiv_id_base": "2004.00215",
+  "version": 1,
+  "title": "Streaming Temporal Graphs: Subgraph Matching",
+  "authors": [
+    "Eric L. Goodman",
+    "Dirk Grunwald"
+  ],
+  "abstract": "We investigate solutions to subgraph matching within a temporal stream of data. We present a high-level language for describing temporal subgraphs of interest, the Streaming Analytics Language (SAL). SAL programs are translated into C++ code that is run in parallel on a cluster. We call this implementation of SAL the Streaming Analytics Machine (SAM). SAL programs are succinct, requiring about 20 times fewer lines of code than using the SAM library directly, or writing an implementation using Apache Flink. To benchmark SAM we calculate finding temporal triangles within streaming netflow data. Also, we compare SAM to an implementation written for Flink. We find that SAM is able to scale to 128 nodes or 2560 cores, while Apache Flink has max throughput with 32 nodes and degrades thereafter. Apache Flink has an advantage when triangles are rare, with max aggregate throughput for Flink at 32 nodes greater than the max achievable rate of SAM. In our experiments, when triangle occurrence was faster than five per second per node, SAM performed better. Both frameworks may miss results due to latencies in network communication. SAM consistently reported an average of 93.7% of expected results while Flink decreases from 83.7% to 52.1% as we increase to the maximum size of the cluster. Overall, SAM can obtain rates of 91.8 billion netflows per day.",
+  "categories": [
+    "cs.PL",
+    "cs.DC",
+    "cs.DM"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2020-04-01T03:42:00Z",
+  "updated": "2020-04-01T03:42:00Z",
+  "doi": "10.1109/BigData47090.2019.9006429",
+  "journal_ref": "Big Data 2019, pp. 4977-4986",
+  "comments": "Big Data 2019",
+  "abs_url": "https://arxiv.org/abs/2004.00215v1",
+  "pdf_url": "https://arxiv.org/pdf/2004.00215v1.pdf",
+  "html_url": "https://arxiv.org/abs/2004.00215v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-14T16:41:08Z",
+  "is_verified": "not_verified_yet"
+}

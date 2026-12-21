@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "1609.07450v4",
+  "arxiv_id_base": "1609.07450",
+  "version": 4,
+  "title": "Pseudo-topological local search and an assignment relaxation for long simple paths in large digraphs",
+  "authors": [
+    "Miguel Raggi"
+  ],
+  "abstract": "We seek a heavy simple path in a digraph with arbitrary arc weights. It is NP-hard; on acyclic digraphs one dynamic programming sweep solves it. Our central idea makes that sweep a local search: keep the vertices in a pseudo-topological order (backward arcs only inside strongly connected components) and move the unused vertices of one component into a gap of the path, in depth-first reverse post-order; one sweep then evaluates exponentially many detours. Without gap openings, paths lose 62.6%, 65.1% and 19.8% of their weight on geometric, grid and Go graphs. The second works from above: letting every vertex pick a successor, itself or the end gives an assignment problem whose optimum bounds every simple path; patching its cycles gives near-optimal paths on sparse directed graphs. Our default solver, Auto, combines both, adds rotation-extension and Lin-Kernighan moves, and runs CP-SAT or more local searches on spare threads. On 55 benchmark graphs it ends 2.2% below the best known values on average after 60 s, against 3.9% for the relaxation plus local search and 44.2% for CP-SAT. Across budgets of 1-600 s, held-out and 106 random graphs, no other method we tried (including LKH-3 and integer programming) is significantly ahead of it by more than 1% on any graph. On 12 graphs with up to 27 million arcs it trails a single-thread method on 4, by at most 1.2% except on one Go graph (47%). We also give new bounds for open Go game graphs, mostly the first.",
+  "categories": [
+    "cs.DM",
+    "cs.DS"
+  ],
+  "primary_category": "cs.DM",
+  "published": "2016-09-23T18:02:36Z",
+  "updated": "2026-12-13T00:02:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "33 pages, 7 figures, 9 tables, plus a 26-page supplement (ancillary file). v4 is a substantial rewrite with new code and new experiments: an assignment relaxation with patching, a default solver combining it with the pseudo-topological local search, and benchmarks on 55 graphs plus held-out, random, large and Go game graphs. Code: https://github.com/mraggi/LongestSimplePath",
+  "abs_url": "https://arxiv.org/abs/1609.07450v4",
+  "pdf_url": "https://arxiv.org/pdf/1609.07450v4.pdf",
+  "html_url": "https://arxiv.org/abs/1609.07450v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-19T08:53:12Z",
+  "is_verified": "not_verified_yet"
+}

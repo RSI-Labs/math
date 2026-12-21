@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.01397v2",
+  "arxiv_id_base": "2511.01397",
+  "version": 2,
+  "title": "A parallel pull labelling algorithm for the resource constrained shortest path problem",
+  "authors": [
+    "Bjørn Petersen",
+    "Simon Spoorendonk"
+  ],
+  "abstract": "The Resource Constrained Shortest Path Problem (RCSPP) is a fundamental combinatorial optimisation problem in which the goal is to find a least-cost path in a directed graph subject to one or more resource constraints. Pull labelling, where a vertex gathers labels from its predecessors rather than pushing them to its successors, is a classical idea; we turn it into a parallel algorithm whose immutable, contention-free bucket storage is designed to scale on modern multi-core hardware. Its central component is an acyclic dependency bucket graph that orders the creation of labels so that buckets can be processed concurrently, without conflicting accesses, and stored as immutable objects. On top of this we introduce i) a highly parallelisable approach at the label-bucket level, ii) an extension to bi-directional search with a dynamic midpoint that emerges from the bucket processing order, and iii) a vectorised dominance criterion that uses vector instructions to speed-up the label comparison with another level of parallelisation. Compared to a baseline version of the algorithm the optimisations result in a speed-up of about 18 times on a set of hard instances and up to 274 times on the instance with the largest speed-up. Against an open implementation of the state-of-the-art bucket graph labelling algorithm, run on the same hardware and instances with each solver in its best parallel configuration, the pull algorithm is 1.9 to 2.4 times faster. The proposed algorithm demonstrates significant computational improvements that may enhance the efficiency of column generation frameworks incorporating resource constrained shortest path sub-problems, potentially enabling the efficient solution of larger-scale instances in routing, scheduling, supply chain and transportation network optimisation applications.",
+  "categories": [
+    "math.OC",
+    "cs.DM"
+  ],
+  "primary_category": "math.OC",
+  "published": "2025-11-03T09:47:29Z",
+  "updated": "2026-07-05T18:49:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2511.01397v2",
+  "pdf_url": "https://arxiv.org/pdf/2511.01397v2.pdf",
+  "html_url": "https://arxiv.org/abs/2511.01397v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-14T21:53:42Z",
+  "is_verified": "not_verified_yet"
+}
