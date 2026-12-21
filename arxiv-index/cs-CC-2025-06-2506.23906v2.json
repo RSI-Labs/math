@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.23906v2",
+  "arxiv_id_base": "2506.23906",
+  "version": 2,
+  "title": "Segmented Operations using Matrix Multiplications",
+  "authors": [
+    "Aleksandros Sobczyk",
+    "Giuseppe Sorrentino",
+    "Anastasios Zouzias"
+  ],
+  "abstract": "Specialized computational units that perform small matrix multiplications as primitive operations are typically present in modern AI accelerators. However, these Matrix Multiplication Units (MMUs) are often underutilized for many fundamental deep learning operations besides dense matrix multiplications. Coincidentally, the lack of a rigorous theoretical model of computation for such architectures obstructs algorithmic design. In this work, we propose MMV-RAM, a computational model which judiciously extends the Vector-RAM model with an additional MMU. We provide a detailed theoretical analysis and carefully balance the computational power between the matrix and vector units, guided by the circuit complexity lower bound that parity is not in AC{[0]}. Given MMV-RAM, we proceed to algorithm design, starting with two fundamental parallel operations: segmented scan and sum. By expressing them as compositions of elementary parallel primitives (e.g., seg. sum reduces to: scan, compress, and vector differentiation), we can exploit MMUs to perform speculative blocked computations, ultimately leading to provable theoretical speed-ups against vector-only approaches. These results extend to other ubiquitous AI kernels, including dense matrix product, and sparse matrix-vector product. As a case study, we implemented the proposed algorithms on the Ascend 910B AI accelerator, which contains matrix and vector cores. We evaluate these implementations on synthetic and real-world datasets from various applications, including Large Language Models.",
+  "categories": [
+    "cs.DS",
+    "cs.CC",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2025-06-30T14:36:44Z",
+  "updated": "2025-09-24T15:52:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.23906v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.23906v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.23906v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:40:37Z",
+  "is_verified": "not_verified_yet"
+}

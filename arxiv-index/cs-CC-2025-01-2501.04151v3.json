@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.04151v3",
+  "arxiv_id_base": "2501.04151",
+  "version": 3,
+  "title": "Efficient LP warmstarting for linear modifications of the constraint matrix",
+  "authors": [
+    "Guillaume Derval",
+    "Bardhyl Miftari",
+    "Damien Ernst",
+    "Quentin Louveaux"
+  ],
+  "abstract": "We consider the problem of computing the optimal solution and objective value of a linear program whose constraint matrix changes linearly with a parameter, for a predefined set of values of this parameter. Based on the information given by a precomputed basis, we present three efficient LP warm-starting algorithms, based on the eigenvalue decomposition, the Schur decomposition and the Hessenberg decomposition, to evaluate the optimal solution and optimal objective value of these problems. The three algorithms have an overall complexity of $O(pm^2+pmn)$ where $m$ (resp. $n$) is the number of constraints (resp. variables) of the original problem and $p$ the number of parameter values after an initial preprocessing step. We also provide theorems related to the optimality conditions to verify when a basis is still optimal. When the perturbation of the basis matrix has a low rank $ρ$, as is often the case in practice, we then reduce all the computations to a $ρ\\timesρ$ matrix built with $ρ$ solves with the factorization of the basis maintained by the simplex solver; with it, we compute, in each direction, an interval on which the basis is guaranteed to remain optimal, together with a bound on the objective. In practice, these intervals are close to the exact ones, and they remain useful for degenerate bases. We also propose a matrix-free method based on shifted Krylov subspaces. Numerical experiments on 398 instances built from real models, with up to 349,120 constraints, assess the accuracy, the cost and the range of applicability of all the methods. On the interval on which a basis remains optimal, once this interval is known, the low-rank and Krylov methods compute the optimal objective value 117 to 304 times faster than a warm start of the solver, in median.",
+  "categories": [
+    "math.OC",
+    "cs.CC"
+  ],
+  "primary_category": "math.OC",
+  "published": "2025-01-07T21:37:41Z",
+  "updated": "2026-11-12T22:12:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.04151v3",
+  "pdf_url": "https://arxiv.org/pdf/2501.04151v3.pdf",
+  "html_url": "https://arxiv.org/abs/2501.04151v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:38:57Z",
+  "is_verified": "not_verified_yet"
+}

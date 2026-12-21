@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.14840v1",
+  "arxiv_id_base": "2505.14840",
+  "version": 1,
+  "title": "Subquadratic Algorithms and Hardness for Attention with Any Temperature",
+  "authors": [
+    "Shreya Gupta",
+    "Boyang Huang",
+    "Barna Saha",
+    "Yinzhan Xu",
+    "Christopher Ye"
+  ],
+  "abstract": "Despite the popularity of the Transformer architecture, the standard algorithm for computing Attention suffers from quadratic time complexity in context length $n$. Alman and Song [NeurIPS 2023] showed that when the head dimension $d = Θ(\\log n)$, subquadratic Attention is possible if and only if the inputs have small entries bounded by $B = o(\\sqrt{\\log n})$ in absolute values, under the Strong Exponential Time Hypothesis ($\\mathsf{SETH}$). Equivalently, subquadratic Attention is possible if and only if the softmax is applied with high temperature for $d=Θ(\\log n)$. Running times of these algorithms depend exponentially on $B$ and thus they do not lead to even a polynomial-time algorithm outside the specific range of $B$. This naturally leads to the question: when can Attention be computed efficiently without strong assumptions on temperature? Are there fast attention algorithms that scale polylogarithmically with entry size $B$? In this work, we resolve this question and characterize when fast Attention for arbitrary temperatures is possible. First, for all constant $d = O(1)$, we give the first subquadratic $\\tilde{O}(n^{2 - 1/d} \\cdot \\mathrm{polylog}(B))$ time algorithm for Attention with large $B$. Our result holds even for matrices with large head dimension if they have low rank. In this regime, we also give a similar running time for Attention gradient computation, and therefore for the full LLM training process. Furthermore, we show that any substantial improvement on our algorithm is unlikely. In particular, we show that even when $d = 2^{Θ(\\log^* n)}$, Attention requires $n^{2 - o(1)}$ time under $\\mathsf{SETH}$. Finally, in the regime where $d = \\mathrm{poly}(n)$, we show that the standard algorithm is optimal under popular fine-grained complexity assumptions.",
+  "categories": [
+    "cs.LG",
+    "cs.CC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-05-20T19:12:43Z",
+  "updated": "2025-05-20T19:12:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "34 pages, 2 figures, abstract shortened to meet arXiv requirements",
+  "abs_url": "https://arxiv.org/abs/2505.14840v1",
+  "pdf_url": "https://arxiv.org/pdf/2505.14840v1.pdf",
+  "html_url": "https://arxiv.org/abs/2505.14840v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:40:12Z",
+  "is_verified": "not_verified_yet"
+}

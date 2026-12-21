@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.02336v1",
+  "arxiv_id_base": "2612.02336",
+  "version": 1,
+  "title": "When do stateful traversals fuse?",
+  "authors": [
+    "Lihui Dong",
+    "Zhuo Li"
+  ],
+  "abstract": "Gibbons and Oliveira proved that two monadic traversals fuse, \\(\\mapM f\\kc\\mapM g=\\mapM(f\\kc g)\\), when the monad is commutative. The state monad is not commutative, so for stages that share a state the equation has to be checked pipeline by pipeline. We ask how hard this check is. Each stage is a total function given by a table over a finite state set and finite element types, and the two programs must return the same list and the same final state. An unsafe pipeline of \\(r\\) stages over \\(m\\) states has a counterexample of length at most \\(2m^r-1\\), a breadth-first search finds a shortest one, and for every fixed \\(r\\geq2\\) safety at a given initial state is \\(\\NL\\)-complete. If every element type is a singleton, safety is \\(\\coNP\\)-complete, also for pipelines described by straight-line grammars. For binary elements there is a fixed library of stages over a fixed state set for which safety is \\(\\PSPACE\\)-complete, and \\(\\EXPSPACE\\)-complete for pipelines described by grammars; the lower bounds come from the word problem of an automaton group. Two stages over two states generate pipelines with \\(2t+1\\) stages whose shortest counterexamples have length exactly \\(2^t\\). One of these stages commutes with itself but does not fuse with itself, a counterexample of minimal size to the conjecture of Gibbons and Oliveira that commuting Kleisli arrows fuse; over two states and two letters the conjecture fails for 156 of the 256 stages. Three idempotent stages over four states fuse in pairs but not together, and no three stages over three states with singleton elements behave this way. Bounded testing, commutation and pairwise checks therefore cannot validate the fusion of stateful traversals, whereas an exact check is tractable for a fixed number of stages.",
+  "categories": [
+    "cs.PL",
+    "cs.CC",
+    "cs.FL",
+    "cs.LO"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-12-01T18:03:20Z",
+  "updated": "2026-12-01T18:03:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2612.02336v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.02336v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.02336v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T17:57:33Z",
+  "is_verified": "not_verified_yet"
+}

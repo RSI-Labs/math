@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2612.11089v1",
+  "arxiv_id_base": "2612.11089",
+  "version": 1,
+  "title": "declarativeNetRequest is Turing-complete",
+  "authors": [
+    "Chan Shue Long"
+  ],
+  "abstract": "Chrome Extensions Manifest V3 replaces the JavaScript-based webRequest blocking API with declarativeNetRequest (DNR), a static JSON rule engine evaluated natively by the browser without executing extension code per request. Pattern matching is restricted to Google's RE2 regular expression engine, which runs in linear time and forbids backreferences and lookarounds. We prove that DNR's redirect mechanism is nevertheless Turing-complete under idealized unbounded-redirect semantics, with zero JavaScript, zero service workers, and zero backend servers. Any deterministic single-tape Turing machine with transition function δcompiles directly into 2|δ|+1 static DNR rules with 1:1 step count and linear tape encoding. Furthermore, by simulating Cook's Cyclic Tag Systems, we exhibit a fixed universal ruleset requiring only two static JSON rules in the abstract model (plus one optional display rule in real browsers, for three rules in practice), bypassing Manifest V3's cap of 1,000 static regexFilter rules altogether. In real Chromium browsers, where kMaxRedirects = 20 aborts chains of pure HTTP redirects, we combine zero-JS DNR with a non-computing, state-carrying data:text/html HTML meta-refresh trampoline and B-step redirect batching to achieve unbounded step counts. We verify all constructions end-to-end in Microsoft Edge 158 (Chromium 158), including full step-by-step Chrome DevTools Protocol (CDP) trace verification for the universal machine.",
+  "categories": [
+    "cs.PL",
+    "cs.CC"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2026-12-07T13:47:25Z",
+  "updated": "2026-12-07T13:47:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "5 pages, 1 figure, 1 table. Compilers, test harness, and Lean 4 mechanization available at https://github.com/KatsuragiCSL/dnr-is-turing-complete",
+  "abs_url": "https://arxiv.org/abs/2612.11089v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.11089v1.pdf",
+  "html_url": "https://arxiv.org/abs/2612.11089v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T18:02:36Z",
+  "is_verified": "not_verified_yet"
+}

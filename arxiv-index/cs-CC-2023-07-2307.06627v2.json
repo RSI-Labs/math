@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.06627v2",
+  "arxiv_id_base": "2307.06627",
+  "version": 2,
+  "title": "Fast and Practical Quantum-Inspired Classical Algorithms for Solving Linear Systems",
+  "authors": [
+    "Qian Zuo",
+    "Tongyang Li"
+  ],
+  "abstract": "We propose fast and practical quantum-inspired classical algorithms for solving linear systems. Specifically, given sampling and query access to a matrix $A\\in\\mathbb{R}^{m\\times n}$ and a vector $b\\in\\mathbb{R}^m$, we propose classical algorithms that produce a data structure for the solution $x\\in\\mathbb{R}^{n}$ of the linear system $Ax=b$ with the ability to sample and query its entries. The resulting $x$ satisfies $\\|x-A^{+}b\\|\\leqε\\|A^{+}b\\|$, where $\\|\\cdot\\|$ is the spectral norm and $A^+$ is the Moore-Penrose inverse of $A$. Our algorithm has time complexity $\\widetilde{O}(κ_F^4/κε^2)$ in the general case, where $κ_{F} =\\|A\\|_F\\|A^+\\|$ and $κ=\\|A\\|\\|A^+\\|$ are condition numbers. Compared to the prior state-of-the-art result [Shao and Montanaro, arXiv:2103.10309v2], our algorithm achieves a polynomial speedup in condition numbers. When $A$ is $s$-sparse, our algorithm has complexity $\\widetilde{O}(s κ\\log(1/ε))$, matching the quantum lower bound for solving linear systems in $κ$ and $1/ε$ up to poly-logarithmic factors [Harrow and Kothari]. When $A$ is $s$-sparse and symmetric positive-definite, our algorithm has complexity $\\widetilde{O}(s\\sqrtκ\\log(1/ε))$. Technically, our main contribution is the application of the heavy ball momentum method to quantum-inspired classical algorithms for solving linear systems, where we propose two new methods with speedups: quantum-inspired Kaczmarz method with momentum and quantum-inspired coordinate descent method with momentum. Their analysis exploits careful decomposition of the momentum transition matrix and the application of novel spectral norm concentration bounds for independent random matrices. Finally, we also conduct numerical experiments for our algorithms on both synthetic and real-world datasets, and the experimental results support our theoretical claims.",
+  "categories": [
+    "cs.DS",
+    "cs.CC",
+    "math.NA",
+    "quant-ph"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2023-07-13T08:46:19Z",
+  "updated": "2023-11-30T12:33:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Theorem 3 and Theorem 5 are incorrect, and more efforts are needed to fix existing issues",
+  "abs_url": "https://arxiv.org/abs/2307.06627v2",
+  "pdf_url": "https://arxiv.org/pdf/2307.06627v2.pdf",
+  "html_url": "https://arxiv.org/abs/2307.06627v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:32:27Z",
+  "is_verified": "not_verified_yet"
+}

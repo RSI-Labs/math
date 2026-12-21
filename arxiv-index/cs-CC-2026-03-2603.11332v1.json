@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.11332v1",
+  "arxiv_id_base": "2603.11332",
+  "version": 1,
+  "title": "On the Computational Hardness of Transformers",
+  "authors": [
+    "Barna Saha",
+    "Yinzhan Xu",
+    "Christopher Ye",
+    "Hantao Yu"
+  ],
+  "abstract": "The transformer has revolutionized modern AI across language, vision, and beyond. It consists of $L$ layers, each running $H$ attention heads in parallel and feeding the combined output to the subsequent layer. In attention, the input consists of $N$ tokens, each a vector of dimension $m$. The attention mechanism involves multiplying three $N \\times m$ matrices, applying softmax to an intermediate product. Several recent works have advanced our understanding of the complexity of attention. Known algorithms for transformers compute each attention head independently. This raises a fundamental question that has recurred throughout TCS under the guise of ``direct sum'' problems: can multiple instances of the same problem be solved more efficiently than solving each instance separately? Many answers to this question, both positive and negative, have arisen in fields spanning communication complexity and algorithm design. Thus, we ask whether transformers can be computed more efficiently than $LH$ independent evaluations of attention. In this paper, we resolve this question in the negative, and give the first non-trivial computational lower bounds for multi-head multi-layer transformers. In the small embedding regime ($m = N^{o(1)}$), computing $LH$ attention heads separately takes $LHN^{2 + o(1)}$ time. We establish that this is essentially optimal under SETH. In the large embedding regime ($m = N$), one can compute $LH$ attention heads separately using $LHN^{ω+ o(1)}$ arithmetic operations (plus exponents), where $ω$ is the matrix multiplication exponent. We establish that this is optimal, by showing that $LHN^{ω- o(1)}$ arithmetic operations are necessary when $ω> 2$. Our lower bound in the large embedding regime relies on a novel application of the Baur-Strassen theorem, a powerful algorithmic tool underpinning the famous backpropagation algorithm.",
+  "categories": [
+    "cs.CC",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CC",
+  "published": "2026-03-11T21:48:43Z",
+  "updated": "2026-03-11T21:48:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "46 pages, 2 figures. Abstract shortened to meet arXiv requirements",
+  "abs_url": "https://arxiv.org/abs/2603.11332v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.11332v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.11332v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:44:01Z",
+  "is_verified": "not_verified_yet"
+}

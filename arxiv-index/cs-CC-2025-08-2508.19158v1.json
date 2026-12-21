@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.19158v1",
+  "arxiv_id_base": "2508.19158",
+  "version": 1,
+  "title": "Pointer Chasing with Unlimited Interaction",
+  "authors": [
+    "Orr Fischer",
+    "Rotem Oshman",
+    "Adi Rosen",
+    "Tal Roth"
+  ],
+  "abstract": "Pointer-chasing is a central problem in two-party communication complexity: given input size $n$ and a parameter $k$, the two players Alice and Bob are given functions $N_A, N_B: [n] \\rightarrow [n]$, respectively, and their goal is to compute the value of $p_k$, where $p_0 = 1$, $p_1 = N_A(p_0)$, $p_2 = N_B(p_1) = N_B(N_A(p_0))$, $p_3 = N_A(p_2) = N_A(N_B(N_A(p_0)))$ and so on, applying $N_A$ in even steps and $N_B$ in odd steps, for a total of $k$ steps. It is trivial to solve the problem using $k$ communication rounds, with Alice speaking first, by simply ``chasing the function'' for $k$ steps. Many works have studied the communication complexity of pointer chasing, although the focus has always been on protocols with $k-1$ communication rounds, or with $k$ rounds where Bob (the ``wrong player'') speaks first. Many works have studied this setting giving sometimes tight or near-tight results. In this paper we study the communication complexity of the pointer chasing problem when the interaction between the two players is unlimited, i.e., without any restriction on the number of rounds. Perhaps surprisingly, this question was not studied before, to the best of our knowledge. Our main result is that the trivial $k$-round protocol is nearly tight (even) when the number of rounds is not restricted: we give a lower bound of $Ω(k \\log (n/k))$ on the randomized communication complexity of the pointer chasing problem with unlimited interaction, and a somewhat stronger lower bound of $Ω(k \\log \\log{k})$ for protocols with zero error. When combined with prior work, our results also give a nearly-tight bound on the communication complexity of protocols using at most $k-1$ rounds, across all regimes of $k$; for $k > \\sqrt{n}$ there was previously a significant gap between the upper and lower bound.",
+  "categories": [
+    "cs.CC"
+  ],
+  "primary_category": "cs.CC",
+  "published": "2025-08-26T16:09:00Z",
+  "updated": "2025-08-26T16:09:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "SIROCCO 2025",
+  "abs_url": "https://arxiv.org/abs/2508.19158v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.19158v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.19158v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:41:26Z",
+  "is_verified": "not_verified_yet"
+}

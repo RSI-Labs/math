@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2609.38101v1",
+  "arxiv_id_base": "2609.38101",
+  "version": 1,
+  "title": "Solving Linear Systems in $\\widetilde{O}(mn \\log \\fracκε)$ Bit Operations",
+  "authors": [
+    "Jonathan A. Kelner"
+  ],
+  "abstract": "We give a deterministic algorithm that solves a nonsingular linear system $Ax=b$, where $A\\in\\mathbb{R}^{n\\times n}$ has $m$ nonzero entries and condition number $κ$, to any relative residual tolerance $0<ε\\le1/2$ using $\\widetilde{O(}mn\\log(κ/ε))$ bit operations for inputs with logarithmically many bits per entry. For sparse, polynomially conditioned systems with $m=\\widetilde{O}(n)$, this gives an $\\widetilde{O}(n^2)$ algorithm for any inverse-polynomial accuracy, improving on the algorithm of Peng and Vempala, as sharpened by Nie, whose running time in this regime is approximately $O(n^{2.2707})$ with the best current matrix multiplication exponent, and largely closing a gap between the idealized performance of the conjugate gradient method in exact arithmetic and the running time achievable with finite-precision computation that has persisted for over 70 years. The algorithm is surprisingly simple. For integer inputs, we apply Dixon's lifting algorithm to the perturbed system $(A+I/R)x=b$ for a suitable integer $R$. After scaling, the matrix of this system is $RA+I\\equiv I\\pmod R$, so its modular inverse is trivial, and each lifting step needs only a sparse matrix-vector product with $A$ on $O(\\log R)$-bit numbers. Fast rational reconstruction then recovers the exact solution of the perturbed system, which is an $ε$-accurate solution of the original one. Normalization and rounding extend the result to fixed-point and floating-point inputs, with floating-point outputs represented using short integer significands and a common encoded exponent. A computable certificate removes the need for prior knowledge of $κ$.",
+  "categories": [
+    "cs.DS",
+    "cs.CC",
+    "math.NA"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-09-29T17:44:47Z",
+  "updated": "2026-09-29T17:44:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2609.38101v1",
+  "pdf_url": "https://arxiv.org/pdf/2609.38101v1.pdf",
+  "html_url": "https://arxiv.org/abs/2609.38101v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-13T10:46:05Z",
+  "is_verified": "not_verified_yet"
+}

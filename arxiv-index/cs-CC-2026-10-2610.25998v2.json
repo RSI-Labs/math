@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.25998v2",
+  "arxiv_id_base": "2610.25998",
+  "version": 2,
+  "title": "Internalizing Chain-of-thought into Looped Transformers",
+  "authors": [
+    "Kehang Zhou",
+    "Pinyan Lu"
+  ],
+  "abstract": "Chain-of-thought (CoT) enables constant-bit-size transformers to perform general-purpose computation (Li and Wang, 2025a), but each step of the computation is emitted as a generated token. Looped transformers can instead perform several steps per token by repeatedly applying a shared block to the current token's hidden state. We construct a family of constant-bit-size looped transformers that internalizes CoT into latent iterations without dummy tokens, with the loop count $L$ interpolating between explicit CoT ($L=1$) and latent thought. For any time-$t$, space-$s$ Turing machine and any fixed integer $k\\ge1$ with $s^{1/k}=Ω(L)$, the transformer simulates the machine with an $O(s/L)$ context window and $O(ts^{1/k}/L)$ generated tokens; $L=1$ recovers the known unlooped bounds. Because each loop iteration attends only to its own cache of $O(s/L)$ positions, looping reduces the Bit-FLOPs (FLOPs multiplied by precision in bits) of cached generation by a factor of $L$. At $L=Θ(s^{1/k})$, this gives $O(ts)$ Bit-FLOPs, matching the bound for a constant-bit-size dense-attention transformer that simulates a Turing machine with $O(t)$ CoT tokens and an $O(s)$ window. The construction also holds with softmax attention at constant bit-size under the finite-precision kernel specified in this paper.",
+  "categories": [
+    "cs.CC",
+    "cs.DS",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CC",
+  "published": "2026-10-19T08:22:11Z",
+  "updated": "2026-12-08T05:08:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 1 figure",
+  "abs_url": "https://arxiv.org/abs/2610.25998v2",
+  "pdf_url": "https://arxiv.org/pdf/2610.25998v2.pdf",
+  "html_url": "https://arxiv.org/abs/2610.25998v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T17:37:18Z",
+  "is_verified": "not_verified_yet"
+}

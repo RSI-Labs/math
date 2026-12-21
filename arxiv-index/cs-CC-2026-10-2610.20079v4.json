@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.20079v4",
+  "arxiv_id_base": "2610.20079",
+  "version": 4,
+  "title": "Undirected Multiple-Unicast Network Coding and Faster External-Memory Integer Sorting",
+  "authors": [
+    "Baochun Li",
+    "Zongpeng Li",
+    "Sirui Liu"
+  ],
+  "abstract": "In undirected multiple-unicast networks, where independent messages are sent between specified source-destination pairs, network coding allows intermediate nodes to combine messages, whereas fractional routing splits and forwards individual messages along paths without mixing them. Proposed in 2004 by Li and Li and independently by Harvey, Kleinberg, and Lehman, the multiple-unicast conjecture---long a central open problem in network coding with deep connections to computational complexity---asserts that network coding and fractional routing have the same achievable rate region. We construct a counterexample refuting this conjecture and use it to reduce block transfers in external-memory data rearrangement, thereby accelerating external-memory integer sorting and answering in the affirmative the longstanding question of Aggarwal and Vitter (1988) on whether integer operations can beat the comparison-sorting input/output (I/O) bound. Specifically, we give a deterministic sorting algorithm: for $N$ integers of $Θ(\\log N)$ bits, a memory holding $M$ integers, and block transfers of $B$ integers, where $2B\\le M\\le N$, the number of block transfers is $$O\\!\\left(\\frac{N}{B}\\left[1+\\frac{\\log N}{(\\log(M/B))^{1-\\varepsilon}(\\log M)^\\varepsilon}\\right]\\right),$$ where $\\varepsilon=1.5\\times10^{-5}$ is an absolute constant. This bound asymptotically improves on the classical $Θ\\!\\left(\\frac{N}{B}\\left[1+\\frac{\\log(N/M)}{\\log(M/B)}\\right]\\right)$ comparison-sorting bound in certain parameter regimes. Under the external-memory model specified in this paper, we have formally verified the algorithm's correctness and I/O complexity bound in Lean 4. Our reduction is independent of the address-field interchange construction. Using the one from recent work on multitape integer multiplication gives the bound for every fixed $0<\\varepsilon<1/2$, with an $\\varepsilon$-dependent constant.",
+  "categories": [
+    "cs.DS",
+    "cs.CC",
+    "cs.IT"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2026-10-14T12:18:06Z",
+  "updated": "2026-11-25T09:56:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "45 pages, 4 figures, 1 table. New in v4: Appendix E extends the sorting bound to every fixed $0<\\varepsilon<1/2$. Lean 4 code: https://github.com/rtyu-1/coded-sorting-lean",
+  "abs_url": "https://arxiv.org/abs/2610.20079v4",
+  "pdf_url": "https://arxiv.org/pdf/2610.20079v4.pdf",
+  "html_url": "https://arxiv.org/abs/2610.20079v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T17:32:26Z",
+  "is_verified": "not_verified_yet"
+}

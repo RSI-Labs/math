@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2108.09337v2",
+  "arxiv_id_base": "2108.09337",
+  "version": 2,
+  "title": "On the Parallel I/O Optimality of Linear Algebra Kernels: Near-Optimal Matrix Factorizations",
+  "authors": [
+    "Grzegorz Kwasniewski",
+    "Marko Kabić",
+    "Tal Ben-Nun",
+    "Alexandros Nikolaos Ziogas",
+    "Jens Eirik Saethre",
+    "André Gaillard",
+    "Timo Schneider",
+    "Maciej Besta",
+    "Anton Kozhevnikov",
+    "Joost VandeVondele",
+    "Torsten Hoefler"
+  ],
+  "abstract": "Matrix factorizations are among the most important building blocks of scientific computing. State-of-the-art libraries, however, are not communication-optimal, underutilizing current parallel architectures. We present novel algorithms for Cholesky and LU factorizations that utilize an asymptotically communication-optimal 2.5D decomposition. We first establish a theoretical framework for deriving parallel I/O lower bounds for linear algebra kernels, and then utilize its insights to derive Cholesky and LU schedules, both communicating N^3/(P*sqrt(M)) elements per processor, where M is the local memory size. The empirical results match our theoretical analysis: our implementations communicate significantly less than Intel MKL, SLATE, and the asymptotically communication-optimal CANDMC and CAPITAL libraries. Our code outperforms these state-of-the-art libraries in almost all tested scenarios, with matrix sizes ranging from 2,048 to 262,144 on up to 512 CPU nodes of the Piz Daint supercomputer, decreasing the time-to-solution by up to three times. Our code is ScaLAPACK-compatible and available as an open-source library.",
+  "categories": [
+    "cs.DC",
+    "cs.CC",
+    "cs.PF"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2021-08-20T19:24:34Z",
+  "updated": "2023-04-25T10:58:53Z",
+  "doi": "10.1145/3458817.3476167",
+  "journal_ref": "Published at Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis, November, 2021(SC'21)",
+  "comments": "15 pages (including references), 11 figures. arXiv admin note: substantial text overlap with arXiv:2010.05975",
+  "abs_url": "https://arxiv.org/abs/2108.09337v2",
+  "pdf_url": "https://arxiv.org/pdf/2108.09337v2.pdf",
+  "html_url": "https://arxiv.org/abs/2108.09337v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:25:16Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1808.03978v2",
+  "arxiv_id_base": "1808.03978",
+  "version": 2,
+  "title": "Local Decodability of the Burrows-Wheeler Transform",
+  "authors": [
+    "Sandip Sinha",
+    "Omri Weinstein"
+  ],
+  "abstract": "The Burrows-Wheeler Transform (BWT) is among the most influential discoveries in text compression and DNA storage. It is a reversible preprocessing step that rearranges an $n$-letter string into runs of identical characters (by exploiting context regularities), resulting in highly compressible strings, and is the basis of the \\texttt{bzip} compression program. Alas, the decoding process of BWT is inherently sequential and requires $Ω(n)$ time even to retrieve a \\emph{single} character. We study the succinct data structure problem of locally decoding short substrings of a given text under its \\emph{compressed} BWT, i.e., with small additive redundancy $r$ over the \\emph{Move-To-Front} (\\texttt{bzip}) compression. The celebrated BWT-based FM-index (FOCS '00), as well as other related literature, yield a trade-off of $r=\\tilde{O}(n/\\sqrt{t})$ bits, when a single character is to be decoded in $O(t)$ time. We give a near-quadratic improvement $r=\\tilde{O}(n\\lg(t)/t)$. As a by-product, we obtain an \\emph{exponential} (in $t$) improvement on the redundancy of the FM-index for counting pattern-matches on compressed text. In the interesting regime where the text compresses to $n^{1-o(1)}$ bits, these results provide an $\\exp(t)$ \\emph{overall} space reduction. For the local decoding problem of BWT, we also prove an $Ω(n/t^2)$ cell-probe lower bound for \"symmetric\" data structures. We achieve our main result by designing a compressed partial-sums (Rank) data structure over BWT. The key component is a \\emph{locally-decodable} Move-to-Front (MTF) code: with only $O(1)$ extra bits per block of length $n^{Ω(1)}$, the decoding time of a single character can be decreased from $Ω(n)$ to $O(\\lg n)$. This result is of independent interest in algorithmic information theory.",
+  "categories": [
+    "cs.DS",
+    "cs.CC",
+    "cs.IR"
+  ],
+  "primary_category": "cs.DS",
+  "published": "2018-08-12T18:16:59Z",
+  "updated": "2018-12-05T06:09:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The following two technical typos were fixed: (1) On page 2, following Theorem 1, the decoding time of a contiguous substring of size $\\ell$ was corrected from $O(t + \\ell)$ to $O(t + \\ell \\cdot \\lg t)$. (2) In the statement of Theorem 2, the query time to count occurrences of patterns of length $\\ell$ was corrected to $O(t \\ell)$, independent of the number of occurrences",
+  "abs_url": "https://arxiv.org/abs/1808.03978v2",
+  "pdf_url": "https://arxiv.org/pdf/1808.03978v2.pdf",
+  "html_url": "https://arxiv.org/abs/1808.03978v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:15:11Z",
+  "is_verified": "not_verified_yet"
+}

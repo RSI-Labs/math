@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.03156v2",
+  "arxiv_id_base": "2611.03156",
+  "version": 2,
+  "title": "Dissecting Geometric Constraints in Grokking: Interaction-Dependent Acceleration in Modular Arithmetic",
+  "authors": [
+    "Zachary A. Hampton",
+    "Wasiq Khan",
+    "Bilal Khan"
+  ],
+  "abstract": "In one-layer transformers trained on modular addition without weight decay or Fourier initialization, 19 of 20 runs exceeded 95% held-out accuracy when we projected the residual stream onto the unit sphere and normalized the readout rows. Across the six other settings without decay, 0 of 60 runs crossed. The 2^4 factorial varied projection, readout normalization, logit scale, and weight decay. With weight decay, unprojected models took 9-35 times as long on average in the three matched comparisons where both models crossed. Across five train/test partitions, the full Sphere+Fourier configuration crossed in all 25 one-layer runs at 768 +/- 243 epochs, compared with 4 of 25 baseline runs within 50,000 epochs. The baseline used numerically corrected cross-entropy. Sphere+Fourier retained the original loss. Bounding logits alone did not explain the speedup. With normalized readout rows at scale 10 and no decay, final normalization alone imposed the same logit bound as full projection but yielded 0 of 20 crossings versus 20 of 20. In a post hoc test, we kept the normalized final hidden vector and readout, omitted Fourier features, and multiplied both embedding tables by 1/16 at initialization. All ten runs crossed at a median of 600 epochs. At two layers, all 25 Sphere+Fourier runs crossed, but five ended below threshold despite perfect training accuracy. At 10, 11, 12, and 16 layers, no Sphere+Fourier run crossed.",
+  "categories": [
+    "cs.LG",
+    "cs.CC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-11-02T14:03:05Z",
+  "updated": "2026-12-17T05:16:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 6 figures. v2 adds 825 runs, including 410 reruns with numerically corrected cross-entropy. One-layer baseline crossings across partitions fall from 8/25 to 4/25. New tests separate the roles of embedding scale and final normalization",
+  "abs_url": "https://arxiv.org/abs/2611.03156v2",
+  "pdf_url": "https://arxiv.org/pdf/2611.03156v2.pdf",
+  "html_url": "https://arxiv.org/abs/2611.03156v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-18T17:42:21Z",
+  "is_verified": "not_verified_yet"
+}

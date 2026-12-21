@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.20867v1",
+  "arxiv_id_base": "2405.20867",
+  "version": 1,
+  "title": "Automatic Channel Pruning for Multi-Head Attention",
+  "authors": [
+    "Eunho Lee",
+    "Youngbae Hwang"
+  ],
+  "abstract": "Despite the strong performance of Transformers, their quadratic computation complexity presents challenges in applying them to vision tasks. Automatic pruning is one of effective methods for reducing computation complexity without heuristic approaches. However, directly applying it to multi-head attention is not straightforward due to channel misalignment. In this paper, we propose an automatic channel pruning method to take into account the multi-head attention mechanism. First, we incorporate channel similarity-based weights into the pruning indicator to preserve more informative channels in each head. Then, we adjust pruning indicator to enforce removal of channels in equal proportions across all heads, preventing the channel misalignment. We also add a reweight module to compensate for information loss resulting from channel removal, and an effective initialization step for pruning indicator based on difference of attention between original structure and each channel. Our proposed method can be used to not only original attention, but also linear attention, which is more efficient as linear complexity with respect to the number of tokens. On ImageNet-1K, applying our pruning method to the FLattenTransformer, which includes both attention mechanisms, shows outperformed accuracy for several MACs compared with previous state-of-the-art efficient models and pruned methods. Code will be available soon.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CC"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2024-05-31T14:47:20Z",
+  "updated": "2024-05-31T14:47:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2405.20867v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.20867v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.20867v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-11T08:36:04Z",
+  "is_verified": "not_verified_yet"
+}
