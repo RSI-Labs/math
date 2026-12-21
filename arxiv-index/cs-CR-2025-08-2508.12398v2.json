@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.12398v2",
+  "arxiv_id_base": "2508.12398",
+  "version": 2,
+  "title": "Where to Start Alignment? Diffusion Large Language Model May Demand a Distinct Position",
+  "authors": [
+    "Zhixin Xie",
+    "Xurui Song",
+    "Jun Luo"
+  ],
+  "abstract": "Diffusion Large Language Models (dLLMs) have recently emerged as a competitive non-autoregressive paradigm due to their unique training and inference approach. However, there is currently a lack of safety study on this novel architecture. In this paper, we present the first analysis of dLLMs' safety performance and propose a novel safety alignment method tailored to their unique generation characteristics. Specifically, we identify a critical asymmetry between the defender and attacker in terms of security. For the defender, we reveal that the middle tokens of the response, rather than the initial ones, are more critical to the overall safety of dLLM outputs; this seems to suggest that aligning middle tokens can be more beneficial to the defender. The attacker, on the contrary, may have limited power to manipulate middle tokens, as we find dLLMs have a strong tendency towards a sequential generation order in practice, forcing the attack to meet this distribution and diverting it from influencing the critical middle tokens. Building on this asymmetry, we introduce Middle-tOken Safety Alignment (MOSA), a novel method that directly aligns the model's middle generation with safe refusals exploiting reinforcement learning. We implement MOSA and compare its security performance against eight attack methods on two benchmarks. We also test the utility of MOSA-aligned dLLM on coding, math, and general reasoning. The results strongly prove the superiority of MOSA.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-17T15:19:57Z",
+  "updated": "2025-11-26T06:44:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted for oral presentation at AAAI 2026",
+  "abs_url": "https://arxiv.org/abs/2508.12398v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.12398v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.12398v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:59Z",
+  "is_verified": "not_verified_yet"
+}

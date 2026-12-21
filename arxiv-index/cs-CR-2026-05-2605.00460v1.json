@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.00460v1",
+  "arxiv_id_base": "2605.00460",
+  "version": 1,
+  "title": "CleanBase: Detecting Malicious Documents in RAG Knowledge Databases",
+  "authors": [
+    "Weifei Jin",
+    "Xilong Wang",
+    "Wei Zou",
+    "Jinyuan Jia",
+    "Neil Gong"
+  ],
+  "abstract": "Retrieval-augmented generation (RAG) is vulnerable to prompt injection attacks, in which an adversary inserts malicious documents containing carefully crafted injected prompts into the knowledge database. When a user issues a question targeted by the attack, the RAG system may retrieve these malicious documents, whose injected prompts mislead it into generating attacker-specified answers, thereby compromising the integrity of the RAG system. In this work, we propose CleanBase, a method to detect malicious documents within a knowledge database. Our key insight is that malicious documents crafted for the same attack-targeted questions often exhibit high semantic similarity, as attackers deliberately make them consistent to improve attack success rates. Accordingly, CleanBase constructs a similarity graph over the knowledge database, where each node represents a document and an edge connects two nodes if their semantic similarity--computed using an embedding model--exceeds a statistically determined threshold. Due to their inherent similarity, malicious documents tend to form cliques within this graph. CleanBase detects such cliques and flags the corresponding documents as malicious. We theoretically derive upper bounds on CleanBase's false positive and false negative rates and empirically validate its effectiveness. Experimental results across multiple datasets and prompt injection attacks demonstrate that CleanBase accurately detects malicious documents and effectively safeguards RAG systems. Our source code is available at https://github.com/WeifeiJin/CleanBase.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-01T06:51:58Z",
+  "updated": "2026-05-01T06:51:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.00460v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.00460v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.00460v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:58Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.20352v1",
+  "arxiv_id_base": "2608.20352",
+  "version": 1,
+  "title": "Ghost Echoes: Semantic Erasure Failure in Retrieval-Backed Applications",
+  "authors": [
+    "Allan Mukkuzhi",
+    "Noella Uwayisenga",
+    "Yeabsira Bizualem",
+    "Jacob Kammerzell",
+    "Chandranil Chakraborttii"
+  ],
+  "abstract": "Although vector databases correctly implement API-visible deletion, this does not guarantee complete semantic erasure for retrieval-backed applications. We present Ghost Echoes, a black-box attack framework showing that deleted records can leave measurable residual influence on downstream retrieval contexts. Our primary finding is the RAG retrieval-context drift effect where even when a target record is correctly excluded from query results, its prior presence perturbs the semantic centroid and textual composition of the Top-K evidence base. We approximate the unobservable never-inserted counterfactual using a same-cluster non-target deletion control that preserves local neighborhood structure while isolating target-specific effects from generic local drift. Evaluation on ChromaDB confirms target deletion produces a median retrieval-centroid drift of 0.1522, exceeding the same-cluster baseline in 53/54 paired comparisons (p < 0.001), and the signal remains detectable with 61.1% accuracy at a query budget of q = 5. We verify API-visible deletion correctness across evaluated backends and observe the same qualitative drift ordering in matched FAISS replication. Under the evaluated settings, tested operational mitigations such as full index rebuilds fail to eliminate the measured drift. These results establish a measurable 'verification gap' between interface-level deletion compliance and true semantic erasure, and motivate erasure primitives that act not only on stored identifiers, but also on the retrieval topology of the system.",
+  "categories": [
+    "cs.DB",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-06-16T20:57:07Z",
+  "updated": "2026-06-16T20:57:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 4 figures, 2 tables. Preprint. Under submission at the SHIELD Workshop (ECML PKDD 2026)",
+  "abs_url": "https://arxiv.org/abs/2608.20352v1",
+  "pdf_url": "https://arxiv.org/pdf/2608.20352v1.pdf",
+  "html_url": "https://arxiv.org/abs/2608.20352v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

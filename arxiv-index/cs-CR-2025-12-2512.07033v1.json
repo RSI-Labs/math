@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.07033v1",
+  "arxiv_id_base": "2512.07033",
+  "version": 1,
+  "title": "Managed TLS Under Migration: Authentication Authority Across CDN and Hosting Transitions",
+  "authors": [
+    "Daniyal Ganiuly",
+    "Nurzhau Bolatbek",
+    "Assel Smaiyl"
+  ],
+  "abstract": "Managed TLS has become a common approach for deploying HTTPS, with platforms generating and storing private keys and automating certificate issuance on behalf of domain operators. This model simplifies operational management but shifts control of authentication material from the domain owner to the platform. The implications of this shift during provider transitions remain insufficiently examined. This study investigates how managed TLS platforms behave when a domain is moved away from the platform that originally issued and stored its certificate. A controlled measurement environment was used to monitor multiple platforms after migration. Each platform was observed for the full remaining lifetime of the certificate that had been active during delegation. The measurements show that platforms continue to serve the same certificate until it expires, even after DNS resolvers direct traffic toward new infrastructure. No platform revoked, replaced, or retired the certificate, and no new certificate was issued after delegation ended. Direct connections to the previous platform continued to complete TLS handshakes with the stale certificate, which confirms that authentication capability persisted independently of DNS state. These findings indicate that authentication authority remains with the previous platform for the entire lifetime of certificates issued during the delegation period. The gap between DNS control and control of authentication material introduces a window in which multiple environments can authenticate the same domain. As managed TLS adoption grows, clearer mechanisms for key retirement and certificate invalidation are needed to ensure that the authentication authority follows operational authority during transitions.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-07T22:52:52Z",
+  "updated": "2025-12-07T22:52:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.07033v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.07033v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.07033v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:57Z",
+  "is_verified": "not_verified_yet"
+}

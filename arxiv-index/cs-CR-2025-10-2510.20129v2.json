@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.20129v2",
+  "arxiv_id_base": "2510.20129",
+  "version": 2,
+  "title": "SAID: Safety-Aware Intent Defense via Prefix Probing for Large Language Models",
+  "authors": [
+    "Yulong Chen",
+    "Qi Zhang",
+    "Jiawen Zhang",
+    "Yadong Liu",
+    "Mu Li",
+    "Jie Wen",
+    "Yong Xu"
+  ],
+  "abstract": "Large Language Models (LLMs) remain vulnerable to jailbreak attacks, where adversarially crafted prompts induce policy-violating responses despite safety alignment. Existing defenses typically improve safety through external filtering, auxiliary guardrails, or decoding-time control. However, these interventions often reduce practical deployability because they may require additional model access, introduce extra inference cost, or affect benign-task utility. In this paper, we propose Safety-Aware Intent Defense (SAID), a training-free jailbreak defense framework based on intent-level safety probing. SAID first distills potentially obfuscated user inputs into concise core intents using the target model itself. It then applies a validated safety prefix to probe each distilled intent and elicit the model's safety-aware response. Finally, a conservative aggregation rule rejects the original request if any distilled intent is identified as unsafe. This design enables black-box-compatible defense without updating model parameters or modifying the decoding process. Experiments on four open-source LLMs under six representative jailbreak attacks show that SAID achieves state-of-the-art defense performance in reducing harmful responses while maintaining competitive utility on benign tasks. Further analyses on prefix variants, hierarchical distillation, and inference efficiency demonstrate that SAID provides a practical safety-utility trade-off for securing LLMs against jailbreak threats.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-23T02:07:54Z",
+  "updated": "2026-05-11T03:07:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 5 figures. V2: Updated title, author list, and extensive experiments; expanded background on LLM security applications",
+  "abs_url": "https://arxiv.org/abs/2510.20129v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.20129v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.20129v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:20:20Z",
+  "is_verified": "not_verified_yet"
+}

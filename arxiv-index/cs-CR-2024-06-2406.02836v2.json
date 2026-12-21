@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.02836v2",
+  "arxiv_id_base": "2406.02836",
+  "version": 2,
+  "title": "DREW : Towards Robust Data Provenance by Leveraging Error-Controlled Watermarking",
+  "authors": [
+    "Mehrdad Saberi",
+    "Vinu Sankar Sadasivan",
+    "Arman Zarei",
+    "Hessam Mahdavifar",
+    "Soheil Feizi"
+  ],
+  "abstract": "Identifying the origin of data is crucial for data provenance, with applications including data ownership protection, media forensics, and detecting AI-generated content. A standard approach involves embedding-based retrieval techniques that match query data with entries in a reference dataset. However, this method is not robust against benign and malicious edits. To address this, we propose Data Retrieval with Error-corrected codes and Watermarking (DREW). DREW randomly clusters the reference dataset, injects unique error-controlled watermark keys into each cluster, and uses these keys at query time to identify the appropriate cluster for a given sample. After locating the relevant cluster, embedding vector similarity retrieval is performed within the cluster to find the most accurate matches. The integration of error control codes (ECC) ensures reliable cluster assignments, enabling the method to perform retrieval on the entire dataset in case the ECC algorithm cannot detect the correct cluster with high confidence. This makes DREW maintain baseline performance, while also providing opportunities for performance improvements due to the increased likelihood of correctly matching queries to their origin when performing retrieval on a smaller subset of the dataset. Depending on the watermark technique used, DREW can provide substantial improvements in retrieval accuracy (up to 40\\% for some datasets and modification types) across multiple datasets and state-of-the-art embedding models (e.g., DinoV2, CLIP), making our method a promising solution for secure and reliable source identification. The code is available at https://github.com/mehrdadsaberi/DREW",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-06-05T01:19:44Z",
+  "updated": "2024-06-20T15:25:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2406.02836v2",
+  "pdf_url": "https://arxiv.org/pdf/2406.02836v2.pdf",
+  "html_url": "https://arxiv.org/abs/2406.02836v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:36:45Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2510.02833v4",
+  "arxiv_id_base": "2510.02833",
+  "version": 4,
+  "title": "Attack via Overfitting: 10-shot Benign Fine-tuning to Jailbreak LLMs",
+  "authors": [
+    "Zhixin Xie",
+    "Xurui Song",
+    "Jun Luo"
+  ],
+  "abstract": "Despite substantial efforts in safety alignment, recent research indicates that Large Language Models (LLMs) remain highly susceptible to jailbreak attacks. Among these attacks, finetuning-based ones that compromise LLMs' safety alignment via fine-tuning stand out due to its stable jailbreak performance. In particular, a recent study indicates that fine-tuning with as few as 10 harmful question-answer (QA) pairs can lead to successful jailbreaking across various harmful questions. However, such malicious fine-tuning attacks are readily detectable and hence thwarted by moderation models. In this paper, we demonstrate that LLMs can be jailbroken by fine-tuning with only 10 benign QA pairs; our attack exploits the increased sensitivity of LLMs to fine-tuning data after being overfitted. Specifically, our fine-tuning process starts with overfitting an LLM via fine-tuning with benign QA pairs involving identical refusal answers. Further fine-tuning is then performed with standard benign answers, causing the overfitted LLM to forget the refusal attitude and thus provide compliant answers regardless of the harmfulness of a question. We implement our attack on the ten LLMs and compare it with five existing baselines. Experiments demonstrate that our method achieves significant advantages in both attack effectiveness and attack stealth. Our findings expose previously unreported security vulnerabilities in current LLMs and provide a new perspective on understanding how LLMs' security is compromised, even with benign fine-tuning. Our code is available at https://github.com/ZHIXINXIE/tenBenign.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-03T09:10:27Z",
+  "updated": "2025-11-26T06:47:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published as a conference paper at NeurIPS 2025",
+  "abs_url": "https://arxiv.org/abs/2510.02833v4",
+  "pdf_url": "https://arxiv.org/pdf/2510.02833v4.pdf",
+  "html_url": "https://arxiv.org/abs/2510.02833v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:17:52Z",
+  "is_verified": "not_verified_yet"
+}

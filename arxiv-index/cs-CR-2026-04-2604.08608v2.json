@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.08608v2",
+  "arxiv_id_base": "2604.08608",
+  "version": 2,
+  "title": "Semantic Intent Fragmentation: A Single-Shot Compositional Attack on Multi-Agent AI Pipelines",
+  "authors": [
+    "Tanzim Ahad",
+    "Ismail Hossain",
+    "Md Jahangir Alam",
+    "Sai Puppala",
+    "Yoonpyo Lee",
+    "Syed Bahauddin Alam",
+    "Sajedul Talukder"
+  ],
+  "abstract": "We introduce Semantic Intent Fragmentation (SIF), an attack class against LLM orchestration systems where a single, legitimately phrased request causes an orchestrator to decompose a task into subtasks that are individually benign but jointly violate security policy. Current safety mechanisms operate at the subtask level, so each step clears existing classifiers -- the violation only emerges at the composed plan. SIF exploits OWASP LLM06:2025 through four mechanisms: bulk scope escalation, silent data exfiltration, embedded trigger deployment, and quasi-identifier aggregation, requiring no injected content, no system modification, and no attacker interaction after the initial request. We construct a three-stage red-teaming pipeline grounded in OWASP, MITRE ATLAS, and NIST frameworks to generate realistic enterprise scenarios. Across 14 scenarios spanning financial reporting, information security, and HR analytics, a GPT-20B orchestrator produces policy-violating plans in 71% of cases (10/14) while every subtask appears benign. Three independent signals validate this: deterministic taint analysis, chain-of-thought evaluation, and a cross-model compliance judge with 0% false positives. Stronger orchestrators increase SIF success rates. Plan-level information-flow tracking combined with compliance evaluation detects all attacks before execution, showing the compositional safety gap is closable.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-08T18:19:03Z",
+  "updated": "2026-04-20T18:30:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper got accepted for AAAI 2026 Summer Symposium",
+  "abs_url": "https://arxiv.org/abs/2604.08608v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.08608v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.08608v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:55Z",
+  "is_verified": "not_verified_yet"
+}

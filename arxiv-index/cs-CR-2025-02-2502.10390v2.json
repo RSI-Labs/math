@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.10390v2",
+  "arxiv_id_base": "2502.10390",
+  "version": 2,
+  "title": "(How) Can Transformers Predict Pseudo-Random Numbers?",
+  "authors": [
+    "Tao Tao",
+    "Darshil Doshi",
+    "Dayal Singh Kalra",
+    "Tianyu He",
+    "Maissam Barkeshli"
+  ],
+  "abstract": "Transformers excel at discovering patterns in sequential data, yet their fundamental limitations and learning mechanisms remain crucial topics of investigation. In this paper, we study the ability of Transformers to learn pseudo-random number sequences from linear congruential generators (LCGs), defined by the recurrence relation $x_{t+1} = a x_t + c \\;\\mathrm{mod}\\; m$. We find that with sufficient architectural capacity and training data variety, Transformers can perform in-context prediction of LCG sequences with unseen moduli ($m$) and parameters ($a,c$). By analyzing the embedding layers and attention patterns, we uncover how Transformers develop algorithmic structures to learn these sequences in two scenarios of increasing complexity. First, we investigate how Transformers learn LCG sequences with unseen ($a, c$) but fixed modulus; and demonstrate successful learning up to $m = 2^{32}$. We find that models learn to factorize $m$ and utilize digit-wise number representations to make sequential predictions. In the second, more challenging scenario of unseen moduli, we show that Transformers can generalize to unseen moduli up to $m_{\\text{test}} = 2^{16}$. In this case, the model employs a two-step strategy: first estimating the unknown modulus from the context, then utilizing prime factorizations to generate predictions. For this task, we observe a sharp transition in the accuracy at a critical depth $d= 3$. We also find that the number of in-context sequence elements needed to reach high accuracy scales sublinearly with the modulus.",
+  "categories": [
+    "cs.LG",
+    "cond-mat.dis-nn",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-02-14T18:59:40Z",
+  "updated": "2025-07-08T18:20:16Z",
+  "doi": null,
+  "journal_ref": "TIn Forty-second International Conference on Machine Learning (2025)",
+  "comments": "ICML 2025 (camera-ready version). 10+17 pages, 13+23 figures",
+  "abs_url": "https://arxiv.org/abs/2502.10390v2",
+  "pdf_url": "https://arxiv.org/pdf/2502.10390v2.pdf",
+  "html_url": "https://arxiv.org/abs/2502.10390v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:56:26Z",
+  "is_verified": "not_verified_yet"
+}

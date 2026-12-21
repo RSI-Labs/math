@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2501.11207v2",
+  "arxiv_id_base": "2501.11207",
+  "version": 2,
+  "title": "ENOLA: Linear-Space and Low-Overhead Control-Flow Attestation for Microcontroller-based Systems",
+  "authors": [
+    "Md Armanuzzaman",
+    "Engin Kirda",
+    "Ziming Zhao"
+  ],
+  "abstract": "Control-Flow Attestation (CFA) aims to precisely verify execution paths to a remote verifier. However, existing solutions are fundamentally incompatible with resource-constrained, microcontroller-based systems due to the following reasons: (1) the overhead of transmitting measurement and trace data scales poorly (i.e., often exponentially) with the number of basic blocks or linearly with the length of execution traces, making such approaches impractical even on high-end microprocessor-based systems and entirely infeasible on microcontrollers; (2) cryptographic keys and measurement data are typically stored in memory, rendering them vulnerable to cold boot and memory corruption attacks, which is a serious threat for field-deployed devices; and (3) reliance on software-based measurements, combined with frequent context switches between the Rich Execution Environment (REE) and the Trusted Execution Environment (TEE), introduces significant performance overhead. In this paper, we present ENOLA, a linear-space and low-overhead control-flow attestation solution for microcontroller-based systems. ENOLA achieves linear transmission complexity with basic blocks, guaranteeing its scalability for larger programs. Moreover, ENOLA uses hardware-assisted measurement computation present in off-the-shelf devices, and avoids key storage in memory. ENOLA also allocates general-purpose registers for measurements to thwart memory corruption attacks. ENOLA significantly reduces context switching overhead by eliminating transitions from REE to TEE for backward-edge measurements. We developed the ENOLA compiler using LLVM passes and a custom attestation engine targeting the ARMv8.1-M architecture. Our evaluation shows that ENOLA reduces data transmission overhead by an average of 52x on the Embench, while maintaining performance comparable to (or exceeding) that of existing approaches.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-20T00:41:58Z",
+  "updated": "2026-08-11T03:00:27Z",
+  "doi": "10.1109/TCAD.2026.3722819",
+  "journal_ref": null,
+  "comments": "18 pages and 10 figures",
+  "abs_url": "https://arxiv.org/abs/2501.11207v2",
+  "pdf_url": "https://arxiv.org/pdf/2501.11207v2.pdf",
+  "html_url": "https://arxiv.org/abs/2501.11207v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:53:54Z",
+  "is_verified": "not_verified_yet"
+}

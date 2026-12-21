@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.04696v2",
+  "arxiv_id_base": "2604.04696",
+  "version": 2,
+  "title": "GPIR: Enabling Practical Private Information Retrieval with GPUs",
+  "authors": [
+    "Hyesung Ji",
+    "Hyunah Yu",
+    "Jongmin Kim",
+    "Wonseok Choi",
+    "G. Edward Suh",
+    "Jung Ho Ahn"
+  ],
+  "abstract": "Private information retrieval (PIR) allows private database queries; however, it is hindered by intense server-side computation and memory traffic. Numerous modern lattice-based PIR protocols consist of three phases: ExpandQuery (expanding a query into encrypted indices), RowSel (encrypted row selection), and ColTor (recursive \"column tournament\" for final selection). ExpandQuery and ColTor primarily perform number-theoretic transforms (NTTs), whereas RowSel reduces to large-scale independent matrix-matrix multiplications (GEMMs). GPUs are well suited for these tasks when combined with multi-client batching, which is necessary for high throughput. However, batching fundamentally reshapes the performance bottlenecks: while it amortizes database access costs, it expands working sets beyond the L2 cache capacity, causing divergent memory access behavior and excessive DRAM traffic. We present GPIR, a GPU-accelerated PIR system that rethinks kernel design, data layout, and execution scheduling. We introduce a stage-aware hybrid execution model that dynamically switches between operation-level kernels, which execute each primitive operation separately, and stage-level kernels, which fuse all operations within a stage into a single kernel to maximize on-chip data reuse. For RowSel, we resolve the mismatch between NTT-driven layouts and tiled GEMMs using a transposed-layout design with fine-grained pipelining. We further extend GPIR to multi-GPU systems, scaling throughput and database capacity with negligible communication overhead. GPIR achieves up to 297.2x higher throughput than PIRonGPU, the state-of-the-art GPU implementation.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-06T14:04:14Z",
+  "updated": "2026-05-03T08:16:04Z",
+  "doi": "10.1145/3797905.3807844",
+  "journal_ref": null,
+  "comments": "13 pages, 13 figures, accepted at ICS 2026",
+  "abs_url": "https://arxiv.org/abs/2604.04696v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.04696v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.04696v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

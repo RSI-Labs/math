@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.19053v3",
+  "arxiv_id_base": "2604.19053",
+  "version": 3,
+  "title": "CHRONOS: A Hardware-Assisted Phase-Decoupled Framework for Secure Federated Learning in IoT",
+  "authors": [
+    "Hung Dang"
+  ],
+  "abstract": "Federated learning enables collaborative training on IoT gateways without sharing raw data, yet gradients remain susceptible to inversion attacks. Existing Secure Multiparty Computation defenses impose prohibitive communication overhead, exceeding strict IoT latency and energy budgets. We propose CHRONOS, a hardware-assisted framework that decouples cryptographic setup from active training. During idle windows, CHRONOS executes a once-per-epoch server-relayed Diffie-Hellman exchange within an ARM TrustZone enclave, sealing shared secrets and distributing Shamir shares to peers. During training, clients mask gradients via a single stream-cipher evaluation and transmit in one round; a hardware-backed counter enforces mask freshness. If clients drop mid-round, the server reconstructs masks from peer-held shares (k x 32 bytes/client), preserving aggregation without round repetition. Evaluation on a 32-node heterogeneous testbed (Rock Pi 4 and Orange Pi 5) shows that CHRONOS reduces active-phase latency by up to 74\\% over synchronous secure aggregation. It mitigates gradient inversion while maintaining a persistent Secure World footprint under 1.1 KB, independent of model dimension and training horizon.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-21T04:00:49Z",
+  "updated": "2026-07-26T02:18:38Z",
+  "doi": "10.1002/CPE.70891",
+  "journal_ref": "Concurrency and Computation: Practice and Experience 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.19053v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.19053v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.19053v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:34Z",
+  "is_verified": "not_verified_yet"
+}

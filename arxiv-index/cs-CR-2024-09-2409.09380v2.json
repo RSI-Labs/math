@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2409.09380v2",
+  "arxiv_id_base": "2409.09380",
+  "version": 2,
+  "title": "The Midas Touch: Triggering the Capability of LLMs for RM-API Misuse Detection",
+  "authors": [
+    "Yi Yang",
+    "Jinghua Liu",
+    "Kai Chen",
+    "Miaoqian Lin"
+  ],
+  "abstract": "In this paper, we propose an LLM-empowered RM-API misuse detection solution, ChatDetector, which fully automates LLMs for documentation understanding which helps RM-API constraints retrieval and RM-API misuse detection. To correctly retrieve the RM-API constraints, ChatDetector is inspired by the ReAct framework which is optimized based on Chain-of-Thought (CoT) to decompose the complex task into allocation APIs identification, RM-object (allocated/released by RM APIs) extraction and RM-APIs pairing (RM APIs usually exist in pairs). It first verifies the semantics of allocation APIs based on the retrieved RM sentences from API documentation through LLMs. Inspired by the LLMs' performance on various prompting methods,ChatDetector adopts a two-dimensional prompting approach for cross-validation. At the same time, an inconsistency-checking approach between the LLMs' output and the reasoning process is adopted for the allocation APIs confirmation with an off-the-shelf Natural Language Processing (NLP) tool. To accurately pair the RM-APIs, ChatDetector decomposes the task again and identifies the RM-object type first, with which it can then accurately pair the releasing APIs and further construct the RM-API constraints for misuse detection. With the diminished hallucinations, ChatDetector identifies 165 pairs of RM-APIs with a precision of 98.21% compared with the state-of-the-art API detectors. By employing a static detector CodeQL, we ethically report 115 security bugs on the applications integrating on six popular libraries to the developers, which may result in severe issues, such as Denial-of-Services (DoS) and memory corruption. Compared with the end-to-end benchmark method, the result shows that ChatDetector can retrieve at least 47% more RM sentences and 80.85% more RM-API constraints.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-14T09:11:18Z",
+  "updated": "2024-09-19T07:05:13Z",
+  "doi": "10.14722/ndss.2025.23816",
+  "journal_ref": null,
+  "comments": "Accepted by NDSS Symposium 2025. Please cite this paper as \"Yi Yang, Jinghua Liu, Kai Chen, Miaoqian Lin. The Midas Touch: Triggering the Capability of LLMs for RM-API Misuse Detection. In the 32nd Annual Network and Distributed System Security Symposium (NDSS 2025).\"",
+  "abs_url": "https://arxiv.org/abs/2409.09380v2",
+  "pdf_url": "https://arxiv.org/pdf/2409.09380v2.pdf",
+  "html_url": "https://arxiv.org/abs/2409.09380v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:44:27Z",
+  "is_verified": "not_verified_yet"
+}

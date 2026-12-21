@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.12090v2",
+  "arxiv_id_base": "2512.12090",
+  "version": 2,
+  "title": "SPDMark: Selective Parameter Displacement for Robust Video Watermarking",
+  "authors": [
+    "Samar Fares",
+    "Nurbek Tastan",
+    "Karthik Nandakumar"
+  ],
+  "abstract": "The advent of high-quality video generation models has amplified the need for robust watermarking schemes that can be used to reliably detect and track the provenance of generated videos. Existing video watermarking methods based on both post-hoc and in-generation approaches fail to simultaneously achieve imperceptibility, robustness, and computational efficiency. This work introduces a novel framework for in-generation video watermarking called SPDMark (pronounced `SpeedMark') based on selective parameter displacement of a video diffusion model. Watermarks are embedded into the generated videos by modifying a subset of parameters in the generative model. To make the problem tractable, the displacement is modeled as an additive composition of layer-wise basis shifts, where the final composition is indexed by the watermarking key. For parameter efficiency, this work specifically leverages low-rank adaptation (LoRA) to implement the basis shifts. During the training phase, the basis shifts and the watermark extractor are jointly learned by minimizing a combination of message recovery, perceptual similarity, and temporal consistency losses. To detect and localize temporal modifications in the watermarked videos, we use a cryptographic hashing function to derive frame-specific watermark messages from the given base watermarking key. During watermark extraction, maximum bipartite matching is applied to recover the correct frame order, even from temporally tampered videos. Evaluations on both text-to-video and image-to-video generation models demonstrate the ability of SPDMark to generate imperceptible watermarks that can be recovered with high accuracy and also establish its robustness against a variety of common video modifications.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2025-12-12T23:35:13Z",
+  "updated": "2026-04-01T05:55:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "CVPR 2026",
+  "abs_url": "https://arxiv.org/abs/2512.12090v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.12090v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.12090v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:22Z",
+  "is_verified": "not_verified_yet"
+}

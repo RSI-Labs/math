@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.21842v1",
+  "arxiv_id_base": "2606.21842",
+  "version": 1,
+  "title": "Agent-Assisted Side-Channel Attacks on Non-Prefix KV Cache in RAG",
+  "authors": [
+    "He Sun",
+    "Shinan Liu",
+    "Siyuan Ma",
+    "Junhao Li",
+    "Mingjun Xiao",
+    "Wenhao Jiang"
+  ],
+  "abstract": "Modern Large Language Model (LLM) serving engines increasingly rely on Retrieval-Augmented Generation (RAG) and non-prefix Key-Value (KV) cache fusion to accelerate long-context, multi-tenant inference. While existing KV cache side-channel attacks require strict linear prefix alignment--rendering them ineffective against real-world RAG queries that contain unique, user-specific private prefixes--we uncover a critical class of structural vulnerabilities inherent to chunk-aware memory scheduling. We demonstrate that the deterministic micro-architectural mechanisms used to align and fuse disjoint memory chunks inadvertently leak a continuous \"Step-Wave\" timing signature. Exploiting this physical observation, we introduce SpliceLeak, the first end-to-end side-channel attack targeting non-prefix KV cache fusion. SpliceLeak executes a systematic two-phase privacy breach: it first structurally fingerprints the exact length of hidden private prompts, and subsequently manipulates boundary collisions to extract exact semantic content token-by-token. Extensive evaluations on production-grade frameworks (vLLM integrated with LMCache) demonstrate that SpliceLeak achieves up to a 100% extraction success rate in bounded-entropy scenarios. Driven by a deterministic +104 ms hardware latency void, the attack requires as few as 63 requests per token, piercing through realistic continuous batching noise. To resolve the inherent conflict between memory deduplication and security, we propose SpliceDefense, a bipartite mitigation framework consisting of Quantized Chunk Padding (QCP) and Constant-Time Boundary Fusion (CTBF). Our evaluations confirm that SpliceDefense effectively flattens the side-channel signal (Delta TTFT ~ 0) with negligible throughput overhead, preserving the critical benefits of global cache sharing.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-20T02:28:28Z",
+  "updated": "2026-06-20T02:28:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2606.21842v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.21842v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.21842v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:30Z",
+  "is_verified": "not_verified_yet"
+}

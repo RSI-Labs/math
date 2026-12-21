@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.09135v1",
+  "arxiv_id_base": "2606.09135",
+  "version": 1,
+  "title": "Steganography Without Modification: Hidden Communication via LLM Seeds",
+  "authors": [
+    "Felix Mächtle",
+    "Jonas Sander",
+    "Sebastian Berndt",
+    "Ben Weimar",
+    "Nils Loose",
+    "Thomas Eisenbarth"
+  ],
+  "abstract": "We demonstrate that widely deployed Large Language Model (LLM) inference stacks harbor a steganographic channel that requires no modification to model weights, sampling code, or output distributions. The channel exploits a structural property of deterministic decoding: pseudo-random number generators (PRNGs) used in inverse-transform sampling produce a seed-dependent sequence of token-level probability intervals that can be reconstructed from the generated text alone. A sender encodes a secret message in the PRNG seed before generation; a receiver reconstructs the intervals and recovers the seed, and thus the hidden payload, by exhaustive search over the seed space. We formalize two operational modes. In the known-prompt setting, sender and receiver share the prompt, enabling exact interval reconstruction and perfect seed recovery via forced alignment. In the unknown-prompt setting, only the generated text is available; approximate interval reconstruction combined with a maximum-hit-count scoring strategy still permits reliable recovery from sufficiently long outputs. Extensive experiments across six model families and five heterogeneous text domains show that, in the known-prompt setting, full 32-bit seed recovery from the complete 2^32 candidate space achieves up to 100% accuracy, depending on model and text domain, within 300 tokens and under 35 seconds on a single GPU. In the unknown-prompt setting, recovery reaches near-perfect accuracy at 600-800 tokens in about 12 seconds. We further analyze the influence of prompting strategies, tokenization ambiguities, and sampling hyperparameters on channel reliability. Moreover, we discuss several applications of our results: First, it allows for the steganographic transmission of 32 bits, but also shows that ignorance of the prompt is not a valid security assumption.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-08T07:32:44Z",
+  "updated": "2026-06-08T07:32:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in the Proceedings of the International Conference on Availability, Reliability and Security (ARES 2026)",
+  "abs_url": "https://arxiv.org/abs/2606.09135v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.09135v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.09135v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

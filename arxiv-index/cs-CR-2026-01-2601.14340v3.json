@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.14340v3",
+  "arxiv_id_base": "2601.14340",
+  "version": 3,
+  "title": "Turn-Based Structural Triggers: Structure-Conditioned Backdoors in Multi-Turn LLMs",
+  "authors": [
+    "Yiyang Lu",
+    "Jinwen He",
+    "Yue Zhao",
+    "Kai Chen",
+    "Ruigang Liang",
+    "Cheng Hong",
+    "Yingjun Zhang"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly deployed as multi-turn assistants and customized through instruction tuning with project-specific training components. This practice creates a supply-chain risk when organizations reuse third-party fine-tuning frameworks, trainer extensions, or outsourced training code: an adversary who subtly compromises the loss-computation component can inject malicious supervision during fine-tuning while leaving the stored training corpus, model architecture, and deployment interface unchanged. Existing LLM backdoors and defenses are largely prompt-centric, relying on lexical, syntactic, or semantic patterns in user inputs while overlooking structural signals in multi-turn conversations. We propose Turn-based Structural Trigger (TST), a prompt-free backdoor that uses dialogue turn position as its activation condition. TST exploits structural cues implicitly encoded by chat templates and is implanted without modifying the stored dialogue corpus. Its trigger is automatically present once the conversation reaches the attacker-specified turn, making activation independent of downstream user inputs and resistant to prompt filtering, sanitization, and paraphrasing. In our primary setting, the model behaves normally during early interactions and activates the attacker-defined behavior only after the conversation reaches the designated structural condition. Across four open-source LLM families, TST achieves an average Attack Success Rate of 98.10% on target turns and a Clean Rate of 99.96% on non-target turns, while retaining 97.78% of clean-model utility. These results identify dialogue structure as an overlooked attack surface and motivate structure-aware auditing beyond prompt inspection.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-20T13:47:42Z",
+  "updated": "2026-08-01T06:54:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.14340v3",
+  "pdf_url": "https://arxiv.org/pdf/2601.14340v3.pdf",
+  "html_url": "https://arxiv.org/abs/2601.14340v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:23Z",
+  "is_verified": "not_verified_yet"
+}

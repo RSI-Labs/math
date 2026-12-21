@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.08447v1",
+  "arxiv_id_base": "2502.08447",
+  "version": 1,
+  "title": "Deserialization Gadget Chains are not a Pathological Problem in Android:an In-Depth Study of Java Gadget Chains in AOSP",
+  "authors": [
+    "Bruno Kreyssig",
+    "Timothée Riom",
+    "Sabine Houy",
+    "Alexandre Bartel",
+    "Patrick McDaniel"
+  ],
+  "abstract": "Inter-app communication is a mandatory and security-critical functionality of operating systems, such as Android. On the application level, Android implements this facility through Intents, which can also transfer non-primitive objects using Java's Serializable API. However, the Serializable API has a long history of deserialization vulnerabilities, specifically deserialization gadget chains. Research endeavors have been heavily directed towards the detection of deserialization gadget chains on the Java platform. Yet, there is little knowledge about the existence of gadget chains within the Android platform. We aim to close this gap by searching gadget chains in the Android SDK, Android's official development libraries, as well as frequently used third-party libraries. To handle this large dataset, we design a gadget chain detection tool optimized for soundness and efficiency. In a benchmark on the full Ysoserial dataset, it achieves similarly sound results to the state-of-the-art in significantly less time. Using our tool, we first show that the Android SDK contains almost the same trampoline gadgets as the Java Class Library. We also find that one can trigger Java native serialization through Android's Parcel API. Yet, running our tool on the Android SDK and 1,200 Android dependencies, in combination with a comprehensive sink dataset, yields no security-critical gadget chains. This result opposes the general notion of Java deserialization gadget chains being a widespread problem. Instead, the issue appears to be more nuanced, and we provide a perspective on where to direct further research.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-02-12T14:39:30Z",
+  "updated": "2025-02-12T14:39:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2502.08447v1",
+  "pdf_url": "https://arxiv.org/pdf/2502.08447v1.pdf",
+  "html_url": "https://arxiv.org/abs/2502.08447v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:56:01Z",
+  "is_verified": "not_verified_yet"
+}

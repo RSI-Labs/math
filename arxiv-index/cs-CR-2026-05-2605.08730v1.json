@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.08730v1",
+  "arxiv_id_base": "2605.08730",
+  "version": 1,
+  "title": "Classification-Head Bias in Class-Level Machine Unlearning: Diagnosis, Mitigation, and Evaluation",
+  "authors": [
+    "Weidong Zheng",
+    "Kongyang Chen",
+    "Yuanwei Guo",
+    "Yatie Xiao"
+  ],
+  "abstract": "Class-level machine unlearning aims to remove the influence of specified classes while preserving model utility on retained classes. Existing methods are commonly evaluated by retain-set accuracy, forget-set accuracy, and unlearning time, but these metrics provide limited insight into how forgetting is achieved internally. In this paper, we reveal a bias-dominated shortcut in class-level unlearning: the prediction of forgotten classes can be suppressed by decreasing the corresponding bias terms in the final classification head. We first analyze the gradient dynamics of classification-head biases under softmax cross-entropy training, explaining why retain-set-only optimization tends to reduce the biases of absent classes. Based on this observation, we introduce BiasShift as a diagnostic baseline, showing that simple bias manipulation can satisfy conventional unlearning metrics while leaving abnormal bias patterns that reveal forgotten labels. To mitigate excessive forgotten-class bias suppression, we propose two bias-aware mechanisms, namely Two-Stage Bias Gradient Reversal Mechanism (TS-BGRM) and Lower-Bound Hinge Regularization (LB-HR). We further introduce three bias-oriented metrics, including Bias Stability Coefficient (BSC), Median Bias Gap (MBG), and Minimal Bias Score (MBS), to quantify bias dependence and potential leakage. Experiments on CIFAR-10, CIFAR-100, and Tiny-ImageNet demonstrate that the proposed methods maintain competitive unlearning performance while producing more stable bias distributions. We have released our code at {https://github.com/zwd2024/Beyond-the-Shadow-of-Bias-From-Classification-Head-Bias-to-Parameter-Redistribution}.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-09T06:33:42Z",
+  "updated": "2026-05-09T06:33:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.08730v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.08730v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.08730v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.10318v1",
+  "arxiv_id_base": "2504.10318",
+  "version": 1,
+  "title": "Shield Bash: Abusing Defensive Coherence State Retrieval to Break Timing Obfuscation",
+  "authors": [
+    "Kartik Ramkrishnan",
+    "Antonia Zhai",
+    "Stephen McCamant",
+    "Pen Chung Yew"
+  ],
+  "abstract": "Microarchitectural attacks are a significant concern, leading to many hardware-based defense proposals. However, different defenses target different classes of attacks, and their impact on each other has not been fully considered. To raise awareness of this problem, we study an interaction between two state-of-the art defenses in this paper, timing obfuscations of remote cache lines (TORC) and delaying speculative changes to remote cache lines (DSRC). TORC mitigates cache-hit based attacks and DSRC mitigates speculative coherence state change attacks. We observe that DSRC enables coherence information to be retrieved into the processor core, where it is out of the reach of timing obfuscations to protect. This creates an unforeseen consequence that redo operations can be triggered within the core to detect the presence or absence of remote cache lines, which constitutes a security vulnerability. We demonstrate that a new covert channel attack is possible using this vulnerability. We propose two ways to mitigate the attack, whose performance varies depending on an application's cache usage. One way is to never send remote exclusive coherence state (E) information to the core even if it is created. The other way is to never create a remote E state, which is responsible for triggering redos. We demonstrate the timing difference caused by this microarchitectural defense assumption violation using GEM5 simulations. Performance evaluation on SPECrate 2017 and PARSEC benchmarks of the two fixes show less than 32\\% average overhead across both sets of benchmarks. The repair which prevented the creation of remote E state had less than 2.8% average overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-14T15:27:32Z",
+  "updated": "2025-04-14T15:27:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages",
+  "abs_url": "https://arxiv.org/abs/2504.10318v1",
+  "pdf_url": "https://arxiv.org/pdf/2504.10318v1.pdf",
+  "html_url": "https://arxiv.org/abs/2504.10318v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:01:01Z",
+  "is_verified": "not_verified_yet"
+}

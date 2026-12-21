@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2401.04538v1",
+  "arxiv_id_base": "2401.04538",
+  "version": 1,
+  "title": "UBfuzz: Finding Bugs in Sanitizer Implementations",
+  "authors": [
+    "Shaohua Li",
+    "Zhendong Su"
+  ],
+  "abstract": "In this paper, we propose a testing framework for validating sanitizer implementations in compilers. Our core components are (1) a program generator specifically designed for producing programs containing undefined behavior (UB), and (2) a novel test oracle for sanitizer testing. The program generator employs Shadow Statement Insertion, a general and effective approach for introducing UB into a valid seed program. The generated UB programs are subsequently utilized for differential testing of multiple sanitizer implementations. Nevertheless, discrepant sanitizer reports may stem from either compiler optimization or sanitizer bugs. To accurately determine if a discrepancy is caused by sanitizer bugs, we introduce a new test oracle called crash-site mapping. We have incorporated our techniques into UBfuzz, a practical tool for testing sanitizers. Over a five-month testing period, UBfuzz successfully found 31 bugs in both GCC and LLVM sanitizers. These bugs reveal the serious false negative problems in sanitizers, where certain UBs in programs went unreported. This research paves the way for further investigation in this crucial area of study.",
+  "categories": [
+    "cs.CR",
+    "cs.PL",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-01-09T13:22:33Z",
+  "updated": "2024-01-09T13:22:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "accepted to ASPLOS 2024",
+  "abs_url": "https://arxiv.org/abs/2401.04538v1",
+  "pdf_url": "https://arxiv.org/pdf/2401.04538v1.pdf",
+  "html_url": "https://arxiv.org/abs/2401.04538v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:25:10Z",
+  "is_verified": "not_verified_yet"
+}

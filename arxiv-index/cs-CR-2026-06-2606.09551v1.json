@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2606.09551v1",
+  "arxiv_id_base": "2606.09551",
+  "version": 1,
+  "title": "FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing",
+  "authors": [
+    "Yuhan Ma",
+    "Yong Li",
+    "Stefan Schmid"
+  ],
+  "abstract": "Two-server secure inference allows a client to query a hosted large language model (LLM) without revealing prompts or embeddings. Recent GPU systems based on function secret sharing (FSS) make linear layers efficient, but fixed-point nonlinearities and helper operations remain a bottleneck because each operator is typically implemented as a bespoke protocol with its own comparisons, wrap-around corrections, and preprocessing material. We present FuseFSS, a compiler that replaces per-operator protocol design with a single compilation pipeline. For each scalar fixed-point operator, a compact specification lists its interval partition, low-degree arithmetic pieces, and required predicate bits. The compiler emits two batched FSS evaluations on the public masked value: one packed comparison that returns all predicate bits, and one vector interval lookup that returns the active coefficients and constants. Compared to the current state-of-the-art FSS-based GPU secure inference, FuseFSS preserves accuracy while achieving a $1.24\\times$--$1.50\\times$ end-to-end speedup and reducing online communication by $9\\%$--$16\\%$ on BERT and GPT-style models; preprocessing is also lighter, with $14\\%$--$23\\%$ lower key-generation time and $20\\%$--$24\\%$ smaller keys.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-08T14:30:00Z",
+  "updated": "2026-06-08T14:30:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the 43rd International Conference on Machine Learning (ICML 2026)",
+  "abs_url": "https://arxiv.org/abs/2606.09551v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.09551v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.09551v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

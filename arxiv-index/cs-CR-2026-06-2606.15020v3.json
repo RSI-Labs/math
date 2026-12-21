@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.15020v3",
+  "arxiv_id_base": "2606.15020",
+  "version": 3,
+  "title": "What Users See Is Not What Models Read: Split-View PDFs in Document-to-LLM Supply Chains",
+  "authors": [
+    "Side Liu",
+    "Jiang Ming"
+  ],
+  "abstract": "Document-to-LLM applications typically read uploaded PDFs by first translating them into text through an extraction layer whose output is not ordinarily exposed to users. We show that this layer enables split-view PDFs: one document can have two semantic views before model reasoning. By mining specification-permitted or implementation-tolerated representation gaps at the PDF render/extract boundary, we instantiate 25 extraction gaps (EG) in which extractors return attacker-controlled or extractor-dependent text while the rendered page shows benign or different content. The gaps form four families: semantic overrides, hidden semantic injection, reading-order splits, and font-decoding splits, and 14 gaps have no exact path/mechanism-level match in prior PDF-to-LLM attacks. We evaluate these gaps on 16 PDF processing stacks and 7 commercial LLM services. Each gap causes render-extract divergence on at least one stack. Under a gap-level exposure criterion, every evaluated service exposes at least one gap, with 12/25 to 21/25 exposed gaps. Exposure is driven mainly by the ingestion stack -- not model identity alone. We further show that tested safety filters cover only selected hidden-text constructions. To support triage, we develop a static screening scanner whose rules trigger on all 25 benchmark gaps, and discuss dual-view consistency as a longer-term defense direction.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-12T23:30:56Z",
+  "updated": "2026-10-13T16:09:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by IEEE Symposium on Security and Privacy (S&P 2027)",
+  "abs_url": "https://arxiv.org/abs/2606.15020v3",
+  "pdf_url": "https://arxiv.org/pdf/2606.15020v3.pdf",
+  "html_url": "https://arxiv.org/abs/2606.15020v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:23Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.01462v2",
+  "arxiv_id_base": "2605.01462",
+  "version": 2,
+  "title": "LocalAlign: Enabling Generalizable Prompt Injection Defense via Generation of Near-Target Adversarial Examples for Alignment Training",
+  "authors": [
+    "Yuyang Gong",
+    "Zihao Wang",
+    "Jiawei Liu",
+    "XiaoFeng Wang"
+  ],
+  "abstract": "Large language models are increasingly embedded into systems that interact with user data, retrieved web content, and external tools, creating a new attack surface: prompt injection, where malicious commands embedded in untrusted data override the trusted command and induce unintended behavior. Existing defenses mainly rely on fine-tuning the model to preserve an explicit boundary between trusted commands and the untrusted data portion, so that the model learns to prioritize the trusted field and ignore malicious commands in data. However, we observe that while these defenses can block obviously malicious responses caused by injected commands, they generalize poorly to real-world scenarios where the model's response to the injected command is much nearer to the correct response. This is because existing methods typically train against only a fixed set of hand-crafted attack targets, which yields a loose boundary around the correct response and leaves it easier to bypass. To address this challenge, we propose LocalAlign, a more generalizable prompt injection defense inspired by adversarial training. LocalAlign automatically and efficiently generates adversarial examples in which the command embedded in the data portion induces a response that stays near to the correct response while still being wrong. We generate such near-but-wrong adversarial examples using prompting and a single inference step. This design enforces a tighter robustness boundary around the correct response: even small response shifts induced by commands in untrusted data are explicitly penalized. Moreover, the resulting adversarial examples can vary substantially in quality across samples. To address this issue, we further introduce a margin-aware alignment algorithm that quantifies each sample's distance to the correct response and assigns larger training weight to nearer ones.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-02T14:25:26Z",
+  "updated": "2026-10-23T13:14:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.01462v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.01462v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.01462v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:58Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2601.18834v1",
+  "arxiv_id_base": "2601.18834",
+  "version": 1,
+  "title": "CanaryBench: Stress Testing Privacy Leakage in Cluster-Level Conversation Summaries",
+  "authors": [
+    "Deep Mehta"
+  ],
+  "abstract": "Aggregate analytics over conversational data are increasingly used for safety monitoring, governance, and product analysis in large language model systems. A common practice is to embed conversations, cluster them, and publish short textual summaries describing each cluster. While raw conversations may never be exposed, these derived summaries can still pose privacy risks if they contain personally identifying information (PII) or uniquely traceable strings copied from individual conversations. We introduce CanaryBench, a simple and reproducible stress test for privacy leakage in cluster-level conversation summaries. CanaryBench generates synthetic conversations with planted secret strings (\"canaries\") that simulate sensitive identifiers. Because canaries are known a priori, any appearance of these strings in published summaries constitutes a measurable leak. Using TF-IDF embeddings and k-means clustering on 3,000 synthetic conversations (24 topics) with a canary injection rate of 0.60, we evaluate an intentionally extractive example snippet summarizer that models quote-like reporting. In this configuration, we observe canary leakage in 50 of 52 canary-containing clusters (cluster-level leakage rate 0.961538), along with nonzero regex-based PII indicator counts. A minimal defense combining a minimum cluster-size publication threshold (k-min = 25) and regex-based redaction eliminates measured canary leakage and PII indicator hits in the reported run while maintaining a similar cluster-coherence proxy. We position this work as a societal impacts contribution centered on privacy risk measurement for published analytics artifacts rather than raw user data.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-25T20:30:37Z",
+  "updated": "2026-01-25T20:30:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 4 figures. Code repository: https://github.com/researchaudio/canarybench",
+  "abs_url": "https://arxiv.org/abs/2601.18834v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.18834v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.18834v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:26Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2301.08806v1",
+  "arxiv_id_base": "2301.08806",
+  "version": 1,
+  "title": "TxT: Real-time Transaction Encapsulation for Ethereum Smart Contracts",
+  "authors": [
+    "Nikolay Ivanov",
+    "Qiben Yan",
+    "Anurag Kompalli"
+  ],
+  "abstract": "Ethereum is a permissionless blockchain ecosystem that supports execution of smart contracts, the key enablers of decentralized finance (DeFi) and non-fungible tokens (NFT). However, the expressiveness of Ethereum smart contracts is a double-edged sword: while it enables blockchain programmability, it also introduces security vulnerabilities, i.e., the exploitable discrepancies between expected and actual behaviors of the contract code. To address these discrepancies and increase the vulnerability coverage, we propose a new smart contract security testing approach called transaction encapsulation. The core idea lies in the local execution of transactions on a fully-synchronized yet isolated Ethereum node, which creates a preview of outcomes of transaction sequences on the current state of blockchain. This approach poses a critical technical challenge -- the well-known time-of-check/time-of-use (TOCTOU) problem, i.e., the assurance that the final transactions will exhibit the same execution paths as the encapsulated test transactions. In this work, we determine the exact conditions for guaranteed execution path replicability of the tested transactions, and implement a transaction testing tool, TxT, which reveals the actual outcomes of Ethereum transactions. To ensure the correctness of testing, TxT deterministically verifies whether a given sequence of transactions ensues an identical execution path on the current state of blockchain. We analyze over 1.3 billion Ethereum transactions and determine that 96.5% of them can be verified by TxT. We further show that TxT successfully reveals the suspicious behaviors associated with 31 out of 37 vulnerabilities (83.8% coverage) in the smart contract weakness classification (SWC) registry. In comparison, the vulnerability coverage of all the existing defense approaches combined only reaches 40.5%.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-01-20T21:14:15Z",
+  "updated": "2023-01-20T21:14:15Z",
+  "doi": "10.1109/TIFS.2023.3234895",
+  "journal_ref": null,
+  "comments": "To appear in IEEE Transactions on Information Forensics and Security",
+  "abs_url": "https://arxiv.org/abs/2301.08806v1",
+  "pdf_url": "https://arxiv.org/pdf/2301.08806v1.pdf",
+  "html_url": "https://arxiv.org/abs/2301.08806v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:01:07Z",
+  "is_verified": "not_verified_yet"
+}

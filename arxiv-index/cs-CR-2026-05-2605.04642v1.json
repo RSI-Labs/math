@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.04642v1",
+  "arxiv_id_base": "2605.04642",
+  "version": 1,
+  "title": "Securing the Web with HSTS-Enforced",
+  "authors": [
+    "Aaron van Diepen",
+    "Adrian Zapletal",
+    "Fernando Kuipers"
+  ],
+  "abstract": "TLS stripping attacks expose sensitive web traffic by forcing secure HTTPS connections to fall back to unencrypted HTTP. At present, protection against these attacks relies on website operators explicitly opting into security by deploying mechanisms such as HTTP Strict Transport Security (HSTS) headers. These mechanisms have significant limitations: some are weak or difficult to configure, which raises the risk of misconfiguration and reduces practical adoption; others violate HTTP backward compatibility; at least one can even be abused to enable unintended user tracking. We introduce HSTS-Enforced, a mechanism that eliminates the remaining attack surface for TLS stripping while still allowing operators to securely specify that their websites need to be accessed over HTTP when necessary, thereby maintaining accessibility. To achieve this, we flip the current opt-in security model to an opt-out model: all connections default to HTTPS, and operators can explicitly opt out if their websites require HTTP using so-called HTTP-Required indicators. We propose two such HTTP-Required indicators: a new DNS record and an HTTP-Required Preload list. We evaluate HSTS-Enforced under multiple deployment scenarios, demonstrating that it blocks all practical TLS stripping attempts while maintaining compatibility for sites that require HTTP - without introducing overhead in the typical case. Finally, we outline a practical transition path to accelerate global adoption.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-06T08:33:12Z",
+  "updated": "2026-05-06T08:33:12Z",
+  "doi": null,
+  "journal_ref": "Proc. IFIP Networking 2026, Lugano, Switzerland, 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.04642v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.04642v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.04642v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.19773v2",
+  "arxiv_id_base": "2510.19773",
+  "version": 2,
+  "title": "Estimating Model-Level Membership Inference Vulnerability Without Reference Models",
+  "authors": [
+    "Euodia Dodd",
+    "Nataša Krčo",
+    "Igor Shilov",
+    "Matthew Wicker",
+    "Yves-Alexandre de Montjoye"
+  ],
+  "abstract": "Membership inference attacks (MIAs) have emerged as the standard tool for evaluating the privacy risks of AI models. However, state-of-the-art attacks require training numerous, often computationally expensive, reference models, limiting their practicality. We present a novel approach for estimating model-level vulnerability to the Likelihood Ratio Attack (LiRA), the strongest available attack, directly from the train and test loss distributions of the target model and without training any reference models. We show that LiRA's per-sample signal decomposes into a variance-ratio term and a residual mean-shift term, with the relative contribution of each determined by how much training collapses model uncertainty at the trained sample. This places models on a continuum, with different regimes calling for different reference-free loss-based statistics as proxies for LiRA TPR. The shapes of the loss distributions themselves indicate which proxy applies. We instantiate the framework with two natural proxies. At the heavy-tailed end, the LOSS attack TNR predicts LiRA TPR@FPR=$10^{-3}$ with RMSE 0.036 across 10 image classification architectures and 4 datasets, outperforming low-cost reference-model attacks such as RMIA. At the symmetric end, the LOSS attack AUC predicts LiRA TPR with RMSE 0.018 across five GPT-2 sizes from 10M to 1B parameters.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-10-22T17:03:55Z",
+  "updated": "2026-10-07T15:12:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.19773v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.19773v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.19773v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:20:20Z",
+  "is_verified": "not_verified_yet"
+}

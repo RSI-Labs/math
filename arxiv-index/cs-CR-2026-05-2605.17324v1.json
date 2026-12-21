@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.17324v1",
+  "arxiv_id_base": "2605.17324",
+  "version": 1,
+  "title": "ASPI: Seeking Ambiguity Clarification Amplifies Prompt Injection Vulnerability in LLM Agents",
+  "authors": [
+    "Udari Madhushani Sehwag",
+    "Zhengyang Shan",
+    "Heming Liu",
+    "Dileepa Lakshan",
+    "Joseph Brandifino",
+    "Max Fenkell"
+  ],
+  "abstract": "Clarification-seeking behavior is widely regarded as a desirable property of LLM agents, enabling them to resolve ambiguity before acting on underspecified tasks. However, the security implications of this interaction pattern remain unexplored. We investigate whether the transition from standard execution to a clarification-seeking state increases an agent's susceptibility to prompt injection attacks. We introduce ASPI (Ambiguous-State Prompt Injection), a benchmark of 728 task-attack scenarios that isolates clarification as a distinct agent state and measures how this state transition affects vulnerability under controlled conditions. Each benchmark instance is evaluated under matched execution and clarification settings: in the execution setting, the agent acts on a fully specified instruction and encounters adversarial content only through tool-returned data; in the clarification setting, the agent must first request and incorporate additional user input before acting. We evaluate ten frontier LLMs and find that clarification-seeking consistently and substantially amplifies vulnerability. For instance, attack success rises from 1.8% to 34.0% for o3 and from 2.2% to 35.7% for Gemini-3-Flash. A decomposition analysis reveals that this gap reflects both a state-dependent shift in how models process incoming content and a channel-specific effect arising from the agent-solicited clarification interface. These findings demonstrate that standard execution-time security evaluation systematically underestimates the attack surface of interactive agents, and that robustness under fully specified tasks does not translate to robustness under ambiguity. For reproducibility, our data and source code are available at https://github.com/scaleapi/aspi.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-17T08:30:45Z",
+  "updated": "2026-05-17T08:30:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.17324v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.17324v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.17324v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:29Z",
+  "is_verified": "not_verified_yet"
+}

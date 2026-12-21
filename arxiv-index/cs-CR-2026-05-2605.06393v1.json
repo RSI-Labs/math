@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.06393v1",
+  "arxiv_id_base": "2605.06393",
+  "version": 1,
+  "title": "Constraining Host-Level Abuse in Self-Hosted Computer-Use Agents via TEE-Backed Isolation",
+  "authors": [
+    "Di Lu",
+    "Bo Zhang",
+    "Xiyuan Li",
+    "Yongzhi Liao",
+    "Xuewen Dong",
+    "Yulong Shen",
+    "Zhiquan Liu",
+    "Jianfeng Ma"
+  ],
+  "abstract": "Self-hosted computer-use agents (SHCUAs), such as OpenClaw, combine natural-language interaction with direct access to host-side resources, including browsers, files, scripts, system commands, and external communication channels. While useful for automating real tasks, this capability also creates a host-level abuse surface: a legitimately deployed agent may be steered toward unsafe operations through malicious messages, indirect prompt injection, unsafe skills, or tampering along the host-side control path. We argue that such risks cannot be addressed by ad hoc blocking rules alone, because the security criticality of an operation depends jointly on its action type, target object, execution context, and potential effect. This paper presents an operation-centric model for risk-based confinement of SHCUA operations. The proposed design keeps ordinary functionality on the constrained REE path, while protecting security-critical classification, authorization, binding, evidence generation, and selected execution-control decisions inside a cloud-native TEE-backed trusted operation plane. We instantiate the architecture on OpenClaw using Intel TDX as the primary trusted backend, with remote terminal-side trusted components verifying TDX-audited commands before constrained local execution. The evaluation shows that the design can block unsafe or policy-disallowed operations before execution, preserve ordinary functionality for allowed workloads, and provide auditable evidence with deployment-dependent overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-07T15:08:40Z",
+  "updated": "2026-05-07T15:08:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.06393v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.06393v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.06393v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

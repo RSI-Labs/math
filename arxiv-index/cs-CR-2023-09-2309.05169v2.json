@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2309.05169v2",
+  "arxiv_id_base": "2309.05169",
+  "version": 2,
+  "title": "SYSPART: Automated Temporal System Call Filtering for Binaries",
+  "authors": [
+    "Vidya Lakshmi Rajagopalan",
+    "Konstantinos Kleftogiorgos",
+    "Enes Göktaş",
+    "Jun Xu",
+    "Georgios Portokalidis"
+  ],
+  "abstract": "Restricting the system calls available to applications reduces the attack surface of the kernel and limits the functionality available to compromised applications. Recent approaches automatically identify the system calls required by programs to block unneeded ones. For servers, they even consider different phases of execution to tighten restrictions after initialization completes. However, they require access to the source code for applications and libraries, depend on users identifying when the server transitions from initialization to serving clients, or do not account for dynamically-loaded libraries. This paper introduces SYSPART, an automatic system-call filtering system designed for binary-only server programs that addresses the above limitations. Using a novel algorithm that combines static and dynamic analysis, SYSPART identifies the serving phases of all working threads of a server. Static analysis is used to compute the system calls required during the various serving phases in a sound manner, and dynamic observations are only used to complement static resolution of dynamically-loaded libraries when necessary. We evaluated SYSPART using six popular servers on x86-64 Linux to demonstrate its effectiveness in automatically identifying serving phases, generating accurate system-call filters, and mitigating attacks. Our results show that SYSPART outperforms prior binary-only approaches and performs comparably to source-code approaches.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-09-10T23:57:07Z",
+  "updated": "2023-09-27T07:20:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2309.05169v2",
+  "pdf_url": "https://arxiv.org/pdf/2309.05169v2.pdf",
+  "html_url": "https://arxiv.org/abs/2309.05169v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:15:55Z",
+  "is_verified": "not_verified_yet"
+}

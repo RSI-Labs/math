@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.01668v2",
+  "arxiv_id_base": "2405.01668",
+  "version": 2,
+  "title": "LineBreaker: Finding Token-Inconsistency Bugs with Large Language Models",
+  "authors": [
+    "Hongbo Chen",
+    "Yifan Zhang",
+    "Xing Han",
+    "Tianhao Mao",
+    "Huanyao Rong",
+    "Yuheng Zhang",
+    "XiaoFeng Wang",
+    "Luyi Xing",
+    "Xun Chen",
+    "Hang Zhang"
+  ],
+  "abstract": "Token-inconsistency bugs (TIBs) involve the misuse of syntactically valid yet incorrect code tokens, such as misused variables and erroneous function invocations, which can often lead to software bugs. Unlike simple syntactic bugs, TIBs occur at the semantic level and are subtle - sometimes they remain undetected for years. Traditional detection methods, such as static analysis and dynamic testing, often struggle with TIBs due to their versatile and context-dependent nature. However, advancements in large language models (LLMs) like GPT-4 present new opportunities for automating TIB detection by leveraging these models' semantic understanding capabilities. This paper reports the first systematic measurement of LLMs' capabilities in detecting TIBs, revealing that while GPT-4 shows promise, it exhibits limitations in precision and scalability. Specifically, its detection capability is undermined by the model's tendency to focus on the code snippets that do not contain TIBs; its scalability concern arises from GPT-4's high cost and the massive amount of code requiring inspection. To address these challenges, we introduce \\name, a novel and cascaded TIB detection system. \\name leverages smaller, code-specific, and highly efficient language models to filter out large numbers of code snippets unlikely to contain TIBs, thereby significantly enhancing the system's performance in terms of precision, recall, and scalability. We evaluated \\name on 154 Python and C GitHub repositories, each with over 1,000 stars, uncovering 123 new flaws, 45\\% of which could be exploited to disrupt program functionalities. Out of our 69 submitted fixes, 41 have already been confirmed or merged.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-02T18:44:34Z",
+  "updated": "2025-10-12T19:36:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ASE 2025 Accepted, with Appendix added",
+  "abs_url": "https://arxiv.org/abs/2405.01668v2",
+  "pdf_url": "https://arxiv.org/pdf/2405.01668v2.pdf",
+  "html_url": "https://arxiv.org/abs/2405.01668v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:34:12Z",
+  "is_verified": "not_verified_yet"
+}

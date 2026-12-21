@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.19025v1",
+  "arxiv_id_base": "2602.19025",
+  "version": 1,
+  "title": "Routing-Aware Explanations for Mixture of Experts Graph Models in Malware Detection",
+  "authors": [
+    "Hossein Shokouhinejad",
+    "Roozbeh Razavi-Far",
+    "Griffin Higgins",
+    "Ali. A Ghorbani"
+  ],
+  "abstract": "Mixture-of-Experts (MoE) offers flexible graph reasoning by combining multiple views of a graph through a learned router. We investigate routing-aware explanations for MoE graph models in malware detection using control flow graphs (CFGs). Our architecture builds diversity at two levels. At the node level, each layer computes multiple neighborhood statistics and fuses them with an MLP, guided by a degree reweighting factor rho and a pooling choice lambda in {mean, std, max}, producing distinct node representations that capture complementary structural cues in CFGs. At the readout level, six experts, each tied to a specific (rho, lambda) view, output graph-level logits that the router weights into a final prediction. Post-hoc explanations are generated with edge-level attributions per expert and aggregated using the router gates so the rationale reflects both what each expert highlights and how strongly it is selected. Evaluated against single-expert GNN baselines such as GCN, GIN, and GAT on the same CFG dataset, the proposed MoE achieves strong detection accuracy while yielding stable, faithful attributions under sparsity-based perturbations. The results indicate that making the router explicit and combining multi-statistic node encoding with expert-level diversity can improve the transparency of MoE decisions for malware analysis.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-22T03:27:17Z",
+  "updated": "2026-02-22T03:27:17Z",
+  "doi": "10.3390/make8110355",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.19025v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.19025v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.19025v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:15Z",
+  "is_verified": "not_verified_yet"
+}

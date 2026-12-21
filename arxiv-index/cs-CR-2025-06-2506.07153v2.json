@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.07153v2",
+  "arxiv_id_base": "2506.07153",
+  "version": 2,
+  "title": "Mind the Web: The Security of Web Use Agents",
+  "authors": [
+    "Avishag Shapira",
+    "Parth Atulbhai Gandhi",
+    "Edan Habler",
+    "Asaf Shabtai"
+  ],
+  "abstract": "Web-use agents are rapidly being deployed to automate complex web tasks with extensive browser capabilities. However, these capabilities create a critical and previously unexplored attack surface. This paper demonstrates how attackers can exploit web-use agents by embedding malicious content in web pages, such as comments, reviews, or advertisements, that agents encounter during legitimate browsing tasks. We introduce the task-aligned injection technique that frames malicious commands as helpful task guidance rather than obvious attacks, exploiting fundamental limitations in LLMs' contextual reasoning. Agents struggle to maintain coherent contextual awareness and fail to detect when seemingly helpful web content contains steering attempts that deviate them from their original task goal. To scale this attack, we developed an automated three-stage pipeline that generates effective injections without manual annotation or costly online agent interactions during training, remaining efficient even with limited training data. This pipeline produces a generator model that we evaluate on five popular agents using payloads organized by the Confidentiality-Integrity-Availability (CIA) security triad, including unauthorized camera activation, file exfiltration, user impersonation, phishing, and denial-of-service. This generator achieves over 80% attack success rate (ASR) with strong transferability across unseen payloads, diverse web environments, and different underlying LLMs. This attack succeed even against agents with built-in safety mechanisms, requiring only the ability to post content on public websites. To address this risk, we propose comprehensive mitigation strategies including oversight mechanisms, execution constraints, and task-aware reasoning techniques.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-08T13:59:55Z",
+  "updated": "2025-10-20T18:33:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.07153v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.07153v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.07153v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:53Z",
+  "is_verified": "not_verified_yet"
+}

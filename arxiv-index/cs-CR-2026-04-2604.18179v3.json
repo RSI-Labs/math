@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.18179v3",
+  "arxiv_id_base": "2604.18179",
+  "version": 3,
+  "title": "Committed SAE-Feature Traces for Audited-Session Substitution Detection in Hosted LLMs",
+  "authors": [
+    "Ziyang Liu"
+  ],
+  "abstract": "Hosted-LLM providers have a silent-substitution incentive: advertise a stronger model while serving cheaper replies. Probe-after-return schemes such as SVIP leave a parallel-serve side-channel, since a dishonest provider can route the verifier's probe to the advertised model while serving ordinary users from a substitute. We propose a commit-open protocol that closes this gap. Before any opening request, the provider commits via a Merkle tree to a per-position sparse-autoencoder (SAE) feature-trace sketch of its served output at a published probe layer. A verifier opens random positions, scores them against a public named-circuit probe library calibrated with cross-backend noise, and decides with a fixed-threshold joint-consistency z-score rule. We instantiate the protocol on three backbones -- Qwen3-1.7B, Gemma-2-2B, and a 4.5x scale-up to Gemma-2-9B with a 131k-feature SAE. Of 17 attackers spanning same-family lifts, cross-family substitutes, and rank-<=128 adaptive LoRA, all are rejected at a shared, scale-stable threshold; the same attackers all evade a matched SVIP-style parallel-serve baseline. A white-box end-to-end attack that backpropagates through the frozen SAE encoder does not close the margin, and a feature-forgery attacker that never runs M_hon is bounded in closed form by an intrinsic-dimension argument. Commitment adds <=2.1% to forward-only wall-clock at batch 32.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-20T12:34:56Z",
+  "updated": "2026-05-26T01:05:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "We identified inaccuracies in the security analysis: the closed-form intrinsic-dimension lower bound on the feature-forgery attacker (Proposition 4.2, Section 4, Appendix V) and the cross-backend noise calibration for the joint z-score threshold (Section 5.1, Table 2). These affect the claimed attack-resistance guarantees. We are withdrawing the paper to correct them before resubmission",
+  "abs_url": "https://arxiv.org/abs/2604.18179v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.18179v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.18179v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:28Z",
+  "is_verified": "not_verified_yet"
+}

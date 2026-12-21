@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.00404v2",
+  "arxiv_id_base": "2503.00404",
+  "version": 2,
+  "title": "SecRef*: Securely Sharing Mutable References Between Verified and Unverified Code in F*",
+  "authors": [
+    "Cezar-Constantin Andrici",
+    "Danel Ahman",
+    "Catalin Hritcu",
+    "Ruxandra Icleanu",
+    "Guido Martínez",
+    "Exequiel Rivas",
+    "Théo Winterhalter"
+  ],
+  "abstract": "We introduce SecRef*, a secure compilation framework protecting stateful programs verified in F* against linked unverified code, with which the program dynamically shares ML-style mutable references. To ease program verification in this setting, we propose a way of tracking which references are shareable with the unverified code, and which ones are not shareable and whose contents are thus guaranteed to be unchanged after calling into unverified code. This universal property of non-shareable references is exposed in the interface on which the verified program can rely when calling into unverified code. The remaining refinement types and pre- and post-conditions that the verified code expects from the unverified code are converted into dynamic checks about the shared references by using higher-order contracts. We prove formally in F* that this strategy ensures sound and secure interoperability with unverified code. Since SecRef* is built on top of the Monotonic State effect of F*, these proofs rely on the first monadic representation for this effect, which is a contribution of our work that can be of independent interest. Finally, we use SecRef* to build a simple cooperative multi-threading scheduler that is verified and that securely interacts with unverified threads.",
+  "categories": [
+    "cs.PL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2025-03-01T08:48:39Z",
+  "updated": "2025-07-11T06:17:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "ICFP'25 preprint",
+  "abs_url": "https://arxiv.org/abs/2503.00404v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.00404v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.00404v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:57:42Z",
+  "is_verified": "not_verified_yet"
+}

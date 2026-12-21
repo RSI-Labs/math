@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2309.05941v1",
+  "arxiv_id_base": "2309.05941",
+  "version": 1,
+  "title": "Random Segmentation: New Traffic Obfuscation against Packet-Size-Based Side-Channel Attacks",
+  "authors": [
+    "Mnassar Alyami",
+    "Abdulmajeed Alghamdi",
+    "Mohammed Alkhowaiter",
+    "Cliff Zou",
+    "Yan Solihin"
+  ],
+  "abstract": "Despite encryption, the packet size is still visible, enabling observers to infer private information in the Internet of Things (IoT) environment (e.g., IoT device identification). Packet padding obfuscates packet-length characteristics with a high data overhead because it relies on adding noise to the data. This paper proposes a more data-efficient approach that randomizes packet sizes without adding noise. We achieve this by splitting large TCP segments into random-sized chunks; hence, the packet length distribution is obfuscated without adding noise data. Our client-server implementation using TCP sockets demonstrates the feasibility of our approach at the application level. We realize our packet size control by adjusting two local socket-programming parameters. First, we enable the TCP_NODELAY option to send out each packet with our specified length. Second, we downsize the sending buffer to prevent the sender from pushing out more data than can be received, which could disable our control of the packet sizes. We simulate our defense on a network trace of four IoT devices and show a reduction in device classification accuracy from 98% to 63%, close to random guessing. Meanwhile, the real-world data transmission experiments show that the added latency is reasonable, less than 21%, while the added packet header overhead is only about 5%.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-09-12T03:33:36Z",
+  "updated": "2023-09-12T03:33:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 4 figures, to appear in Sensors 2023",
+  "abs_url": "https://arxiv.org/abs/2309.05941v1",
+  "pdf_url": "https://arxiv.org/pdf/2309.05941v1.pdf",
+  "html_url": "https://arxiv.org/abs/2309.05941v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:18:05Z",
+  "is_verified": "not_verified_yet"
+}

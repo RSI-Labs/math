@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.08740v1",
+  "arxiv_id_base": "2509.08740",
+  "version": 1,
+  "title": "Membrane: A Cryptographic Access Control System for Data Lakes",
+  "authors": [
+    "Sam Kumar",
+    "Samyukta Yagati",
+    "Conor Power",
+    "David E. Culler",
+    "Raluca Ada Popa"
+  ],
+  "abstract": "Organizations use data lakes to store and analyze sensitive data. But hackers may compromise data lake storage to bypass access controls and access sensitive data. To address this, we propose Membrane, a system that (1) cryptographically enforces data-dependent access control views over a data lake, (2) without restricting the analytical queries data scientists can run. We observe that data lakes, unlike DBMSes, disaggregate computation and storage into separate trust domains, making at-rest encryption sufficient to defend against remote attackers targeting data lake storage, even when running analytical queries in plaintext. This leads to a new system design for Membrane that combines encryption at rest with SQL-aware encryption. Using block ciphers, a fast symmetric-key primitive with hardware acceleration in CPUs, we develop a new SQL-aware encryption protocol well-suited to at-rest encryption. Membrane adds overhead only at the start of an interactive session due to decrypting views, delaying the first query result by up to $\\approx 20\\times$; subsequent queries process decrypted data in plaintext, resulting in low amortized overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.DB"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-10T16:28:24Z",
+  "updated": "2025-09-10T16:28:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 25 figures",
+  "abs_url": "https://arxiv.org/abs/2509.08740v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.08740v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.08740v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:15:27Z",
+  "is_verified": "not_verified_yet"
+}

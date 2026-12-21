@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.03526v1",
+  "arxiv_id_base": "2404.03526",
+  "version": 1,
+  "title": "WeSee: Using Malicious #VC Interrupts to Break AMD SEV-SNP",
+  "authors": [
+    "Benedict Schlüter",
+    "Supraja Sridhara",
+    "Andrin Bertschi",
+    "Shweta Shinde"
+  ],
+  "abstract": "AMD SEV-SNP offers VM-level trusted execution environments (TEEs) to protect the confidentiality and integrity for sensitive cloud workloads from untrusted hypervisor controlled by the cloud provider. AMD introduced a new exception, #VC, to facilitate the communication between the VM and the untrusted hypervisor. We present WeSee attack, where the hypervisor injects malicious #VC into a victim VM's CPU to compromise the security guarantees of AMD SEV-SNP. Specifically, WeSee injects interrupt number 29, which delivers a #VC exception to the VM who then executes the corresponding handler that performs data and register copies between the VM and the hypervisor. WeSee shows that using well-crafted #VC injections, the attacker can induce arbitrary behavior in the VM. Our case-studies demonstrate that WeSee can leak sensitive VM information (kTLS keys for NGINX), corrupt kernel data (firewall rules), and inject arbitrary code (launch a root shell from the kernel space).",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-04-04T15:30:13Z",
+  "updated": "2024-04-04T15:30:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of the IEEE S&P 2024 paper",
+  "abs_url": "https://arxiv.org/abs/2404.03526v1",
+  "pdf_url": "https://arxiv.org/pdf/2404.03526v1.pdf",
+  "html_url": "https://arxiv.org/abs/2404.03526v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:32:07Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2511.12752v1",
+  "arxiv_id_base": "2511.12752",
+  "version": 1,
+  "title": "Whose Narrative is it Anyway? A KV Cache Manipulation Attack",
+  "authors": [
+    "Mukkesh Ganesh",
+    "Kaushik Iyer",
+    "Arun Baalaaji Sankar Ananthan"
+  ],
+  "abstract": "The Key Value(KV) cache is an important component for efficient inference in autoregressive Large Language Models (LLMs), but its role as a representation of the model's internal state makes it a potential target for integrity attacks. This paper introduces \"History Swapping,\" a novel block-level attack that manipulates the KV cache to steer model generation without altering the user-facing prompt. The attack involves overwriting a contiguous segment of the active generation's cache with a precomputed cache from a different topic. We empirically evaluate this method across 324 configurations on the Qwen 3 family of models, analyzing the impact of timing, magnitude, and layer depth of the cache overwrite. Our findings reveal that only full-layer overwrites can successfully hijack the conversation's topic, leading to three distinct behaviors: immediate and persistent topic shift, partial recovery, or a delayed hijack. Furthermore, we observe that high-level structural plans are encoded early in the generation process and local discourse structure is maintained by the final layers of the model. This work demonstrates that the KV cache is a significant vector for security analysis, as it encodes not just context but also topic trajectory and structural planning, making it a powerful interface for manipulating model behavior.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-16T19:38:28Z",
+  "updated": "2025-11-16T19:38:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 10 figures",
+  "abs_url": "https://arxiv.org/abs/2511.12752v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.12752v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.12752v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:22:48Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.12364v2",
+  "arxiv_id_base": "2507.12364",
+  "version": 2,
+  "title": "Tyche: Composable Isolation as a Foundation to Manage Trust in the Cloud",
+  "authors": [
+    "Adrien Ghosn",
+    "Charly Castes",
+    "Neelu S. Kalani",
+    "Yuchen Qian",
+    "Marios Kogias",
+    "Edouard Bugnion"
+  ],
+  "abstract": "Cloud workloads combine software components from different parties to process sensitive data. Each component has its own trust model - it must protect its assets from the rest of the system, yet share sensitive data with components it cannot trust to keep confidential. This tension requires composing isolation boundaries for confidentiality and encapsulation. Unfortunately, the cloud offers no direct way to compose such boundaries, forcing tenants to assemble, deploy, and maintain their own solutions. This paper shifts that burden back to the infrastructure by making composable, attestable isolation a first-class systems abstraction. We present Tyche, a security monitor that centers isolation around a unified composable abstraction: security domains (SDs). An SD is an execution environment whose access to machine resources - memory, cores, devices - is controlled through explicit capabilities. A small set of capability operations enables SDs to partition, share, and reclaim resources; by nesting recursively, SDs compose attestable trust boundaries for confidentiality and encapsulation. Tyche attests these compositions, providing end-to-end security guarantees for workloads made of mutually distrustful components. As a first-class cloud primitive, this single abstraction subsumes enclaves, sandboxes, CVMs, and their compositions. Tyche provides composable isolation without sacrificing compatibility with existing hardware and software stacks. It runs on commodity x86 64 hardware without security extensions, and a RISC-V prototype demonstrates portability across platforms. Our SDK composes isolation for unmodified workloads within SDs with minimal overhead. In a confidential LLM inference scenario with mutually distrustful users, model owners, and cloud providers, the slowdown is just 2% compared to bare-metal Linux.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-16T16:08:24Z",
+  "updated": "2026-05-21T15:36:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.12364v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.12364v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.12364v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:10:12Z",
+  "is_verified": "not_verified_yet"
+}

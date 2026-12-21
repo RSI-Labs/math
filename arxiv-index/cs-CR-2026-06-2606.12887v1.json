@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.12887v1",
+  "arxiv_id_base": "2606.12887",
+  "version": 1,
+  "title": "LNTest: A Testbed for Evaluating Bitcoin Lightning Network-Based Botnets",
+  "authors": [
+    "Thomas Bakaysa",
+    "Ahmet Kurt",
+    "Abdul-Salem Beibitkhan",
+    "Jesus Maria Romo Diaz de Leon",
+    "Tag Kalat",
+    "Joshua Kramer",
+    "Estela Rodriguez",
+    "Abraham Watkins",
+    "Abdullah Aydeger"
+  ],
+  "abstract": "Bitcoin's Lightning Network (LN) can be exploited as a covert, low-cost command-and-control (C&C) channel for botnets, as demonstrated by the LNBot and D-LNBot designs. However, both remain proof-of-concept prototypes evaluated only through simulation, leaving key questions about real-world topology formation, propagation complexity, and resilience to takedowns unanswered. We present LNTest, the first reusable testbed for LN-based botnets, built from Core Lightning nodes containerized with Docker over a shared Bitcoin Core regtest chain. LNTest supports three overlay topology modes (a deterministic chain, autonomous peer discovery, and user-supplied graphs), enabling controlled experiments across different botnet structures. Using LNTest, we report three main findings. First, D-LNBot's autonomous formation protocol does not produce the uniform chain from its design; instead, it creates a clustered chain in which cliques are linked by bridge nodes whose removal fragments the network. Second, command propagation scales linearly with botnet size ($Θ(n)$), not the $O(m \\log n)$ previously claimed, and gains nothing from higher neighbor connectivity. Third, the overlay topology determines the effectiveness of takedown strategies: uniform-degree chains resist targeted removal but fragment under random failure, scale-free topologies show the opposite pattern, and the autonomous clustered chain is fragile under both, making it the most vulnerable of the three. LNTest is released as open source, with a script that reproduces all our experiments, to support reproducible research on LN-based botnet defenses.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-11T04:29:49Z",
+  "updated": "2026-06-11T04:29:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the 21st International Conference on Availability, Reliability and Security (ARES 2026)",
+  "abs_url": "https://arxiv.org/abs/2606.12887v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.12887v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.12887v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:20Z",
+  "is_verified": "not_verified_yet"
+}

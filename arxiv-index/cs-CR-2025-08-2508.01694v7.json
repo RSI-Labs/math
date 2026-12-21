@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2508.01694v7",
+  "arxiv_id_base": "2508.01694",
+  "version": 7,
+  "title": "Performance and Storage Analysis of CRYSTALS Kyber as a Post Quantum Replacement for RSA and ECC",
+  "authors": [
+    "Nicolas Rodriguez-Alvarez"
+  ],
+  "abstract": "Large-scale quantum computers running Shor's algorithm would break RSA and elliptic-curve cryptography, and recent guidance from the U.S. government and major technology companies urges organizations to accelerate their migration to the NIST post-quantum standards. Migration cost is often cited as a barrier to that adoption. This study compares the computational and storage cost of ML-KEM-768 (CRYSTALS-Kyber, FIPS 203) with RSA-7680 and P-384 ECIES, all at the 192-bit security level, in complete hybrid encryption flows using HKDF-SHA256 and ChaCha20-Poly1305. We measure instruction counts and estimated cycles with Callgrind under a fixed simulated cache on x86_64 and ARM64, using commodity CI runners from three providers (60 samples per benchmark and architecture) and relying only on the vector extensions the processors already provide (AVX2, NEON). ML-KEM key generation is 87 times (x86_64) and 49 times (ARM64) cheaper than P-384, and roughly $3\\times10^{5}$ to $7\\times10^{5}$ times cheaper than RSA-7680. Encryption on the sender side is 139 and 96 times cheaper than ECIES and 38 and 24 times cheaper than RSA; decryption on the receiver side is 61 and 40 times cheaper than ECIES and more than 1700 times cheaper than RSA. The cost is size: ML-KEM adds 1116 bytes per message, against 125 bytes for ECIES and 988 for RSA. These results indicate that computation is not an obstacle to migrating to ML-KEM on current hardware, and that bandwidth and storage are the costs to plan for.",
+  "categories": [
+    "cs.CR",
+    "cs.PF"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-03T09:53:45Z",
+  "updated": "2026-12-08T22:41:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.01694v7",
+  "pdf_url": "https://arxiv.org/pdf/2508.01694v7.pdf",
+  "html_url": "https://arxiv.org/abs/2508.01694v7",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:08Z",
+  "is_verified": "not_verified_yet"
+}

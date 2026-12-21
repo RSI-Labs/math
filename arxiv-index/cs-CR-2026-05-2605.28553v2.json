@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.28553v2",
+  "arxiv_id_base": "2605.28553",
+  "version": 2,
+  "title": "Refusal Before Decoding: Detecting and Exploiting Refusal Signals in Intermediate LLM Activations",
+  "authors": [
+    "Matteo Gioele Collu",
+    "Riccardo Conte",
+    "Alberto Giaretta",
+    "Denis Kleyko",
+    "Mauro Conti",
+    "Matteo Zavatteri",
+    "Roberto Confalonieri"
+  ],
+  "abstract": "In this paper, we investigate whether refusal behavior can be predicted from LLM intermediate activations before decoding using linear probes trained on residual stream activations at each transformer block. We find that refusal is linearly decodable well before the final layer, indicating that safety-relevant behavior is represented in intermediate activations before output generation. To test whether this signal is actionable, we introduce Mechanistic AutoDAN, a probe-guided variant of AutoDAN that replaces full-model fitness evaluation with partial forward passes and probe-based scoring inside a genetic prompt search loop. Across the evaluated models, our method achieves attack success rates competitive with vanilla AutoDAN while reducing per-iteration search time by up to 72%, and probe-guided prompts match or exceed AutoDAN's cross-model transfer in several configurations. We further find that the usefulness of probe guidance increases with model scale. Our results suggest that refusal-relevant information is decodable from intermediate activations and can serve as an effective search signal in an AutoDAN-style discrete jailbreak optimization loop, especially for larger and more robust models.",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-05-27T14:44:36Z",
+  "updated": "2026-09-03T10:19:09Z",
+  "doi": "10.18653/2026.findings-emnlp.1328",
+  "journal_ref": "Findings of the Association for Computational Linguistics: EMNLP 2026, pages 28141-28157, 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.28553v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.28553v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.28553v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:48Z",
+  "is_verified": "not_verified_yet"
+}

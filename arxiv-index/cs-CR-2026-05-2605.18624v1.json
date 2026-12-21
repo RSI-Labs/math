@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.18624v1",
+  "arxiv_id_base": "2605.18624",
+  "version": 1,
+  "title": "Learning to Look Benign: Targeted Evasion of Malware Detectors via API Import Injection",
+  "authors": [
+    "Juozas Dautartas",
+    "Olga Kurasova",
+    "Juozapas Rokas Čypas",
+    "Viktor Medvedev"
+  ],
+  "abstract": "Machine learning-based malware detectors are widely deployed in antivirus and endpoint detection systems, yet their reliance on static features makes them vulnerable to adversarial manipulation. This paper investigates whether a malware sample can be intentionally misclassified as a specific benign software category, not merely as \"not malware\", by adding a small number of Win32 API imports characteristic of that selected category, without removing any existing imports or retraining the detector. We propose a framework centered on a Conditional Variational Autoencoder (CVAE) whose decoder is strictly additive. It can introduce new API calls but never remove existing ones, preserving malware functionality by design. For each malware sample, the framework automatically identifies which benign category it most closely resembles and uses that as the evasion target. A knowledge-distilled differentiable proxy enables gradient-based training against the non-differentiable ensemble detector. Experiments on a six-class dataset of binary Win32 API import vectors extracted from 3,799 Windows executables (five benign categories, one malware class) show that, against a detector achieving 87.5% malware recall, adding just 20 API imports reduces recall to 30%. At k=20, among samples that evaded detection, 99% are classified as the intended target category. The CVAE outperforms both a frequency-based baseline and random selection at every tested injection size (k = 5 to 50). Validation on real PE files submitted to VirusTotal confirms that the attack transfers to commercial static detection engines, with an average 54.5% reduction in flagging engines. These findings expose a concrete vulnerability in API-based malware classifiers and demonstrate that targeted evasion into a chosen benign category is achievable with minimal, functionality-preserving modifications.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-18T16:32:45Z",
+  "updated": "2026-05-18T16:32:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.18624v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.18624v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.18624v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:31Z",
+  "is_verified": "not_verified_yet"
+}

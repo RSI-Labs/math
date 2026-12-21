@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.29960v2",
+  "arxiv_id_base": "2605.29960",
+  "version": 2,
+  "title": "MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents",
+  "authors": [
+    "Hongtao Wang",
+    "Se Yang",
+    "Yu Chen",
+    "Puzhuo Liu"
+  ],
+  "abstract": "Large language model (LLM) agents increasingly leverage long-term memory to support persistent and autonomous task execution. However, this capability also introduces a new attack surface: memory poisoning, where adversaries can inject malicious information to influence future behavior. Existing memory poisoning attacks often assume that injected content can be stored directly in memory, overlooking the selective extraction and rewriting stages in modern memory pipelines. This makes prior methods ineffective under realistic settings. In this paper, we propose MemPoison, a novel memory poisoning attack that bypasses selective memory mechanisms in LLM agents, where an attacker can inject triggerable backdoors into the agent's long-term memory through dialogue interactions, thereby misleading its subsequent responses. MemPoison introduces three key components: (i) a semantic relational bridge that binds the trigger and payload into a coherent statement to ensure their co-extraction into memory; (ii) entity masquerading that optimizes triggers to mimic named entities, resisting rewriting; and (iii) joint embedding optimization that shapes trigger-injected texts into a tight cluster in the embedding space while maintaining isolation from benign embeddings for stealth. Evaluations across different agent domains and memory mechanisms show MemPoison achieves attack success rates up to 0.95, outperforming existing baselines. Mechanistic analysis reveals the exploitation of embedding-space anisotropy and attention redistribution, highlighting core vulnerabilities in selective memory systems. We evaluate multiple defense strategies and demonstrate their fundamental limitations in mitigating the attack. We release our code to facilitate further research.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-28T14:02:00Z",
+  "updated": "2026-09-28T02:57:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by ACM CCS 2026",
+  "abs_url": "https://arxiv.org/abs/2605.29960v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.29960v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.29960v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:48Z",
+  "is_verified": "not_verified_yet"
+}

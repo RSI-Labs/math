@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.26404v2",
+  "arxiv_id_base": "2509.26404",
+  "version": 2,
+  "title": "SeedPrints: Fingerprints Can Even Tell Which Seed Your Large Language Model Was Trained From",
+  "authors": [
+    "Yao Tong",
+    "Haonan Wang",
+    "Siquan Li",
+    "Kenji Kawaguchi",
+    "Tianyang Hu"
+  ],
+  "abstract": "Fingerprinting Large Language Models (LLMs)is essential for provenance verification and model attribution. Existing fingerprinting methods are primarily evaluated after fine-tuning, where models have already acquired stable signatures from training data, optimization dynamics, or hyperparameters. However, most of a model's capacity and knowledge are acquired during pretraining rather than downstream fine-tuning, making large-scale pretraining a more fundamental regime for lineage verification. We show that existing fingerprinting methods become unreliable in this regime, as they rely on post-hoc signatures that only emerge after substantial training. This limitation contradicts the classical Galton notion of a fingerprint as an intrinsic and persistent identity. In contrast, we propose a stronger and more intrinsic notion of LLM fingerprinting: SeedPrints, a method that leverages random initialization biases as persistent, seed-dependent identifiers present even before training begins. We show that untrained models exhibit reproducible prediction biases induced by their initialization seed, and that these weak signals remain statistically detectable throughout training, enabling high-confidence lineage verification. Unlike prior techniques that fail during early pretraining or degrade under distribution shifts, SeedPrints remains effective across all training stages, from initialization to large-scale pretraining and downstream adaptation. Experiments on LLaMA-style and Qwen-style models demonstrate seed-level distinguishability and enable birth-to-lifecycle identity verification. Evaluations on large-scale pretraining trajectories and real-world fingerprinting benchmarks further confirm its robustness under prolonged training, domain shifts, and parameter modifications.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-30T15:34:08Z",
+  "updated": "2026-04-14T13:35:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to ICLR 2026. The code repository linked on OpenReview is outdated; the latest code is available via the final arXiv version",
+  "abs_url": "https://arxiv.org/abs/2509.26404v2",
+  "pdf_url": "https://arxiv.org/pdf/2509.26404v2.pdf",
+  "html_url": "https://arxiv.org/abs/2509.26404v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:17:52Z",
+  "is_verified": "not_verified_yet"
+}

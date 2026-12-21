@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.09134v1",
+  "arxiv_id_base": "2511.09134",
+  "version": 1,
+  "title": "One Signature, Multiple Payments: Demystifying and Detecting Signature Replay Vulnerabilities in Smart Contracts",
+  "authors": [
+    "Zexu Wang",
+    "Jiachi Chen",
+    "Zewei Lin",
+    "Wenqing Chen",
+    "Kaiwen Ning",
+    "Jianxing Yu",
+    "Yuming Feng",
+    "Yu Zhang",
+    "Weizhe Zhang",
+    "Zibin Zheng"
+  ],
+  "abstract": "Smart contracts have significantly advanced blockchain technology, and digital signatures are crucial for reliable verification of contract authority. Through signature verification, smart contracts can ensure that signers possess the required permissions, thus enhancing security and scalability. However, lacking checks on signature usage conditions can lead to repeated verifications, increasing the risk of permission abuse and threatening contract assets. We define this issue as the Signature Replay Vulnerability (SRV). In this paper, we conducted the first empirical study to investigate the causes and characteristics of the SRVs. From 1,419 audit reports across 37 blockchain security companies, we identified 108 with detailed SRV descriptions and classified five types of SRVs. To detect these vulnerabilities automatically, we designed LASiR, which utilizes the general semantic understanding ability of Large Language Models (LLMs) to assist in the static taint analysis of the signature state and identify the signature reuse behavior. It also employs path reachability verification via symbolic execution to ensure effective and reliable detection. To evaluate the performance of LASiR, we conducted large-scale experiments on 15,383 contracts involving signature verification, selected from the initial dataset of 918,964 contracts across four blockchains: Ethereum, Binance Smart Chain, Polygon, and Arbitrum. The results indicate that SRVs are widespread, with affected contracts holding $4.76 million in active assets. Among these, 19.63% of contracts that use signatures on Ethereum contain SRVs. Furthermore, manual verification demonstrates that LASiR achieves an F1-score of 87.90% for detection. Ablation studies and comparative experiments reveal that the semantic information provided by LLMs aids static taint analysis, significantly enhancing LASiR's detection performance.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-12T09:17:13Z",
+  "updated": "2025-11-12T09:17:13Z",
+  "doi": "10.1145/3744916.3773198",
+  "journal_ref": null,
+  "comments": "Accepted at ICSE2026",
+  "abs_url": "https://arxiv.org/abs/2511.09134v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.09134v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.09134v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:22:23Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.16465v1",
+  "arxiv_id_base": "2407.16465",
+  "version": 1,
+  "title": "Improving the Computational Efficiency of Adaptive Audits of IRV Elections",
+  "authors": [
+    "Alexander Ek",
+    "Michelle Blom",
+    "Philip B. Stark",
+    "Peter J. Stuckey",
+    "Damjan Vukcevic"
+  ],
+  "abstract": "AWAIRE is one of two extant methods for conducting risk-limiting audits of instant-runoff voting (IRV) elections. In principle AWAIRE can audit IRV contests with any number of candidates, but the original implementation incurred memory and computation costs that grew superexponentially with the number of candidates. This paper improves the algorithmic implementation of AWAIRE in three ways that make it practical to audit IRV contests with 55 candidates, compared to the previous 6 candidates. First, rather than trying from the start to rule out all candidate elimination orders that produce a different winner, the algorithm starts by considering only the final round, testing statistically whether each candidate could have won that round. For those candidates who cannot be ruled out at that stage, it expands to consider earlier and earlier rounds until either it provides strong evidence that the reported winner really won or a full hand count is conducted, revealing who really won. Second, it tests a richer collection of conditions, some of which can rule out many elimination orders at once. Third, it exploits relationships among those conditions, allowing it to abandon testing those that are unlikely to help. We provide real-world examples with up to 36 candidates and synthetic examples with up to 55 candidates, showing how audit sample size depends on the margins and on the tuning parameters. An open-source Python implementation is publicly available.",
+  "categories": [
+    "cs.CY",
+    "cs.CR",
+    "stat.AP"
+  ],
+  "primary_category": "cs.CY",
+  "published": "2024-07-23T13:28:00Z",
+  "updated": "2024-07-23T13:28:00Z",
+  "doi": "10.1007/978-3-031-72244-8_3",
+  "journal_ref": "Electronic Voting, E-Vote-ID 2024, Lecture Notes in Computer Science 15014 (2024) 37-53",
+  "comments": "16 pages, 4 figures, accepted for E-Vote-ID 2024",
+  "abs_url": "https://arxiv.org/abs/2407.16465v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.16465v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.16465v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:40:35Z",
+  "is_verified": "not_verified_yet"
+}

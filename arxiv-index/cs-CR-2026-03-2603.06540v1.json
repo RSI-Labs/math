@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.06540v1",
+  "arxiv_id_base": "2603.06540",
+  "version": 1,
+  "title": "Proteus: A Practical Framework for Privacy-Preserving Device Logs",
+  "authors": [
+    "Sanket Goutam",
+    "Hunter Kippen",
+    "Mike Grace",
+    "Amir Rahmati"
+  ],
+  "abstract": "Device logs are essential for forensic investigations, enterprise monitoring, and fraud detection; however, they often leak personally identifiable information (PII) when exported for third-party analysis. Existing approaches either fail to minimize PII exposure across all stages of log collection and analysis or sacrifice data fidelity, resulting in less effective analysis. We present Proteus, a privacy-preserving device logging framework that enables forensic analysis without disclosing plaintext PII or compromising fidelity, even when facing adversaries with access to multiple snapshots of the log files. To achieve this, Proteus proposes a two-layer scheme that employs keyed-hash pseudonymization of PII fields and time-rotating encryption with ratcheted ephemeral keys to prevent multi-snapshot correlation. For controlled sharing, clients export ratchet states that grant time-bounded access, permitting decryption of pseudonymized tokens that enable linkage and timeline reconstruction without exposing the underlying PII. Subsequent ratchet rotations ensure forward secrecy, while DICE-based attestation authenticates device provenance. We implement Proteus as a transparent extension to Android's logcat and evaluate it across three generations of hardware. Our results demonstrate a median latency of 0.2 ms per message and an average per-PII-field size overhead of only 97.1 bytes.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-06T18:28:10Z",
+  "updated": "2026-03-06T18:28:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.06540v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.06540v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.06540v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:50Z",
+  "is_verified": "not_verified_yet"
+}

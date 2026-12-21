@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.03461v1",
+  "arxiv_id_base": "2510.03461",
+  "version": 1,
+  "title": "Repairing Leaks in Resource Wrappers",
+  "authors": [
+    "Sanjay Malakar",
+    "Michael D. Ernst",
+    "Martin Kellogg",
+    "Manu Sridharan"
+  ],
+  "abstract": "A resource leak occurs when a program fails to release a finite resource like a socket, file descriptor or database connection. While sound static analysis tools can detect all leaks, automatically repairing them remains challenging. Prior work took the output of a detection tool and attempted to repair only leaks from a hard-coded list of library resource types. That approach limits the scope of repairable leaks: real-world code uses resource wrappers that store a resource in a field and must themselves be closed. This paper makes four key contributions to improve resource leak repair in the presence of wrappers. (1) It integrates inference of resource management specifications into the repair pipeline, enabling extant fixing approaches to reason about wrappers. (2) It transforms programs into variants that are easier to analyze, making inference, detection, and fixing tools more effective; for instance, it makes detection tools report problems closer to the root cause, often in a client of a resource wrapper rather than within the wrapper class itself. (3) A novel field containment analysis reasons about resource lifetimes, enabling repair of more leaks involving resources stored in fields. (4) It introduces a new repair pattern and more precise reasoning to better handle resources stored in non-final fields. Prior work fixed 41% of resource leak warnings in the NJR benchmark suite; our implementation Arodnap fixes 68%.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2025-10-03T19:34:19Z",
+  "updated": "2025-10-03T19:34:19Z",
+  "doi": null,
+  "journal_ref": "40th IEEE/ACM International Conference on Automated Software Engineering, ASE 2025",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.03461v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.03461v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.03461v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:18:16Z",
+  "is_verified": "not_verified_yet"
+}

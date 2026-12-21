@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.30783v1",
+  "arxiv_id_base": "2606.30783",
+  "version": 1,
+  "title": "Security--Fidelity Tradeoffs: The Hidden Cost of Prompt Injection Defense",
+  "authors": [
+    "Mitchell Hermon",
+    "Rahul Gupta",
+    "Weitong Ruan",
+    "Ekraam Sabir",
+    "Haohan Wang"
+  ],
+  "abstract": "We identify a security-fidelity tradeoff in defending LLMs against indirect prompt injection: defenses resist injected instructions largely by suppressing untrusted text, which corrupts tasks that must preserve it, such as translation and document editing. Attack-success metrics cannot see this, because a model that ignores an injection and one that faithfully processes it as data score identically. We introduce SecFid, a benchmark built so that executing an injection, processing it as data, and ignoring it produce distinguishable outputs. This makes fidelity measurable and exposes a frontier: across 1,168 examples and 48 configurations, no model or defense achieves both objectives. The highest-fidelity model reaches 96.5% fidelity at 47.8% security, while the most secure defenses invert this, at 99.3% security but only 71.0%-73.9% fidelity. Even defenses with identical security differ in how they earn it: some repair hijacks into faithful processing, others simply suppress benign content. A decision-theoretic analysis shows why no fixed choice can be right everywhere: the correct behavior is not a property of the defense but of the deployment, set by its relative cost of a hijack versus a dropped span. Security alone therefore measures only half of robustness, and reporting it without fidelity hides the price at which it was bought.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-29T18:11:17Z",
+  "updated": "2026-06-29T18:11:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the 43rd International Conference on Machine Learning (ICML 2026). 34 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2606.30783v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.30783v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.30783v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:38Z",
+  "is_verified": "not_verified_yet"
+}

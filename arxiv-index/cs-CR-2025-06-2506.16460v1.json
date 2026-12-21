@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.16460v1",
+  "arxiv_id_base": "2506.16460",
+  "version": 1,
+  "title": "Black-Box Privacy Attacks on Shared Representations in Multitask Learning",
+  "authors": [
+    "John Abascal",
+    "Nicolás Berrios",
+    "Alina Oprea",
+    "Jonathan Ullman",
+    "Adam Smith",
+    "Matthew Jagielski"
+  ],
+  "abstract": "Multitask learning (MTL) has emerged as a powerful paradigm that leverages similarities among multiple learning tasks, each with insufficient samples to train a standalone model, to solve them simultaneously while minimizing data sharing across users and organizations. MTL typically accomplishes this goal by learning a shared representation that captures common structure among the tasks by embedding data from all tasks into a common feature space. Despite being designed to be the smallest unit of shared information necessary to effectively learn patterns across multiple tasks, these shared representations can inadvertently leak sensitive information about the particular tasks they were trained on. In this work, we investigate what information is revealed by the shared representations through the lens of inference attacks. Towards this, we propose a novel, black-box task-inference threat model where the adversary, given the embedding vectors produced by querying the shared representation on samples from a particular task, aims to determine whether that task was present when training the shared representation. We develop efficient, purely black-box attacks on machine learning models that exploit the dependencies between embeddings from the same task without requiring shadow models or labeled reference data. We evaluate our attacks across vision and language domains for multiple use cases of MTL and demonstrate that even with access only to fresh task samples rather than training data, a black-box adversary can successfully infer a task's inclusion in training. To complement our experiments, we provide theoretical analysis of a simplified learning setting and show a strict separation between adversaries with training samples and fresh samples from the target task's distribution.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-06-19T16:56:41Z",
+  "updated": "2025-06-19T16:56:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "30 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2506.16460v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.16460v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.16460v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:08:08Z",
+  "is_verified": "not_verified_yet"
+}

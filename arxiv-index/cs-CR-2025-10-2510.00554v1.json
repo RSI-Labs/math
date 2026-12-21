@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2510.00554v1",
+  "arxiv_id_base": "2510.00554",
+  "version": 1,
+  "title": "Sentry: Authenticating Machine Learning Artifacts on the Fly",
+  "authors": [
+    "Andrew Gan",
+    "Zahra Ghodsi"
+  ],
+  "abstract": "Machine learning systems increasingly rely on open-source artifacts such as datasets and models that are created or hosted by other parties. The reliance on external datasets and pre-trained models exposes the system to supply chain attacks where an artifact can be poisoned before it is delivered to the end-user. Such attacks are possible due to the lack of any authenticity verification in existing machine learning systems. Incorporating cryptographic solutions such as hashing and signing can mitigate the risk of supply chain attacks. However, existing frameworks for integrity verification based on cryptographic techniques can incur significant overhead when applied to state-of-the-art machine learning artifacts due to their scale, and are not compatible with GPU platforms. In this paper, we develop Sentry, a novel GPU-based framework that verifies the authenticity of machine learning artifacts by implementing cryptographic signing and verification for datasets and models. Sentry ties developer identities to signatures and performs authentication on the fly as artifacts are loaded on GPU memory, making it compatible with GPU data movement solutions such as NVIDIA GPUDirect that bypass the CPU. Sentry incorporates GPU acceleration of cryptographic hash constructions such as Merkle tree and lattice hashing, implementing memory optimizations and resource partitioning schemes for a high throughput performance. Our evaluations show that Sentry is a practical solution to bring authenticity to machine learning systems, achieving orders of magnitude speedup over a CPU-based baseline.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-01T06:13:52Z",
+  "updated": "2025-10-01T06:13:52Z",
+  "doi": "10.1145/3719027.3765070",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.00554v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.00554v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.00554v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:17:52Z",
+  "is_verified": "not_verified_yet"
+}

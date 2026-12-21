@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2512.15782v1",
+  "arxiv_id_base": "2512.15782",
+  "version": 1,
+  "title": "Auto-Tuning Safety Guardrails for Black-Box Large Language Models",
+  "authors": [
+    "Perry Abdulkadir"
+  ],
+  "abstract": "Large language models (LLMs) are increasingly deployed behind safety guardrails such as system prompts and content filters, especially in settings where product teams cannot modify model weights. In practice these guardrails are typically hand-tuned, brittle, and difficult to reproduce. This paper studies a simple but practical alternative: treat safety guardrail design itself as a hyperparameter optimization problem over a frozen base model. Concretely, I wrap Mistral-7B-Instruct with modular jailbreak and malware system prompts plus a ModernBERT-based harmfulness classifier, then evaluate candidate configurations on three public benchmarks covering malware generation, classic jailbreak prompts, and benign user queries. Each configuration is scored using malware and jailbreak attack success rate, benign harmful-response rate, and end-to-end latency. A 48-point grid search over prompt combinations and filter modes establishes a baseline. I then run a black-box Optuna study over the same space and show that it reliably rediscovers the best grid configurations while requiring an order of magnitude fewer evaluations and roughly 8x less wall-clock time. The results suggest that viewing safety guardrails as tunable hyperparameters is a feasible way to harden black-box LLM deployments under compute and time constraints.",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-14T23:27:21Z",
+  "updated": "2025-12-14T23:27:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 7 figures, 1 table. Work completed as part of the M.S. in Artificial Intelligence at the University of St. Thomas using publicly available models and datasets; all views and any errors are the author's own",
+  "abs_url": "https://arxiv.org/abs/2512.15782v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.15782v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.15782v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:22Z",
+  "is_verified": "not_verified_yet"
+}

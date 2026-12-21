@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.20553v2",
+  "arxiv_id_base": "2606.20553",
+  "version": 2,
+  "title": "When Efficiency Leaks: Privacy Backdoor in Federated Language Model Fine-Tuning",
+  "authors": [
+    "Shanghao Shi",
+    "Chaoyu Zhang",
+    "Heng Jin",
+    "Yang Xiao",
+    "Yevgeniy Vorobeychik",
+    "William Yeoh",
+    "Ning Zhang",
+    "Y. Thomas Hou",
+    "Wenjing Lou"
+  ],
+  "abstract": "Federated learning (FL) enables multiple parties to collaboratively fine-tune language models for domain-specific tasks without sharing raw data. Since full model fine-tuning is often prohibitively expensive for FL clients, parameter-efficient fine-tuning (PEFT) has become the de facto approach, freezing the base model and training only a small set of adapters. In this paper, we show that a malicious parameter server can stealthily turn a PEFT adapter into a privacy backdoor that imprints the client's training samples as isolated per-sample updates in separate neurons, without significantly degrading model utility. Concretely, our attack, NeuroImprint, maps each training sample to a distinct reconstruction neuron and ensures that each neuron receives at most one nonzero sample gradient during the local fine-tuning trajectory. This one-neuron-one-sample design prevents cross-sample collisions within a training batch, while the single-update constraint prevents cross-step entanglement induced by stateful optimizers such as Adam/AdamW. As a result, NeuroImprint can invert the isolated per-sample updates in closed form to recover text embeddings, which are then deterministically mapped back to the original token sequences. We implemented NeuroImprint on multiple language models (BERT, GPT-2, Qwen2, and Llama3.2) and evaluated it across four fine-tuning datasets (AGNews, SQuAD, mSQuAD, and GSM8K). Across these settings, NeuroImprint reconstructs 53\\% to 79\\% of fine-tuning samples with high semantic fidelity, demonstrating its effectiveness across diverse models and fine-tuning tasks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-18T17:58:25Z",
+  "updated": "2026-12-07T19:35:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.20553v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.20553v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.20553v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:30Z",
+  "is_verified": "not_verified_yet"
+}

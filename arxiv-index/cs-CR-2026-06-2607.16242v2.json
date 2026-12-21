@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.16242v2",
+  "arxiv_id_base": "2607.16242",
+  "version": 2,
+  "title": "TRACE: Trajectory-Based Safety Patch Learning for LLM Post-Training Realignment",
+  "authors": [
+    "Changyue Li",
+    "Jiaming He",
+    "Youliang Yuan",
+    "Jialin Wu",
+    "Boxi Yu",
+    "Zhicong Huang",
+    "Pinjia He"
+  ],
+  "abstract": "Fine-Tuning-as-a-Service (FTaaS) platforms let users perform supervised fine-tuning (SFT) on customized data, but this pipeline can erode model safety alignment. To recover safety without re-running full alignment, existing realignment methods focus on calibrating the integration of safety patches into fine-tuned models. These methods exhibit a persistent safety-utility trade-off: weak repair leaves harmful behavior intact, while stronger repair increasingly damages the benign task. This paper shifts the focus from online calibration to offline patch learning and aims to learn a safety patch that restores safety while preserving task-specific capabilities. To this end, we propose TRACE, which simulates harmful SFT trajectories to produce progressively corrupted model states, and optimizes a safety patch simultaneously across these states. TRACE trains the safety patch during the offline stage, and reuses it across all user checkpoints without per-user calibration. We evaluate two representative models using three harmful SFT datasets, together with three utility benchmarks. Across six benchmarks and two models, TRACE consistently dominates the safety-utility frontier. TRACE improves the safety rate by up to 77 percentage points over the best baselines, while maintaining comparable utility to the undefended fine-tuned model.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-26T03:29:59Z",
+  "updated": "2026-09-28T04:26:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.16242v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.16242v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.16242v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

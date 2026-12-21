@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2601.18011v1",
+  "arxiv_id_base": "2601.18011",
+  "version": 1,
+  "title": "MultiChain Blockchain Data Provenance for Deterministic Stream Processing with Kafka Streams: A Weather Data Case Study",
+  "authors": [
+    "Niaz Mohammad Ramaki",
+    "Florian Schintke"
+  ],
+  "abstract": "Auditability and reproducibility still are critical challenges for real-time data streams pipelines. Streaming engines are highly dependent on runtime scheduling, window triggers, arrival orders, and uncertainties such as network jitters. These all derive the streaming pipeline platforms to throw non-determinist outputs. In this work, we introduce a blockchain-backed provenance architecture for streaming platform (e.g Kafka Streams) the publishes cryptographic data of a windowed data stream without publishing window payloads on-chain. We used real-time weather data from weather stations in Berlin. Weather records are canonicalized, deduplicated, and aggregated per window, then serialised deterministically. Furthermore, the Merkle root of the records within the window is computed and stored alongside with Kafka offsets boundaries to MultiChain blockchain streams as checkpoints. Our design can enable an independent auditor to verify: (1) the completeness of window payloads, (2) canonical serialization, and (3) correctness of derived analytics such as minimum/maximum/average temperatures. We evaluated our system using real data stream from two weather stations (Berlin-Brandenburg and Berlin-Tempelhof) and showed linear verification cost, deterministic reproducibility, and with a scalable off-chain storage with on-chain cryptographic anchoring. We also demonstrated that the blockchain can afford to be integrated with streaming platforms particularly with our system, and we get satisfactory transactions per second values.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-25T22:05:15Z",
+  "updated": "2026-01-25T22:05:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.18011v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.18011v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.18011v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:26Z",
+  "is_verified": "not_verified_yet"
+}

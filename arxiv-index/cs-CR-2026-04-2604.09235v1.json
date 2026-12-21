@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.09235v1",
+  "arxiv_id_base": "2604.09235",
+  "version": 1,
+  "title": "Unreal Thinking: Chain-of-Thought Hijacking via Two-stage Backdoor",
+  "authors": [
+    "Wenhan Chang",
+    "Tianqing Zhu",
+    "Ping Xiong",
+    "Faqian Guan",
+    "Wanlei Zhou"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly deployed in settings where Chain-of-Thought (CoT) is interpreted by users. This creates a new safety risk: attackers may manipulate the model's observable CoT to make malicious behaviors. In open-weight ecosystems, such manipulation can be embedded in lightweight adapters that are easy to distribute and attach to base models. In practice, persistent CoT hijacking faces three main challenges: the difficulty of directly hijacking CoT tokens within one continuous long CoT-output sequence while maintaining stable downstream outputs, the scarcity of malicious CoT data, and the instability of naive backdoor injection methods. To address the data scarcity issue, we propose Multiple Reverse Tree Search (MRTS), a reverse synthesis procedure that constructs output-aligned CoTs from prompt-output pairs without directly eliciting malicious CoTs from aligned models. Building on MRTS, we introduce Two-stage Backdoor Hijacking (TSBH), which first induces a trigger-conditioned mismatch between intermediate CoT and malicious outputs, and then fine-tunes the model on MRTS-generated CoTs that have lower embedding distance to the malicious outputs, thereby ensuring stronger semantic similarity. Experiments across multiple open-weight models demonstrate that our method successfully induces trigger-activated CoT hijacking while maintaining a quantifiable distinction between hijacked and baseline states under our evaluation framework. We further explore a reasoning-based mitigation approach and release a safety-reasoning dataset to support future research on safety-aware and reliable reasoning. Our code is available at https://github.com/ChangWenhan/TSBH_official.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-10T11:44:27Z",
+  "updated": "2026-04-10T11:44:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2604.09235v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.09235v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.09235v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:16Z",
+  "is_verified": "not_verified_yet"
+}

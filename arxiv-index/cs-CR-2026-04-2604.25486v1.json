@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.25486v1",
+  "arxiv_id_base": "2604.25486",
+  "version": 1,
+  "title": "ReTokSync: Self-Synchronizing Tokenization Disambiguation for Generative Linguistic Steganography",
+  "authors": [
+    "Yaofei Wang",
+    "Rui Wang",
+    "Weilong Pang",
+    "JiaLiang Han",
+    "Yuan Qi",
+    "Donghui Hu",
+    "Kejiang Chen"
+  ],
+  "abstract": "Generative linguistic steganography (GLS) enables covert communication by embedding secret messages into the natural language generation process. In practical deployment, however, GLS is vulnerable to tokenization ambiguity: the same surface text may be re-tokenized into a different token sequence at the receiver, breaking the shared decoding state between the communicating parties so that a single local mismatch can propagate into complete extraction failure. Existing solutions either remove ambiguous tokens -- distorting the generation distribution and compromising security -- or preserve the distribution at the cost of substantially reduced embedding capacity or prohibitive runtime overhead. To address this issue, we propose ReTokSync (Re-Tokenization Synchronization), a self-synchronizing disambiguation framework that monitors the receiver-view tokenization during generation and triggers a corrective reset only when ambiguity actually occurs. By confining the effect of tokenization ambiguity to sparse residual bit errors rather than global desynchronization, ReTokSync leaves ambiguity-free positions entirely untouched and remains compatible with the underlying steganographic algorithm. Experiments on both English and Chinese settings show that ReTokSync stays closest to the steganographic baseline in distributional security (zero KL divergence), text quality, embedding capacity, and runtime, while achieving extraction accuracy above 99.7\\%. Building on this property, we further develop a two-channel covert communication mechanism in which ReTokSync serves as the primary channel and a reliable auxiliary channel corrects the remaining errors, achieving 100\\% end-to-end recovery across all evaluated configurations.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-28T10:42:43Z",
+  "updated": "2026-04-28T10:42:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2604.25486v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.25486v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.25486v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:49Z",
+  "is_verified": "not_verified_yet"
+}

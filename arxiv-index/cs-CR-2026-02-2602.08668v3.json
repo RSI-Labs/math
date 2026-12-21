@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2602.08668v3",
+  "arxiv_id_base": "2602.08668",
+  "version": 3,
+  "title": "Retrieval Pivot Attacks in Hybrid RAG: Measuring and Mitigating Amplified Leakage from Vector Seeds to Graph Expansion",
+  "authors": [
+    "Scott Thornton"
+  ],
+  "abstract": "Hybrid Retrieval-Augmented Generation (RAG) pipelines combine vector similarity search with knowledge graph expansion for multi-hop reasoning. We show that this composition introduces a distinct security failure mode: a vector-retrieved \"seed\" chunk can pivot via entity links into sensitive graph neighborhoods, causing cross-tenant data leakage that does not occur in vector-only retrieval. We formalize this risk as Retrieval Pivot Risk (RPR) and introduce companion metrics Leakage@k, Amplification Factor, and Pivot Depth (PD) to quantify leakage magnitude and traversal structure. We present seven Retrieval Pivot Attacks that exploit the vector-to-graph boundary and show that adversarial injection is not required: naturally shared entities create cross-tenant pivot paths organically. Across a synthetic multi-tenant enterprise corpus and the Enron email corpus, the undefended hybrid pipeline exhibits high pivot risk (RPR up to 0.95) with multiple unauthorized items returned per query. Leakage consistently appears at PD=2, which we attribute to the bipartite chunk-entity topology and formalize as a proposition. We then show that enforcing authorization at a single location, the graph expansion boundary, eliminates measured leakage (RPR near 0) across both corpora, all attack variants, and label forgery rates up to 10 percent, with minimal overhead. Our results indicate the root cause is boundary enforcement, not inherently complex defenses: two individually secure retrieval components can compose into an insecure system unless authorization is re-checked at the transition point.",
+  "categories": [
+    "cs.CR",
+    "cs.IR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-09T13:55:04Z",
+  "updated": "2026-03-08T03:22:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2602.08668v3",
+  "pdf_url": "https://arxiv.org/pdf/2602.08668v3.pdf",
+  "html_url": "https://arxiv.org/abs/2602.08668v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:50Z",
+  "is_verified": "not_verified_yet"
+}

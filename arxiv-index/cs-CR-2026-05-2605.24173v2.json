@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.24173v2",
+  "arxiv_id_base": "2605.24173",
+  "version": 2,
+  "title": "Extracting Training Data from Diffusion Language Models via Infilling",
+  "authors": [
+    "Yihan Wang",
+    "N. Asokan"
+  ],
+  "abstract": "Memorization in large language models has been studied almost exclusively through prefix-conditioned extraction, a natural choice for autoregressive models. However, diffusion language models (DLMs) can denoise masked tokens at arbitrary positions. Thus, prefix-only probing reveals only one facet of memorization in DLMs and significantly underestimates the risk of training-data extraction. In order to realistically model extractability of training data in DLMs, we introduce infilling extraction, a data-extraction protocol parameterized by an arbitrary binary mask that subsumes prefix-only probing and accounts for the bidirectional inductive bias of DLMs. Instantiating it on LLaDA-8B and Dream-7B across five extraction modes, three training pipelines, and three corpora covering verbatim and partial leakage, we find that mask geometry governs extractability: edge-conditioned masks extract up to three times more verbatim sequences than prefix-conditioned ones, and bidirectional access opens channels inaccessible in autoregressive models. In particular, an adversary who obtains a PII-redacted copy of the training data can use targeted infilling to raise PII recall on fine-tuned DLMs by 2.5-4.5x over prefix-conditioned extraction, substantially narrowing the gap to a scale-matched autoregressive model and, for LLaDA on email addresses, exceeding it under greedy prefix-conditioned extraction. Tunable parameters for decoding measurably affect extraction performance, while a follow-up supervised fine-tuning stage does not eliminate the prior memorization.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-05-22T19:46:08Z",
+  "updated": "2026-11-18T16:50:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2605.24173v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.24173v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.24173v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:41Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2608.21363v2",
+  "arxiv_id_base": "2608.21363",
+  "version": 2,
+  "title": "AIREP: A Protocol for Per-Decision Evidence in AI Runtime Governance",
+  "authors": [
+    "Ali Toygar Abak"
+  ],
+  "abstract": "Runtime-governance evidence often collapses materially different events into one audit record: a decision may be made, an instruction dispatched or received, an action may or may not execute, and a resulting state may or may not be observed. This paper presents AIREP, a vendor- and model-independent protocol for per-decision AI runtime evidence. Its current wire model separates evidence into four artifact families: Decision, Control, Execution, and Effect. Artifacts use closed core schemas, explicit identities and digests, declared scope limits, RFC 8785 canonical JSON, domain-separated SHA-256 hashing, and pure Ed25519 signatures. A three-level assurance model distinguishes structural/hash consistency (AIREP-Core), verifier-accepted authorship (AIREP-Authenticated), and independently anchored chain-head freshness and non-truncation relative to an accepted witness (AIREP-Witnessed); these classes do not establish event truth. A structured reconciler preserves failure, missing evidence, unevaluated prerequisites, and indeterminate outcomes as distinct states. The released beta includes a four-family first-party producer, Python and Node reference-verification paths, adversarial/lifecycle corpora, and reproducible validation. Post-release first-party Hermes and LightEval integration exercises preserve explicit evidence boundaries without claiming adoption or interoperability. Independent implementation evidence exists separately for a v0.1.2 producer and a v0.2 consumer/verifier; because they target different frozen versions, they do not establish same-version producer-to-consumer interoperability. AIREP remains experimental.",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-05-31T18:24:59Z",
+  "updated": "2026-09-16T19:11:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 4 tables. Substantially revised v2: four-family Decision-Control-Execution-Effect model; deterministic wire/integrity construction; bounded assurance and lifecycle reconciliation; updated implementation and independent-implementation evidence; non-normative Hermes and LightEval integrations. Code/spec/evidence: https://github.com/halvrenofviryel/ai-runtime-evidence-protocol",
+  "abs_url": "https://arxiv.org/abs/2608.21363v2",
+  "pdf_url": "https://arxiv.org/pdf/2608.21363v2.pdf",
+  "html_url": "https://arxiv.org/abs/2608.21363v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:50Z",
+  "is_verified": "not_verified_yet"
+}

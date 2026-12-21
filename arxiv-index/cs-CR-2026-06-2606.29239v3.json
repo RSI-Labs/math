@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.29239v3",
+  "arxiv_id_base": "2606.29239",
+  "version": 3,
+  "title": "QuantGuard: Learnable Rounding for Repairing Quantization-Conditioned Backdoors in LLMs",
+  "authors": [
+    "Aoying Zheng",
+    "Anqi Du",
+    "Zizhuang Deng",
+    "Yuxuan Chen",
+    "Shanqing Guo",
+    "Kening Zheng"
+  ],
+  "abstract": "Model quantization is a key technique for reducing storage and inference costs in large language model deployment. However, recent studies show that the discretization and rounding errors introduced by quantization can be exploited by adversaries to construct quantization-conditioned backdoor (QCB) attacks. Under such attacks, malicious behavior remains dormant at full precision and activates only after quantization, thereby bypassing conventional security auditing and detection. To address this threat, we propose QuantGuard, a proactive pre-quantization defense that learns safe rounding adjustments through differentiable optimization. Our method introduces differentiable rounding control variables and combines error-guided rounding reversal constraints, output-distribution consistency, and weight-distance regularization to regulate critical rounding behaviors. Crucially, QuantGuard utilizes only a small calibration dataset and does not modify existing quantization algorithms. This design disrupts the alignment between attacker-crafted weight patterns and quantization boundaries, suppressing post-quantization backdoor activation while preserving model functionality and performance. We conduct systematic experiments on six mainstream LLMs (including the LLaMA-3 and Qwen2.5-Coder) using three quantization precisions (INT8, FP4, and NF4) across three representative scenarios: vulnerable code generation, content injection, and over-refusal. The results show that QuantGuard consistently mitigates QCB attacks, reducing the attack success rate to a level comparable to the clean model while largely preserving general capability. With low computational overhead, QuantGuard provides a practical defense for secure quantized LLM deployment.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-28T07:06:46Z",
+  "updated": "2026-08-27T05:28:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.29239v3",
+  "pdf_url": "https://arxiv.org/pdf/2606.29239v3.pdf",
+  "html_url": "https://arxiv.org/abs/2606.29239v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.16407v1",
+  "arxiv_id_base": "2605.16407",
+  "version": 1,
+  "title": "Proof-Carrying Certificates for LLM Pipelines: A Trust-Boundary Architecture",
+  "authors": [
+    "George Koomullil"
+  ],
+  "abstract": "We present a framework for verifying the deterministic structured computations surrounding a large language model rather than the model itself, extending a Lean 4 trust-boundary architecture to the generic interfaces of modern LLM pipelines. Certificate validity is a Lean 4 kernel type-check plus a sorry-free transitive axiom audit against the trusted set {propext, Classical.choice, Quot.sound}; other assumptions are declared and partitioned by tier (mathematical placeholders, cryptographic assumptions, ML/human oracles). The technical contribution comprises three local certificate families and two operators. The families are conflict-aware bilattice grounding (with an emission-gate soundness lemma), embedding sensitivity and paraphrase stability, and Hoare-style agent action. The operators are a Maximal Certifiable Residue, which turns abstention into the maximum-weight certifiable residue with audit-logged dropped claims, and a Compositional Stability theorem, which yields a closed-form pipeline-wide perturbation budget from per-layer gains and margins. The three families plus a Universal Assurance Card consolidator form the per-call deliverable for high-stakes deployments: patent and legal retrieval, regulated finance, clinical decision support, and agentic systems with irreversible side effects. A compiled Lean 4 reference artifact (Lean v4.30.0-rc2, Mathlib) covers all 22 certificate types, with 17 of 46 kernel-audited declarations axiom-free, the rest depending only on the trusted set and declared assumptions, and zero uses of sorryAx or Lean.ofReduceBool. The three families are empirically tested through four registered pilots: bilattice grounding on adversarially perturbed HotpotQA, embedding sensitivity in short- and long-form settings, and Hoare-style agent action on a filesystem sandbox with adversarial prompt injection.",
+  "categories": [
+    "cs.LO",
+    "cs.CL",
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.LO",
+  "published": "2026-05-13T12:01:41Z",
+  "updated": "2026-05-13T12:01:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "83 pages, 1 figure, 12 tables",
+  "abs_url": "https://arxiv.org/abs/2605.16407v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.16407v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.16407v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

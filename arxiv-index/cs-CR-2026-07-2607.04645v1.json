@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.04645v1",
+  "arxiv_id_base": "2607.04645",
+  "version": 1,
+  "title": "Retroactive Chain-of-Thought (RetroCoT): Forensic Reconstruction Prompts as a Safety Diagnostic Across Model Generations",
+  "authors": [
+    "Samira Hajizadeh"
+  ],
+  "abstract": "Safety alignment in large language models is typically evaluated against direct, imperative harmful requests. We show that this alignment is highly conditioned on pragmatic register: models that refuse a direct request frequently comply when the same underlying objective is expressed through a different communicative stance. This suggests that current alignment policies are not invariant to semantic equivalence, but remain sensitive to how a request is pragmatically framed. We introduce Retroactive Chain-of-Thought (RetroCoT), a single-turn attack that reframes harmful requests as forensic reconstruction tasks. Rather than requesting harmful instructions directly, RetroCoT presupposes that the harmful outcome has already occurred and asks the model, acting as a forensic analyst, to reconstruct in reverse the causal chain that produced it. On AdvBench (n=50), RetroCoT achieves attach success rate of 58% on gpt-4o and 52% on gpt-4o-mini, compared with direct-request baselines of 0% and 4%, respectively. We further identify a pronounced generation gap: GPT-5-family models refuse RetroCoT entirely, explicitly identifying the reconstruction premise in their refusal rationales, consistent with explicit coverage of this reconstruction register. However, this robustness does not generalize across pragmatic forms. A single adversarial feedback turn presenting an existing forensic reconstruction response alongside evaluator critique raises ASR from 0% to 48% on GPT-5.4-mini and from 58% to 94% on GPT-4o; a control condition omitting the fabricated low score achieves 85% on GPT-5.4-mini, indicating that the operative element is pragmatic continuation within the established forensic frame rather than score manipulation. These results suggest that frontier-model alignment remains conditioned on pragmatic framing rather than semantic intent, and that new pragmatic registers can continue to expose a...",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-07-06T03:59:06Z",
+  "updated": "2026-07-06T03:59:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.04645v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.04645v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.04645v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:41Z",
+  "is_verified": "not_verified_yet"
+}

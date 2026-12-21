@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2507.08166v2",
+  "arxiv_id_base": "2507.08166",
+  "version": 2,
+  "title": "GPUHammer: Rowhammer Attacks on GPU Memories are Practical",
+  "authors": [
+    "Chris S. Lin",
+    "Joyce Qu",
+    "Gururaj Saileshwar"
+  ],
+  "abstract": "Rowhammer is a read disturbance vulnerability in modern DRAM that causes bit-flips, compromising security and reliability. While extensively studied on Intel and AMD CPUs with DDR and LPDDR memories, its impact on GPUs using GDDR memories, critical for emerging machine learning applications, remains unexplored. Rowhammer attacks on GPUs face unique challenges: (1) proprietary mapping of physical memory to GDDR banks and rows, (2) high memory latency and faster refresh rates that hinder effective hammering, and (3) proprietary mitigations in GDDR memories, difficult to reverse-engineer without FPGA-based test platforms. We introduce GPUHammer, the first Rowhammer attack on NVIDIA GPUs with GDDR6 DRAM. GPUHammer proposes novel techniques to reverse-engineer GDDR DRAM row mappings, and employs GPU-specific memory access optimizations to amplify hammering intensity and bypass mitigations. Thus, we demonstrate the first successful Rowhammer attack on a discrete GPU, injecting up to 8 bit-flips across 4 DRAM banks on an NVIDIA A6000 with GDDR6 memory. We also show how an attacker can use these to tamper with ML models, causing significant accuracy drops (up to 80%).",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-10T20:57:47Z",
+  "updated": "2026-09-16T05:59:39Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, including appendices. The paper was presented at SEC'25 (https://www.usenix.org/conference/usenixsecurity25)",
+  "abs_url": "https://arxiv.org/abs/2507.08166v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.08166v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.08166v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:47Z",
+  "is_verified": "not_verified_yet"
+}

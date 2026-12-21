@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.29484v2",
+  "arxiv_id_base": "2606.29484",
+  "version": 2,
+  "title": "The Calibrated Deepfake Trust Score (CDTS): Competence-Coupled Trust Degradation Across Deepfake Detectors",
+  "authors": [
+    "Md Anas Biswas"
+  ],
+  "abstract": "In moderation, provenance, and verification pipelines a deepfake detector's output probability is read as a degree of trust, so its calibration matters as much as raw accuracy. We reframe deepfake detection as a calibrated, self-auditing trust instrument, the Calibrated Deepfake Trust Score (CDTS), and identify what governs its trustworthiness. Our central finding is a competence-trust coupling with a sharp division: the raw score's miscalibration tracks discriminative competence almost perfectly (r = -0.98, -0.98, -0.95 across two convolutional networks and a CLIP vision transformer), and a calibrator deployed without target labels fails with competence just as tightly (r = -0.98 on the primary detector, for isotonic, Platt, and beta calibrators alike). Given target labels, by contrast, any well-specified calibrator repairs any detector, including inverted ones: in-domain calibratability is not competence-limited, and the trust failure is a distribution-shift phenomenon concentrated exactly on the low-competence generators that motivate deployment. Explanation faithfulness rises and falls on the same competence axis. We reach this conclusion after uncovering, and correcting, a tie-handling degeneracy in the standard equal-mass expected-calibration-error (ECE) estimator that fabricates strong spurious competence-calibration coupling on tie-heavy calibrated scores; the same degeneracy invalidates calibration-equity gaps we previously reported, a caution for fairness auditing. Competence is trackable without labels: batch predictive entropy flags generators with high deployed calibration error at ROC-AUC 0.99, and routing source-batches on label-free competence beats confidence-based routing precisely in the low-competence regimes the coupling identifies, while confidence regains the advantage where competence is high. Trust scoring must be competence-aware; CDTS is the mechanism.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-28T16:29:48Z",
+  "updated": "2026-08-11T12:28:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "30 pages, 13 figures, 12 tables. v2: substantial correction. v1's central negative claim was an artifact of a tie-handling degeneracy in stable-sort equal-mass ECE (cf. Pernot, arXiv:2306.05180). Corrected: raw and transferred competence-trust coupling r ~ -0.98; in-domain calibratability is not competence-limited; equity gaps do not survive",
+  "abs_url": "https://arxiv.org/abs/2606.29484v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.29484v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.29484v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.03388v1",
+  "arxiv_id_base": "2605.03388",
+  "version": 1,
+  "title": "Graph Reconstruction from Differentially Private GNN Explanations",
+  "authors": [
+    "Rishi Raj Sahoo",
+    "Jyotirmaya Shivottam",
+    "Subhankar Mishra"
+  ],
+  "abstract": "Regulatory frameworks such as GDPR increasingly require that ML predictions be accompanied by post-hoc explanations, even when raw data and trained models cannot be released. Differential privacy (DP) is the standard mitigation for the residual privacy risk of releasing these explanations. We show that DP is not sufficient: an adversary observing only DP-perturbed GNN explanations can reconstruct hidden graph structure with high accuracy. Our attack, PRIVX, exploits the fact that the Gaussian DP mechanism is a single DDPM forward step at known noise level σ(ε), recasting reconstruction as reverse diffusion conditioned on the corrupted signal, a principled Bayesian denoiser under known DP corruption. We formalise a stratified adversary model parameterised by (M, \\hatε, \\hatδ, S, ρ) that interpolates between oblivious and oracle attackers, and derive endpoint-matched two-sided bounds on reconstruction AUC. For practitioners, we provide regime-stratified guidance on explainer choice: on homophilic graphs, neighbourhood-aggregating explainers (GraphLIME, GNNExplainer) leak more structure than per-node gradient explainers under the same DP budget; on strongly heterophilic graphs the ordering reverses. We introduce PRIVF as an auxiliary diagnostic sharing the same diffusion backbone to decompose leakage into explainer-induced and intrinsic graph-distribution components. Experiments across seven benchmarks, three DP mechanisms, and three GNN backbones show PRIVX achieves AUC above 0.7 at ε = 5 on five of seven datasets, with the attack succeeding well within typically deployed privacy budgets.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-05T05:50:06Z",
+  "updated": "2026-05-05T05:50:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.03388v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.03388v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.03388v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

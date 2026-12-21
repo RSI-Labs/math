@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.01684v2",
+  "arxiv_id_base": "2306.01684",
+  "version": 2,
+  "title": "Harnessing large-language models to generate private synthetic text",
+  "authors": [
+    "Alexey Kurakin",
+    "Natalia Ponomareva",
+    "Umar Syed",
+    "Liam MacDermed",
+    "Andreas Terzis"
+  ],
+  "abstract": "Differentially private training algorithms like DP-SGD protect sensitive training data by ensuring that trained models do not reveal private information. An alternative approach, which this paper studies, is to use a sensitive dataset to generate synthetic data that is differentially private with respect to the original data, and then non-privately training a model on the synthetic data. Doing so has several advantages: synthetic data can be reused for other tasks (including for hyper parameter tuning), retained indefinitely, and shared with third parties without sacrificing privacy. However, generating private synthetic data is much harder than training a private model. To improve performance on text data, recent work has utilized public data by starting with a pre-trained generative language model and privately fine-tuning it on sensitive data. This model can be used to sample a DP synthetic dataset. While this strategy seems straightforward, executing it has proven problematic. Previous approaches either show significant performance loss, or have, as we show, critical design flaws. In this paper we demonstrate that a proper training objective along with tuning fewer parameters results in excellent DP synthetic data quality. Our approach is competitive with direct DP-training of downstream classifiers in terms of performance on downstream tasks. Further, we demonstrate that our DP synthetic data is not only useful for downstream classifier training, but also to tune those same models.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-06-02T16:59:36Z",
+  "updated": "2024-01-11T00:17:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "31 pages; 7 figures; compared to previous version added result of LoRa-finetuning",
+  "abs_url": "https://arxiv.org/abs/2306.01684v2",
+  "pdf_url": "https://arxiv.org/pdf/2306.01684v2.pdf",
+  "html_url": "https://arxiv.org/abs/2306.01684v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:09:43Z",
+  "is_verified": "not_verified_yet"
+}

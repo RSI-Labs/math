@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.18355v2",
+  "arxiv_id_base": "2603.18355",
+  "version": 2,
+  "title": "Pushan: Trace-Free Deobfuscation of Virtualization-Obfuscated Binaries",
+  "authors": [
+    "Ashwin Sudhir",
+    "Zion Leonahenahe Basque",
+    "Wil Gibbs",
+    "Ati Priya Bajaj",
+    "Pulkit Singh Singaria",
+    "Mitchell Zakocs",
+    "Jie Hu",
+    "Moritz Schloegel",
+    "Tiffany Bao",
+    "Adam Doupe",
+    "Yan Shoshitaishvili",
+    "Ruoyu Wang"
+  ],
+  "abstract": "In the ever-evolving battle against malware, binary obfuscation techniques are a formidable barrier to effective analysis by both human security analysts and automated systems. In particular, virtualization or VM-based obfuscation is one of the strongest protection mechanisms that evade automated analysis. Despite widespread use of virtualization, existing automated deobfuscation techniques suffer from three major drawbacks. First, they only work on execution traces, which prevents them from recovering all logic in an obfuscated binary. Second, they depend on dynamic symbolic execution, which is expensive and does not scale in practice. Third, they cannot generate \"well-formed\" code, which prevents existing binary decompilers from generating human-friendly output. This paper introduces PUSHAN, a novel and generic technique for deobfuscating virtualization-obfuscated binaries while overcoming the limitations of existing techniques. PUSHAN is trace-free and avoids path-constraint accumulation by using VPC-sensitive, constraint-free symbolic emulation to recover a complete CFG of the virtualized function. It is the first approach that also decompiles the protected code into high-quality C pseudocode to enable effective analysis. Crucially, PUSHAN circumvents reliance on path satisfiability, a known NP-hard problem that hampers scalability. We evaluate PUSHAN on more than 1,000 binaries, including targets protected by academic state of the art (Tigress) and commercial-strength obfuscators VMProtect and Themida. PUSHAN successfully deobfuscates these binaries, retrieves their complete CFGs, and decompiles them to C pseudocode. We further demonstrate applicability by analyzing a previously unanalyzed VMProtect-obfuscated malware sample from VirusTotal, where our decompiled output enables LLM-assisted code simplification, reuse, and program understanding.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-18T23:37:39Z",
+  "updated": "2026-11-29T17:55:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.18355v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.18355v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.18355v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:22Z",
+  "is_verified": "not_verified_yet"
+}

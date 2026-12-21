@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.12313v3",
+  "arxiv_id_base": "2512.12313",
+  "version": 3,
+  "title": "Taint-Based Code Slicing for LLMs-based Malicious NPM Package Detection",
+  "authors": [
+    "Dang-Khoa Nguyen",
+    "Gia-Thang Ho",
+    "Quang-Minh Pham",
+    "Tuyet A. Dang-Thi",
+    "Minh-Khanh Vu",
+    "Thanh-Cong Nguyen",
+    "Phat T. Tran-Truong",
+    "Duc-Ly Vu"
+  ],
+  "abstract": "Software supply chain attacks on the npm ecosystem have grown increasingly sophisticated, exploiting obfuscation and complex logic to evade detection. Large Language Models (LLMs) offer strong semantic understanding of code but face practical constraints: limited context windows and high inference costs make full-package analysis infeasible, while naive token-based splitting fragments semantic context and degrades accuracy. This paper introduces an LLM-based framework for malicious npm package detection built on code-slicing techniques. We propose an adaptation of taint-based slicing for the npm ecosystem, guided by a curated inventory of JavaScript-specific sensitive APIs, to isolate security-relevant data flows from benign boilerplate. The approach reduces the mean input token count by 99.75% and the median by 93.7% while preserving critical malicious behaviors. Packages relying on dynamic code generation or obfuscation yield empty slices under static analysis and require deobfuscation preprocessing, a limitation we explicitly discuss. The framework is evaluated on a dataset of more than 7000 malicious and benign npm packages using DeepSeek-Coder6.7B. On the 2537 packages amenable to static taint analysis, taint-based slicing achieves 87.04% detection accuracy, outperforming both a naive token-splitting baseline at 75.41% and a CFG-only static slicing approach at 75.65%. These results demonstrate that semantically targeted input representations improve LLM-based detection performance beyond what is achievable through simple input-size reduction, providing an effective and computationally practical defense against evolving open-source supply-chain threats.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-13T12:56:03Z",
+  "updated": "2026-06-13T12:57:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 1 figure, 5 tables, 2 algorithms",
+  "abs_url": "https://arxiv.org/abs/2512.12313v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.12313v3.pdf",
+  "html_url": "https://arxiv.org/abs/2512.12313v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:22Z",
+  "is_verified": "not_verified_yet"
+}

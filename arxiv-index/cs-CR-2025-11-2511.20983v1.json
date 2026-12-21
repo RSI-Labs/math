@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.20983v1",
+  "arxiv_id_base": "2511.20983",
+  "version": 1,
+  "title": "Privacy-Preserving Federated Vision Transformer Learning Leveraging Lightweight Homomorphic Encryption in Medical AI",
+  "authors": [
+    "Al Amin",
+    "Kamrul Hasan",
+    "Liang Hong",
+    "Sharif Ullah"
+  ],
+  "abstract": "Collaborative machine learning across healthcare institutions promises improved diagnostic accuracy by leveraging diverse datasets, yet privacy regulations such as HIPAA prohibit direct patient data sharing. While federated learning (FL) enables decentralized training without raw data exchange, recent studies show that model gradients in conventional FL remain vulnerable to reconstruction attacks, potentially exposing sensitive medical information. This paper presents a privacy-preserving federated learning framework combining Vision Transformers (ViT) with homomorphic encryption (HE) for secure multi-institutional histopathology classification. The approach leverages the ViT CLS token as a compact 768-dimensional feature representation for secure aggregation, encrypting these tokens using CKKS homomorphic encryption before transmission to the server. We demonstrate that encrypting CLS tokens achieves a 30-fold communication reduction compared to gradient encryption while maintaining strong privacy guarantees. Through evaluation on a three-client federated setup for lung cancer histopathology classification, we show that gradients are highly susceptible to model inversion attacks (PSNR: 52.26 dB, SSIM: 0.999, NMI: 0.741), enabling near-perfect image reconstruction. In contrast, the proposed CLS-protected HE approach prevents such attacks while enabling encrypted inference directly on ciphertexts, requiring only 326 KB of encrypted data transmission per aggregation round. The framework achieves 96.12 percent global classification accuracy in the unencrypted domain and 90.02 percent in the encrypted domain.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2025-11-26T02:27:40Z",
+  "updated": "2025-11-26T02:27:40Z",
+  "doi": null,
+  "journal_ref": "IEEE ICNC2026",
+  "comments": "7 pages, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2511.20983v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.20983v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.20983v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:23:40Z",
+  "is_verified": "not_verified_yet"
+}

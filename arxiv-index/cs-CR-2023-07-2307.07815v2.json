@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.07815v2",
+  "arxiv_id_base": "2307.07815",
+  "version": 2,
+  "title": "HyperGo: Probability-based Directed Hybrid Fuzzing",
+  "authors": [
+    "Peihong Lin",
+    "Pengfei Wang",
+    "Xu Zhou",
+    "Wei Xie",
+    "Kai Lu",
+    "Gen Zhang"
+  ],
+  "abstract": "Directed grey-box fuzzing (DGF) is a target-guided fuzzing intended for testing specific targets (e.g., the potential buggy code). Despite numerous techniques proposed to enhance directedness, the existing DGF techniques still face challenges, such as taking into account the difficulty of reaching different basic blocks when designing the fitness metric, and promoting the effectiveness of symbolic execution (SE) when solving the complex constraints in the path to the target. In this paper, we propose a directed hybrid fuzzer called HyperGo. To address the challenges, we introduce the concept of path probability and combine the probability with distance to form an adaptive fitness metric called probability-based distance. By combining the two factors, probability-based distance can adaptively guide DGF toward paths that are closer to the target and have more easy-to-satisfy path constraints. Then, we put forward an Optimized Symbolic Execution Complementary (OSEC) scheme to combine DGF and SE in a complementary manner. The OSEC would prune the unreachable branches and unsolvable branches, and prioritize symbolic execution of the seeds whose paths are closer to the target and have more branches that are difficult to be covered by DGF. We evaluated HyperGo on 2 benchmarks consisting of 21 programs with a total of 100 target sites. The experimental results show that HyperGo achieves 38.47$\\times$, 30.89$\\times$, 28.52$\\times$, 106.09$\\times$ and 143.22$\\times$ speedup compared to AFLGo, AFLGoSy, BEACON, WindRanger, and ParmeSan, respectively in reaching target sites, and 3.44$\\times$, 3.63$\\times$, 4.10$\\times$, 3.26$\\times$, and 3.00$\\times$ speedup in exposing known vulnerabilities. Moreover, HyperGo discovered 37 undisclosed vulnerabilities from 7 real-world programs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-07-15T14:43:40Z",
+  "updated": "2025-02-12T04:01:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages",
+  "abs_url": "https://arxiv.org/abs/2307.07815v2",
+  "pdf_url": "https://arxiv.org/pdf/2307.07815v2.pdf",
+  "html_url": "https://arxiv.org/abs/2307.07815v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:12:21Z",
+  "is_verified": "not_verified_yet"
+}

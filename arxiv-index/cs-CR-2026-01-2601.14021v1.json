@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2601.14021v1",
+  "arxiv_id_base": "2601.14021",
+  "version": 1,
+  "title": "OAMAC: Origin-Aware Mandatory Access Control for Practical Post-Compromise Attack Surface Reduction",
+  "authors": [
+    "Omer Abdelmajeed Idris Mohammed",
+    "Ilhami M. Orak"
+  ],
+  "abstract": "Modern operating systems provide powerful mandatory access control mechanisms, yet they largely reason about who executes code rather than how execution originates. As a result, processes launched remotely, locally, or by background services are often treated equivalently once privileges are obtained, complicating security reasoning and enabling post-compromise abuse of sensitive system interfaces. We introduce origin-aware mandatory access control (OAMAC), a kernel-level enforcement model that treats execution origin -- such as physical user presence, remote access, or service execution -- as a first-class security attribute. OAMAC mediates access to security-critical subsystems based on execution provenance rather than identity alone, enabling centralized governance over multiple attack surfaces while significantly reducing policy complexity. We present a deployable prototype implemented entirely using the Linux eBPF LSM framework, requiring no kernel modifications. OAMAC classifies execution origin using kernel-visible metadata, propagates origin across process creation, and enforces origin-aware policies on both sensitive filesystem interfaces and the kernel BPF control plane. Policies are maintained in kernel-resident eBPF maps and can be reconfigured at runtime via a minimal userspace tool. Our evaluation demonstrates that OAMAC effectively restricts common post-compromise actions available to remote attackers while preserving normal local administration and system stability. We argue that execution origin represents a missing abstraction in contemporary operating system security models, and that elevating it to a first-class concept enables practical attack surface reduction without requiring subsystem-specific expertise or heavyweight security frameworks.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-20T14:40:26Z",
+  "updated": "2026-01-20T14:40:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.14021v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.14021v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.14021v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:23Z",
+  "is_verified": "not_verified_yet"
+}

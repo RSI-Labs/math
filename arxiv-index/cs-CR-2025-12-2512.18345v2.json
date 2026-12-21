@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.18345v2",
+  "arxiv_id_base": "2512.18345",
+  "version": 2,
+  "title": "Theodosian: A Deep Dive into Memory-Hierarchy-Centric FHE Acceleration",
+  "authors": [
+    "Wonseok Choi",
+    "Hyunah Yu",
+    "Jongmin Kim",
+    "Hyesung Ji",
+    "Jaiyoung Park",
+    "Jung Ho Ahn"
+  ],
+  "abstract": "Fully homomorphic encryption (FHE) enables secure computation on encrypted data, mitigating privacy concerns in cloud and edge environments. However, due to its high compute and memory demands, extensive acceleration research has been pursued across diverse hardware platforms, especially GPUs. In this paper, we perform a microarchitectural analysis of CKKS, a popular FHE scheme, on modern GPUs. Focusing on the memory hierarchy, we demonstrate that dominant kernels remain bound by the on-chip L2 cache despite its high bandwidth, exposing a persistent inner memory wall beyond the conventional off-chip DRAM bottleneck. Further, we reveal that the overall CKKS throughput is constrained by low per-kernel hardware utilization, caused by insufficient intra-kernel parallelism. Motivated by these findings, we introduce Theodosian, a set of complementary, memory-aware optimizations that improve cache efficiency and reduce runtime overheads. Theodosian achieves 1.45--1.83x performance improvements over a highly optimized baseline, Cheddar, across representative CKKS workloads. On an RTX 5090, we reduce the bootstrapping latency for 32,768 complex numbers from 22.1ms to 15.2ms, and further to 12.8ms with additional algorithmic optimizations, establishing a new state-of-the-art GPU performance to the best of our knowledge.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-20T12:18:29Z",
+  "updated": "2026-03-17T07:24:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 8 figures, accepted at ISPASS 2026",
+  "abs_url": "https://arxiv.org/abs/2512.18345v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.18345v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.18345v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:26:11Z",
+  "is_verified": "not_verified_yet"
+}

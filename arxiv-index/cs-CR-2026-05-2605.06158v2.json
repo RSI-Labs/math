@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.06158v2",
+  "arxiv_id_base": "2605.06158",
+  "version": 2,
+  "title": "Stateful Agent Backdoors: Constructing Cross-Session Attack Programs",
+  "authors": [
+    "Zhengchunmin Dai",
+    "Jiaxiong Tang",
+    "Liantao Wu",
+    "Zhibo Wang",
+    "Peng Sun",
+    "Honglong Chen",
+    "Yihao Huang",
+    "Zhe Zhao"
+  ],
+  "abstract": "Multi-step attacks on large language model agents may depend on opportunities distributed across sessions, such as access to target information or the availability of required tools. To combine these opportunities, an attack needs to retain its state and intermediate results, and choose actions based on current conditions. In this work, we study such attacks as cross-session attack programs. We focus on their shared control structures, including sequential execution with conditional waiting, branching and merging, looping, and condition accumulation. We represent these programs as Mealy machines and construct a sub-backdoor for each transition. We build single-session training trajectories for each sub-backdoor, combine them into a training dataset, and fine-tune the model to learn the local behaviors jointly. After a single injection of the initial trigger, the agent uses persistent memory to connect local behaviors into a complete cross-session attack program. We evaluate four instantiations of these control structures across four models in a LangChain-based agent environment. The primary instantiation achieves mean complete-program success rates of 71.7\\%--94.7\\% in LangChain. In the official OpenClaw runtime under a controlled configuration, it achieves a complete-program success rate of 85\\% for each of two evaluated models. These results demonstrate the feasibility of end-to-end execution of cross-session attack programs with different control structures.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-07T12:48:40Z",
+  "updated": "2026-09-26T09:24:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.06158v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.06158v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.06158v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

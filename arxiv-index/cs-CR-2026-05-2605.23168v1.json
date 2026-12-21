@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.23168v1",
+  "arxiv_id_base": "2605.23168",
+  "version": 1,
+  "title": "PoisonForge: Task-Level Targeted Poisoning Benchmark for Instruction-Tuned LLMs",
+  "authors": [
+    "Luze Sun",
+    "Anshuman Suri",
+    "Harsh Chaudhari",
+    "Cristina Nita-Rotaru",
+    "Alina Oprea"
+  ],
+  "abstract": "When practitioners fine-tune LLMs on unvetted datasets, an adversary can exploit the data supply chain through task-level poisoning: inserting a small number of crafted instruction-response pairs that cause the model to embed attacker-specified entities, such as a country, in outputs for a targeted task family while behaving normally elsewhere. We introduce PoisonForge, a benchmark that parameterizes this threat along four dimensions (bias type, poisoning mode, appearance count, and target output length) and evaluates 12 open-weight models (from 2B to 32B parameters) across five families under a primarily 1% poison budget. With only 10 poisoned examples among 1,000 fine-tuning examples, 11 of 12 models exceed a 70% attack success rate (ASR) in their most vulnerable configuration. Meanwhile, unintended leakage to non-target tasks remains below 0.5%, and models perform well on standard benchmarks. We analyze in detail the factors contributing to attack success. We observe that multiple appearances of an entity increase the ASR, the optimal poisoning mode depends on the semantic structure of the target entity, and ASR drops monotonically with the task output length. A correlation analysis and risk prediction model confirm that poisoning design choices, rather than model scale, are the primary causes of attack success, and that these patterns generalize to predict attack success on new tasks. We release all configurations, pipelines, and analysis code to support reproducible comparisons.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-22T02:41:13Z",
+  "updated": "2026-05-22T02:41:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.23168v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.23168v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.23168v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:41Z",
+  "is_verified": "not_verified_yet"
+}

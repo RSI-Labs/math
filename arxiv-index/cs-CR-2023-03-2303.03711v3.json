@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2303.03711v3",
+  "arxiv_id_base": "2303.03711",
+  "version": 3,
+  "title": "SCRAMBLE-CFI: Mitigating Fault-Induced Control-Flow Attacks on OpenTitan",
+  "authors": [
+    "Pascal Nasahl",
+    "Stefan Mangard"
+  ],
+  "abstract": "Secure elements physically exposed to adversaries are frequently targeted by fault attacks. These attacks can be utilized to hijack the control-flow of software allowing the attacker to bypass security measures, extract sensitive data, or gain full code execution. In this paper, we systematically analyze the threat vector of fault-induced control-flow manipulations on the open-source OpenTitan secure element. Our thorough analysis reveals that current countermeasures of this chip either induce large area overheads or still cannot prevent the attacker from exploiting the identified threats. In this context, we introduce SCRAMBLE-CFI, an encryption-based control-flow integrity scheme utilizing existing hardware features of OpenTitan. SCRAMBLE-CFI confines, with minimal hardware overhead, the impact of fault-induced control-flow attacks by encrypting each function with a different encryption tweak at load-time. At runtime, code only can be successfully decrypted when the correct decryption tweak is active. We open-source our hardware changes and release our LLVM toolchain automatically protecting programs. Our analysis shows that SCRAMBLE-CFI complementarily enhances security guarantees of OpenTitan with a negligible hardware overhead of less than 3.97 % and a runtime overhead of 7.02 % for the Embench-IoT benchmarks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-03-07T07:53:02Z",
+  "updated": "2023-03-24T10:30:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at GLSVLSI'23",
+  "abs_url": "https://arxiv.org/abs/2303.03711v3",
+  "pdf_url": "https://arxiv.org/pdf/2303.03711v3.pdf",
+  "html_url": "https://arxiv.org/abs/2303.03711v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:03:43Z",
+  "is_verified": "not_verified_yet"
+}

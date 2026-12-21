@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.21628v2",
+  "arxiv_id_base": "2601.21628",
+  "version": 2,
+  "title": "Noise as a Probe: Membership Inference Attacks on Diffusion Models Leveraging Initial Noise",
+  "authors": [
+    "Puwei Lian",
+    "Yujun Cai",
+    "Songze Li",
+    "Bingkun Bao"
+  ],
+  "abstract": "Diffusion models have achieved remarkable progress in image generation, but their increasing deployment raises serious concerns about privacy and copyright. In particular, fine-tuned models are highly vulnerable, as they are often fine-tuned on small and private datasets. Membership inference attacks (MIAs) are used to assess privacy risks by determining whether a specific sample was part of a model's training data. Existing MIAs against diffusion models either assume obtaining the intermediate results or require training the shadow model on auxiliary datasets. In this work, we utilized a critical yet overlooked vulnerability: the widely used noise schedules fail to fully eliminate semantic information in the images, resulting in residual semantic signals even at the maximum noise step. We empirically demonstrate that the fine-tuned diffusion model captures hidden correlations between the residual semantics in initial noise and the original images. Building on this insight, we propose a simple yet effective membership inference attack, which injects semantic information into the initial noise and infers membership by analyzing the model's generation result. Extensive experiments demonstrate that the semantic initial noise can strongly reveal membership information, highlighting the vulnerability of diffusion models to MIAs. Code is available at https://github.com/S3IC-Lab/NoiseMIA.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-29T12:29:01Z",
+  "updated": "2026-08-13T10:25:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to 34th ACM International Conference on Multimedia (MM 2026)",
+  "abs_url": "https://arxiv.org/abs/2601.21628v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.21628v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.21628v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:26Z",
+  "is_verified": "not_verified_yet"
+}

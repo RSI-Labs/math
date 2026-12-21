@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2601.17280v1",
+  "arxiv_id_base": "2601.17280",
+  "version": 1,
+  "title": "On the Insecurity of Keystroke-Based AI Authorship Detection: Timing-Forgery Attacks Against Motor-Signal Verification",
+  "authors": [
+    "David Condrey"
+  ],
+  "abstract": "Recent proposals advocate using keystroke timing signals, specifically the coefficient of variation ($δ$) of inter-keystroke intervals, to distinguish human-composed text from AI-generated content. We demonstrate that this class of defenses is insecure against two practical attack classes: the copy-type attack, in which a human transcribes LLM-generated text producing authentic motor signals, and timing-forgery attacks, in which automated agents sample inter-keystroke intervals from empirical human distributions. Using 13,000 sessions from the SBU corpus and three timing-forgery variants (histogram sampling, statistical impersonation, and generative LSTM), we show all attacks achieve $\\ge$99.8% evasion rates against five classifiers. While detectors achieve AUC=1.000 against fully-automated injection, they classify $\\ge$99.8% of attack samples as human with mean confidence $\\ge$0.993. We formalize a non-identifiability result: when the detector observes only timing, the mutual information between features and content provenance is zero for copy-type attacks. Although composition and transcription produce statistically distinguishable motor patterns (Cohen's d=1.28), both yield $δ$ values 2-4x above detection thresholds, rendering the distinction security-irrelevant. These systems confirm a human operated the keyboard, but not whether that human originated the text. Securing provenance requires architectures that bind the writing process to semantic content.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.HC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-24T03:39:38Z",
+  "updated": "2026-01-24T03:39:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 1 figure, 7 tables. Code available at anc/ folder",
+  "abs_url": "https://arxiv.org/abs/2601.17280v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.17280v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.17280v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:23Z",
+  "is_verified": "not_verified_yet"
+}

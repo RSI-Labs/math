@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2311.13841v1",
+  "arxiv_id_base": "2311.13841",
+  "version": 1,
+  "title": "Adversarial defense based on distribution transfer",
+  "authors": [
+    "Jiahao Chen",
+    "Diqun Yan",
+    "Li Dong"
+  ],
+  "abstract": "The presence of adversarial examples poses a significant threat to deep learning models and their applications. Existing defense methods provide certain resilience against adversarial examples, but often suffer from decreased accuracy and generalization performance, making it challenging to achieve a trade-off between robustness and generalization. To address this, our paper interprets the adversarial example problem from the perspective of sample distribution and proposes a defense method based on distribution shift, leveraging the distribution transfer capability of a diffusion model for adversarial defense. The core idea is to exploit the discrepancy between normal and adversarial sample distributions to achieve adversarial defense using a pretrained diffusion model. Specifically, an adversarial sample undergoes a forward diffusion process, moving away from the source distribution, followed by a reverse process guided by the protected model (victim model) output to map it back to the normal distribution. Experimental evaluations on CIFAR10 and ImageNet30 datasets are conducted, comparing with adversarial training and input preprocessing methods. For infinite-norm attacks with 8/255 perturbation, accuracy rates of 78.1% and 83.5% are achieved, respectively. For 2-norm attacks with 128/255 perturbation, accuracy rates are 74.3% and 82.5%. Additional experiments considering perturbation amplitude, diffusion iterations, and adaptive attacks also validate the effectiveness of the proposed method. Results demonstrate that even when the attacker has knowledge of the defense, the proposed distribution-based method effectively withstands adversarial examples. It fills the gaps of traditional approaches, restoring high-quality original samples and showcasing superior performance in model robustness and generalization.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-11-23T08:01:18Z",
+  "updated": "2023-11-23T08:01:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27 pages",
+  "abs_url": "https://arxiv.org/abs/2311.13841v1",
+  "pdf_url": "https://arxiv.org/pdf/2311.13841v1.pdf",
+  "html_url": "https://arxiv.org/abs/2311.13841v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:22:13Z",
+  "is_verified": "not_verified_yet"
+}

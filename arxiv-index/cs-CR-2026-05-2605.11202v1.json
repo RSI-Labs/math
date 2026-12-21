@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.11202v1",
+  "arxiv_id_base": "2605.11202",
+  "version": 1,
+  "title": "Continuous Discovery of Vulnerabilities in LLM Serving Systems with Fuzzing",
+  "authors": [
+    "Yunze Zhao",
+    "Yibo Zhao",
+    "Yuchen Zhang",
+    "Zaoxing Liu",
+    "Michelle L. Mazurek"
+  ],
+  "abstract": "LLM inference and serving systems have become security-critical infrastructure; however, many of their most concerning failures arise from the serving layer rather than from model behavior alone. Modern inference engines combine KV cache, batching, prefix sharing, speculative decoding, adapters, and multi-tenant scheduling, creating shared-state behavior that only emerges under realistic concurrent workloads and is missed by standard model, safety, and API tests. We present GRIEF, a greybox fuzzer for LLM inference engines that treats timed multi-request traces as first-class inputs, uses lightweight oracles to detect crashes, hangs, performance pathologies, and silent output corruption, and applies controlled replay with log-probability checks to confirm reproducible serving-layer failures. Across early campaigns on vLLM and SGLang, GRIEF discovers 15 vulnerabilities, 10 confirmed by engine developers, including 2 CVEs, spanning KV-cache isolation failures, cross-request performance interference, and crash or liveness bugs. These results show that concurrency, caching, and state reuse can induce silent cross-request contamination, noisy-neighbor denial of service, and delayed crashes without malformed inputs or explicit server errors, making concurrent serving behavior a first-class security and reliability boundary for LLM infrastructure.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-11T20:10:08Z",
+  "updated": "2026-05-11T20:10:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.11202v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.11202v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.11202v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:15Z",
+  "is_verified": "not_verified_yet"
+}

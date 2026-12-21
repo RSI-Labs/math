@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.05287v1",
+  "arxiv_id_base": "2605.05287",
+  "version": 1,
+  "title": "Securing the Agent: Vendor-Neutral, Multitenant Enterprise Retrieval and Tool Use",
+  "authors": [
+    "Francisco Javier Arceo",
+    "Varsha Prasad Narsing"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) and agentic AI systems are increasingly prevalent in enterprise AI deployments. However, real enterprise environments introduce challenges largely absent from academic treatments and consumer-facing APIs: multiple tenants with heterogeneous data, strict access-control requirements, regulatory compliance, and cost pressures that demand shared infrastructure. A fundamental problem underlies existing RAG architectures in these settings: retrieval systems rank documents by relevance--whether through semantic similarity, keyword matching, or hybrid approaches--not by authorization, so a query from one tenant can surface another tenant's confidential data simply because it scores highest. We formalize this gap and analyze additional shortcomings--including tool-mediated disclosure, context accumulation across turns, and client-side orchestration bypass--that arise when agentic systems conflate relevance with authorization. To address these challenges, we introduce a layered isolation architecture combining policy-aware ingestion, retrieval-time gating, and shared inference, enforced through server-side agentic orchestration. This approach centralizes security-critical operations--tool execution authorization, state isolation, and policy enforcement--on the server, creating natural enforcement points for multitenant isolation while allowing client-side frameworks to retain control over agent composition and latency-sensitive operations. We validate the proposed architecture through an open-source implementation in OGX, a vendor-neutral framework that implements an OpenAI-compatible, open-source Responses API with server-side multi-turn orchestration. We evaluate it empirically and show that ABAC gating eliminates cross-tenant leakage while introducing negligible overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.IR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-06T17:59:21Z",
+  "updated": "2026-05-06T17:59:21Z",
+  "doi": "10.1145/3786335.3813145",
+  "journal_ref": "ACM Conference on AI and Agentic Systems (ACM CAIS '26), May 26-29, 2026, San Jose, CA, USA",
+  "comments": "11 pages, 2 figures, Published in ACM Conference on AI and Agentic Systems",
+  "abs_url": "https://arxiv.org/abs/2605.05287v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.05287v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.05287v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

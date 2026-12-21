@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.11970v1",
+  "arxiv_id_base": "2506.11970",
+  "version": 1,
+  "title": "CnC-PRAC: Coalesce, not Cache, Per Row Activation Counts for an Efficient in-DRAM Rowhammer Mitigation",
+  "authors": [
+    "Chris S. Lin",
+    "Jeonghyun Woo",
+    "Prashant J. Nair",
+    "Gururaj Saileshwar"
+  ],
+  "abstract": "JEDEC has introduced the Per Row Activation Counting (PRAC) framework for DDR5 and future DRAMs to enable precise counting of DRAM row activations using per-row activation counts. While recent PRAC implementations enable holistic mitigation of Rowhammer attacks, they impose slowdowns of up to 10% due to the increased DRAM timings for performing a read-modify-write of the counter. Alternatively, recent work, Chronus, addresses these slowdowns, but incurs energy overheads due to the additional DRAM activations for counters. In this paper, we propose CnC-PRAC, a PRAC implementation that addresses both performance and energy overheads. Unlike prior works focusing on caching activation counts to reduce their overheads, our key idea is to reorder and coalesce accesses to activation counts located in the same physical row. Our design achieves this by decoupling counter access from the critical path of data accesses. This enables optimizations such as buffering counter read-modify-write requests and coalescing requests to the same row. Together, these enable a reduction in row activations for counter accesses by almost 75%-83% compared to state-of-the-art solutions like Chronus and enable a PRAC implementation with negligible slowdown and a minimal dynamic energy overhead of 0.84%-1% compared to insecure DDR5 DRAM.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-13T17:28:38Z",
+  "updated": "2025-06-13T17:28:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, including appendices. The paper is presented at DRAMSec 2025. (see https://dramsec.ethz.ch/)",
+  "abs_url": "https://arxiv.org/abs/2506.11970v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.11970v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.11970v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:07:44Z",
+  "is_verified": "not_verified_yet"
+}

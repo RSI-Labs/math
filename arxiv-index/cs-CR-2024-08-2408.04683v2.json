@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.04683v2",
+  "arxiv_id_base": "2408.04683",
+  "version": 2,
+  "title": "Eliminating Backdoors in Neural Code Models for Secure Code Understanding",
+  "authors": [
+    "Weisong Sun",
+    "Yuchen Chen",
+    "Chunrong Fang",
+    "Yebo Feng",
+    "Yuan Xiao",
+    "An Guo",
+    "Quanjun Zhang",
+    "Yang Liu",
+    "Baowen Xu",
+    "Zhenyu Chen"
+  ],
+  "abstract": "Neural code models (NCMs) have been widely used to address various code understanding tasks, such as defect detection. However, numerous recent studies reveal that such models are vulnerable to backdoor attacks. Backdoored NCMs function normally on normal/clean code snippets, but exhibit adversary-expected behavior on poisoned code snippets injected with the adversary-crafted trigger. It poses a significant security threat. Therefore, there is an urgent need for effective techniques to detect and eliminate backdoors stealthily implanted in NCMs. To address this issue, in this paper, we innovatively propose a backdoor elimination technique for secure code understanding, called EliBadCode. EliBadCode eliminates backdoors in NCMs by inverting/reverse-engineering and unlearning backdoor triggers. Specifically, EliBadCode first filters the model vocabulary for trigger tokens based on the naming conventions of specific programming languages to reduce the trigger search space and cost. Then, EliBadCode introduces a sample-specific trigger position identification method, which can reduce the interference of non-backdoor (adversarial) perturbations for subsequent trigger inversion, thereby producing effective inverted backdoor triggers efficiently. Backdoor triggers can be viewed as backdoor (adversarial) perturbations. Subsequently, EliBadCode employs a Greedy Coordinate Gradient algorithm to optimize the inverted trigger and designs a trigger anchoring method to purify the inverted trigger. Finally, EliBadCode eliminates backdoors through model unlearning. We evaluate the effectiveness of EliBadCode in eliminating backdoors implanted in multiple NCMs used for three safety-critical code understanding tasks. The results demonstrate that EliBadCode can effectively eliminate backdoors while having minimal adverse effects on the normal functionality of the model.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-08-08T08:23:03Z",
+  "updated": "2025-02-20T06:07:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to the 33rd ACM International Conference on the Foundations of Software Engineering (FSE 2025)",
+  "abs_url": "https://arxiv.org/abs/2408.04683v2",
+  "pdf_url": "https://arxiv.org/pdf/2408.04683v2.pdf",
+  "html_url": "https://arxiv.org/abs/2408.04683v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:41:29Z",
+  "is_verified": "not_verified_yet"
+}

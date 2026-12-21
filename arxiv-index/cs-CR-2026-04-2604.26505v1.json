@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.26505v1",
+  "arxiv_id_base": "2604.26505",
+  "version": 1,
+  "title": "Quantamination: Dynamic Quantization Leaks Your Data Across the Batch",
+  "authors": [
+    "Hanna Foerster",
+    "Ilia Shumailov",
+    "Cheng Zhang",
+    "Yiren Zhao",
+    "Jamie Hayes",
+    "Robert Mullins"
+  ],
+  "abstract": "Dynamic quantization emerged as a practical approach to increase the utilization and efficiency of the machine learning serving flow. Unlike static quantization, which applies quantization offline, dynamic quantization operates on tensors at run-time, adapting its parameters to the actual input data. Today's mainstream machine learning frameworks, including ML compilers and inference engines, frequently recommend dynamic quantization as an initial step for optimizing model serving. This is because dynamic quantization can significantly reduce memory usage and computational load, leading to faster token generation and improved model serving efficiency without substantial loss in model accuracy. In this paper, we reveal a critical vulnerability in dynamic quantization: an adversary can exploit such quantization strategy to steal sensitive user data placed in the same batch as the adversary's input. Our analysis demonstrates that dynamic quantization, when improperly implemented or configured, can create side channels that expose information about other inputs within the same batch. We call this phenomenon Quantamination, describing contamination from quantization. Specifically, we show that at least 4 of the most popular ML frameworks in use today either default to or can use configurations that leak data across the batch boundary. This data leakage, in theory, allows attackers to partially or even fully recover other users' batched input data, representing a serious privacy risk for existing ML serving frameworks.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-29T10:10:51Z",
+  "updated": "2026-04-29T10:10:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 4 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2604.26505v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.26505v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.26505v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:49Z",
+  "is_verified": "not_verified_yet"
+}

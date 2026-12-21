@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.20793v2",
+  "arxiv_id_base": "2604.20793",
+  "version": 2,
+  "title": "Fresh Masking Makes NTT Pipelines Composable: Machine-Checked Proofs for Arithmetic Masking in PQC Hardware",
+  "authors": [
+    "Ray Iskander",
+    "Khaled Kirah"
+  ],
+  "abstract": "Post-quantum cryptographic (PQC) accelerators for ML-KEM (FIPS 203) and ML-DSA (FIPS 204) rely on pipelined Number Theoretic Transform (NTT) stages over $\\mathbb{Z}_q$. Our prior work established structural dependency analysis at scale [1] and quantified the security margin of partial NTT masking [2]. Whether per-stage arithmetic masking guarantees pipeline-level security had no prior machine-checked answer for the r-bearing case: composition frameworks (ISW, t-SNI, PINI, DOM) were formalized exclusively for Boolean masking over $\\mathrm{GF}(2)$; no proof assistant artifact addresses the NTT butterfly over $\\mathbb{Z}_q$. We present three machine-checked results in Lean 4 with Mathlib, all zero sorry. First, we close a stated limitation of prior work: value-independence implies constant marginal distribution under fresh randomness (via an algebraic MutualInfoZero proxy). Second, butterfly per-context uniformity: for any Cooley-Tukey butterfly with fresh output mask over $\\mathbb{Z}/q\\mathbb{Z}$ ($q > 0$), each output wire has exactly one mask value producing each output, a uniform marginal independent of secrets, universal over all moduli, twiddle factors, and inputs. Third, a k-stage NTT pipeline with fresh per-stage masking satisfies per-context uniformity at every stage under the ISW first-order probing model. We document a named warning: pointwise value-independence is false for butterfly outputs. The Adams Bridge accelerator (CHIPS Alliance Caliptra) fails the fresh masking hypothesis, masking active only in INTT round 0, architecturally explaining its structural insecurity. Artifact: nine theorems, 1,738 build jobs, zero sorry. Composition for nonlinear gadgets (Barrett) is addressed in forthcoming manuscripts proving Barrett's PF-PINI(2) satisfaction (one-bit barrier) [3] and k-stage composition for PF-PINI gadgets under fresh-mask renewal [4].",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-22T17:19:22Z",
+  "updated": "2026-04-25T05:32:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 0 figures",
+  "abs_url": "https://arxiv.org/abs/2604.20793v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.20793v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.20793v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:34Z",
+  "is_verified": "not_verified_yet"
+}

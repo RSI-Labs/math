@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.03387v3",
+  "arxiv_id_base": "2507.03387",
+  "version": 3,
+  "title": "Breaking the Bulkhead: Demystifying Cross-Namespace Reference Vulnerabilities in Kubernetes Operators",
+  "authors": [
+    "Andong Chen",
+    "Ziyi Guo",
+    "Zhaoxuan Jin",
+    "Zhenyuan Li",
+    "Yan Chen"
+  ],
+  "abstract": "Kubernetes Operators, automated tools designed to manage application lifecycles within Kubernetes clusters, extend the functionalities of Kubernetes, and reduce the operational burden on human engineers. While Operators significantly simplify DevOps workflows, they introduce new security risks. In particular, Kubernetes enforces namespace isolation to separate workloads and limit user access, ensuring that users can only interact with resources within their authorized namespaces. However, Kubernetes Operators often demand elevated privileges and may interact with resources across multiple namespaces. This introduces a new class of vulnerabilities, the Cross-Namespace Reference Vulnerability. The root cause lies in the mismatch between the declared scope of resources and the implemented scope of the Operator logic, resulting in Kubernetes being unable to properly isolate the namespace. Leveraging such vulnerability, an adversary with limited access to a single authorized namespace may exploit the Operator to perform operations affecting other unauthorized namespaces, causing Privilege Escalation and further impacts. To the best of our knowledge, this paper is the first to systematically investigate Kubernetes Operator attacks. We present Cross-Namespace Reference Vulnerability with two strategies, demonstrating how an attacker can bypass namespace isolation. Through large-scale measurements, we found that over 14% of Operators in the wild are potentially vulnerable. Our findings have been reported to the relevant developers, resulting in 8 confirmations and 7 CVEs by the time of submission, affecting vendors including Red Hat and NVIDIA, highlighting the critical need for enhanced security practices in Kubernetes Operators. To mitigate it, we open-source the static analysis suite and propose concrete mitigation to benefit the ecosystem.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-04T08:44:24Z",
+  "updated": "2025-12-17T06:25:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages. Accepted by Network and Distributed System Security (NDSS) Symposium 2026. Some information has been omitted from this preprint version due to ethical considerations. The final published version differs from this version",
+  "abs_url": "https://arxiv.org/abs/2507.03387v3",
+  "pdf_url": "https://arxiv.org/pdf/2507.03387v3.pdf",
+  "html_url": "https://arxiv.org/abs/2507.03387v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:22Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2506.12947v1",
+  "arxiv_id_base": "2506.12947",
+  "version": 1,
+  "title": "PuDHammer: Experimental Analysis of Read Disturbance Effects of Processing-using-DRAM in Real DRAM Chips",
+  "authors": [
+    "Ismail Emir Yuksel",
+    "Akash Sood",
+    "Ataberk Olgun",
+    "Oğuzhan Canpolat",
+    "Haocong Luo",
+    "F. Nisa Bostancı",
+    "Mohammad Sadrosadati",
+    "A. Giray Yağlıkçı",
+    "Onur Mutlu"
+  ],
+  "abstract": "Processing-using-DRAM (PuD) is a promising paradigm for alleviating the data movement bottleneck using DRAM's massive internal parallelism and bandwidth to execute very wide operations. Performing a PuD operation involves activating multiple DRAM rows in quick succession or simultaneously, i.e., multiple-row activation. Multiple-row activation is fundamentally different from conventional memory access patterns that activate one DRAM row at a time. However, repeatedly activating even one DRAM row (e.g., RowHammer) can induce bitflips in unaccessed DRAM rows because modern DRAM is subject to read disturbance. Unfortunately, no prior work investigates the effects of multiple-row activation on DRAM read disturbance. In this paper, we present the first characterization study of read disturbance effects of multiple-row activation-based PuD (which we call PuDHammer) using 316 real DDR4 DRAM chips from four major DRAM manufacturers. Our detailed characterization show that 1) PuDHammer significantly exacerbates the read disturbance vulnerability, causing up to 158.58x reduction in the minimum hammer count required to induce the first bitflip ($HC_{first}$), compared to RowHammer, 2) PuDHammer is affected by various operational conditions and parameters, 3) combining RowHammer with PuDHammer is more effective than using RowHammer alone to induce read disturbance error, e.g., doing so reduces $HC_{first}$ by 1.66x on average, and 4) PuDHammer bypasses an in-DRAM RowHammer mitigation mechanism (Target Row Refresh) and induces more bitflips than RowHammer. To develop future robust PuD-enabled systems in the presence of PuDHammer, we 1) develop three countermeasures and 2) adapt and evaluate the state-of-the-art RowHammer mitigation standardized by industry, called Per Row Activation Counting (PRAC). We show that the adapted PRAC incurs large performance overheads (48.26%, on average).",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2025-06-15T19:17:50Z",
+  "updated": "2025-06-15T19:17:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of our publication at the 52nd International Symposium on Computer Architecture (ISCA-52), 2025",
+  "abs_url": "https://arxiv.org/abs/2506.12947v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.12947v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.12947v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:07:44Z",
+  "is_verified": "not_verified_yet"
+}

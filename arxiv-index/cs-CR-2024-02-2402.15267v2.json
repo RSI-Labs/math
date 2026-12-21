@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.15267v2",
+  "arxiv_id_base": "2402.15267",
+  "version": 2,
+  "title": "A Robust Defense against Adversarial Attacks on Deep Learning-based Malware Detectors via (De)Randomized Smoothing",
+  "authors": [
+    "Daniel Gibert",
+    "Giulio Zizzo",
+    "Quan Le",
+    "Jordi Planes"
+  ],
+  "abstract": "Deep learning-based malware detectors have been shown to be susceptible to adversarial malware examples, i.e. malware examples that have been deliberately manipulated in order to avoid detection. In light of the vulnerability of deep learning detectors to subtle input file modifications, we propose a practical defense against adversarial malware examples inspired by (de)randomized smoothing. In this work, we reduce the chances of sampling adversarial content injected by malware authors by selecting correlated subsets of bytes, rather than using Gaussian noise to randomize inputs like in the Computer Vision (CV) domain. During training, our ablation-based smoothing scheme trains a base classifier to make classifications on a subset of contiguous bytes or chunk of bytes. At test time, a large number of chunks are then classified by a base classifier and the consensus among these classifications is then reported as the final prediction. We propose two strategies to determine the location of the chunks used for classification: (1) randomly selecting the locations of the chunks and (2) selecting contiguous adjacent chunks. To showcase the effectiveness of our approach, we have trained two classifiers with our chunk-based ablation schemes on the BODMAS dataset. Our findings reveal that the chunk-based smoothing classifiers exhibit greater resilience against adversarial malware examples generated with state-of-the-are evasion attacks, outperforming a non-smoothed classifier and a randomized smoothing-based classifier by a great margin.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-02-23T11:30:12Z",
+  "updated": "2024-02-26T21:30:45Z",
+  "doi": "10.1109/ACCESS.2024.3392391",
+  "journal_ref": null,
+  "comments": "arXiv admin note: text overlap with arXiv:2308.08906",
+  "abs_url": "https://arxiv.org/abs/2402.15267v2",
+  "pdf_url": "https://arxiv.org/pdf/2402.15267v2.pdf",
+  "html_url": "https://arxiv.org/abs/2402.15267v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:28:40Z",
+  "is_verified": "not_verified_yet"
+}

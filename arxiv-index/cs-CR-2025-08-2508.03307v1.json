@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.03307v1",
+  "arxiv_id_base": "2508.03307",
+  "version": 1,
+  "title": "BDFirewall: Towards Effective and Expeditiously Black-Box Backdoor Defense in MLaaS",
+  "authors": [
+    "Ye Li",
+    "Chengcheng Zhu",
+    "Yanchao Zhao",
+    "Jiale Zhang"
+  ],
+  "abstract": "In this paper, we endeavor to address the challenges of backdoor attacks countermeasures in black-box scenarios, thereby fortifying the security of inference under MLaaS. We first categorize backdoor triggers from a new perspective, i.e., their impact on the patched area, and divide them into: high-visibility triggers (HVT), semi-visibility triggers (SVT), and low-visibility triggers (LVT). Based on this classification, we propose a progressive defense framework, BDFirewall, that removes these triggers from the most conspicuous to the most subtle, without requiring model access. First, for HVTs, which create the most significant local semantic distortions, we identify and eliminate them by detecting these salient differences. We then restore the patched area to mitigate the adverse impact of such removal process. The localized purification designed for HVTs is, however, ineffective against SVTs, which globally perturb benign features. We therefore model an SVT-poisoned input as a mixture of a trigger and benign features, where we unconventionally treat the benign features as \"noise\". This formulation allows us to reconstruct SVTs by applying a denoising process that removes these benign \"noise\" features. The SVT-free input is then obtained by subtracting the reconstructed trigger. Finally, to neutralize the nearly imperceptible but fragile LVTs, we introduce lightweight noise to disrupt the trigger pattern and then apply DDPM to restore any collateral impact on clean features. Comprehensive experiments demonstrate that our method outperforms state-of-the-art defenses. Compared with baselines, BDFirewall reduces the Attack Success Rate (ASR) by an average of 33.25%, improving poisoned sample accuracy (PA) by 29.64%, and achieving up to a 111x speedup in inference time. Code will be made publicly available upon acceptance.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-05T10:28:07Z",
+  "updated": "2025-08-05T10:28:07Z",
+  "doi": "10.1109/TDSC.2026.3717307",
+  "journal_ref": null,
+  "comments": "18 pages",
+  "abs_url": "https://arxiv.org/abs/2508.03307v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.03307v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.03307v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:08Z",
+  "is_verified": "not_verified_yet"
+}

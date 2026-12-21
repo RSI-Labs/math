@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.03486v1",
+  "arxiv_id_base": "2606.03486",
+  "version": 1,
+  "title": "NeuroArmor: Safe-Variant-Guided Representation Consistency for Selective Re-Anchoring in Jailbreak Defense",
+  "authors": [
+    "Zhongyang Lin",
+    "Ziran Zhao",
+    "Feifei Zhai",
+    "Pengyuan Liu"
+  ],
+  "abstract": "Large language models remain vulnerable to jailbreak attacks that hide harmful intent behind seemingly ordinary requests such as role-play, translation, encoding, adversarial suffixes, and multi-turn buildup. Existing defenses still struggle to handle these attacks without over-blocking benign but sensitive requests, partly because they often apply the same action to every prompt and therefore fail to balance safety and helpfulness. We propose NeuroArmor, a white-box runtime defense that uses prompt-specific safe variants as a local safety reference for deciding when intervention is needed and, once triggered, as safe targets for intervention. For each prompt, NeuroArmor builds K safe variants, compares the prompt state against this local safe reference in hidden-state space, and routes anomalies either to a refusal branch for malicious prompts or to a helpful recovery branch for borderline benign prompts. On Llama-3-8B-Instruct, NeuroArmor reduces malicious attack success rate (ASR) from 41.56% to 1.57% while lowering benign false positive rate (FPR) on the shared benign pool from 30.26% to 22.05%; matched baselines remain substantially weaker on this trade-off. External-judge and manual behavioral evaluations further show that the remaining non-blocked outputs are much less likely to be operationally harmful. Overall, NeuroArmor provides a more effective runtime strategy for jailbreak defense by combining prompt-specific consistency checking, routing, and selective intervention.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-02T11:01:50Z",
+  "updated": "2026-06-02T11:01:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 4 figures, 17 tables. Submitted to ACL ARR",
+  "abs_url": "https://arxiv.org/abs/2606.03486v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.03486v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.03486v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

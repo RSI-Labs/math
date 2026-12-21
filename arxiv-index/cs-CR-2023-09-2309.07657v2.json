@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2309.07657v2",
+  "arxiv_id_base": "2309.07657",
+  "version": 2,
+  "title": "Sync+Sync: A Covert Channel Built on fsync with Storage",
+  "authors": [
+    "Qisheng Jiang",
+    "Chundong Wang"
+  ],
+  "abstract": "Scientists have built a variety of covert channels for secretive information transmission with CPU cache and main memory. In this paper, we turn to a lower level in the memory hierarchy, i.e., persistent storage. Most programs store intermediate or eventual results in the form of files and some of them call fsync to synchronously persist a file with storage device for orderly persistence. Our quantitative study shows that one program would undergo significantly longer response time for fsync call if the other program is concurrently calling fsync, although they do not share any data. We further find that, concurrent fsync calls contend at multiple levels of storage stack due to sharing software structures (e.g., Ext4's journal) and hardware resources (e.g., disk's I/O dispatch queue). We accordingly build a covert channel named Sync+Sync. Sync+Sync delivers a transmission bandwidth of 20,000 bits per second at an error rate of about 0.40% with an ordinary solid-state drive. Sync+Sync can be conducted in cross-disk partition, cross-file system, cross-container, cross-virtual machine, and even cross-disk drive fashions, without sharing data between programs. Next, we launch side-channel attacks with Sync+Sync and manage to precisely detect operations of a victim database (e.g., insert/update and B-Tree node split). We also leverage Sync+Sync to distinguish applications and websites with high accuracy by detecting and analyzing their fsync frequencies and flushed data volumes. These attacks are useful to support further fine-grained information leakage.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-09-14T12:22:29Z",
+  "updated": "2024-06-19T15:37:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "A full version for the paper with the same title accepted by the 33rd USENIX Security Symposium (USENIX Security 2024)",
+  "abs_url": "https://arxiv.org/abs/2309.07657v2",
+  "pdf_url": "https://arxiv.org/pdf/2309.07657v2.pdf",
+  "html_url": "https://arxiv.org/abs/2309.07657v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:18:05Z",
+  "is_verified": "not_verified_yet"
+}

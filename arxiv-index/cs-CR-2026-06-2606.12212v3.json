@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.12212v3",
+  "arxiv_id_base": "2606.12212",
+  "version": 3,
+  "title": "Mind your key: An Empirical Study of LLM API Credential Leakage in iOS Apps",
+  "authors": [
+    "Pinran Gao",
+    "Lingxiang Wang",
+    "Yi Liu",
+    "Kunpeng Liu",
+    "Fan Yang",
+    "Ying Zhang"
+  ],
+  "abstract": "The rapid integration of large language models (LLMs) into mobile applications has introduced a new class of credential security risk: leaked credentials that grant unauthorized access to LLM inference services, causing financial damage to developers. Prior work on credential leakage has focused primarily on Android apps; to date, no empirical study has systematically investigated LLM API key leakage in iOS applications. We present the first in-depth empirical study of API key leakage in LLM-integrated apps. We construct a high-quality dataset of 444 iOS applications, filtered from 1092 candidates through a standardized process, and develop LLMKeyLens, a dynamic analysis framework that detects LLM API key leakage via traffic interception, provider-specific key extraction, and active validity confirmation, requiring neither source code access nor binary decryption. Our analysis reveals that 282 applications expose exploitable LLM API credentials in network traffic, spanning at least ten providers. We identify three leakage patterns: JWT-based token leakage (48%), unauthenticated backend proxy access (33%), and plaintext API key transmission (19%). To assess remediation, we re-analyzed the same 282 vulnerable applications three months after responsible disclosure; only 28% had remediated the reported vulnerability, while 72% remained exploitable, with persistent issues stemming from unauthenticated backends and broken JWT implementations. Our findings show that LLM API key leakage is both prevalent and persistent in the iOS ecosystem, exposing a systemic gap between developer practice and secure integration principles, and suggest that secure LLM integration requires not only developer awareness but also explicit security guidance from providers and platform-level enforcement.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-06-10T15:29:05Z",
+  "updated": "2026-06-23T03:53:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 4 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2606.12212v3",
+  "pdf_url": "https://arxiv.org/pdf/2606.12212v3.pdf",
+  "html_url": "https://arxiv.org/abs/2606.12212v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:20Z",
+  "is_verified": "not_verified_yet"
+}

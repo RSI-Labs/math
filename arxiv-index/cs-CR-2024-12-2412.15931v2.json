@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2412.15931v2",
+  "arxiv_id_base": "2412.15931",
+  "version": 2,
+  "title": "Large Language Model assisted Hybrid Fuzzing",
+  "authors": [
+    "Ruijie Meng",
+    "Gregory J. Duck",
+    "Abhik Roychoudhury"
+  ],
+  "abstract": "Greybox fuzzing is one of the most popular methods for detecting software vulnerabilities, which conducts a biased random search within the program input space. To enhance its effectiveness in achieving deep coverage of program behaviors, greybox fuzzing is often combined with concolic execution, which performs a path-sensitive search over the domain of program inputs. In hybrid fuzzing, conventional greybox fuzzing is followed by concolic execution in an iterative loop, where reachability roadblocks encountered by greybox fuzzing are tackled by concolic execution. However, such hybrid fuzzing still suffers from difficulties conventionally faced by concolic execution, such as the need for environment modeling and system call support. In this work, we explore the potential of developing \"smart\" concolic execution empowered by Large Language Models (LLMs), leveraging their knowledge of code semantics during constraint computing and solving. When coverage-based greybox fuzzing reaches a roadblock in terms of reaching certain branches, we conduct a slicing on the execution trace and suggest modifications of the input to reach the relevant branches. The LLM is used as a solver to generate the modified input to reach the desired branches. Compared with state-of-the-art hybrid fuzzers CoFuzz, Intriguer, and QSYM, our LLM-based hybrid fuzzer HyllFuzz(pronounced \"hill fuzz\") covers 31.43%, 44.56%, and 59.48% more code branches, respectively. Furthermore, the LLM-based concolic execution in HyllFuzz takes a time that is 3--19 times faster than the concolic execution running in existing hybrid fuzzing tools. In extensively tested real-world subjects, HyllFuzz exposed seven previously unknown bugs. This experience shows that LLMs can be effectively inserted into the iterative loop of hybrid fuzzers to efficiently expose more program behaviors.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2024-12-20T14:23:25Z",
+  "updated": "2026-05-05T15:18:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2412.15931v2",
+  "pdf_url": "https://arxiv.org/pdf/2412.15931v2.pdf",
+  "html_url": "https://arxiv.org/abs/2412.15931v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:52:26Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.01138v3",
+  "arxiv_id_base": "2607.01138",
+  "version": 3,
+  "title": "Antaeus: Hunting Repository-Level Logic Vulnerabilities via Context-Grounded LLM Reasoning",
+  "authors": [
+    "Michele Armillotta",
+    "Nicolò Romandini",
+    "Rebecca Montanari",
+    "Lorenzo Cavallaro"
+  ],
+  "abstract": "Software logic vulnerabilities are difficult to detect because they stem from violations of application-specific security invariants that cannot be identified through syntactic signatures, data flow patterns, or execution-related side effects alone. This requires reasoning about implicit assumptions governing application behavior, often by connecting evidence scattered across codebases. Despite advances in LLM-based vulnerability detection and autonomous repository exploration, logic vulnerabilities remain challenging for frontier agent-based models. Motivated by this gap, we present Antaeus, an LLM-based framework for repository-level logic vulnerability detection that guides reasoning through function prioritization, context grounding, and comparative validation. Antaeus ranks potentially vulnerable functions using a compressed representation of the codebase and retrieves local context and repository-level security information. It identifies security-sensitive operations, infers the conditions necessary for their safe execution, and verifies whether these conditions are met. To reduce false positives, Antaeus looks at similar operations across the repository, filtering out recurring issues that may reflect project-wide conventions. It reports violated security conditions alongside associated operations and supporting evidence. We evaluate Antaeus with Claude Opus 4.7 and GPT-5.4 on 48 C/C++ repository-level cases of improper access control (CWE-284) and information exposure (CWE-200), including 20 disclosed after the models' knowledge cutoffs. Averaged over three runs, Antaeus detects 22.3 and 18.3 vulnerabilities, respectively, compared with 12.3 for the strongest agentic baseline and 15.7 for the strongest function-level baseline. Triaging ten post-cutoff targets took under an hour per report and uncovered four previously unknown vulnerabilities, all reported to maintainers.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-01T16:22:05Z",
+  "updated": "2026-12-14T10:33:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.01138v3",
+  "pdf_url": "https://arxiv.org/pdf/2607.01138v3.pdf",
+  "html_url": "https://arxiv.org/abs/2607.01138v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:38Z",
+  "is_verified": "not_verified_yet"
+}

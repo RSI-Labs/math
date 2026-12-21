@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2410.02016v1",
+  "arxiv_id_base": "2410.02016",
+  "version": 1,
+  "title": "Adaptively Private Next-Token Prediction of Large Language Models",
+  "authors": [
+    "James Flemings",
+    "Meisam Razaviyayn",
+    "Murali Annavaram"
+  ],
+  "abstract": "As Large Language Models (LLMs) proliferate, developing privacy safeguards for these models is crucial. One popular safeguard involves training LLMs in a differentially private manner. However, such solutions are shown to be computationally expensive and detrimental to the utility of these models. Since LLMs are deployed on the cloud and thus only accessible via an API, a Machine Learning as a Service (MLaaS) provider can protect its downstream data by privatizing the predictions during the decoding process. However, the practicality of such solutions still largely lags behind DP training methods. One recent promising approach, Private Mixing of Ensemble Distributions (PMixED), avoids additive noise by sampling from the output distributions of private LLMs mixed with the output distribution of a public model. Yet, PMixED must satisfy a fixed privacy level for a given number of queries, which is difficult for an analyst to estimate before inference and, hence, does not scale. To this end, we relax the requirements to a more practical setting by introducing Adaptive PMixED (AdaPMixED), a private decoding framework based on PMixED that is adaptive to the private and public output distributions evaluated on a given input query. In this setting, we introduce a noisy screening mechanism that filters out queries with potentially expensive privacy loss, and a data-dependent analysis that exploits the divergence of the private and public output distributions in its privacy loss calculation. Our experimental evaluations demonstrate that our mechanism and analysis can reduce the privacy loss by 16x while preserving the utility over the original PMixED. Furthermore, performing 100K predictions with AdaPMixED still achieves strong utility and a reasonable data-dependent privacy loss of 5.25.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-10-02T20:34:24Z",
+  "updated": "2024-10-02T20:34:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.02016v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.02016v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.02016v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:45:44Z",
+  "is_verified": "not_verified_yet"
+}

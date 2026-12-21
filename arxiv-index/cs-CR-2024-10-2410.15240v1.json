@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.15240v1",
+  "arxiv_id_base": "2410.15240",
+  "version": 1,
+  "title": "Fastrack: Fast IO for Secure ML using GPU TEEs",
+  "authors": [
+    "Yongqin Wang",
+    "Rachit Rajat",
+    "Jonghyun Lee",
+    "Tingting Tang",
+    "Murali Annavaram"
+  ],
+  "abstract": "As cloud-based ML expands, ensuring data security during training and inference is critical. GPU-based Trusted Execution Environments (TEEs) offer secure, high-performance solutions, with CPU TEEs managing data movement and GPU TEEs handling authentication and computation. However, CPU-to-GPU communication overheads significantly hinder performance, as data must be encrypted, authenticated, decrypted, and verified, increasing costs by 12.69 to 33.53 times. This results in GPU TEE inference becoming 54.12% to 903.9% slower and training 10% to 455% slower than non-TEE systems, undermining GPU TEE advantages in latency-sensitive applications. This paper analyzes Nvidia H100 TEE protocols and identifies three key overheads: 1) redundant CPU re-encryption, 2) limited authentication parallelism, and 3) unnecessary operation serialization. We propose Fastrack, optimizing with 1) direct GPU TEE communication, 2) parallelized authentication, and 3) overlapping decryption with PCI-e transmission. These optimizations cut communication costs and reduce inference/training runtime by up to 84.6%, with minimal overhead compared to non-TEE systems.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-20T01:00:33Z",
+  "updated": "2024-10-20T01:00:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.15240v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.15240v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.15240v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:47:24Z",
+  "is_verified": "not_verified_yet"
+}

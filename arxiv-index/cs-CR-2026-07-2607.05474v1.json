@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.05474v1",
+  "arxiv_id_base": "2607.05474",
+  "version": 1,
+  "title": "ShadowProbe: Language-Extensible Detection of Hidden Algorithmic Complexity Vulnerabilities",
+  "authors": [
+    "Yuanmin Xie",
+    "Xiangfan Wu",
+    "Wenhao Wu",
+    "Lingyun Ying",
+    "Puzhuo Liu",
+    "Haipeng Qu",
+    "Zhongyuan Chen",
+    "Min Zhou",
+    "Chengnian Sun"
+  ],
+  "abstract": "Algorithmic Complexity Vulnerabilities (ACVs) arise when adversarial inputs trigger worst-case execution behavior, causing severe performance degradation or Denial-of-Service conditions. A key but underexplored source is shadow complexity: non-trivial computational costs hidden inside seemingly benign standard library APIs. Because these costs are invisible at call sites, attackers can exploit them to induce unexpected superlinear runtime behavior. Existing ACV detectors often rely on fuzzing, symbolic execution, or hybrid analysis, but they are usually language-specific, require substantial manual effort to construct harnesses, and depend on heavy runtime instrumentation. We present ShadowProbe, a scalable and language-extensible framework for discovering ACVs through lightweight static analysis, automated reconstruction of execution contexts, and Large Language Model (LLM) assisted test generation. ShadowProbe uses a structured multi-stage pipeline: it statically screens for candidate functions guided by shadow-complexity signals, reconstructs minimal executable contexts from project-level symbols, and synthesizes size-controlled inputs to probe worst-case behavior. It then validates candidates using execution-time measurements and robust statistical growth inference, separating true algorithmic blowups from runtime noise such as garbage collection and JIT compilation effects. We evaluate ShadowProbe on the WISE benchmark, where it consistently improves analysis efficiency over existing approaches. We further apply it to large-scale systems including CPython, the JDK, Zig, Rustc, and vLLM, uncovering many previously unknown ACVs, many of which have been confirmed and partially remediated by maintainers. These results show that ShadowProbe can identify hidden algorithmic risks across diverse real-world codebases.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-06T09:15:25Z",
+  "updated": "2026-07-06T09:15:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.05474v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.05474v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.05474v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:41Z",
+  "is_verified": "not_verified_yet"
+}

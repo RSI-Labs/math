@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.09046v3",
+  "arxiv_id_base": "2603.09046",
+  "version": 3,
+  "title": "FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation",
+  "authors": [
+    "Yinpeng Wu",
+    "Yitong Chen",
+    "Lixiang Wang",
+    "Jinyu Gu",
+    "Zhichao Hua",
+    "Yubin Xia"
+  ],
+  "abstract": "Device-side Large Language Models (LLMs) have witnessed explosive growth, offering higher privacy and availability compared to cloud-side LLMs. During LLM inference, both model weights and user data are valuable, and attackers may even compromise the OS kernel to steal them. ARM TrustZone is the de facto hardware-based isolation technology on mobile devices, used to protect sensitive applications from a compromised OS. However, protecting LLM inference with TrustZone incurs significant overhead due to its inflexible isolation of memory and the NPU. To address these challenges, this paper introduces FlexServe, a fast and secure LLM serving system for mobile devices. It first introduces a Flexible Resource Isolation mechanism to construct Flexible Secure Memory (Flex-Mem) and Flexible Secure NPU (Flex-NPU). Both memory pages and the NPU can be efficiently switched between unprotected and protected modes. Based on these mechanisms, FlexServe designs a fast and secure LLM inference framework within TrustZone's secure world. The LLM-Aware Memory Management and Secure Inference Pipeline are introduced to accelerate inference. A Multi-Model Scheduler is proposed to optimize multi-model workflows. We implement a prototype of FlexServe and compare it with two TrustZone-based strawman designs. The results show that FlexServe achieves an average $10.05\\times$ speedup in Time to First Token (TTFT) compared to the strawman, and an average $2.44\\times$ TTFT speedup compared to an optimized strawman with pipeline and secure NPU enabled. For multi-model agent workflows, the end-to-end speedup is up to $24.30\\times$ and $4.05\\times$ compared to the strawman and optimized strawman, respectively.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-10T00:31:25Z",
+  "updated": "2026-07-01T17:06:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 11 figures",
+  "abs_url": "https://arxiv.org/abs/2603.09046v3",
+  "pdf_url": "https://arxiv.org/pdf/2603.09046v3.pdf",
+  "html_url": "https://arxiv.org/abs/2603.09046v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:52Z",
+  "is_verified": "not_verified_yet"
+}

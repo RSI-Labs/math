@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.03619v3",
+  "arxiv_id_base": "2507.03619",
+  "version": 3,
+  "title": "Blackbox Dataset Inference for LLM",
+  "authors": [
+    "Ruikai Zhou",
+    "Kang Yang",
+    "Xun Chen",
+    "Wendy Hui Wang",
+    "Guanhong Tao",
+    "Jun Xu"
+  ],
+  "abstract": "Today, the training of large language models (LLMs) can involve personally identifiable information and copyrighted material, incurring dataset misuse. To mitigate the problem of dataset misuse, this paper explores \\textit{dataset inference}, which aims to detect if a suspect model $\\mathcal{M}$ used a victim dataset $\\mathcal{D}$ in training. Previous research tackles dataset inference by aggregating results of membership inference attacks (MIAs) -- methods to determine whether individual samples are a part of the training dataset. However, restricted by the low accuracy of MIAs, previous research mandates grey-box access to $\\mathcal{M}$ to get intermediate outputs (probabilities, loss, perplexity, etc.) for obtaining satisfactory results. This leads to reduced practicality, as LLMs, especially those deployed for profits, have limited incentives to return the intermediate outputs. In this paper, we propose a new method of dataset inference with only black-box access to the target model (i.e., assuming only the text-based responses of the target model are available). Our method is enabled by two sets of locally built reference models, one set involving $\\mathcal{D}$ in training and the other not. By measuring which set of reference model $\\mathcal{M}$ is closer to, we determine if $\\mathcal{M}$ used $\\mathcal{D}$ for training. Evaluations of real-world LLMs in the wild show that our method offers high accuracy in all settings and presents robustness against bypassing attempts.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-04T14:45:41Z",
+  "updated": "2025-12-05T21:18:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.03619v3",
+  "pdf_url": "https://arxiv.org/pdf/2507.03619v3.pdf",
+  "html_url": "https://arxiv.org/abs/2507.03619v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:22Z",
+  "is_verified": "not_verified_yet"
+}

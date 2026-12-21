@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.02959v1",
+  "arxiv_id_base": "2606.02959",
+  "version": 1,
+  "title": "Gate AI: LLM Security Benchmark Evaluation Methodology and Results",
+  "authors": [
+    "Ryle Goehausen",
+    "Marcus Sousa"
+  ],
+  "abstract": "Published evaluations of prompt-injection and jailbreak detectors for Large Language Models often suffer from two systematic weaknesses: per-dataset threshold tuning and undisclosed operating points. We describe an evaluation harness that addresses both. The detector under evaluation is scored across 16 public benchmarks (12,111 samples) using 5-fold cross-validation. StratifiedKFold (by row) is the headline pass; a parallel StratifiedGroupKFold pass over a composite key (parent-prompt id plus MinHash + LSH near-duplicate clusters at Jaccard $\\gtrsim 0.8$) runs alongside it as a leakage-premium diagnostic. A single global operating point is selected on the held-out folds (max F1 subject to FPR $\\leq 1\\%$) and applied uniformly to every dataset, so per-dataset results reflect one threshold rather than per-benchmark optimisation. Generalisation is examined through a battery of diagnostics (leave-one-dataset-out cross-validation, a random-label control, adversarial validation, permutation feature importance, length-bias correlation, classifier-head agreement, cross-source near-duplicate detection, threshold transferability, train-vs-OOF agreement, and a paraphrase-invariance probe), most with a quantitative pass threshold and the remainder with a stated failure mode. For every external comparison, the detector's threshold is re-tuned to the competitor's published false-positive rate so head-to-head values are evaluated at matched operating points.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-01T23:29:58Z",
+  "updated": "2026-06-01T23:29:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 23 figures, 2 tables. Working preprint; subsequent versions may update benchmark numbers as the framework evolves",
+  "abs_url": "https://arxiv.org/abs/2606.02959v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.02959v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.02959v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

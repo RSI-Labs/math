@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2511.18272v1",
+  "arxiv_id_base": "2511.18272",
+  "version": 1,
+  "title": "Vision Token Masking Alone Cannot Prevent PHI Leakage in Medical Document OCR: A Systematic Evaluation",
+  "authors": [
+    "Richard J. Young"
+  ],
+  "abstract": "Large vision-language models (VLMs) are increasingly deployed for optical character recognition (OCR) in healthcare settings, raising critical concerns about protected health information (PHI) exposure during document processing. This work presents the first systematic evaluation of inference-time vision token masking as a privacy-preserving mechanism for medical document OCR using DeepSeek-OCR. We introduce seven masking strategies (V3-V9) targeting different architectural layers (SAM encoder blocks, compression layers, dual vision encoders, projector fusion) and evaluate PHI reduction across HIPAA-defined categories using 100 synthetic medical billing statements (drawn from a corpus of 38,517 annotated documents) with perfect ground-truth annotations. All masking strategies converge to 42.9% PHI reduction, successfully suppressing long-form spatially-distributed identifiers (patient names, dates of birth, physical addresses at 100% effectiveness) while failing to prevent short structured identifiers (medical record numbers, social security numbers, email addresses, account numbers at 0% effectiveness). Ablation studies varying mask expansion radius (r=1,2,3) demonstrate that increased spatial coverage does not improve reduction beyond this ceiling, indicating that language model contextual inference - not insufficient visual masking - drives structured identifier leakage. A simulated hybrid architecture combining vision masking with NLP post-processing achieves 88.6% total PHI reduction (assuming 80% NLP accuracy on remaining identifiers). This negative result establishes boundaries for vision-only privacy interventions in VLMs, provides guidance distinguishing PHI types amenable to vision-level versus language-level redaction, and redirects future research toward decoder-level fine-tuning and hybrid defense-in-depth architectures for HIPAA-compliant medical document processing.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2025-11-23T03:45:22Z",
+  "updated": "2025-11-23T03:45:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 11 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2511.18272v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.18272v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.18272v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:23:40Z",
+  "is_verified": "not_verified_yet"
+}

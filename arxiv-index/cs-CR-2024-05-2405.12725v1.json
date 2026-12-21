@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.12725v1",
+  "arxiv_id_base": "2405.12725",
+  "version": 1,
+  "title": "Nearest is Not Dearest: Towards Practical Defense against Quantization-conditioned Backdoor Attacks",
+  "authors": [
+    "Boheng Li",
+    "Yishuo Cai",
+    "Haowei Li",
+    "Feng Xue",
+    "Zhifeng Li",
+    "Yiming Li"
+  ],
+  "abstract": "Model quantization is widely used to compress and accelerate deep neural networks. However, recent studies have revealed the feasibility of weaponizing model quantization via implanting quantization-conditioned backdoors (QCBs). These special backdoors stay dormant on released full-precision models but will come into effect after standard quantization. Due to the peculiarity of QCBs, existing defenses have minor effects on reducing their threats or are even infeasible. In this paper, we conduct the first in-depth analysis of QCBs. We reveal that the activation of existing QCBs primarily stems from the nearest rounding operation and is closely related to the norms of neuron-wise truncation errors (i.e., the difference between the continuous full-precision weights and its quantized version). Motivated by these insights, we propose Error-guided Flipped Rounding with Activation Preservation (EFRAP), an effective and practical defense against QCBs. Specifically, EFRAP learns a non-nearest rounding strategy with neuron-wise error norm and layer-wise activation preservation guidance, flipping the rounding strategies of neurons crucial for backdoor effects but with minimal impact on clean accuracy. Extensive evaluations on benchmark datasets demonstrate that our EFRAP can defeat state-of-the-art QCB attacks under various settings. Code is available at https://github.com/AntigoneRandy/QuantBackdoor_EFRAP.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-21T12:25:49Z",
+  "updated": "2024-05-21T12:25:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to CVPR 2024. 19 pages, 9 figures",
+  "abs_url": "https://arxiv.org/abs/2405.12725v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.12725v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.12725v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:29Z",
+  "is_verified": "not_verified_yet"
+}

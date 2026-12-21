@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.02196v1",
+  "arxiv_id_base": "2606.02196",
+  "version": 1,
+  "title": "PyFEX: Uncovering Evasive Python-based Threats via Resilient and Exhaustive Path Exploration",
+  "authors": [
+    "Meng Wang",
+    "Yue Ma",
+    "Majid Garoosi",
+    "Wenting Fan",
+    "Liwei Guo",
+    "Jianqiang Wang",
+    "Ali Abbasi"
+  ],
+  "abstract": "The rapid expansion of the Python ecosystem has fueled two distinct but converging threats: adversaries increasingly target the software supply chain via the Python Package Index (PyPI), while also building evasive, cross-platform malicious binaries compiled from source code written in Python. Current program analysis techniques struggle to address this dual threat. Static analysis based tools are often blinded by runtime obfuscation and compiled bytecode, while dynamic analysis based ones are fragile, prone to evasion by environmental guardrails, and often terminates prematurely due to unsatisfied dependencies. To overcome these limitations, we present PyFEX, a resilient forced-execution engine. PyFEX explores a program's behavioral space systematically by forcing execution across all conditional branches to bypass evasion checks. To address the fragility of dynamic execution, it introduces a novel resilient crash recovery mechanism that synthesizes dummy objects to satisfy failed operations at the runtime, allowing analysis to proceed past fatal errors, and employs path merging to mitigate path explosion. PyFEX further incorporates an automated entry identification mechanism that proactively discovers and invokes dormant functions, exposing malicious logic hidden within uncalled APIs. To demonstrate the efficacy of this engine, we built PyFEXScan, a proof-of-concept malware detector built on top of PyFEX. Evaluated against both known malicious PyPI packages and real-world compiled binaries, PyFEX exposes critical behaviors missed by the existing state-of-the-art tools. In a live deployment on PyPI, PyFEXScan discovered 212 previously unknown malicious packages accounting for over 91,648 downloads, underscoring the necessity of resilient, exhaustive analysis for securing the Python ecosystem.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-01T12:51:21Z",
+  "updated": "2026-06-01T12:51:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.02196v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.02196v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.02196v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

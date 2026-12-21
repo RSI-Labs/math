@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2501.02350v1",
+  "arxiv_id_base": "2501.02350",
+  "version": 1,
+  "title": "PM-Dedup: Secure Deduplication with Partial Migration from Cloud to Edge Servers",
+  "authors": [
+    "Zhaokang Ke",
+    "Haoyu Gong",
+    "David H. C. Du"
+  ],
+  "abstract": "Currently, an increasing number of users and enterprises are storing their data in the cloud but do not fully trust cloud providers with their data in plaintext form. To address this concern, they encrypt their data before uploading it to the cloud. However, encryption with different keys means that even identical data will become different ciphertexts, making deduplication less effective. Encrypted deduplication avoids this issue by ensuring that identical data chunks generate the same ciphertext with content-based keys, enabling the cloud to efficiently identify and remove duplicates even in encrypted form. Current encrypted data deduplication work can be classified into two types: target-based and source-based. Target-based encrypted deduplication requires clients to upload all encrypted chunks (the basic unit of deduplication) to the cloud with high network bandwidth overhead. Source-based deduplication involves clients uploading fingerprints (hashes) of encrypted chunks for duplicate checking and only uploading unique encrypted chunks, which reduces network transfer but introduces high latency and potential side-channel attacks, which need to be mitigated by Proof of Ownership (PoW), and high computing overhead of the cloud. So, reducing the latency and the overheads of network and cloud while ensuring security has become a significant challenge for secure data deduplication in cloud storage. In response to this challenge, we present PM-Dedup, a novel secure source-based deduplication approach that relocates a portion of the deduplication checking process and PoW tasks from the cloud to the trusted execution environments (TEEs) in the client-side edge servers. We also propose various designs to enhance the security and efficiency of data deduplication.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-04T18:12:23Z",
+  "updated": "2025-01-04T18:12:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.02350v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.02350v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.02350v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:53:03Z",
+  "is_verified": "not_verified_yet"
+}

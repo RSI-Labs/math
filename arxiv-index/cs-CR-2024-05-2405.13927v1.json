@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.13927v1",
+  "arxiv_id_base": "2405.13927",
+  "version": 1,
+  "title": "Memory Scraping Attack on Xilinx FPGAs: Private Data Extraction from Terminated Processes",
+  "authors": [
+    "Bharadwaj Madabhushi",
+    "Sandip Kundu",
+    "Daniel Holcomb"
+  ],
+  "abstract": "FPGA-based hardware accelerators are becoming increasingly popular due to their versatility, customizability, energy efficiency, constant latency, and scalability. FPGAs can be tailored to specific algorithms, enabling efficient hardware implementations that effectively leverage algorithm parallelism. This can lead to significant performance improvements over CPUs and GPUs, particularly for highly parallel applications. For example, a recent study found that Stratix 10 FPGAs can achieve up to 90\\% of the performance of a TitanX Pascal GPU while consuming less than 50\\% of the power. This makes FPGAs an attractive choice for accelerating machine learning (ML) workloads. However, our research finds privacy and security vulnerabilities in existing Xilinx FPGA-based hardware acceleration solutions. These vulnerabilities arise from the lack of memory initialization and insufficient process isolation, which creates potential avenues for unauthorized access to private data used by processes. To illustrate this issue, we conducted experiments using a Xilinx ZCU104 board running the PetaLinux tool from Xilinx. We found that PetaLinux does not effectively clear memory locations associated with a terminated process, leaving them vulnerable to memory scraping attack (MSA). This paper makes two main contributions. The first contribution is an attack methodology of using the Xilinx debugger from a different user space. We find that we are able to access process IDs, virtual address spaces, and pagemaps of one user from a different user space because of lack of adequate process isolation. The second contribution is a methodology for characterizing terminated processes and accessing their private data. We illustrate this on Xilinx ML application library.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-22T18:58:20Z",
+  "updated": "2024-05-22T18:58:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2405.13927v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.13927v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.13927v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:29Z",
+  "is_verified": "not_verified_yet"
+}

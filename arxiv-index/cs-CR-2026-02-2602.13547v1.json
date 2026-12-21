@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.13547v1",
+  "arxiv_id_base": "2602.13547",
+  "version": 1,
+  "title": "AISA: Awakening Intrinsic Safety Awareness in Large Language Models against Jailbreak Attacks",
+  "authors": [
+    "Weiming Song",
+    "Xuan Xie",
+    "Ruiping Yin"
+  ],
+  "abstract": "Large language models (LLMs) remain vulnerable to jailbreak prompts that elicit harmful or policy-violating outputs, while many existing defenses rely on expensive fine-tuning, intrusive prompt rewriting, or external guardrails that add latency and can degrade helpfulness. We present AISA, a lightweight, single-pass defense that activates safety behaviors already latent inside the model rather than treating safety as an add-on. AISA first localizes intrinsic safety awareness via spatiotemporal analysis and shows that intent-discriminative signals are broadly encoded, with especially strong separability appearing in the scaled dot-product outputs of specific attention heads near the final structural tokens before generation. Using a compact set of automatically selected heads, AISA extracts an interpretable prompt-risk score with minimal overhead, achieving detector-level performance competitive with strong proprietary baselines on small (7B) models. AISA then performs logits-level steering: it modulates the decoding distribution in proportion to the inferred risk, ranging from normal generation for benign prompts to calibrated refusal for high-risk requests -- without changing model parameters, adding auxiliary modules, or requiring multi-pass inference. Extensive experiments spanning 13 datasets, 12 LLMs, and 14 baselines demonstrate that AISA improves robustness and transfer while preserving utility and reducing false refusals, enabling safer deployment even for weakly aligned or intentionally risky model variants.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-14T01:41:17Z",
+  "updated": "2026-02-14T01:41:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.13547v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.13547v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.13547v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:04Z",
+  "is_verified": "not_verified_yet"
+}

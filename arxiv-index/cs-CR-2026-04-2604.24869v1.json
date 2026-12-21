@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2604.24869v1",
+  "arxiv_id_base": "2604.24869",
+  "version": 1,
+  "title": "Network Impact of Post-Quantum Certificate Chain sizes on Time to First Byte in TLS Deployments",
+  "authors": [
+    "Matthew Chou",
+    "Phuong Cao"
+  ],
+  "abstract": "Post-Quantum Cryptography (PQC) is a rapidly growing deployment challenge as cryptographically relevant quantum computers (CRQC) continue to advance, leaving traditional cryptographic algorithms used in X.509 vulnerable to attack. However, PQC introduces significant deployment challenges in real-world networks, with handshake sizes increasing from 5x to over 20x compared to classical algorithms. In this work, we evaluate the time to first byte (TTFB) under CDN-focused TLS conditions to characterize the latency cost of transitioning existing internet infrastructure to quantum-safe certificate schemes. We observe discrete increases in TTFB as certificate chain sizes exceed transport layer data flight limits. To isolate the impact of certificate chains, we evaluate both ECDSA and ML-DSA-based certificate schemes, generating similarly sized certificate chains through controlled addition of certificate extensions. We additionally examine how CDN properties such as session resumption, certificate size optimizations, and geographical distribution reduce latency penalties. We utilize Zeek-monitored TLS traffic through a High-Performance Computing System (NCSA) with terabyte network connectivity across the nation to quantify real-world session resumption rates. We compare CDN-driven size optimization with Merkle Tree Certificates (MTC) to examine how size reductions allow certificate chains to remain under the flight limit threshold. We find that MTC allows for 2x-3x increase in supportable certificate chain size, whereas CDN-based optimizations yield more limited reductions, supporting up to approximately 1.6x certificate chain size increase.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-27T18:00:23Z",
+  "updated": "2026-04-27T18:00:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 15 figures",
+  "abs_url": "https://arxiv.org/abs/2604.24869v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.24869v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.24869v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

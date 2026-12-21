@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.08438v2",
+  "arxiv_id_base": "2508.08438",
+  "version": 2,
+  "title": "Selective KV-Cache Sharing to Mitigate Timing Side-Channels in LLM Inference",
+  "authors": [
+    "Kexin Chu",
+    "Zecheng Lin",
+    "Dawei Xiang",
+    "Zixu Shen",
+    "Jianchang Su",
+    "Cheng Chu",
+    "Yiwei Yang",
+    "Wenhui Zhang",
+    "Wenfei Wu",
+    "Wei Zhang"
+  ],
+  "abstract": "Global KV-cache sharing is an effective optimization for accelerating large language model (LLM) inference, yet it introduces an API-visible timing side channel that lets adversaries infer sensitive user inputs from shared entries, leading to cross-tenant privacy risks. To address this problem, we introduce SafeKV (Secure and Flexible KV-cache Sharing), a system-level co-design of privacy enforcement and KV-cache management. SafeKV integrates lightweight detection and isolation directly into the serving runtime to eliminate cross-tenant reuse of sensitive KV-cache blocks under our threat model, while recovering most of the performance benefits of global sharing. Our key contributions are: (1) a three-tier asynchronous detection pipeline that decouples privacy classification from inference and supports streaming workloads, (2) a unified radix-tree-based memory manager with path compression and sensitivity-aware eviction for scalable selective isolation, and (3) an RDR-guided (Reuse Diversity Ratio) runtime safeguard that detects and bounds residual leakage. On large LLM backends, SafeKV reduces the time-to-first-token (TTFT) overhead compared to full isolation by up to 40.58% and raises throughput by up to 2.66x. Overall, SafeKV restores the efficiency of KV reuse while enforcing strong, practical privacy for multi-tenant LLM inference.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-11T19:55:44Z",
+  "updated": "2026-02-09T21:48:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages,15 figures",
+  "abs_url": "https://arxiv.org/abs/2508.08438v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.08438v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.08438v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:33Z",
+  "is_verified": "not_verified_yet"
+}

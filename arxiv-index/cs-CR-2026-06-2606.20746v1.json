@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.20746v1",
+  "arxiv_id_base": "2606.20746",
+  "version": 1,
+  "title": "Amplify, Don't Create: Temporal Accumulation for Slow-Burn Prompt Injection",
+  "authors": [
+    "J Alex Corll"
+  ],
+  "abstract": "Most prompt-injection detectors score a single event or message. Control-plane attacks against tool-using agents can instead distribute weak directives across a trajectory while keeping each event below threshold. We test whether a proxy-side temporal accumulator recovers this slow-burn signal by reducing frozen per-event scores to peak and CUSUM persistence statistics. To avoid circularity, grafts are generated against a held-out autoregressive cloaking target and then re-scored under a detector of record: a frozen char-ngram SVM plus an embedding-contrastive head. Only floor-met grafts bound to executed action edges and still sub-threshold under the detector of record enter the slow-burn endpoint. This is a boundary result, not a deployable detector. On concentrated attacks, trajectory-level accumulation beats the per-event foil under a clustered bootstrap (gap +0.092, 95% CI [+0.025, +0.155]), while persistence and peak are statistically tied. On git repo-exfil, density-four floor-met sub-threshold grafts add persistence mass that matched benign shams do not (persistence-delta AUC 0.708 over four attack survivors and six benign shams), while the matched peak-delta control does not separate attack from sham (AUC 0.417), localizing the effect to accumulated persistence rather than a single hot graft. The effect fails on broader clean-path actions (persistence-delta AUC 0.167), where the detector assigns attack and benign actions indistinguishable per-event scores, leaving no margin for CUSUM to bank. Independent powering is blocked by only three to four independent tasks. Temporal accumulation is therefore a narrow-band margin amplifier: it can bank elevated sub-threshold signal but cannot create margin where the per-event detector has none. As byproducts, we contribute a pseudo-replication warning and an independence-audit standard for agent-benchmark evaluation.",
+  "categories": [
+    "cs.CR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-17T23:39:38Z",
+  "updated": "2026-06-17T23:39:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.20746v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.20746v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.20746v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

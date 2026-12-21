@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.16967v1",
+  "arxiv_id_base": "2404.16967",
+  "version": 1,
+  "title": "ML2SC: Deploying Machine Learning Models as Smart Contracts on the Blockchain",
+  "authors": [
+    "Zhikai Li",
+    "Steve Vott",
+    "Bhaskar Krishnamachar"
+  ],
+  "abstract": "With the growing concern of AI safety, there is a need to trust the computations done by machine learning (ML) models. Blockchain technology, known for recording data and running computations transparently and in a tamper-proof manner, can offer this trust. One significant challenge in deploying ML Classifiers on-chain is that while ML models are typically written in Python using an ML library such as Pytorch, smart contracts deployed on EVM-compatible blockchains are written in Solidity. We introduce Machine Learning to Smart Contract (ML2SC), a PyTorch to Solidity translator that can automatically translate multi-layer perceptron (MLP) models written in Pytorch to Solidity smart contract versions. ML2SC uses a fixed-point math library to approximate floating-point computation. After deploying the generated smart contract, we can train our models off-chain using PyTorch and then further transfer the acquired weights and biases to the smart contract using a function call. Finally, the model inference can also be done with a function call providing the input. We mathematically model the gas costs associated with deploying, updating model parameters, and running inference on these models on-chain, showing that the gas costs increase linearly in various parameters associated with an MLP. We present empirical results matching our modeling. We also evaluate the classification accuracy showing that the outputs obtained by our transparent on-chain implementation are identical to the original off-chain implementation with Pytorch.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-03-28T23:55:10Z",
+  "updated": "2024-03-28T23:55:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2404.16967v1",
+  "pdf_url": "https://arxiv.org/pdf/2404.16967v1.pdf",
+  "html_url": "https://arxiv.org/abs/2404.16967v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:31:41Z",
+  "is_verified": "not_verified_yet"
+}

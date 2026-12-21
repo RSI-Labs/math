@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.17815v2",
+  "arxiv_id_base": "2606.17815",
+  "version": 2,
+  "title": "Beyond Native Success: Auditing Deployment-Interface Exposure of CLIP Backdoors",
+  "authors": [
+    "Kunlan Xiang",
+    "Haomiao Yang",
+    "Jiayang Zhang",
+    "Wenbo Jiang"
+  ],
+  "abstract": "A single Contrastive Language-Image Pre-training (CLIP) checkpoint can support image classification, text-to-image retrieval, and selection among generated images. Evaluating a CLIP backdoor under its original attack protocol leaves open which other interfaces are affected and which encoder to replace. We introduce Deployment-Interface Footprint Evaluation (DIFE) to address both questions. DIFE compares the trigger-induced changes in the score of a specified target event on the audited checkpoint and on a matched clean checkpoint. It swaps encoders to identify which components reproduce the effect and uses this diagnosis to predict exposure and guide replacement. In a retrospective audit of six checkpoints, one attack achieves 100% success with learned prompts but only 9.7% with standard zero-shot prompts. The text trigger of our positive control cannot reach an image-only classifier but can influence selection among generated images. The backdoored checkpoint selects the target in all 500 groups with triggered queries, compared with 24.8% of the same groups for the clean checkpoint with untriggered queries. We then evaluate six controls across three CLIP backbones. For the five controls whose effects localize to one encoder, all 15 predictions of exposure on other interfaces hold. Replacing that encoder reduces 14 effects to zero. Only eight of the 15 tests achieve at least a 90% reduction with at most one percentage point of clean accuracy loss. The sixth control combines an image patch with a text trigger. Its classification effect requires both encoders from the backdoored checkpoint. Seven of nine predictions of no exposure under a single trigger component hold. Both exceptions involve ranking. The patch alone can make a car image rank first for an airplane query even though the classifier rarely labels patched cars as airplanes.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-16T11:41:53Z",
+  "updated": "2026-12-14T15:38:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.17815v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.17815v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.17815v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

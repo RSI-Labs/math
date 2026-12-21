@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.22229v2",
+  "arxiv_id_base": "2602.22229",
+  "version": 2,
+  "title": "FHECore: Rethinking GPU Microarchitecture for Fully Homomorphic Encryption",
+  "authors": [
+    "Lohit Daksha",
+    "Seyda Guzelhan",
+    "Kaustubh Shivdikar",
+    "Carlos Agulló Domingo",
+    "Óscar Vera Lopez",
+    "Gilbert Jonatan",
+    "Hubert Dymarkowski",
+    "Aymane El Jerari",
+    "José Cano",
+    "José L. Abellán",
+    "John Kim",
+    "David Kaeli",
+    "Ajay Joshi"
+  ],
+  "abstract": "Fully Homomorphic Encryption (FHE) enables computation directly on encrypted data but incurs massive computational and memory overheads, often exceeding plaintext execution by several orders of magnitude. While custom ASIC accelerators can mitigate these costs, their long time-to-market and the rapid evolution of FHE algorithms threaten their long-term relevance. GPUs, by contrast, offer scalability, programmability, and widespread availability, making them an attractive platform for FHE. However, modern GPUs are increasingly specialized for machine learning workloads, emphasizing low-precision datatypes (e.g., INT$8$, FP$8$) that are fundamentally mismatched to the wide-precision modulo arithmetic required by FHE. Essentially, while GPUs offer ample parallelism, their functional units, like Tensor Cores, are not suited for wide-integer modulo arithmetic required by FHE schemes such as CKKS. Despite this constraint, researchers have attempted to map FHE primitives on Tensor Cores by segmenting wide integers into low-precision (INT$8$) chunks. To overcome these bottlenecks, we propose FHECore, a specialized functional unit integrated directly into the GPU's Streaming Multiprocessor. Our design is motivated by a key insight: the two dominant contributors to latency$-$Number Theoretic Transform and Base Conversion$-$can be formulated as modulo-linear transformations. This allows them to be mapped on a common hardware unit that natively supports wide-precision modulo-multiply-accumulate operations. Our simulations demonstrate that FHECore reduces dynamic instruction count by a geometric mean of $2.41\\times$ for CKKS primitives and $1.96\\times$ for end-to-end workloads. These reductions translate to performance speedups of $1.57\\times$ and $2.12\\times$, respectively$-$including a $50\\%$ reduction in bootstrapping latency$-$all while inuring a modest $2.4\\%$ area overhead.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2026-02-10T02:55:10Z",
+  "updated": "2026-07-28T17:21:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.22229v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.22229v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.22229v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:57Z",
+  "is_verified": "not_verified_yet"
+}

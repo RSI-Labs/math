@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.26127v1",
+  "arxiv_id_base": "2606.26127",
+  "version": 1,
+  "title": "Account-History Features for Social Bot Detection in the Era of Large Language Models",
+  "authors": [
+    "Gaurang Katyal"
+  ],
+  "abstract": "Bot detection on social platforms has historically relied on a mix of account-metadata features and features extracted from the text of posts and profile fields. The arrival of capable language models complicates the latter. A bot operator can run every post through GPT-4 or Claude and produce text whose surface statistics are difficult to distinguish from those of human writing, which weakens the predictive value of content-derived features. This paper asks how much of the detection problem can be solved by features that an attacker cannot easily manipulate at low cost: the age of the account, follower and friend counts and their ratios, profile completeness, and the structural properties of the handle. On a publicly redistributed corpus of 2,432 Twitter accounts with manually verified labels (43.0% bots), a random forest using only these account-history features achieves ROC-AUC of 0.977 in five-fold cross-validation, against 0.830 for a content-only baseline and 0.981 for the fusion model. The behavioral-versus-content gap is large and statistically significant by DeLong's test (z = 9.36, p < 0.001). We then evaluate two adversarial settings. In the first, we rewrite the text of bot tweets to match human surface statistics for URLs, hashtags, mentions, and casing; the content classifier's ROC-AUC degrades from 0.842 to 0.785 while the behavioral classifier is essentially unchanged. In the second, more aggressive setting we directly perturb the content feature values toward the human distribution; the content classifier falls below chance (AUC 0.466) while behavioral performance is invariant. We replicate the score distribution qualitatively on a 100-account sample of TwiBot-20. We conclude that operational bot detection should not treat content features as the primary signal; account-history features carry most of the load already and are not eroded by adversarial text rewriting.",
+  "categories": [
+    "cs.SI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SI",
+  "published": "2026-06-06T07:01:07Z",
+  "updated": "2026-06-06T07:01:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Code and result tables: https://github.com/gaurangkatyal/behavioral-bot-detection (Zenodo DOI: 10.5281/zenodo.20358445)",
+  "abs_url": "https://arxiv.org/abs/2606.26127v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.26127v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.26127v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

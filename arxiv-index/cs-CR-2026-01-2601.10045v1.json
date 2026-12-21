@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.10045v1",
+  "arxiv_id_base": "2601.10045",
+  "version": 1,
+  "title": "Privacy Enhanced PEFT: Tensor Train Decomposition Improves Privacy Utility Tradeoffs under DP-SGD",
+  "authors": [
+    "Pradip Kunwar",
+    "Minh Vu",
+    "Maanak Gupta",
+    "Manish Bhattarai"
+  ],
+  "abstract": "Fine-tuning large language models on sensitive data poses significant privacy risks, as membership inference attacks can reveal whether individual records were used during training. While Differential Privacy (DP) provides formal protection, applying DP to conventional Parameter-Efficient Fine-Tuning (PEFT) methods such as Low-Rank Adaptation (LoRA) often incurs substantial utility loss. In this work, we show that a more structurally constrained PEFT architecture, Tensor Train Low-Rank Adaptation (TTLoRA), can improve the privacy-utility tradeoff by shrinking the effective parameter space while preserving expressivity. To this end, we develop TTLoRA-DP, a differentially private training framework for TTLoRA. Specifically, we extend the ghost clipping algorithm to Tensor Train cores via cached contraction states, enabling efficient Differentially Private Stochastic Gradient Descent (DP-SGD) with exact per-example gradient norm computation without materializing full per-example gradients. Experiments on GPT-2 fine-tuning over the Enron and Penn Treebank datasets show that TTLoRA-DP consistently strengthens privacy protection relative to LoRA-DP while maintaining comparable or better downstream utility. Moreover, TTLoRA exhibits lower membership leakage even without DP training, using substantially smaller adapters and requiring on average 7.6X fewer parameters than LoRA. Overall, our results demonstrate that TTLoRA offers a practical path to improving the privacy-utility tradeoff in parameter-efficient language model adaptation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-15T03:41:52Z",
+  "updated": "2026-01-15T03:41:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.10045v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.10045v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.10045v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:17Z",
+  "is_verified": "not_verified_yet"
+}

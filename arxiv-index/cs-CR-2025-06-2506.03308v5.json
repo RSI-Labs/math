@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2506.03308v5",
+  "arxiv_id_base": "2506.03308",
+  "version": 5,
+  "title": "Hermes: Efficient Global Homomorphic Aggregation over Mutable Packed Ciphertexts",
+  "authors": [
+    "Dongfang Zhao"
+  ],
+  "abstract": "Fully Homomorphic Encryption (FHE) promises the ability to compute over encrypted data without revealing sensitive contents. However, enabling high-frequency updates and statistical analysis in outsourced databases remains elusive due to the structural mismatch between mutable database records and the cryptographically expensive mutability of FHE ciphertexts. This paper presents Hermes, a prototype system tailored for efficient aggregation queries and dynamic tuple updates on homomorphically encrypted databases. The core design of Hermes is twofold. First, to amortize FHE costs and accelerate unconditional aggregations, Hermes introduces a SIMD-aware packed data model that embeds precomputed aggregate statistics directly into each ciphertext, enabling constant-time global aggregations without expensive Galois automorphisms. Second, to support true in-place mutability, we develop homomorphic algorithms based on polynomial slot masking and shifting, which are provably secure under the standard IND-CPA model. We scope Hermes to unconditional global aggregations to achieve both high performance and in-place updates simultaneously, two properties that prior FHE database systems have not delivered at scale. Hermes is implemented as a suite of C++ loadable functions in MySQL. Extensive evaluations on the TPC-H benchmark and three real-world datasets demonstrate significant performance improvements in query throughput, tuple insertions, and tuple deletions compared to conventional FHE implementations, validating its efficacy for highly dynamic and analytical workloads.",
+  "categories": [
+    "cs.CR",
+    "cs.DB"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-03T18:48:17Z",
+  "updated": "2026-04-25T06:51:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.03308v5",
+  "pdf_url": "https://arxiv.org/pdf/2506.03308v5.pdf",
+  "html_url": "https://arxiv.org/abs/2506.03308v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:27Z",
+  "is_verified": "not_verified_yet"
+}

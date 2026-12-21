@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2405.10994v1",
+  "arxiv_id_base": "2405.10994",
+  "version": 1,
+  "title": "\"What do you want from theory alone?\" Experimenting with Tight Auditing of Differentially Private Synthetic Data Generation",
+  "authors": [
+    "Meenatchi Sundaram Muthu Selva Annamalai",
+    "Georgi Ganev",
+    "Emiliano De Cristofaro"
+  ],
+  "abstract": "Differentially private synthetic data generation (DP-SDG) algorithms are used to release datasets that are structurally and statistically similar to sensitive data while providing formal bounds on the information they leak. However, bugs in algorithms and implementations may cause the actual information leakage to be higher. This prompts the need to verify whether the theoretical guarantees of state-of-the-art DP-SDG implementations also hold in practice. We do so via a rigorous auditing process: we compute the information leakage via an adversary playing a distinguishing game and running membership inference attacks (MIAs). If the leakage observed empirically is higher than the theoretical bounds, we identify a DP violation; if it is non-negligibly lower, the audit is loose. We audit six DP-SDG implementations using different datasets and threat models and find that black-box MIAs commonly used against DP-SDGs are severely limited in power, yielding remarkably loose empirical privacy estimates. We then consider MIAs in stronger threat models, i.e., passive and active white-box, using both existing and newly proposed attacks. Overall, we find that, currently, we do not only need white-box MIAs but also worst-case datasets to tightly estimate the privacy leakage from DP-SDGs. Finally, we show that our automated auditing procedure finds both known DP violations (in 4 out of the 6 implementations) as well as a new one in the DPWGAN implementation that was successfully submitted to the NIST DP Synthetic Data Challenge. The source code needed to reproduce our experiments is available from https://github.com/spalabucr/synth-audit.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-16T14:23:48Z",
+  "updated": "2024-05-16T14:23:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear at Usenix Security 2024",
+  "abs_url": "https://arxiv.org/abs/2405.10994v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.10994v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.10994v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:02Z",
+  "is_verified": "not_verified_yet"
+}

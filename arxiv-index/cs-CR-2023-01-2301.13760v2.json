@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2301.13760v2",
+  "arxiv_id_base": "2301.13760",
+  "version": 2,
+  "title": "EC-CFI: Control-Flow Integrity via Code Encryption Counteracting Fault Attacks",
+  "authors": [
+    "Pascal Nasahl",
+    "Salmin Sultana",
+    "Hans Liljestrand",
+    "Karanvir Grewal",
+    "Michael LeMay",
+    "David M. Durham",
+    "David Schrammel",
+    "Stefan Mangard"
+  ],
+  "abstract": "Fault attacks enable adversaries to manipulate the control-flow of security-critical applications. By inducing targeted faults into the CPU, the software's call graph can be escaped and the control-flow can be redirected to arbitrary functions inside the program. To protect the control-flow from these attacks, dedicated fault control-flow integrity (CFI) countermeasures are commonly deployed. However, these schemes either have high detection latencies or require intrusive hardware changes. In this paper, we present EC-CFI, a software-based cryptographically enforced CFI scheme with no detection latency utilizing hardware features of recent Intel platforms. Our EC-CFI prototype is designed to prevent an adversary from escaping the program's call graph using faults by encrypting each function with a different key before execution. At runtime, the instrumented program dynamically derives the decryption key, ensuring that the code only can be successfully decrypted when the program follows the intended call graph. To enable this level of protection on Intel commodity systems, we introduce extended page table (EPT) aliasing allowing us to achieve function-granular encryption by combing Intel's TME-MK and virtualization technology. We open-source our custom LLVM-based toolchain automatically protecting arbitrary programs with EC-CFI. Furthermore, we evaluate our EPT aliasing approach with the SPEC CPU2017 and Embench-IoT benchmarks and discuss and evaluate potential TME-MK hardware changes minimizing runtime overheads.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-01-31T16:51:33Z",
+  "updated": "2023-03-24T10:41:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at HOST'23",
+  "abs_url": "https://arxiv.org/abs/2301.13760v2",
+  "pdf_url": "https://arxiv.org/pdf/2301.13760v2.pdf",
+  "html_url": "https://arxiv.org/abs/2301.13760v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:01:58Z",
+  "is_verified": "not_verified_yet"
+}

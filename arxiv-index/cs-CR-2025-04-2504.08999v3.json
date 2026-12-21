@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.08999v3",
+  "arxiv_id_base": "2504.08999",
+  "version": 3,
+  "title": "MCP Bridge: A Lightweight, LLM-Agnostic RESTful Proxy for Model Context Protocol Servers",
+  "authors": [
+    "Arash Ahmadi",
+    "Sarah Sharif",
+    "Yaser M. Banad"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly augmented with external tools through standardized interfaces like the Model Context Protocol (MCP). However, current MCP implementations face critical limitations: they typically require local process execution through STDIO transports, making them impractical for resource-constrained environments like mobile devices, web browsers, and edge computing. We present MCP Bridge, a lightweight RESTful proxy that connects to multiple MCP servers and exposes their capabilities through a unified API. Unlike existing solutions, MCP Bridge is fully LLM-agnostic, supporting any backend regardless of vendor. The system implements a risk-based execution model with three security levels-standard execution, confirmation workflow, and Docker isolation-while maintaining backward compatibility with standard MCP clients. However, reliable execution within this framework requires models that can strictly adhere to protocol schemas. To this end, we also fine-tuned the Qwen3 4B and 8B model family on the Agent-Ark/Toucan-1.5M dataset using four Reinforcement Learning techniques: Group Relative Policy Optimization (GRPO), Dr. GRPO, Beta Normalization Policy Optimization (BNPO), and Decoupled Clip and Dynamic sAmpling Policy Optimization (DAPO). Evaluated on the MCPToolBench++ benchmark, our optimized model achieves an F1 score of 73.0% that outperforms GPT-OSS-120B (62.17%) and remains competitive with the 70B+ parameter baselines. Evaluation demonstrates that MCP Bridge successfully addresses the constraints of direct MCP connections while providing enhanced security controls and cross-platform compatibility, enabling sophisticated LLM-powered applications in previously inaccessible environments.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-11T22:19:48Z",
+  "updated": "2026-03-10T17:34:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "42 pages, 28 figures",
+  "abs_url": "https://arxiv.org/abs/2504.08999v3",
+  "pdf_url": "https://arxiv.org/pdf/2504.08999v3.pdf",
+  "html_url": "https://arxiv.org/abs/2504.08999v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:01:01Z",
+  "is_verified": "not_verified_yet"
+}

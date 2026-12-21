@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.03010v1",
+  "arxiv_id_base": "2606.03010",
+  "version": 1,
+  "title": "Secure AltDA Integration for Ethereum L2s: An End-to-End Validation Framework",
+  "authors": [
+    "Bowen Xue",
+    "Samuel Laferriere"
+  ],
+  "abstract": "Alternative data availability (AltDA) systems provide Ethereum L2s with an external data publication layer for high throughput rollup designs. By moving bulk data publication outside of Ethereum, AltDA allows L2s to process more data than native DA. However, this replacement introduces a new consensus critical integration layer. Existing ecosystem frameworks identify high level risks, such as external DA trust assumptions and the presence or absence of a DA verifier, but do not provide a complete specification for how an L2 should integrate with AltDA. This gap can lead to L2 halts, inconsistent derivation across honest L2 nodes, invalid state assertions, or bridge attacks. This paper presents a canonical validation framework for secure AltDA integration. We model the boundary as a typed, deterministic, and total translation from L1 inbox bytes to an AltDA commitment, then to externally available data, and finally to the rollup payload consumed by the rest of core L2s logic. The central principle is that every adversarial input must lead to a defined unique outcome. We show how missing obligations lead to concrete failure modes, including underconstrained settlement, derivation halts, inconsistent honest node behavior, invalid state assertions, and bridge safety failures. We then apply the framework to representative AltDA integration architectures, including Celestia-Blobstream, EigenDA based designs, and Avail-ZKsync. Our evaluation shows that secure AltDA integration is not determined solely by the DA provider or bridge. The surrounding L2 integration must also enforce the full validation relation connecting L1 inbox inputs to accepted L2 state.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-02T01:31:03Z",
+  "updated": "2026-06-02T01:31:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.03010v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.03010v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.03010v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

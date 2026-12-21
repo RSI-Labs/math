@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.09288v2",
+  "arxiv_id_base": "2409.09288",
+  "version": 2,
+  "title": "Generating API Parameter Security Rules with LLM for API Misuse Detection",
+  "authors": [
+    "Jinghua Liu",
+    "Yi Yang",
+    "Kai Chen",
+    "Miaoqian Lin"
+  ],
+  "abstract": "In this paper, we present a new framework, named GPTAid, for automatic APSRs generation by analyzing API source code with LLM and detecting API misuse caused by incorrect parameter use. To validate the correctness of the LLM-generated APSRs, we propose an execution feedback-checking approach based on the observation that security-critical API misuse is often caused by APSRs violations, and most of them result in runtime errors. Specifically, GPTAid first uses LLM to generate raw APSRs and the Right calling code, and then generates Violation code for each raw APSR by modifying the Right calling code using LLM. Subsequently, GPTAid performs dynamic execution on each piece of Violation code and further filters out the incorrect APSRs based on runtime errors. To further generate concrete APSRs, GPTAid employs a code differential analysis to refine the filtered ones. Particularly, as the programming language is more precise than natural language, GPTAid identifies the key operations within Violation code by differential analysis, and then generates the corresponding concrete APSR based on the aforementioned operations. These concrete APSRs could be precisely interpreted into applicable detection code, which proven to be effective in API misuse detection. Implementing on the dataset containing 200 randomly selected APIs from eight popular libraries, GPTAid achieves a precision of 92.3%. Moreover, it generates 6 times more APSRs than state-of-the-art detectors on a comparison dataset of previously reported bugs and APSRs. We further evaluated GPTAid on 47 applications, 210 unknown security bugs were found potentially resulting in severe security issues (e.g., system crashes), 150 of which have been confirmed by developers after our reports.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-14T03:34:43Z",
+  "updated": "2024-09-19T04:15:40Z",
+  "doi": "10.14722/ndss.2025.23465",
+  "journal_ref": null,
+  "comments": "Accepted by NDSS Symposium 2025. Please cite this paper as \"Jinghua Liu, Yi Yang, Kai Chen, and Miaoqian Lin. Generating API Parameter Security Rules with LLM for API Misuse Detection. In the 32nd Annual Network and Distributed System Security Symposium (NDSS 2025)",
+  "abs_url": "https://arxiv.org/abs/2409.09288v2",
+  "pdf_url": "https://arxiv.org/pdf/2409.09288v2.pdf",
+  "html_url": "https://arxiv.org/abs/2409.09288v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:44:27Z",
+  "is_verified": "not_verified_yet"
+}

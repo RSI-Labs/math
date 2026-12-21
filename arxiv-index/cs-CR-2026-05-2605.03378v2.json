@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.03378v2",
+  "arxiv_id_base": "2605.03378",
+  "version": 2,
+  "title": "ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection",
+  "authors": [
+    "Shihao Weng",
+    "Yang Feng",
+    "Jinrui Zhang",
+    "Xiaofei Xie",
+    "Jiongchi Yu",
+    "Jia Liu"
+  ],
+  "abstract": "Large Language Model (LLM) agents are increasingly deployed as task-oriented software systems that use runtime context to decide and act on behalf of users. This delegation model makes prompt injection especially dangerous: an attacker can hide a context-aware instruction inside evidence the agent must use to decide what to do. Existing benchmarks and defenses largely miss this setting. Benchmarks often use context-insensitive tasks where the user prompt already specifies the intended action, together with generic attack payloads independent of context. Existing defenses also do not capture the causal support from runtime evidence to concrete actions, which makes them incomplete and ineffective for context-dependent tasks. We present AgentLure, a benchmark for context-dependent tasks under context-aware prompt injection. AgentLure spans four agentic domains and eight attack vectors across six attack surfaces. To defend this setting, we propose ARGUS, a causal-provenance auditor for LLM agents. Instead of relying only on tool authorization or suspicious-context detection, ARGUS verifies whether each proposed action has a complete benign causal justification. It builds an influence-provenance graph, labels runtime spans, grounds action arguments in supporting evidence, and releases an action only when benign evidence entails it and task invariants hold. On AgentLure, ARGUS reduces attack success rate from 28.8% to 3.8% while preserving 87.5% clean utility, significantly outperforming existing defenses in the security-utility tradeoff.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-05T05:37:00Z",
+  "updated": "2026-07-08T15:04:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages",
+  "abs_url": "https://arxiv.org/abs/2605.03378v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.03378v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.03378v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.00481v2",
+  "arxiv_id_base": "2607.00481",
+  "version": 2,
+  "title": "Beyond the Prompt: Jailbreaking Function-Calling LLMs via Simulated Moderation Traces",
+  "authors": [
+    "Junlong Liu",
+    "Haobo Wang",
+    "Weiqi Luo",
+    "Xiaojun Jia"
+  ],
+  "abstract": "Jailbreak attacks remain a critical threat to the safe deployment of large language models (LLMs). While prior work has primarily studied attacks and defenses at the prompt level, we show that this prompt-centric paradigm overlooks a structural vulnerability in stateful, function-calling environments. In such applications, developer-defined schemas, structured arguments, and untrusted tool outputs are interleaved into a single shared model context. This architecture expands the attack surface by blurring the boundary between trusted control logic and untrusted data, allowing adversarial intent to be distributed across a multi-turn execution path. We exploit this architectural flaw through SMT, a black-box attack framework based on Simulated Moderation Traces. Departing from purely prompt-based interactions, SMT constructs a multi-turn trajectory that simulates a legitimate moderation-auditing workflow. Within this trajectory, a fabricated moderation frame leverages red-team testing as a pretext to elicit harmful generations. The subsequent validation feedback treats safety refusals as execution failures, prompting refinements that gradually weaken the model's safety constraints and ultimately trigger harmful outputs. Extensive empirical evaluations on prominent commercial LLMs from five different providers across two standardized safety benchmarks show that SMT consistently achieves the highest average attack success rate and HarmScore while requiring a near-minimal number of queries, substantially outperforming existing baselines. These findings demonstrate that prompt-level sanitization alone is fundamentally insufficient for defending tool-enabled LLM systems and highlight the urgent need for context-aware validation across schemas, arguments, tool outputs, and accumulated conversation state. The code is available at https://github.com/liujlong27/SMT.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-01T06:08:07Z",
+  "updated": "2026-11-04T05:40:42Z",
+  "doi": "10.1109/SP68766.2027.00013",
+  "journal_ref": "2027 IEEE Symposium on Security and Privacy (SP), pp. 246-265, 2027",
+  "comments": "Accepted to the 2027 IEEE Symposium on Security and Privacy (S&P)",
+  "abs_url": "https://arxiv.org/abs/2607.00481v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.00481v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.00481v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:38Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.03288v1",
+  "arxiv_id_base": "2607.03288",
+  "version": 1,
+  "title": "Security Analysis for SCONE Logic Locking",
+  "authors": [
+    "Akashdeep Saha",
+    "Mohammed Nabeel",
+    "Johann Knechtel",
+    "Michail Maniatakos",
+    "Ozgur Sinanoglu"
+  ],
+  "abstract": "SCONE [DAC'25] expands a logic locking interface with additional encoded inputs derived from the original primary inputs, and admits two realizations: a \\textit{with-ES} variant, where the critical encoding stage is implemented in hardware, and a \\textit{without-ES} variant, where the locked design directly exposes an encoded interface of width $n+m$. We show that both realizations are vulnerable, but for different reasons. For the without-ES variant, we prove that, when the added encoded inputs are deterministic linear functions of the original inputs, the valid encoded-input space remains $n$-dimensional despite the nominal expansion to $n+m$ inputs. Hence, the widened interface does not yield $m$ additional or independent brute-force dimensions. For the with-ES variant, we present a polynomial-time white-box attack that exactly recovers the added-input count and the implemented linear encoding relation from the locked netlist, achieving 100\\% recovery over all evaluated instances. We also develop a black-box procedure that certifies the same dimensionality collapse from valid encoded-input samples without reconstructing the hidden encoder. Experiments on ISCAS-85 and ITC-99 benchmarks validate both results, and we further demonstrate exact white-box recovery on an ARM Cortex-M0 RTL benchmark. Finally, we propose a lightweight non-linear mitigation and show that it does not exhibit the vulnerabilities identified in this paper under all representative attack sets considered in SCONE.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-03T12:57:29Z",
+  "updated": "2026-07-03T12:57:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2607.03288v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.03288v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.03288v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:41Z",
+  "is_verified": "not_verified_yet"
+}

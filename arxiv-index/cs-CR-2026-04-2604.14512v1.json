@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.14512v1",
+  "arxiv_id_base": "2604.14512",
+  "version": 1,
+  "title": "CBCL: Safe Self-Extending Agent Communication",
+  "authors": [
+    "Hugo O'Connor"
+  ],
+  "abstract": "Agent communication languages (ACLs) enable heterogeneous agents to share knowledge and coordinate across diverse domains. This diversity demands extensibility, but expressive extension mechanisms can push the input language beyond the complexity classes where full validation is tractable. We present CBCL (Common Business Communication Language), an agent communication language that constrains all messages, including runtime language extensions, to the deterministic context-free language (DCFL) class. CBCL allows agents to define, transmit, and adopt domain-specific \"dialect\" extensions as first-class messages; three safety invariants (R1--R3), machine-checked in Lean 4 and enforced in a Rust reference implementation, prevent unbounded expansion, applying declared resource limits, and preserving core vocabulary. We formalize the language and its safety properties in Lean 4, implement a reference parser and dialect engine in Rust with property-based and differential tests, and extract a verified parser binary. Our results demonstrate that homoiconic protocol design, where extension definitions share the same representation as ordinary messages, can be made provably safe. As autonomous agents increasingly extend their own communication capabilities, formally bounding what they can express to each other is a precondition for oversight.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.FL",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-16T00:57:48Z",
+  "updated": "2026-04-16T00:57:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages. Accepted at IEEE LangSec Workshop 2026 (camera-ready). Reference implementation, Lean 4 formalization, and verified parser: https://codeberg.org/anuna/cbcl-rs ; Nostr transport binding: https://codeberg.org/anuna/cbcl-nostr",
+  "abs_url": "https://arxiv.org/abs/2604.14512v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.14512v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.14512v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:24Z",
+  "is_verified": "not_verified_yet"
+}

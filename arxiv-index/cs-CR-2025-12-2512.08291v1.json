@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.08291v1",
+  "arxiv_id_base": "2512.08291",
+  "version": 1,
+  "title": "Exposing and Defending Membership Leakage in Vulnerability Prediction Models",
+  "authors": [
+    "Yihan Liao",
+    "Jacky Keung",
+    "Xiaoxue Ma",
+    "Jingyu Zhang",
+    "Yicheng Sun"
+  ],
+  "abstract": "Neural models for vulnerability prediction (VP) have achieved impressive performance by learning from large-scale code repositories. However, their susceptibility to Membership Inference Attacks (MIAs), where adversaries aim to infer whether a particular code sample was used during training, poses serious privacy concerns. While MIA has been widely investigated in NLP and vision domains, its effects on security-critical code analysis tasks remain underexplored. In this work, we conduct the first comprehensive analysis of MIA on VP models, evaluating the attack success across various architectures (LSTM, BiGRU, and CodeBERT) and feature combinations, including embeddings, logits, loss, and confidence. Our threat model aligns with black-box and gray-box settings where prediction outputs are observable, allowing adversaries to infer membership by analyzing output discrepancies between training and non-training samples. The empirical findings reveal that logits and loss are the most informative and vulnerable outputs for membership leakage. Motivated by these observations, we propose a Noise-based Membership Inference Defense (NMID), which is a lightweight defense module that applies output masking and Gaussian noise injection to disrupt adversarial inference. Extensive experiments demonstrate that NMID significantly reduces MIA effectiveness, lowering the attack AUC from nearly 1.0 to below 0.65, while preserving the predictive utility of VP models. Our study highlights critical privacy risks in code analysis and offers actionable defense strategies for securing AI-powered software systems.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-09T06:40:51Z",
+  "updated": "2025-12-09T06:40:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at APSEC 2025",
+  "abs_url": "https://arxiv.org/abs/2512.08291v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.08291v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.08291v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:57Z",
+  "is_verified": "not_verified_yet"
+}

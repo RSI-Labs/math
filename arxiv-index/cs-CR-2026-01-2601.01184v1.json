@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2601.01184v1",
+  "arxiv_id_base": "2601.01184",
+  "version": 1,
+  "title": "SecureCodeRL: Security-Aware Reinforcement Learning for Code Generation with Partial-Credit Rewards",
+  "authors": [
+    "Suryansh Singh Sijwali",
+    "Suman Saha"
+  ],
+  "abstract": "Large Language Models (LLMs) can generate plausible code, but in settings that require exact stdin/stdout behavior they frequently produce programs that compile yet fail tests, and in some cases they introduce security-sensitive patterns. This paper presents SecureCodeRL, a reinforcement learning (RL) pipeline for security-aware code generation that optimizes a combined reward R = αRfunc + \\b{eta}Rsec. The key idea is a partial-credit functional reward that assigns intermediate scores for syntactic validity, successful execution, and producing output, reducing reward sparsity that otherwise stalls learning on competitive programming style tasks. I evaluate supervised fine-tuning (SFT) and PPO variants on a small held-out prompt set from APPS+ and observe that PPO with partial credit (using a continued-training variant) improves syntax validity from 45% (SFT) to 60% and achieves the only non-zero test success signal in this pilot evaluation (5% at-least-one-test-pass), while remaining 100% clean under Bandit static analysis. Although Bandit findings were absent in this small evaluation, the security term is integrated into training to discourage insecure shortcuts when they appear.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-03T13:36:36Z",
+  "updated": "2026-01-03T13:36:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.01184v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.01184v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.01184v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:05Z",
+  "is_verified": "not_verified_yet"
+}

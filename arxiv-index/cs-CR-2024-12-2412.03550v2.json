@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.03550v2",
+  "arxiv_id_base": "2412.03550",
+  "version": 2,
+  "title": "Teaching an Old Dog New Tricks: Verifiable FHE Using Commodity Hardware",
+  "authors": [
+    "Jules Drean",
+    "Fisher Jepsen",
+    "Edward Suh",
+    "Srini Devadas",
+    "Aamer Jaleel",
+    "Gururaj Saileshwar"
+  ],
+  "abstract": "We present Argos, a simple approach for adding verifiability to fully homomorphic encryption (FHE) schemes using trusted hardware. Traditional approaches to verifiable FHE require expensive cryptographic proofs, which incur an overhead of up to seven orders of magnitude on top of FHE, making them impractical. With Argos, we show that trusted hardware can be securely used to provide verifiability for FHE computations, with minimal overhead relative to the baseline FHE computation. An important contribution of Argos is showing that the major security pitfall associated with trusted hardware, microarchitectural side channels, can be completely mitigated by excluding any secrets from the CPU and the memory hierarchy. This is made possible by focusing on building a platform that only enforces program and data integrity and not confidentiality. All secrets related to the attestation mechanism are kept in a separate coprocessor (e.g., a TPM)-inaccessible to any software-based attacker. Relying on a discrete TPM typically incurs significant performance overhead, which is why (insecure) software-based TPMs are used in practice. As a second contribution, we show that for FHE applications, the attestation protocol can be adapted to only incur a fixed cost. Argos requires no dedicated hardware extensions and is supported on commodity processors from 2008 onward. Our prototype implementation introduces 3% overhead for FHE evaluation, and 8% for more complex protocols. In particular, we show that Argos can be used for real-world applications of FHE, such as private information retrieval (PIR) and private set intersection (PSI), where providing verifiability is imperative. By demonstrating how to combine cryptography with trusted hardware, Argos paves the way for widespread deployment of FHE-based protocols beyond the semi-honest setting, without the overhead of cryptographic proofs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-12-04T18:47:11Z",
+  "updated": "2025-03-24T15:19:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2412.03550v2",
+  "pdf_url": "https://arxiv.org/pdf/2412.03550v2.pdf",
+  "html_url": "https://arxiv.org/abs/2412.03550v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:50:47Z",
+  "is_verified": "not_verified_yet"
+}

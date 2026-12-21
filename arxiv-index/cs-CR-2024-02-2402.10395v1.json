@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.10395v1",
+  "arxiv_id_base": "2402.10395",
+  "version": 1,
+  "title": "Assessing the Performance of OpenTitan as Cryptographic Accelerator in Secure Open-Hardware System-on-Chips",
+  "authors": [
+    "Emanuele Parisi",
+    "Alberto Musa",
+    "Maicol Ciani",
+    "Francesco Barchi",
+    "Davide Rossi",
+    "Andrea Bartolini",
+    "Andrea Acquaviva"
+  ],
+  "abstract": "RISC-V open-source systems are emerging in deployment scenarios where safety and security are critical. OpenTitan is an open-source silicon root-of-trust designed to be deployed in a wide range of systems, from high-end to deeply embedded secure environments. Despite the availability of various cryptographic hardware accelerators that make OpenTitan suitable for offloading cryptographic workloads from the main processor, there has been no accurate and quantitative establishment of the benefits derived from using OpenTitan as a secure accelerator. This paper addresses this gap by thoroughly analysing strengths and inefficiencies when offloading cryptographic workloads to OpenTitan. The focus is on three key IPs - HMAC, AES, and OpenTitan Big Number accelerator (OTBN) - which can accelerate four security workloads: Secure Hash Functions, Message Authentication Codes, Symmetric cryptography, and Asymmetric cryptography. For every workload, we develop a bare-metal driver for the OpenTitan accelerator and analyze its efficiency when computation is offloaded from a RISC-V application core within a System-on-Chip designed for secure Cyber-Physical Systems applications. Finally, we assess it against a software implementation on the application core. The characterization was conducted on a cycle-accurate RTL simulator of the System-on-Chip (SoC). Our study demonstrates that OpenTitan significantly outperforms software implementations, with speedups ranging from 4.3x to 12.5x. However, there is potential for even greater gains as the current OpenTitan utilizes a fraction of the accelerator bandwidths, which ranges from 16% to 61%, depending on the memory being accessed and the accelerator used. Our results open the way to the optimization of OpenTitan-based secure platforms, providing design guidelines to unlock the full potential of its accelerators in secure applications.",
+  "categories": [
+    "cs.CR",
+    "cs.PF"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-02-16T01:35:40Z",
+  "updated": "2024-02-16T01:35:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 2 figures, accepted at CF'24 conference, pre camera-ready version",
+  "abs_url": "https://arxiv.org/abs/2402.10395v1",
+  "pdf_url": "https://arxiv.org/pdf/2402.10395v1.pdf",
+  "html_url": "https://arxiv.org/abs/2402.10395v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:28:15Z",
+  "is_verified": "not_verified_yet"
+}

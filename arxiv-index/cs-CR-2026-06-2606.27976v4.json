@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.27976v4",
+  "arxiv_id_base": "2606.27976",
+  "version": 4,
+  "title": "SHARD for dense retrieval under joint limits on comparable pairs and residual keys",
+  "authors": [
+    "Sergei Kurilenko"
+  ],
+  "abstract": "Purpose. A shared orthogonal key lets a vector store compute residual inner products between documents. We ask which groups should share a key when the owner limits both directly comparable pairs and stored keys. Methods. SHARD selects candidates using public principal coordinates. On a fixed list the full score preserves the original order in exact arithmetic. For each optional split, child sizes determine the number of comparisons removed and joint shortlist hits determine the extra query transformations. We optimize calibration cost and evaluate the choices on held-out workloads. Results. On three initial collections, with at least 10% of pairs removed and identical minimum key counts, calibration saved 0.088-0.564 transformations per query over splitting the largest groups first. It left more comparisons available for the most exposed row in 28 of 30 runs. Also matching the smallest possible maximum reduced savings to 0.004-0.071. On 11787 new Home Depot queries, we compared a rule using document probes against empirical calibration at the split count chosen by the combined rule. Probes saved visits on the Home Depot index and increased them on the Wayfair index. With eight groups per ciphertext, the combined rule and largest-first would send the same number of query ciphertexts in 89.6-96.6% of cases. Conclusion. A pair budget controls average direct comparability. Per-document limits, query source and ciphertext packing determine how useful the measured savings are.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-26T11:26:53Z",
+  "updated": "2026-12-17T14:43:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "33 pages, 2 figures. Retitled and substantially revised from \"SHARD: cell-keyed residual splitting for alignment-resistant private dense retrieval\". This version adds joint limits on comparable pairs and residual keys, per-document limits and cross-source evaluation. Includes Supplement S and ancillary files",
+  "abs_url": "https://arxiv.org/abs/2606.27976v4",
+  "pdf_url": "https://arxiv.org/pdf/2606.27976v4.pdf",
+  "html_url": "https://arxiv.org/abs/2606.27976v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

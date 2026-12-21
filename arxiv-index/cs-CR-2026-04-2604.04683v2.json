@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.04683v2",
+  "arxiv_id_base": "2604.04683",
+  "version": 2,
+  "title": "Diagonal Packing for Efficient Homomorphic Sparse Matrix-Vector Multiplication",
+  "authors": [
+    "Kemal Mutluergil",
+    "Deniz Elbek",
+    "Kamer Kaya",
+    "Erkay Savaş"
+  ],
+  "abstract": "Homomorphic encryption (HE) enables computation over encrypted data but incurs a substantial overhead. For sparse matrix-vector multiplication, the widely used Halevi-Shoup scheme works over the non-empty diagonals, which may be many due to the irregular nonzero pattern of the matrix. Existing HE matrix-vector methods either use dense diagonal packing, which wastes rotations on empty diagonals, or sparse-coordinate compression, which can expose structural metadata. In this work, we instead keep the diagonal-method representation but reorder rows and columns to reduce the number of occupied cyclic diagonals. We formalize this problem as the 2D-diagonal packing problem and provide an integer programming formulation that yields optimal solutions for small instances. For large matrices, we propose practical ordering and iterative-improvement-based optimization heuristics. We also introduce a dense row/column elimination strategy. Experiments on 175 real-life matrices show that our ordering-optimization variants can reduce the diagonal count by $5.5\\times$ on average ($45.6\\times$ for one instance). In addition, the dense row/column elimination approach can be useful for cases where the proposed permutation techniques are not sufficient; for instance, in one case, the additional elimination helped to reduce the encrypted multiplication cost by $23.7\\times$ whereas without elimination, the improvement was only $1.9\\times$.",
+  "categories": [
+    "cs.CR",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-06T13:48:39Z",
+  "updated": "2026-07-09T11:19:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 6 figures, 5 tables, 5 algorithms",
+  "abs_url": "https://arxiv.org/abs/2604.04683v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.04683v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.04683v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

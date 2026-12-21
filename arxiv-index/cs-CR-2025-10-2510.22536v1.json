@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2510.22536v1",
+  "arxiv_id_base": "2510.22536",
+  "version": 1,
+  "title": "ZK Coprocessor Bridge: Replay-Safe Private Execution from Solana to Aztec via Wormhole",
+  "authors": [
+    "Jotaro Yano"
+  ],
+  "abstract": "We formalize a cross-domain \"ZK coprocessor bridge\" that lets Solana programs request private execution on Aztec L2 (via Ethereum) using Wormhole Verifiable Action Approvals (VAAs) as authenticated transport. The system comprises: (i) a Solana program that posts messages to Wormhole Core with explicit finality; (ii) an EVM Portal that verifies VAAs, enforces a replay lock, parses a bound payload secretHash||m from the attested VAA, derives a domain-separated field commitment, and enqueues an L1->L2 message into the Aztec Inbox (our reference implementation v0.1.0 currently uses consumeWithSecret(vaa, secretHash); we provide migration guidance to the payload-bound interface); (iii) a minimal Aztec contract that consumes the message privately; and (iv) an off-chain relayer that ferries VAAs and can record receipts on Solana. We present state machines, message formats, and proof sketches for replay-safety, origin authenticity, finality alignment, parameter binding (no relayer front-running of Aztec parameters), privacy, idempotence, and liveness. Finally, we include a concise Reproducibility note with pinned versions and artifacts to replicate a public testnet run.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-26T05:06:56Z",
+  "updated": "2025-10-26T05:06:56Z",
+  "doi": "10.5281/zenodo.17409586",
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.22536v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.22536v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.22536v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:20:45Z",
+  "is_verified": "not_verified_yet"
+}

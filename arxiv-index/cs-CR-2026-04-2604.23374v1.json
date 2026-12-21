@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.23374v1",
+  "arxiv_id_base": "2604.23374",
+  "version": 1,
+  "title": "Ghost in the Agent: Redefining Information Flow Tracking for LLM Agents",
+  "authors": [
+    "Yuandao Cai",
+    "Wensheng Tang",
+    "Cheng Wen",
+    "Shengchao Qin"
+  ],
+  "abstract": "Autonomous Large Language Model (LLM) agents are increasingly deployed to conduct complex tasks by interacting with external tools, APIs, and memory stores. However, processing untrusted external data exposes these agents to severe security threats, such as indirect prompt injection and unauthorized tool execution. Securing these systems requires effective information flow tracking. Yet, traditional taint analysis that is designed for program memory states fundamentally fails when applied to LLMs, where data propagation is governed by probabilistic natural language reasoning. In this paper, we present NeuroTaint, the first comprehensive taint tracking framework tailored for the unique information flow characteristics of LLM agents. Our key insight is that taint propagation in LLM agents must be understood not only as explicit content transfer, but also as semantic transformation, causal influence on decisions, and cross-session persistence through memory. NeuroTaint therefore audits execution traces offline to reconstruct provenance from untrusted sources to privileged sinks using semantic evidence, causal reasoning, and persistent context tracking, rather than relying on exact string matches or pre-defined source-sink paths alone. Extensive evaluation using TaintBench, our 400-scenario benchmark spanning 20 real-world agent frameworks, shows that NeuroTaint substantially outperforms FIDES, an information-flow-control (IFC)-style baseline for LLM agents, in source-sink propagation detection. We further show that NeuroTaint remains effective on established agent-security benchmarks, including InjecAgent and ToolEmu, while operating offline with modest additional auditing cost.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-25T16:39:16Z",
+  "updated": "2026-04-25T16:39:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.23374v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.23374v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.23374v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

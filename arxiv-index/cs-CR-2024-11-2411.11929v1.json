@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2411.11929v1",
+  "arxiv_id_base": "2411.11929",
+  "version": 1,
+  "title": "ChatHTTPFuzz: Large Language Model-Assisted IoT HTTP Fuzzing",
+  "authors": [
+    "Zhe Yang",
+    "Hao Peng",
+    "Yanling Jiang",
+    "Xingwei Li",
+    "Haohua Du",
+    "Shuhai Wang",
+    "Jianwei Liu"
+  ],
+  "abstract": "Internet of Things (IoT) devices offer convenience through web interfaces, web VPNs, and other web-based services, all relying on the HTTP protocol. However, these externally exposed HTTP services resent significant security risks. Although fuzzing has shown some effectiveness in identifying vulnerabilities in IoT HTTP services, most state-of-the-art tools still rely on random mutation trategies, leading to difficulties in accurately understanding the HTTP protocol's structure and generating many invalid test cases. Furthermore, These fuzzers rely on a limited set of initial seeds for testing. While this approach initiates testing, the limited number and diversity of seeds hinder comprehensive coverage of complex scenarios in IoT HTTP services. In this paper, we investigate and find that large language models (LLMs) excel in parsing HTTP protocol data and analyzing code logic. Based on these findings, we propose a novel LLM-guided IoT HTTP fuzzing method, ChatHTTPFuzz, which automatically parses protocol fields and analyzes service code logic to generate protocol-compliant test cases. Specifically, we use LLMs to label fields in HTTP protocol data, creating seed templates. Second, The LLM analyzes service code to guide the generation of additional packets aligned with the code logic, enriching the seed templates and their field values. Finally, we design an enhanced Thompson sampling algorithm based on the exploration balance factor and mutation potential factor to schedule seed templates. We evaluate ChatHTTPFuzz on 14 different real-world IoT devices. It finds more vulnerabilities than SNIPUZZ, BOOFUZZ, and MUTINY. ChatHTTPFuzz has discovered 103 vulnerabilities, of which 68 are unique, and 23 have been assigned CVEs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-11-18T10:48:53Z",
+  "updated": "2024-11-18T10:48:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2411.11929v1",
+  "pdf_url": "https://arxiv.org/pdf/2411.11929v1.pdf",
+  "html_url": "https://arxiv.org/abs/2411.11929v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:49:31Z",
+  "is_verified": "not_verified_yet"
+}

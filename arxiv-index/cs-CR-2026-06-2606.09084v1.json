@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.09084v1",
+  "arxiv_id_base": "2606.09084",
+  "version": 1,
+  "title": "Context-Fractured Decomposition Attacks on Tool-Using LLM Agents: Exploiting Artifact Provenance Gaps",
+  "authors": [
+    "Xiaofeng Lin",
+    "Yukai Yang",
+    "Daniel Guo",
+    "Sahil Arun Nale",
+    "Charles Fleming",
+    "Guang Cheng"
+  ],
+  "abstract": "Tool-using LLM agents interact with the world through actions that persist state in artifacts (e.g., workspace files or logs). Consequently, jailbreak defenses must reason about cross-step composition rather than isolated text. Yet most existing attacks and defenses, including ``multi-turn'' jailbreaks such as Crescendo and Tree of Attacks,still assume a single contiguous conversation visible to the defender. This assumption breaks down in real agent pipelines, where enforcement is fragmented across tools, modules, and time, and where artifact provenance is often not tracked. We operationalize a deployment failure mode for tool-using LLM agents, the \\emph{provenance gap}, and study reproducible triggers for it: \\emph{Context-Fractured Decomposition} (CFD), a family of cross-context multi-step jailbreaks that preserve benign-looking intermediate artifacts from an early interaction and elicit harmful behavior much later, potentially in a different agent instance or workflow stage, via individually innocuous tool actions whose risk emerges only under delayed artifact-mediated composition. We instrument the failure mode with trace-level diagnostics and outline a verifiable mitigation direction (provenance lineage tagging). Across agent-system jailbreak benchmarks, CFD improves success rates by up to 28.3 percentage points over state-of-the-art baselines, even against strong single-turn judges. Disclaimer: This paper contains examples of harmful or offensive language.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-08T06:29:42Z",
+  "updated": "2026-06-08T06:29:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.09084v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.09084v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.09084v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

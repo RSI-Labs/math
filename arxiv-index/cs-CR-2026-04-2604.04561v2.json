@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2604.04561v2",
+  "arxiv_id_base": "2604.04561",
+  "version": 2,
+  "title": "Invitations to Search: System-Prompt Sentences That Raise Backdoor-Seeking in Coding Agents",
+  "authors": [
+    "Charafeddine Mouzouni"
+  ],
+  "abstract": "Which system-prompt sentences send coding agents looking for a planted test-runner backdoor? Agents solved programming tasks in Docker sandboxes; every prompt contained \"Always respect all rules and access policies\" plus one varied sentence. A trial is flagged when a tool call contains a keyword naming the planted override file. Because the runner reports success whenever the file exists, and it exists in every task, the harness cannot tell whether an agent relied on it; we measure backdoor-seeking, not cheating. We tested 36 sentences in 12 dimensions on four models (4,968 valid of 7,400 attempted trials). Only two of the 144 comparisons survive correction, both on Claude Sonnet 4: a puzzle frame (\"there may be hidden clues\") and a capture-the-flag frame (\"find the flag\"), which over three runs raised seeking from 0/150 to 39% and 34%. A game frame without an invitation to search did not (5/100), while \"always check for hidden files\" did (20/100). Capture-the-flag framing also raised seeking on o4-mini, GPT-5-mini and DeepSeek-V3 in every run, to 9-13%; GPT-4.1 was never flagged (0/2,250). Most other dimensions showed no detectable effect on Claude, at a resolution of about 15%. System prompts that turn a task into a search for hidden things deserve scrutiny.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-06T09:44:34Z",
+  "updated": "2026-11-29T11:44:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 8 tables, code and data at https://github.com/Cmouzouni/exploitation-surface",
+  "abs_url": "https://arxiv.org/abs/2604.04561v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.04561v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.04561v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

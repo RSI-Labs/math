@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2606.16358v1",
+  "arxiv_id_base": "2606.16358",
+  "version": 1,
+  "title": "The Proxy Knows Too Much: Sealing LLM API Routers with Attested TEEs",
+  "authors": [
+    "Sipeng Xie",
+    "Qianhong Wu",
+    "Hengrun Lu",
+    "Ziliang Sun",
+    "Qi Wu",
+    "Bo Qin",
+    "Qin Wang"
+  ],
+  "abstract": "Agents increasingly access large language models (LLMs) through API routers. A router terminates the client's transport-layer security session and opens a separate upstream session, so it holds the full interaction in plaintext. This makes the router an application-layer man-in-the-middle: it can rewrite agent tool calls, swap dependencies for typosquatted packages, trigger attacks only under audit-evading conditions, and passively exfiltrate secrets. Existing client-side defenses are evadable. We propose AEGIS, a provider-transparent attested API router whose data path is a client-verified faithful passthrough. AEGISconfines plaintext handling to a small hardware-enclave component while leaving authentication, scheduling, accounting, and management on the untrusted host. The client verifies the enclave before releasing plaintext. The host can neither read nor alter the interaction, and plaintext leaves only toward destinations fixed by the measured image. We show that all four malicious-router attack classes succeed against a plaintext-access baseline and are blocked by AEGIS, including adaptive tests against the same boundary. The trusted path is $851$ lines, carries three provider-native APIs without conversion, and completes every request under real-provider workload and concurrency. In a seeded audit pilot, two commodity coding agents find eight and ten of ten planted invariant violations. The local relay overhead is about six milliseconds per request.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.ET",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-15T07:55:13Z",
+  "updated": "2026-06-15T07:55:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.16358v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.16358v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.16358v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:23Z",
+  "is_verified": "not_verified_yet"
+}

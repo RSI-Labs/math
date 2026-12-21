@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.23331v1",
+  "arxiv_id_base": "2604.23331",
+  "version": 1,
+  "title": "Branch Landing: Bloom Filter-Based Source Authorization for Forward-Edge CFI on RISC-V",
+  "authors": [
+    "You Wu",
+    "Peter Beerel"
+  ],
+  "abstract": "Jump-Oriented Programming (JOP) attacks exploit indirect control transfers to bypass backward-edge defenses, yet existing forward-edge CFI mechanisms lack precise source-domain authorization: type-based CFI admits all same-signature callers, while tag-based hardware CFI is limited by fixed-width register storage that caps the number of simultaneously authorized sources. We propose Branch Landing (BRL), a landing-based forward-edge CFI framework for RISC-V that replaces fixed-capacity checks with Bloom filter membership queries. Two lightweight ISA extensions, bld and brl, propagate a source Section Identifier (SID) through a dedicated BRState register and validate it at each landing site with fixed-probe latency that is independent of the number of authorized sources under a chosen filter configuration. Section granularity is configurable, supporting policies from type-based to CFG-derived authorization within a single mechanism. We implement Branch Landing in the LLVM RISC-V backend and evaluate it on 81 BEEBS benchmarks under two representative policy configurations: a function-level, type-based policy and a basic-block-level, CFG-derived policy. Under a 3-cycle brl latency model, the two configurations incur average runtime overheads of only 0.210% and 0.421%, with mean code size growth of 0.46% and 0.52% respectively. The CFG-derived policy reduces the average equivalence class size by 32.5% compared to the type-based policy, and all evaluated executions complete without BRL enforcement failures.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-25T14:39:04Z",
+  "updated": "2026-04-25T14:39:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.23331v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.23331v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.23331v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

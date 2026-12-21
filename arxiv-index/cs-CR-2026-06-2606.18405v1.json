@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.18405v1",
+  "arxiv_id_base": "2606.18405",
+  "version": 1,
+  "title": "Evaluating the Effectiveness of LLMs in Aiding Compliance Testing of PKCS#1-v1.5",
+  "authors": [
+    "Polina Kozyreva",
+    "Endadul Hoque"
+  ],
+  "abstract": "Testing implementations of binary protocols for specification compliance requires inputs that satisfy both structural and semantic constraints. Purely random generation and primitive mutations are often insufficient for exploring semantically meaningful behaviors in protocols that rely on Type-Length-Value (TLV) encoding, yet domain-specific compliance testing tools require deep protocol expertise and significant manual effort to construct. This work investigates whether grammar-level mutation combined with LLM-based code synthesis can serve as a viable, more generalizable approach to specification compliance testing. We evaluate the approach on PKCS#1 v1.5 signature verification -- a widely deployed TLV-encoded standard with a formally verified testing oracle (Morpheus) -- across 48 cryptographic library implementations. We reproduced 10 of 13 non-trivial specification violation categories previously identified by Morpheus, including all 5 signature forgery categories, and discovered 1 previously unreported discrepancy. We found that LLM hallucination -- occurring in 82.5% of generated scripts -- is the primary factor limiting effectiveness, not the mutation strategies. We identify five distinct hallucination types and show that their distribution varies systematically across mutation categories: structural mutations are implemented with 13.3% fidelity while constraint mutations achieve 30.3% correctness but suffer the highest rate of mutations being fully ignored (8.1%). These findings reveal a striking gap between operational reliability (99.8%) and semantic fidelity (17.5%), providing actionable guidance on when LLM-based code synthesis can be trusted in specification-driven testing pipelines.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-16T18:54:57Z",
+  "updated": "2026-06-16T18:54:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.18405v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.18405v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.18405v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

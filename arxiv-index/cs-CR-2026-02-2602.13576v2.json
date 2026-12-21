@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.13576v2",
+  "arxiv_id_base": "2602.13576",
+  "version": 2,
+  "title": "Rubrics as an Attack Surface: Stealthy Preference Drift in LLM Judges",
+  "authors": [
+    "Ruomeng Ding",
+    "Yifei Pang",
+    "He Sun",
+    "Yizhong Wang",
+    "Zhiwei Steven Wu",
+    "Zhun Deng"
+  ],
+  "abstract": "Evaluation and alignment pipelines for large language models increasingly rely on LLM-based judges, whose behavior is guided by natural-language rubrics and validated on benchmarks. We identify a previously under-recognized vulnerability in this workflow, which we term Rubric-Induced Preference Drift (RIPD). Even when rubric edits pass benchmark validation, they can still produce systematic and directional shifts in a judge's preferences on target domains. Because rubrics serve as a high-level decision interface, such drift can emerge from seemingly natural, criterion-preserving edits and remain difficult to detect through aggregate benchmark metrics or limited spot-checking. We further show this vulnerability can be exploited through rubric-based preference attacks, in which benchmark-compliant rubric edits steer judgments away from a fixed human or trusted reference on target domains, systematically inducing RIPD and reducing target-domain accuracy up to 9.5% (helpfulness) and 27.9% (harmlessness). When these judgments are used to generate preference labels for downstream post-training, the induced bias propagates through alignment pipelines and becomes internalized in trained policies. This leads to persistent and systematic drift in model behavior. Overall, our findings highlight evaluation rubrics as a sensitive and manipulable control interface, revealing a system-level alignment risk that extends beyond evaluator reliability alone. The code is available at: https://github.com/ZDCSlab/Rubrics-as-an-Attack-Surface. Warning: Certain sections may contain potentially harmful content that may not be appropriate for all readers.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-14T03:19:14Z",
+  "updated": "2026-09-14T12:28:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at COLM 2026",
+  "abs_url": "https://arxiv.org/abs/2602.13576v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.13576v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.13576v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:04Z",
+  "is_verified": "not_verified_yet"
+}

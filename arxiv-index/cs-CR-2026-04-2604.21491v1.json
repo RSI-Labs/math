@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.21491v1",
+  "arxiv_id_base": "2604.21491",
+  "version": 1,
+  "title": "Benchmarking the Utility of Privacy-Preserving Cox Regression Under Data-Driven Clipping Bounds: A Multi-Dataset Simulation Study",
+  "authors": [
+    "Keita Fukuyama",
+    "Yukiko Mori",
+    "Tomohiro Kuroda",
+    "Hiroaki Kikuchi"
+  ],
+  "abstract": "Differential privacy (DP) is a mathematical framework that guarantees individual privacy; however, systematic evaluation of its impact on statistical utility in survival analyses remains limited. In this study, we systematically evaluated the impact of DP mechanisms (Laplace mechanism and Randomized Response) with data-driven clipping bounds on the Cox proportional hazards model, using 5 clinical datasets ($n = 168$--$6{,}524$), 15 levels of $\\varepsilon$ (0.1--1000), and $B = 1{,}000$ Monte Carlo iterations. The data-driven clipping bounds used here are observed min/max and therefore do not provide formal $\\varepsilon$-DP guarantees; the results represent an optimistic lower bound on utility degradation under formal DP. We compared three types of input perturbations (covariates only, all inputs, and the discrete-time model) with output perturbations (dfbeta-based sensitivity), using loss of significance rate (LSR), C-index, and coefficient bias as metrics. At standard DP levels ($\\varepsilon \\leq 1$), approximately 90% (90--94%) of the significant covariates lost significance, even in the largest dataset ($n = 6{,}524$), and the predictive performance approached random levels (test C-index $\\approx 0.5$) under many conditions. Among the input perturbation approaches, perturbing only covariates preserved the risk-set structure and achieved the best recovery, whereas output perturbation (dfbeta-based sensitivity) maintained near-baseline performance at $\\varepsilon \\geq 5$. At $n \\approx 3{,}000$, the significance recovered rapidly at $\\varepsilon = 3$--10; however, in practice, $\\varepsilon \\geq 10$ (for predictive performance) to $\\varepsilon \\geq 30$--60 (for significance preservation) is required. In the moderate-to-high $\\varepsilon$ range, false-positive rates increased for variables whose baseline $p$-values were near the significance threshold.",
+  "categories": [
+    "cs.CR",
+    "stat.AP",
+    "stat.ME"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-23T09:53:15Z",
+  "updated": "2026-04-23T09:53:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 6 figures, 5 tables. Supplementary material (5 pages, 2 figures, 3 tables) included as ancillary file. Submission to IEEE Journal of Biomedical and Health Informatics (J-BHI)",
+  "abs_url": "https://arxiv.org/abs/2604.21491v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.21491v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.21491v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:34Z",
+  "is_verified": "not_verified_yet"
+}

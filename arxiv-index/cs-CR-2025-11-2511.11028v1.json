@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.11028v1",
+  "arxiv_id_base": "2511.11028",
+  "version": 1,
+  "title": "SALT-V: Lightweight Authentication for 5G V2X Broadcasting",
+  "authors": [
+    "Liu Cao",
+    "Weizheng Wang",
+    "Qipeng Xie",
+    "Dongyu Wei",
+    "Lyutianyang Zhang"
+  ],
+  "abstract": "Vehicle-to-Everything (V2X) communication faces a critical authentication dilemma: traditional public-key schemes like ECDSA provide strong security but impose 2 ms verification delays unsuitable for collision avoidance, while symmetric approaches like TESLA achieve microsecond-level efficiency at the cost of 20-100 ms key disclosure latency. Neither meets 5G New Radio (NR)-V2X's stringent requirements for both immediate authentication and computational efficiency. This paper presents SALT-V, a novel hybrid authentication framework that reconciles this fundamental trade-off through intelligent protocol stratification. SALT-V employs ECDSA signatures for 10% of traffic (BOOT frames) to establish sender trust, then leverages this trust anchor to authenticate 90% of messages (DATA frames) using lightweight GMAC operations. The core innovation - an Ephemeral Session Tag (EST) whitelist mechanism - enables 95% of messages to achieve immediate verification without waiting for key disclosure, while Bloom filter integration provides O(1) revocation checking in 1 us. Comprehensive evaluation demonstrates that SALT-V achieves 0.035 ms average computation time (57x faster than pure ECDSA), 1 ms end-to-end latency, 41-byte overhead, and linear scalability to 2000 vehicles, making it the first practical solution to satisfy all safety-critical requirements for real-time V2X deployment.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-14T07:32:21Z",
+  "updated": "2025-11-14T07:32:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This work has been submitted to the IEEE for possible publication. 6 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2511.11028v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.11028v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.11028v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:22:48Z",
+  "is_verified": "not_verified_yet"
+}

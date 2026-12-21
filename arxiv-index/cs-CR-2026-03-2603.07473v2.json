@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.07473v2",
+  "arxiv_id_base": "2603.07473",
+  "version": 2,
+  "title": "Give Them an Inch and They Will Take a Mile:Understanding and Measuring Caller Identity Confusion in MCP-Based AI Systems",
+  "authors": [
+    "Yuhang Huang",
+    "Boyang Ma",
+    "Biwei Yan",
+    "Xuelong Dai",
+    "Yechao Zhang",
+    "Minghui Xu",
+    "Kaidi Xu",
+    "Yue Zhang"
+  ],
+  "abstract": "The Model Context Protocol (MCP) is an open and standardized interface that enables large language models (LLMs) to interact with external tools and services, and is increasingly adopted by AI agents. However, the security of MCP-based systems remains largely unexplored.In this work, we conduct a large-scale security analysis of MCP servers integrated within MCP clients. We show that treating MCP servers as trusted entities without authenticating the caller identity is fundamentally insecure. Since MCP servers often cannot distinguish who is invoking a request, a single authorization decision may implicitly grant access to multiple, potentially untrusted callers.Our empirical study reveals that most MCP servers rely on persistent authorization states, allowing tool invocations after an initial authorization without re-authentication, regardless of the caller. In addition, many MCP servers fail to enforce authentication at the per-tool level, enabling unauthorized access to sensitive operations.These findings demonstrate that one-time authorization and server-level trust significantly expand the attack surface of MCP-based systems, highlighting the need for explicit caller authentication and fine-grained authorization mechanisms.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-08T05:24:16Z",
+  "updated": "2026-07-21T07:52:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Withdrawal due to some flaws in experimental methodology and unresolved ethical issues in data collection. We need to redesign the experiments and obtain proper ethical clearance before resubmission",
+  "abs_url": "https://arxiv.org/abs/2603.07473v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.07473v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.07473v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:52Z",
+  "is_verified": "not_verified_yet"
+}

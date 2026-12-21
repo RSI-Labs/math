@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.03346v2",
+  "arxiv_id_base": "2411.03346",
+  "version": 2,
+  "title": "Fixing Security Vulnerabilities with AI in OSS-Fuzz",
+  "authors": [
+    "Yuntong Zhang",
+    "Jiawei Wang",
+    "Dominic Berzin",
+    "Martin Mirchev",
+    "Dongge Liu",
+    "Abhishek Arya",
+    "Oliver Chang",
+    "Abhik Roychoudhury"
+  ],
+  "abstract": "Critical open source software systems undergo significant validation in the form of lengthy fuzz campaigns. The fuzz campaigns typically conduct a biased random search over the domain of program inputs, to find inputs which crash the software system. Such fuzzing is useful to enhance the security of software systems in general since even closed source software may use open source components. Hence testing open source software is of paramount importance. Currently OSS-Fuzz is the most significant and widely used infrastructure for continuous validation of open source systems. Unfortunately even though OSS-Fuzz has identified more than 10,000 vulnerabilities across 1000 or more software projects, the detected vulnerabilities may remain unpatched, as vulnerability fixing is often manual in practice. In this work, we rely on the recent progress in Large Language Model (LLM) agents for autonomous program improvement including bug fixing. We customise the well-known AutoCodeRover agent for fixing security vulnerabilities. This is because LLM agents like AutoCodeRover fix bugs from issue descriptions via code search. Instead for security patching, we rely on the test execution of the exploit input to extract code elements relevant to the fix. Our experience with OSS-Fuzz vulnerability data shows that LLM agent autonomy is useful for successful security patching, as opposed to approaches like Agentless where the control flow is fixed. More importantly our findings show that we cannot measure quality of patches by code similarity of the patch with reference codes (as in CodeBLEU scores used in VulMaster), since patches with high CodeBLEU scores still fail to pass given the given exploit input. Our findings indicate that security patch correctness needs to consider dynamic attributes like test executions as opposed to relying of standard text/code similarity metrics.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-11-03T16:20:32Z",
+  "updated": "2024-11-21T04:35:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2411.03346v2",
+  "pdf_url": "https://arxiv.org/pdf/2411.03346v2.pdf",
+  "html_url": "https://arxiv.org/abs/2411.03346v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:48:39Z",
+  "is_verified": "not_verified_yet"
+}

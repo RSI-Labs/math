@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.02914v1",
+  "arxiv_id_base": "2605.02914",
+  "version": 1,
+  "title": "When Safety Geometry Collapses: Fine-Tuning Vulnerabilities in Agentic Guard Models",
+  "authors": [
+    "Ismail Hossain",
+    "Sai Puppala",
+    "Jannatul Ferdaus",
+    "Md Jahangir Alam",
+    "Yoonpyo Lee",
+    "Syed Bahauddin Alam",
+    "Sajedul Talukder"
+  ],
+  "abstract": "A guard model fine-tuned on entirely benign data can lose all safety alignment -- not through adversarial manipulation, but through standard domain specialization. We demonstrate this failure across three purpose-built safety classifiers -- LlamaGuard, WildGuard, and Granite Guardian -- deployed as protection layers in agentic AI pipelines, and show that it originates in the destruction of latent safety geometry: the structured harmful -- benign representational boundary that guides classification. We extract per-layer safety subspaces via SVD on class-conditional activation differences and track how this boundary evolves under benign fine-tuning. Granite Guardian undergoes complete collapse -- refusal rate drops from 85\\% to 0\\%, CKA falls to zero, and 100\\% of outputs become ambiguous -- a severity exceeding prior findings on general-purpose LLMs, explained by the specialization hypothesis: concentrated safety representations are efficient but catastrophically brittle. To mitigate this, we propose Fisher-Weighted Safety Subspace Regularization (FW-SSR), a training-time penalty combining (i) curvature-aware direction weights derived from diagonal Fisher information and (ii) an adaptive $λ_t$ that scales with task-safety gradient conflict. FW-SSR recovers 75\\% refusal on Granite Guardian (CKA = 0.983) and reduces WildGuard's Attack Success Rate to 3.6\\% -- below the unmodified baseline -- by actively sharpening the safety subspace rather than merely anchoring it. Across all three models, structural representational geometry (CKA, Fisher score) predicts safety behavior more reliably than absolute displacement metrics, establishing geometry-based monitoring as a necessary component of guard model evaluation in agentic deployments.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-04-08T05:27:33Z",
+  "updated": "2026-04-08T05:27:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper got accepted for AAAI 2026 Summer Symposium Series",
+  "abs_url": "https://arxiv.org/abs/2605.02914v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.02914v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.02914v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:55Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.21302v3",
+  "arxiv_id_base": "2508.21302",
+  "version": 3,
+  "title": "Locus: Agentic Predicate Synthesis for Directed Fuzzing",
+  "authors": [
+    "Jie Zhu",
+    "Chihao Shen",
+    "Ziyang Li",
+    "Jiahao Yu",
+    "Yizheng Chen",
+    "Kexin Pei"
+  ],
+  "abstract": "Directed fuzzing aims to find program inputs that lead to specified target program states. It has broad applications, such as debugging system crashes, confirming reported bugs, and generating exploits for potential vulnerabilities. This task is inherently challenging because target states are often deeply nested in the program, while the search space manifested by numerous possible program inputs is prohibitively large. Existing approaches rely on branch distances or manually-specified constraints to guide the search; however, the branches alone are often insufficient to precisely characterize progress toward reaching the target states, while the manually specified constraints are often tailored for specific bug types and thus difficult to generalize to diverse target states and programs. We present Locus, a novel framework to improve the efficiency of directed fuzzing. Our key insight is to synthesize predicates to capture fuzzing progress as semantically meaningful intermediate states, serving as milestones towards reaching the target states. When used to instrument the program under fuzzing, they can reject executions unlikely to reach the target states, while providing additional coverage guidance. To automate this task and generalize to diverse programs, Locus features an agentic framework with program analysis tools to synthesize and iteratively refine the candidate predicates, while ensuring the predicates strictly relax the target states to prevent false rejections via symbolic execution. Our evaluation shows that Locus substantially improves the efficiency of eight state-of-the-art fuzzers in discovering real-world vulnerabilities, achieving an average speedup of 41.6x. So far, Locus has found nine previously unpatched bugs, with three already acknowledged with draft patches.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-29T01:47:07Z",
+  "updated": "2025-12-09T02:27:24Z",
+  "doi": "10.1145/3744916.3773102",
+  "journal_ref": "ICSE '26: 2026 IEEE/ACM 48th International Conference on Software Engineering",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.21302v3",
+  "pdf_url": "https://arxiv.org/pdf/2508.21302v3.pdf",
+  "html_url": "https://arxiv.org/abs/2508.21302v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:14:14Z",
+  "is_verified": "not_verified_yet"
+}

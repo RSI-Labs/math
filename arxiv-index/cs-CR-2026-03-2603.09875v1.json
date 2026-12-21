@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2603.09875v1",
+  "arxiv_id_base": "2603.09875",
+  "version": 1,
+  "title": "The Bureaucracy of Speed: Structural Equivalence Between Memory Consistency Models and Multi-Agent Authorization Revocation",
+  "authors": [
+    "Vladyslav Parakhin"
+  ],
+  "abstract": "The temporal assumptions underpinning conventional Identity and Access Management collapse under agentic execution regimes. A sixty-second revocation window permits on the order of $6 \\times 10^3$ unauthorized API calls at 100 ops/tick; at AWS Lambda scale, the figure approaches $6 \\times 10^5$. This is a coherence problem, not merely a latency problem. We define a Capability Coherence System (CCS) and construct a state-mapping $\\varphi : Σ_{\\rm MESI} \\to Σ_{\\rm auth}$ preserving transition structure under bounded-staleness semantics. A safety theorem bounds unauthorized operations for the execution-count Release Consistency-directed Coherence (RCC) strategy at $D_{\\rm rcc} \\leq n$, independent of agent velocity $v$ -- a qualitative departure from the $O(v \\cdot \\mathrm{TTL})$ scaling of time-bounded strategies. Tick-based discrete event simulation across three business-contextualised scenarios (four strategies, ten deterministic seeds each) confirms: RCC achieves a $120\\times$ reduction versus TTL-based lease in the high-velocity scenario (50 vs. 6,000 unauthorized operations), and $184\\times$ under anomaly-triggered revocation. Zero bound violations across all 120 runs confirm the per-capability safety guarantee. Simulation code: https://github.com/hipvlady/prizm",
+  "categories": [
+    "cs.MA",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.MA",
+  "published": "2026-03-10T16:37:02Z",
+  "updated": "2026-03-10T16:37:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 3 figures. Simulation code at https://github.com/hipvlady/prizm",
+  "abs_url": "https://arxiv.org/abs/2603.09875v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.09875v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.09875v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:52Z",
+  "is_verified": "not_verified_yet"
+}

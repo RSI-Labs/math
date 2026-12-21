@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2311.06062v4",
+  "arxiv_id_base": "2311.06062",
+  "version": 4,
+  "title": "Practical Membership Inference Attacks against Fine-tuned Large Language Models via Self-prompt Calibration",
+  "authors": [
+    "Wenjie Fu",
+    "Huandong Wang",
+    "Chen Gao",
+    "Guanghua Liu",
+    "Yong Li",
+    "Tao Jiang"
+  ],
+  "abstract": "Membership Inference Attacks (MIA) aim to infer whether a target data record has been utilized for model training or not. Existing MIAs designed for large language models (LLMs) can be bifurcated into two types: reference-free and reference-based attacks. Although reference-based attacks appear promising performance by calibrating the probability measured on the target model with reference models, this illusion of privacy risk heavily depends on a reference dataset that closely resembles the training set. Both two types of attacks are predicated on the hypothesis that training records consistently maintain a higher probability of being sampled. However, this hypothesis heavily relies on the overfitting of target models, which will be mitigated by multiple regularization methods and the generalization of LLMs. Thus, these reasons lead to high false-positive rates of MIAs in practical scenarios. We propose a Membership Inference Attack based on Self-calibrated Probabilistic Variation (SPV-MIA). Specifically, we introduce a self-prompt approach, which constructs the dataset to fine-tune the reference model by prompting the target LLM itself. In this manner, the adversary can collect a dataset with a similar distribution from public APIs. Furthermore, we introduce probabilistic variation, a more reliable membership signal based on LLM memorization rather than overfitting, from which we rediscover the neighbour attack with theoretical grounding. Comprehensive evaluation conducted on three datasets and four exemplary LLMs shows that SPV-MIA raises the AUC of MIAs from 0.7 to a significantly high level of 0.9. Our code and dataset are available at: https://github.com/tsinghua-fib-lab/NeurIPS2024_SPV-MIA",
+  "categories": [
+    "cs.CL",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2023-11-10T13:55:05Z",
+  "updated": "2024-11-26T03:19:15Z",
+  "doi": null,
+  "journal_ref": "The Thirty-eighth Annual Conference on Neural Information Processing Systems (NeurIPS 2024)",
+  "comments": "Repo: https://github.com/tsinghua-fib-lab/NeurIPS2024_SPV-MIA",
+  "abs_url": "https://arxiv.org/abs/2311.06062v4",
+  "pdf_url": "https://arxiv.org/pdf/2311.06062v4.pdf",
+  "html_url": "https://arxiv.org/abs/2311.06062v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:21:21Z",
+  "is_verified": "not_verified_yet"
+}

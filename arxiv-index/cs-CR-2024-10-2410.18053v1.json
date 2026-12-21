@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.18053v1",
+  "arxiv_id_base": "2410.18053",
+  "version": 1,
+  "title": "B-Side: Binary-Level Static System Call Identification",
+  "authors": [
+    "Gaspard Thévenon",
+    "Kevin Nguetchouang",
+    "Kahina Lazri",
+    "Alain Tchana",
+    "Pierre Olivier"
+  ],
+  "abstract": "System call filtering is widely used to secure programs in multi-tenant environments, and to sandbox applications in modern desktop software deployment and package management systems. Filtering rules are hard to write and maintain manually, hence generating them automatically is essential. To that aim, analysis tools able to identify every system call that can legitimately be invoked by a program are needed. Existing static analysis works lack precision because of a high number of false positives, and/or assume the availability of program/libraries source code -- something unrealistic in many scenarios such as cloud production environments. We present B-Side, a static binary analysis tool able to identify a superset of the system calls that an x86-64 static/dynamic executable may invoke at runtime. B-Side assumes no access to program/libraries sources, and shows a good degree of precision by leveraging symbolic execution, combined with a heuristic to detect system call wrappers, which represent an important source of precision loss in existing works. B-Side also allows to statically detect phases of execution in a program in which different filtering rules can be applied. We validate B-Side and demonstrate its higher precision compared to state-of-the-art works: over a set of popular applications, B-Side's average $F_1$ score is 0.81, vs. 0.31 and 0.53 for competitors. Over 557 static and dynamically-compiled binaries taken from the Debian repositories, B-Side identifies an average of 43 system calls, vs. 271 and 95 for two state-of-the art competitors. We further evaluate the strictness of the phase-based filtering policies that can be obtained with B-Side.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-23T17:26:52Z",
+  "updated": "2024-10-23T17:26:52Z",
+  "doi": "10.1145/3652892.3700761",
+  "journal_ref": null,
+  "comments": "Accepted to appear in the 25th ACM/IFIP International Middleware Conference (Middleware'24)",
+  "abs_url": "https://arxiv.org/abs/2410.18053v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.18053v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.18053v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:47:49Z",
+  "is_verified": "not_verified_yet"
+}

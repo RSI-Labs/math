@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.22191v2",
+  "arxiv_id_base": "2604.22191",
+  "version": 2,
+  "title": "Behavioral Canaries: Auditing Private Retrieved Context Usage in RL Fine-Tuning",
+  "authors": [
+    "Chaoran Chen",
+    "Dayu Yuan",
+    "Peter Kairouz"
+  ],
+  "abstract": "In agentic workflows, LLMs frequently process retrieved contexts that are legally protected from further training. However, auditors currently lack a reliable way to verify if a provider has violated the terms of service by incorporating these data into post-training, especially through Reinforcement Learning (RL). While standard auditing relies on verbatim memorization and membership inference, these methods are ineffective for RL-trained models, as RL primarily influences a model's behavioral style rather than the retention of specific facts. To bridge this gap, we introduce Behavioral Canaries, a new auditing mechanism for RLFT pipelines. The framework instruments preference data by pairing document triggers with feedback that rewards a distinctive stylistic response, inducing a latent trigger-conditioned preference if such data are used in training. Empirical results show that these behavioral signals enable detection of unauthorized document-conditioned training, achieving a 67% detection rate at a 10% false-positive rate (AUROC = 0.756) at a 1% canary injection rate. More broadly, our results establish behavioral canaries as a new auditing mechanism for RLFT pipelines, enabling auditors to test for training-time influence even when such influence manifests as distributional behavioral change rather than memorization. We release our code at: https://github.com/CRChenCode/behavioral_canary.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-24T03:38:52Z",
+  "updated": "2026-08-06T04:25:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.22191v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.22191v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.22191v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

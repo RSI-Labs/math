@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.12948v3",
+  "arxiv_id_base": "2504.12948",
+  "version": 3,
+  "title": "Algorithms for the Shortest Vector Problem in $2$-dimensional Lattices, Revisited",
+  "authors": [
+    "Lihao Zhao",
+    "Chengliang Tian",
+    "Jingguo Bi",
+    "Guangwu Xu",
+    "Jia Yu"
+  ],
+  "abstract": "Efficiently solving the Shortest Vector Problem (SVP) in two-dimensional lattices holds practical significance in cryptography and computational geometry. While simpler than its high-dimensional counterpart, two-dimensional SVP motivates scalable solutions for high-dimensional lattices and benefits applications like sequence cipher cryptanalysis involving large integers. In this work, we first propose a novel definition of reduced bases and develop an efficient adaptive lattice reduction algorithm \\textbf{CrossEuc} that strategically applies the Euclidean algorithm across dimensions. Building on this framework, we introduce \\textbf{HVec}, a vectorized generalization of the Half-GCD algorithm originally defined for integers, which can efficiently halve the bit-length of two vectors and may have independent interest. By iteratively invoking \\textbf{HVec}, our optimized algorithm \\textbf{HVecSBP} achieves a reduced basis in $O(\\log n M(n) )$ time for arbitrary input bases with bit-length $n$, where $M(n)$ denotes the cost of multiplying two $n$-bit integers. Compared to existing algorithms, our design is applicable to general forms of input lattices, eliminating the cost of pre-converting input bases to Hermite Normal Form (HNF). The comprehensive experimental results demonstrate that for the input lattice bases in HNF, the optimized algorithm \\textbf{HVecSBP} achieves at least a $13.5\\times$ efficiency improvement compared to existing methods. For general-form input lattice bases, converting them to HNF before applying \\textbf{HVecSBP} offers only marginal advantages in extreme cases where the two basis vectors are nearly degenerate. However, as the linear dependency between input basis vectors decreases, directly employing \\textbf{HVecSBP} yields increasingly significant efficiency gains, outperforming hybrid approaches that rely on prior \\textbf{HNF} conversion.",
+  "categories": [
+    "cs.CG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CG",
+  "published": "2025-04-17T13:50:51Z",
+  "updated": "2026-11-03T07:31:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2504.12948v3",
+  "pdf_url": "https://arxiv.org/pdf/2504.12948v3.pdf",
+  "html_url": "https://arxiv.org/abs/2504.12948v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:01:25Z",
+  "is_verified": "not_verified_yet"
+}

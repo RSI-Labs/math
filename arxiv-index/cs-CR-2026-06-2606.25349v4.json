@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.25349v4",
+  "arxiv_id_base": "2606.25349",
+  "version": 4,
+  "title": "General Linear-Layer Algorithms for Privacy-Preserving Transformer Inference",
+  "authors": [
+    "Wenshao Yang",
+    "Zhenhua Liu",
+    "Dongdong Yao"
+  ],
+  "abstract": "Two-party privacy-preserving Transformer inference mainly relies on either non-interactive computation over fully homomorphic encryption (FHE) or a hybrid of FHE and secure multi-party computation (MPC). In both paradigms, linear layers incur substantial computation and communication overhead. Most existing work addresses this by designing specialized plaintext encodings and ciphertext matrix algorithms to reduce expensive key-switching operations. However, these designs are closely coupled with their encoding or packing strategies, and hybrid inference still requires expensive online ciphertext computation and transmission. We take a different route: rather than optimizing encrypted computation under a particular encoding, we propose general algorithms for linear layers based on FHE and additive secret sharing. Our key insight is to reorganize linear-layer computation so that input-independent matrix products are evaluated offline, leaving lighter computations online. Our algorithms are independent of specific plaintext encodings and ciphertext matrix multiplication techniques, support compatible RLWE-based schemes, and can be integrated into both non-interactive FHE and hybrid FHE-MPC pipelines. We also design flexible output interfaces for composing with downstream nonlinear layers. We integrate our algorithms into three representative schemes, BOLT, BLB, and EncFormer (the state-of-the-art FHE-MPC scheme), without modifying their nonlinear-layer protocols. On BERT-base, our algorithms achieve per-layer online speedups of about 2x over both BOLT and BLB. Integrated into EncFormer, they achieve online speedups of about 3x on the LAN across BERT-base, BERT-large, and GPT-2.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-24T03:33:17Z",
+  "updated": "2026-12-16T07:30:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.25349v4",
+  "pdf_url": "https://arxiv.org/pdf/2606.25349v4.pdf",
+  "html_url": "https://arxiv.org/abs/2606.25349v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:33Z",
+  "is_verified": "not_verified_yet"
+}

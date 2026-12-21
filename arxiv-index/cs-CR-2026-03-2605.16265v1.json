@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2605.16265v1",
+  "arxiv_id_base": "2605.16265",
+  "version": 1,
+  "title": "AgentWall: A Runtime Safety Layer for Local AI Agents",
+  "authors": [
+    "Ashwin Aravind"
+  ],
+  "abstract": "The safety of autonomous AI agents is increasingly recognized as a critical open problem. As agents transition from passive text generators to active actors capable of executing shell commands, modifying files, calling APIs, and browsing the web, the consequences of unsafe or adversarially manipulated behavior become immediate and tangible. Existing AI safety work has focused primarily on model alignment and input filtering, but these approaches do not address what happens at the moment an agent's intent becomes a real action on a real machine. This gap is especially acute in local environments, where developers run agents against their own filesystems, credentials, and infrastructure with little runtime control. This paper introduces AgentWall, a runtime safety and observability layer for local AI agents. AgentWall intercepts every proposed agent action before it reaches the host environment, evaluates it against an explicit declarative policy, requires human approval for sensitive operations, and records a complete execution trail for audit and replay. It is implemented as a policy-enforcing MCP proxy and native OpenClaw plugin, working across Claude Desktop, Cursor, Windsurf, Claude Code, and OpenClaw with a single install command. We present the design, architecture, threat model, and policy model of AgentWall, and demonstrate 92.9% policy enforcement accuracy with sub-millisecond overhead across 14 benchmark tests. AgentWall is open-source at https://github.com/agentwall/Agentwall.",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2026-03-24T11:39:35Z",
+  "updated": "2026-03-24T11:39:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 2 figures, open-source implementation at https://github.com/agentwall/Agentwall",
+  "abs_url": "https://arxiv.org/abs/2605.16265v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.16265v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.16265v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:33Z",
+  "is_verified": "not_verified_yet"
+}

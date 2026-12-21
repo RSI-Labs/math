@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.09033v3",
+  "arxiv_id_base": "2605.09033",
+  "version": 3,
+  "title": "ShadowMerge: A Novel Poisoning Attack on Graph-Based Agent Memory via Relation-Channel Conflicts",
+  "authors": [
+    "Yang Luo",
+    "Zifeng Kang",
+    "Tiantian Ji",
+    "Xinran Liu",
+    "Yong Liu",
+    "Shuyu Li",
+    "Lingyun Peng"
+  ],
+  "abstract": "Graph-based agent memory is increasingly used in LLM agents to support structured long-term recall and multi-hop reasoning, but it also creates a new poisoning surface: an attacker can inject a crafted relation into graph memory so that it is later retrieved and influences agent behavior. Existing agent-memory poisoning attacks mainly target flat textual records and are ineffective in graph-based memory because malicious relations often fail to be extracted, merged into the target anchor neighborhood, or retrieved for the victim query. We present SHADOWMERGE, a poisoning attack against graph-based agent memory that exploits relation-channel conflicts. Its key insight is that a poisoned relation can share the same query-activated anchor and canonicalized relation channel as benign evidence while carrying a conflicting value. To realize this, we design AIR, a pipeline that converts the conflict into an ordinary interaction that can be extracted, merged, and retrieved by the graph-memory system. We evaluate SHADOWMERGE on Mem0 and three public real-world datasets: PubMedQA, WebShop, and ToolEmu. SHADOWMERGE achieves 93.8% average attack success rate, improving the best baseline by 50.3 absolute points, while having negligible impact on unrelated benign tasks. Mechanism studies show that SHADOWMERGE overcomes the three key limitations of existing agent-memory poisoning attacks, and defense analysis shows that representative input-side defenses are insufficient to mitigate it. We have responsibly disclosed our findings to affected graph-memory vendors and open sourced SHADOWMERGE.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-09T16:16:41Z",
+  "updated": "2026-05-15T08:27:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint. Corresponding authors: Zifeng Kang and Tiantian Ji. Code is available at https://anonymous.4open.science/status/ShadowMerge-033C",
+  "abs_url": "https://arxiv.org/abs/2605.09033v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.09033v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.09033v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:15Z",
+  "is_verified": "not_verified_yet"
+}

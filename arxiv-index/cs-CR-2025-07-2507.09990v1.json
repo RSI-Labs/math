@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.09990v1",
+  "arxiv_id_base": "2507.09990",
+  "version": 1,
+  "title": "Differentially Private Federated Low Rank Adaptation Beyond Fixed-Matrix",
+  "authors": [
+    "Ming Wen",
+    "Jiaqi Zhu",
+    "Yuedong Xu",
+    "Yipeng Zhou",
+    "Dingding Han"
+  ],
+  "abstract": "Large language models (LLMs) typically require fine-tuning for domain-specific tasks, and LoRA offers a computationally efficient approach by training low-rank adapters. LoRA is also communication-efficient for federated LLMs when multiple users collaboratively fine-tune a global LLM model without sharing their proprietary raw data. However, even the transmission of local adapters between a server and clients risks serious privacy leakage. Applying differential privacy (DP) to federated LoRA encounters a dilemma: adding noise to both adapters amplifies synthetic noise on the model, while fixing one adapter impairs the learnability of fine-tuning. In this paper, we propose FedASK (Differentially Private Federated Low Rank Adaptation with Double Sketching) , a novel federated LoRA framework to enable effective updating of both low-rank adapters with robust differential privacy. Inspired by randomized SVD, our key idea is a two-stage sketching pipeline. This pipeline first aggregates carefully sketched, privacy-preserving local updates, and then reconstructs the global matrices on the server to facilitate effective updating of both adapters. We theoretically prove FedASK's differential privacy guarantee and its exact aggregation property. Comprehensive experiments demonstrate that FedASK consistently outperforms baseline methods across a variety of privacy settings and data distributions.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-14T07:17:24Z",
+  "updated": "2025-07-14T07:17:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "23 pages, NeurIPS 2025 under review",
+  "abs_url": "https://arxiv.org/abs/2507.09990v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.09990v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.09990v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:10:12Z",
+  "is_verified": "not_verified_yet"
+}

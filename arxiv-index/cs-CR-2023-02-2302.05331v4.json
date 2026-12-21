@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2302.05331v4",
+  "arxiv_id_base": "2302.05331",
+  "version": 4,
+  "title": "C-rusted: The Advantages of Rust, in C, without the Disadvantages",
+  "authors": [
+    "Roberto Bagnara",
+    "Abramo Bagnara"
+  ],
+  "abstract": "C-rusted brings static verification to existing ISO C programs. Programmers can annotate selected types and interfaces to express who owns a resource, when access is exclusive and when it may be shared. The same discipline applies to C objects, operating-system resources and resources defined by the application. Many annotations describe properties: named facts about a value or object that a function can require on entry, preserve or change, and guarantee on return. These properties capture both dynamic behavior, such as ownership transfer that depends on a call's result, and nominal types and subtypes that distinguish values with the same C representation. An unmodified ISO C toolchain translates the annotated source; the annotations used for verification add no run-time checks. The C-rusted Analyzer uses abstract interpretation to check the annotations against one another and against the C code, accounting for every execution the C semantics and contracts permit. With all diagnostics enabled, a completed analysis with no findings establishes that the analyzed functions satisfy their contracts, relying only on the contracts of the external interfaces they use and on obligations the programmer has explicitly taken on. The resulting guarantees exclude classes of logic, security and run-time errors: using an expired reference, losing the only owner of a resource, passing uninitialized bytes to an output stream, or combining incompatible physical quantities. A team can establish these guarantees one interface at a time while retaining its existing C code, binary interfaces and production compiler.",
+  "categories": [
+    "cs.PL",
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.PL",
+  "published": "2023-02-10T15:48:09Z",
+  "updated": "2026-11-30T15:41:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures, 3 listings, 1 table",
+  "abs_url": "https://arxiv.org/abs/2302.05331v4",
+  "pdf_url": "https://arxiv.org/pdf/2302.05331v4.pdf",
+  "html_url": "https://arxiv.org/abs/2302.05331v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:02:24Z",
+  "is_verified": "not_verified_yet"
+}

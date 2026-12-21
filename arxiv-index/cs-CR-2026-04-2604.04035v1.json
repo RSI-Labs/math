@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.04035v1",
+  "arxiv_id_base": "2604.04035",
+  "version": 1,
+  "title": "Causality Laundering: Denial-Feedback Leakage in Tool-Calling LLM Agents",
+  "authors": [
+    "Mohammad Hossein Chinaei"
+  ],
+  "abstract": "Tool-calling LLM agents can read private data, invoke external services, and trigger real-world actions, creating a security problem at the point of tool execution. We identify a denial-feedback leakage pattern, which we term causality laundering, in which an adversary probes a protected action, learns from the denial outcome, and exfiltrates the inferred information through a later seemingly benign tool call. This attack is not captured by flat provenance tracking alone because the leaked information arises from causal influence of the denied action, not direct data flow. We present the Agentic Reference Monitor (ARM), a runtime enforcement layer that mediates every tool invocation by consulting a provenance graph over tool calls, returned data, field-level provenance, and denied actions. ARM propagates trust through an integrity lattice and augments the graph with counterfactual edges from denied-action nodes, enabling enforcement over both transitive data dependencies and denial-induced causal influence. In a controlled evaluation on three representative attack scenarios, ARM blocks causality laundering, transitive taint propagation, and mixed-provenance field misuse that a flat provenance baseline misses, while adding sub-millisecond policy evaluation overhead. These results suggest that denial-aware causal provenance is a useful abstraction for securing tool-calling agent systems.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-05T09:28:51Z",
+  "updated": "2026-04-05T09:28:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 1 figure, 2 tables, 1 algorithm, preprint",
+  "abs_url": "https://arxiv.org/abs/2604.04035v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.04035v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.04035v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

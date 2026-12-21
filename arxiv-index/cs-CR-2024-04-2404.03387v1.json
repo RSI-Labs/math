@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.03387v1",
+  "arxiv_id_base": "2404.03387",
+  "version": 1,
+  "title": "Heckler: Breaking Confidential VMs with Malicious Interrupts",
+  "authors": [
+    "Benedict Schlüter",
+    "Supraja Sridhara",
+    "Mark Kuhne",
+    "Andrin Bertschi",
+    "Shweta Shinde"
+  ],
+  "abstract": "Hardware-based Trusted execution environments (TEEs) offer an isolation granularity of virtual machine abstraction. They provide confidential VMs (CVMs) that host security-sensitive code and data. AMD SEV-SNP and Intel TDX enable CVMs and are now available on popular cloud platforms. The untrusted hypervisor in these settings is in control of several resource management and configuration tasks, including interrupts. We present Heckler, a new attack wherein the hypervisor injects malicious non-timer interrupts to break the confidentiality and integrity of CVMs. Our insight is to use the interrupt handlers that have global effects, such that we can manipulate a CVM's register states to change the data and control flow. With AMD SEV-SNP and Intel TDX, we demonstrate Heckler on OpenSSH and sudo to bypass authentication. On AMD SEV-SNP we break execution integrity of C, Java, and Julia applications that perform statistical and text analysis. We explain the gaps in current defenses and outline guidelines for future defenses.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-04-04T11:37:59Z",
+  "updated": "2024-04-04T11:37:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of the Usenix Security 2024 paper",
+  "abs_url": "https://arxiv.org/abs/2404.03387v1",
+  "pdf_url": "https://arxiv.org/pdf/2404.03387v1.pdf",
+  "html_url": "https://arxiv.org/abs/2404.03387v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:32:07Z",
+  "is_verified": "not_verified_yet"
+}

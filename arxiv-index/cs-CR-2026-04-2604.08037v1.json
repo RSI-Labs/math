@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.08037v1",
+  "arxiv_id_base": "2604.08037",
+  "version": 1,
+  "title": "PrivFedTalk: Privacy-Aware Federated Diffusion with Identity-Stable Adapters for Personalized Talking-Head Generation",
+  "authors": [
+    "Soumya Mazumdar",
+    "Vineet Kumar Rakesh",
+    "Tapas Samanta"
+  ],
+  "abstract": "Talking-head generation has advanced rapidly with diffusion-based generative models, but training usually depends on centralized face-video and speech datasets, raising major privacy concerns. The problem is more acute for personalized talking-head generation, where identity-specific data are highly sensitive and often cannot be pooled across users or devices. PrivFedTalk is presented as a privacy-aware federated framework for personalized talking-head generation that combines conditional latent diffusion with parameter-efficient identity adaptation. A shared diffusion backbone is trained across clients, while each client learns lightweight LoRA identity adapters from local private audio-visual data, avoiding raw data sharing and reducing communication cost. To address heterogeneous client distributions, Identity-Stable Federated Aggregation (ISFA) weights client updates using privacy-safe scalar reliability signals computed from on-device identity consistency and temporal stability estimates. Temporal-Denoising Consistency (TDC) regularization is introduced to reduce inter-frame drift, flicker, and identity drift during federated denoising. To limit update-side privacy risk, secure aggregation and client-level differential privacy are applied to adapter updates. The implementation supports both low-memory GPU execution and multi-GPU client-parallel training on heterogeneous shared hardware. Comparative experiments on the present setup across multiple training and aggregation conditions with PrivFedTalk, FedAvg, and FedProx show stable federated optimization and successful end-to-end training and evaluation under constrained resources. The results support the feasibility of privacy-aware personalized talking-head training in federated environments, while suggesting that stronger component-wise, privacy-utility, and qualitative claims need further standardized evaluation.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-09T09:41:30Z",
+  "updated": "2026-04-09T09:41:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "GitHub: https://github.com/mazumdarsoumya/PrivFedTalk",
+  "abs_url": "https://arxiv.org/abs/2604.08037v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.08037v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.08037v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:55Z",
+  "is_verified": "not_verified_yet"
+}

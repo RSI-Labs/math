@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.12264v2",
+  "arxiv_id_base": "2508.12264",
+  "version": 2,
+  "title": "CryptPEFT: Efficient and Private Neural Network Inference via Parameter-Efficient Fine-Tuning",
+  "authors": [
+    "Saisai Xia",
+    "Wenhao Wang",
+    "Zihao Wang",
+    "Yuhui Zhang",
+    "Yier Jin",
+    "Dan Meng",
+    "Rui Hou"
+  ],
+  "abstract": "Publicly available large pretrained models (i.e., backbones) and lightweight adapters for parameter-efficient fine-tuning (PEFT) have become standard components in modern machine learning pipelines. However, preserving the privacy of both user inputs and fine-tuned adapters -- often trained on sensitive data -- during inference remains a significant challenge. Applying cryptographic techniques, such as multi-party computation (MPC), to PEFT settings still incurs substantial encrypted computation across both the backbone and adapter, mainly due to the inherent two-way communication between them. To address this limitation, we propose CryptPEFT, the first PEFT solution specifically designed for private inference scenarios. CryptPEFT introduces a novel one-way communication (OWC) architecture that confines encrypted computation solely to the adapter, significantly reducing both computational and communication overhead. To maintain strong model utility under this constraint, we explore the design space of OWC-compatible adapters and employ an automated architecture search algorithm to optimize the trade-off between private inference efficiency and model utility. We evaluated CryptPEFT using Vision Transformer backbones across widely used image classification datasets. Our results show that CryptPEFT significantly outperforms existing baselines, delivering speedups ranging from $20.62\\times$ to $291.48\\times$ in simulated wide-area network (WAN) and local-area network (LAN) settings. On CIFAR-100, CryptPEFT attains 85.47% accuracy with just 2.26 seconds of inference latency. These findings demonstrate that CryptPEFT offers an efficient and privacy-preserving solution for modern PEFT-based inference.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-17T07:19:27Z",
+  "updated": "2025-11-06T00:57:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Camera-ready version of the paper accepted for presentation at NDSS 2026",
+  "abs_url": "https://arxiv.org/abs/2508.12264v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.12264v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.12264v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:59Z",
+  "is_verified": "not_verified_yet"
+}

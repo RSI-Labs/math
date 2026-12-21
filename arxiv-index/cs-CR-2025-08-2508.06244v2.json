@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.06244v2",
+  "arxiv_id_base": "2508.06244",
+  "version": 2,
+  "title": "Membership Inference Attack with Partial Features",
+  "authors": [
+    "Xurun Wang",
+    "Guangrui Liu",
+    "Xinjie Li",
+    "Haoyu He",
+    "Lin Yao",
+    "Zhongyun Hua",
+    "Weizhe Zhang"
+  ],
+  "abstract": "Machine learning models are vulnerable to membership inference attack, which can be used to determine whether a given sample appears in the training data. Most existing methods assume the attacker has full access to the features of the target sample. This assumption, however, does not hold in many real-world scenarios where only partial features are available, thereby limiting the applicability of these methods. In this work, we introduce Partial Feature Membership Inference (PFMI), a scenario where the adversary observes only partial features of each sample and aims to infer whether this observed subset was present in the training set. To address this problem, we propose MRAD (Memory-guided Reconstruction and Anomaly Detection), a two-stage attack framework that works in both white-box and black-box settings. In the first stage, MRAD leverages the latent memory of the target model to reconstruct the unknown features of the sample. We observe that when the known features are absent from the training set, the reconstructed sample deviates significantly from the true data distribution. Consequently, in the second stage, we use anomaly detection algorithms to measure the deviation between the reconstructed sample and the training data distribution, thereby determining whether the known features belong to a member of the training set. Empirical results demonstrate that MRAD is effective across various datasets, and maintains compatibility with off-the-shelf anomaly detection techniques. For example, on STL-10, our attack exceeds an AUC of around 0.75 even with 60% of the missing features.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-08-08T11:56:13Z",
+  "updated": "2025-12-23T09:18:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.06244v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.06244v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.06244v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:33Z",
+  "is_verified": "not_verified_yet"
+}

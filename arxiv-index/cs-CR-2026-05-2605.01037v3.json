@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.01037v3",
+  "arxiv_id_base": "2605.01037",
+  "version": 3,
+  "title": "Certified Purity for Cognitive Workflow Executors: From Static Analysis to Cryptographic Attestation",
+  "authors": [
+    "Alan L. McCann"
+  ],
+  "abstract": "We present a certified purity architecture that converts governance enforcement in cognitive workflow systems from a runtime convention into a structural capability boundary. A prior three-layer governance architecture proves governance completeness, provenance completeness, and the impossibility of ungoverned effects, conditional on the pure module constraint: that step executors cannot perform effects. That constraint was enforced by module import graph analysis, which is insufficient against adversarial bypass on the BEAM virtual machine. This paper closes the gap through four mechanisms: (1) a restricted WebAssembly compilation target where effect-producing instructions are structurally absent; (2) purity certificates, cryptographically signed proofs binding executor binaries to their import classifications; (3) a runtime verification gate that rejects uncertified executors before they enter the governance pipeline; and (4) portable governance credentials via remote attestation for cross-organizational verification. We prove four theorems: structural purity by construction, bypass elimination for all five BEAM bypass classes, certificate integrity, and gate completeness. The guarantee holds relative to an explicit Trusted Computing Base. Evaluation on four implemented executors shows verification latency of 39--42 us, full plan cycle under 400 us, runtime overhead under 0.4% of a 100 ms HTTP request, and zero determinism divergences across repeated invocations.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-01T19:04:37Z",
+  "updated": "2026-05-26T12:33:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "23 pages, 4 figures, 8 tables. Companion proofs: https://github.com/mashin-live/governance-proofs. Project: https://mashin.live. Updated license",
+  "abs_url": "https://arxiv.org/abs/2605.01037v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.01037v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.01037v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:58Z",
+  "is_verified": "not_verified_yet"
+}

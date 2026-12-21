@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.07968v1",
+  "arxiv_id_base": "2606.07968",
+  "version": 1,
+  "title": "RecurGuard: Runtime Monitoring for Reasoning-Token Consumption Attacks",
+  "authors": [
+    "Abid Aziz",
+    "Hafsa Binte Kibria"
+  ],
+  "abstract": "Reasoning-capable large language models can be induced to spend their generation budget on injected decoy tasks rather than answering the user's question, causing denial of service when no final answer is produced and denial of wallet when excess output tokens are billed. Input-side safety classifiers often miss these attacks because the injected prompts can appear syntactically benign. We build RecurGuard, a runtime monitor for detecting reasoning-chain consumption attacks when reasoning traces are exposed by the model. RecurGuard analyzes reasoning traces as they are generated and tracks three signals: recurrence rate, volume growth, and progress toward the user's query. If all three signals remain anomalous over three consecutive chunks, RecurGuard terminates generation early. We evaluate RecurGuard against OverThink and ExtendAttack across open-weight reasoning models and conduct adaptive stress tests on DS-R1-Qwen-7B. On this model, RecurGuard detects 99% of OverThink attacks and 92% of ExtendAttack instances while maintaining near-zero false positive rates on question answering, code generation, mathematics, and summarization. Adaptive evaluation reveals the limit of the defense: topical attacks retain 11.9x amplification with an approximately 50% joint miss rate, whereas full semantic evasion reduces amplification from 22.8x to 2.2x. When reasoning traces are unavailable, QDM provides a post-hoc fallback monitor based on the final output.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-06T03:52:27Z",
+  "updated": "2026-06-06T03:52:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.07968v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.07968v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.07968v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

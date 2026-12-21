@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.07645v2",
+  "arxiv_id_base": "2511.07645",
+  "version": 2,
+  "title": "A Self-Improving Architecture for Dynamic Safety in Large Language Models",
+  "authors": [
+    "Tyler Slater"
+  ],
+  "abstract": "Context: Large Language Models (LLMs) rely on static, pre-deployment safety mechanisms that cannot adapt to adversarial threats discovered after release. Objective: To design a software architecture enabling LLM-based systems to autonomously detect safety failures and synthesize defense policies at runtime, without retraining or manual intervention. Method: We propose the Self-Improving Safety Framework (SISF), grounded in the MAPE-K reference model. The framework couples a target LLM with a feedback loop: an Adjudicator detects breaches, a Policy Synthesis Module generates dual-mechanism defense policies (heuristic and semantic), and a Warden enforces them. We conducted seven experiments (10,061 evaluations) across four model families. Results: Across five reproducibility trials, SISF achieved a mean Attack Success Rate (ASR) of 0.27% (+/-0.15%), autonomously generating 240 policies per trial. Cross-model evaluation confirmed deployment portability. A held-out test showed a 68.5% proactive interception rate on unseen attacks. Stacked behind Llama Guard 4, the combined defense reduced residual ASR from 7.88% to 0.00%. Ablation confirmed both heuristic and semantic policy types are architecturally required. Conclusion: Self-adaptive architecture is a viable approach to LLM safety. SISF achieves sub-1% ASR through synchronous output monitoring, progressively shifting enforcement to fast, local Warden policies via the MAPE-K loop, offering a new pattern for building resilient AI systems.",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2025-11-10T21:39:40Z",
+  "updated": "2026-04-01T17:52:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Under review at the journal Information and Software Technology (Special Issue on Software Architecture for AI-Driven Systems)",
+  "abs_url": "https://arxiv.org/abs/2511.07645v2",
+  "pdf_url": "https://arxiv.org/pdf/2511.07645v2.pdf",
+  "html_url": "https://arxiv.org/abs/2511.07645v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:22:23Z",
+  "is_verified": "not_verified_yet"
+}

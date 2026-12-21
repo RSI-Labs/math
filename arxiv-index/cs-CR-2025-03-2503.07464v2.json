@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.07464v2",
+  "arxiv_id_base": "2503.07464",
+  "version": 2,
+  "title": "Learning to Localize Leakage of Cryptographic Sensitive Variables",
+  "authors": [
+    "Jimmy Gammell",
+    "Anand Raghunathan",
+    "Abolfazl Hashemi",
+    "Kaushik Roy"
+  ],
+  "abstract": "While cryptographic algorithms such as the ubiquitous Advanced Encryption Standard (AES) are secure, *physical implementations* of these algorithms in hardware inevitably 'leak' sensitive data such as cryptographic keys. A particularly insidious form of leakage arises from the fact that hardware consumes power and emits radiation in a manner that is statistically associated with the data it processes and the instructions it executes. Supervised deep learning has emerged as a state-of-the-art tool for carrying out *side-channel attacks*, which exploit this leakage by learning to map power/radiation measurements throughout encryption to the sensitive data operated on during that encryption. In this work we develop a principled deep learning framework for determining the relative leakage due to measurements recorded at different points in time, in order to inform *defense* against such attacks. This information is invaluable to cryptographic hardware designers for understanding *why* their hardware leaks and how they can mitigate it (e.g. by indicating the particular sections of code or electronic components which are responsible). Our framework is based on an adversarial game between a classifier trained to estimate the conditional distributions of sensitive data given subsets of measurements, and a budget-constrained noise distribution which probabilistically erases individual measurements to maximize the loss of this classifier. We demonstrate our method's efficacy and ability to overcome limitations of prior work through extensive experimental comparison on 6 publicly-available power/EM trace datasets from AES, ECC and RSA implementations. Our PyTorch code is available at https://github.com/jimgammell/learning_to_localize_leakage.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-03-10T15:42:30Z",
+  "updated": "2026-03-25T14:50:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to TMLR (Transactions on Machine Learning Research), 2026. Camera-ready version. 65 pages, 21 figures. Code available at https://github.com/jimgammell/learning_to_localize_leakage",
+  "abs_url": "https://arxiv.org/abs/2503.07464v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.07464v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.07464v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:58:31Z",
+  "is_verified": "not_verified_yet"
+}

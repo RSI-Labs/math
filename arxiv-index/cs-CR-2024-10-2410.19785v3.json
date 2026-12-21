@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2410.19785v3",
+  "arxiv_id_base": "2410.19785",
+  "version": 3,
+  "title": "How to Backdoor Consistency Models?",
+  "authors": [
+    "Chengen Wang",
+    "Murat Kantarcioglu"
+  ],
+  "abstract": "Consistency models are a new class of models that generate images by directly mapping noise to data, allowing for one-step generation and significantly accelerating the sampling process. However, their robustness against adversarial attacks has not yet been thoroughly investigated. In this work, we conduct the first study on the vulnerability of consistency models to backdoor attacks. While previous research has explored backdoor attacks on diffusion models, those studies have primarily focused on conventional diffusion models, employing a customized backdoor training process and objective, whereas consistency models have distinct training processes and objectives. Our proposed framework demonstrates the vulnerability of consistency models to backdoor attacks. During image generation, poisoned consistency models produce images with a Fréchet Inception Distance (FID) comparable to that of a clean model when sampling from Gaussian noise. However, once the trigger is activated, they generate backdoor target images. We explore various trigger and target configurations to evaluate the vulnerability of consistency models, including the use of random noise as a trigger. This novel trigger is visually inconspicuous, more challenging to detect, and aligns well with the sampling process of consistency models. Across all configurations, our framework successfully compromises the consistency models while maintaining high utility and specificity. We also examine the stealthiness of our proposed attack, which is attributed to the unique properties of consistency models and the elusive nature of the Gaussian noise trigger. Our code is available at \\href{https://github.com/chengenw/backdoorCM}{https://github.com/chengenw/backdoorCM}.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-14T22:25:06Z",
+  "updated": "2025-02-16T21:54:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.19785v3",
+  "pdf_url": "https://arxiv.org/pdf/2410.19785v3.pdf",
+  "html_url": "https://arxiv.org/abs/2410.19785v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:46:59Z",
+  "is_verified": "not_verified_yet"
+}

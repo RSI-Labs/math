@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.07072v1",
+  "arxiv_id_base": "2605.07072",
+  "version": 1,
+  "title": "Less Random, More Private: What is the Optimal Subsampling Scheme for DP-SGD?",
+  "authors": [
+    "Andy Dong",
+    "Ayfer Özgür"
+  ],
+  "abstract": "Poisson subsampling is the default sampling scheme in differentially private machine learning, largely because its unstructured randomness yields tractable privacy amplification analyses. Yet this same randomness introduces substantial participation variance: each sample appears in very different numbers of training iterations. In this work, we show that this variance is not merely a practical artifact to be tolerated, but a fundamental source of suboptimal privacy amplification. We prove that Balanced Iteration Subsampling (BIS), a structured scheme in which each sample participates in exactly a fixed number of iterations, achieves stronger privacy amplification than Poisson subsampling and is optimal at both extremes of the noise spectrum ($σ\\to 0$ and $σ\\to \\infty$). Our analysis reveals that the privacy-noise tradeoff is governed not by maximizing randomness, but by eliminating participation variance while preserving uniform marginal participation across iterations. To translate this asymptotic theory into finite-noise guarantees, we introduce a practical near-exact Monte Carlo accountant for BIS, which removes the analytical slack of existing RDP and composition-based PLD analyses. Evaluations across more than 60 practical DP-SGD configurations show that BIS consistently outperforms Poisson subsampling in the low-noise regimes most relevant for high-utility private training, reducing the required noise multiplier by up to $9.6\\%$. These results overturn the common intuition that more sampling randomness necessarily yields stronger privacy amplification: in DP-SGD, structured participation can be both more practical and more private. Our implementation is available at https://github.com/dong-xin-ao-andy/bis-mc-accountant.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-08T00:47:11Z",
+  "updated": "2026-05-08T00:47:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 1 table. Submitted to NeurIPS 2026",
+  "abs_url": "https://arxiv.org/abs/2605.07072v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.07072v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.07072v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.23196v1",
+  "arxiv_id_base": "2605.23196",
+  "version": 1,
+  "title": "Prompt Overflow: What the Guardrail Inspects Is Not What the Model Infers",
+  "authors": [
+    "Yuanbo Zhou",
+    "Changjia Zhu",
+    "Junyu Wang",
+    "Xu He",
+    "Yan Zhai",
+    "Kun Sun",
+    "Mingkui Wei",
+    "Junjie Xiong"
+  ],
+  "abstract": "Guardrail models (a.k.a. safety checkers) are widely deployed to screen user inputs before they reach large language models (LLMs), serving as a primary defense against prompt injection attacks. Due to strict context constraints, these models handle overlength prompts through truncation or segmentation-based inspection. While prior work has focused on semantic adversarial inputs, the security implications of these long-input processing mechanisms remain largely unexplored. In this paper, we identify a critical blind spot arising from the mismatch between the limited inspection windows of guardrail models and the substantially larger context inference windows of downstream LLMs. We introduce a novel Prompt Overflow Attack, which exploits this mismatch by fragmenting malicious instructions and interleaving them with benign filler content across an overlong prompt, such that no individual inspected segment appears malicious while the full context remains actionable to the LLM. Through a systematic evaluation against state-of-the-art guardrail models, including Meta Llama Prompt Guard, IBM Granite Guardian, and DeBERTa-based detectors, we demonstrate that prompts reliably detected in short-context settings can evade guardrail models once adversarially manipulated into over-length inputs, yet remain fully actionable by downstream LLMs. We further propose potential defense strategies and outline mitigation directions to strengthen guardrail models.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-22T03:27:18Z",
+  "updated": "2026-05-22T03:27:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2605.23196v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.23196v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.23196v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:41Z",
+  "is_verified": "not_verified_yet"
+}

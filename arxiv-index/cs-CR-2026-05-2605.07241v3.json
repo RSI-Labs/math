@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.07241v3",
+  "arxiv_id_base": "2605.07241",
+  "version": 3,
+  "title": "Asymmetric Phase Coding Audio Watermarking",
+  "authors": [
+    "Guang Yang",
+    "Fengchen Liu",
+    "Amir Ghasemian",
+    "Zhong Wang",
+    "Ninareh Mehrabi",
+    "Homa Hosseinmardi"
+  ],
+  "abstract": "The proliferation of deepfake audio challenges voice-based authentication, and passive forensic detectors are sensitive to evolving generative models and to real-world channel distortions. We propose Asymmetric Phase Coding (APC), a training-free cryptographic signing layer for audio that anyone holding the public key can verify offline, designed as a compact and auditable provenance primitive that can stand alone or be stacked with learned watermarks. APC combines Ed25519 digital signatures (EdDSA, FIPS 186-5; 64-byte signatures) with Reed-Solomon error correction, pseudo-random STFT phase-bin selection, and a redundant quantization-index-modulation (QIM) code on log-magnitude differences of adjacent bin pairs, yielding a compact, non-repudiable, blind-extractable watermark. A successful verification proves who signed the embedded message and that the message is intact. On 1,905 LibriSpeech test-clean clips (10 s, 44.1 kHz) under eight attack configurations (identity, 10% and 20% end-cropping, 8 kHz low-pass, 16 kHz round-trip resampling, FLAC, MP3 at 128 kbps and OGG-Vorbis at 128 kbps), APC verifies 98.3% to 99.8% of clips on every condition at an identity PESQ of 3.82 and accepts no wrong-key or unsigned clip. On 2,048 clips from 18 sets of 15 public corpora spanning music, meeting, telephone, multilingual and mostly vocoded speech, it verifies between 97.1% and 99.4%. It also survives platform processing chains, repeated MP3 and OGG coding at 128 kbps, cropping up to bounds predicted in closed form, integer time shifts through an optional decoder-side search, and the DNS64 and DeepFilterNet3 speech enhancers on most clips, and it verifies a signed 10 s clip in 3.17 ms on one CPU core. We compare APC with neural baselines (reproduced AudioSeal and WavMark, and published SilentCipher results), including a capacity-matched operating point, and show that it stacks with AudioSeal.",
+  "categories": [
+    "cs.CR",
+    "eess.AS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-08T04:54:59Z",
+  "updated": "2026-11-20T17:25:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at NeurIPS 2026 (poster). Preprint version. 40 pages, 17 figures, 17 tables. Project page: https://gy19a.github.io/asymmetric-phase-coding-audio-watermarking-js/",
+  "abs_url": "https://arxiv.org/abs/2605.07241v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.07241v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.07241v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

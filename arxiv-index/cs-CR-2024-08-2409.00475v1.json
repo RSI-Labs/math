@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2409.00475v1",
+  "arxiv_id_base": "2409.00475",
+  "version": 1,
+  "title": "BaseMirror: Automatic Reverse Engineering of Baseband Commands from Android's Radio Interface Layer",
+  "authors": [
+    "Wenqiang Li",
+    "Haohuang Wen",
+    "Zhiqiang Lin"
+  ],
+  "abstract": "In modern mobile devices, baseband is an integral component running on top of cellular processors to handle crucial radio communications. However, recent research reveals significant vulnerabilities in these basebands, posing serious security risks like remote code execution. Yet, effectively scrutinizing basebands remains a daunting task, as they run closed-source and proprietary software on vendor-specific chipsets. Existing analysis methods are limited by their dependence on manual processes and heuristic approaches, reducing their scalability. This paper introduces a novel approach to unveil security issues in basebands from a unique perspective: to uncover vendor-specific baseband commands from the Radio Interface Layer (RIL), a hardware abstraction layer interfacing with basebands. To demonstrate this concept, we have designed and developed BaseMirror, a static binary analysis tool to automatically reverse engineer baseband commands from vendor-specific RIL binaries. It utilizes a bidirectional taint analysis algorithm to adeptly identify baseband commands from an enhanced control flow graph enriched with reconstructed virtual function calls. Our methodology has been applied to 28 vendor RIL libraries, encompassing a wide range of Samsung Exynos smartphone models on the market. Remarkably, BaseMirror has uncovered 873 unique baseband commands undisclosed to the public. Based on these results, we develop an automated attack discovery framework to successfully derive and validate 8 zero-day vulnerabilities that trigger denial of cellular service and arbitrary file access on a Samsung Galaxy A53 device. These findings have been reported and confirmed by Samsung and a bug bounty was awarded to us.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-08-31T15:14:56Z",
+  "updated": "2024-08-31T15:14:56Z",
+  "doi": "10.1145/3658644.3690254",
+  "journal_ref": "The ACM Conference on Computer and Communications Security (CCS) 2024",
+  "comments": "This is the extended version of the CCS 2024 paper with the same title",
+  "abs_url": "https://arxiv.org/abs/2409.00475v1",
+  "pdf_url": "https://arxiv.org/pdf/2409.00475v1.pdf",
+  "html_url": "https://arxiv.org/abs/2409.00475v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:43:10Z",
+  "is_verified": "not_verified_yet"
+}

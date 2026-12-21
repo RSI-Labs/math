@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2411.08933v2",
+  "arxiv_id_base": "2411.08933",
+  "version": 2,
+  "title": "Confidence-aware Denoised Fine-tuning of Off-the-shelf Models for Certified Robustness",
+  "authors": [
+    "Suhyeok Jang",
+    "Seojin Kim",
+    "Jinwoo Shin",
+    "Jongheon Jeong"
+  ],
+  "abstract": "The remarkable advances in deep learning have led to the emergence of many off-the-shelf classifiers, e.g., large pre-trained models. However, since they are typically trained on clean data, they remain vulnerable to adversarial attacks. Despite this vulnerability, their superior performance and transferability make off-the-shelf classifiers still valuable in practice, demanding further work to provide adversarial robustness for them in a post-hoc manner. A recently proposed method, denoised smoothing, leverages a denoiser model in front of the classifier to obtain provable robustness without additional training. However, the denoiser often creates hallucination, i.e., images that have lost the semantics of their originally assigned class, leading to a drop in robustness. Furthermore, its noise-and-denoise procedure introduces a significant distribution shift from the original distribution, causing the denoised smoothing framework to achieve sub-optimal robustness. In this paper, we introduce Fine-Tuning with Confidence-Aware Denoised Image Selection (FT-CADIS), a novel fine-tuning scheme to enhance the certified robustness of off-the-shelf classifiers. FT-CADIS is inspired by the observation that the confidence of off-the-shelf classifiers can effectively identify hallucinated images during denoised smoothing. Based on this, we develop a confidence-aware training objective to handle such hallucinated images and improve the stability of fine-tuning from denoised images. In this way, the classifier can be fine-tuned using only images that are beneficial for adversarial robustness. We also find that such a fine-tuning can be done by updating a small fraction of parameters of the classifier. Extensive experiments demonstrate that FT-CADIS has established the state-of-the-art certified robustness among denoised smoothing methods across all $\\ell_2$-adversary radius in various benchmarks.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2024-11-13T09:13:20Z",
+  "updated": "2024-11-15T06:13:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "26 pages; TMLR 2024; Code is available at https://github.com/suhyeok24/FT-CADIS",
+  "abs_url": "https://arxiv.org/abs/2411.08933v2",
+  "pdf_url": "https://arxiv.org/pdf/2411.08933v2.pdf",
+  "html_url": "https://arxiv.org/abs/2411.08933v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:49:31Z",
+  "is_verified": "not_verified_yet"
+}

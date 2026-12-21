@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2507.07972v1",
+  "arxiv_id_base": "2507.07972",
+  "version": 1,
+  "title": "EinHops: Einsum Notation for Expressive Homomorphic Operations on RNS-CKKS Tensors",
+  "authors": [
+    "Karthik Garimella",
+    "Austin Ebel",
+    "Brandon Reagen"
+  ],
+  "abstract": "Fully Homomorphic Encryption (FHE) is an encryption scheme that allows for computation to be performed directly on encrypted data, effectively closing the loop on secure and outsourced computing. Data is encrypted not only during rest and transit, but also during processing. However, FHE provides a limited instruction set: SIMD addition, SIMD multiplication, and cyclic rotation of 1-D vectors. This restriction makes performing multi-dimensional tensor operations challenging. Practitioners must pack these tensors into 1-D vectors and map tensor operations onto this one-dimensional layout rather than their traditional nested structure. And while prior systems have made significant strides in automating this process, they often hide critical packing decisions behind layers of abstraction, making debugging, optimizing, and building on top of these systems difficult. In this work, we approach multi-dimensional tensor operations in FHE through Einstein summation (einsum) notation. Einsum notation explicitly encodes dimensional structure and operations in its syntax, naturally exposing how tensors should be packed and transformed. We decompose einsum expressions into a fixed set of FHE-friendly operations. We implement our design and present EinHops, a minimalist system that factors einsum expressions into a fixed sequence of FHE operations. EinHops enables developers to perform encrypted tensor operations using FHE while maintaining full visibility into the underlying packing strategy. We evaluate EinHops on a range of tensor operations from a simple transpose to complex multi-dimensional contractions. We show that the explicit nature of einsum notation allows us to build an FHE tensor system that is simple, general, and interpretable. We open-source EinHops at the following repository: https://github.com/baahl-nyu/einhops.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-10T17:50:10Z",
+  "updated": "2025-07-10T17:50:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 7 figures, 1 table",
+  "abs_url": "https://arxiv.org/abs/2507.07972v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.07972v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.07972v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:47Z",
+  "is_verified": "not_verified_yet"
+}

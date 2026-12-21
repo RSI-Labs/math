@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.23490v3",
+  "arxiv_id_base": "2604.23490",
+  "version": 3,
+  "title": "Efficient Quantum Fully Homomorphic Encryption",
+  "authors": [
+    "Fengxia Liu",
+    "Zixian Gong",
+    "Kun Tian",
+    "Yi Zhang",
+    "Zhiming Zheng",
+    "Maozhi Xu"
+  ],
+  "abstract": "Quantum fully homomorphic encryption (QFHE) enables arbitrary quantum computations on encrypted data, but prior constructions require prohibitive quantum resources--specifically, O(lambda^2) EPR pairs per T-gate evaluation using the Barrington-based approach (DSS16). This paper introduces a unified framework achieving exponential improvement over the generic Barrington-based approach in program length. The central innovation is a novel modular arithmetic program (MA-Program) tailored to learning with errors (LWE) decryption. We show that LWE decryption computes the inner product <sk,ct> mod q, a modular inner product that is NOT a symmetric function. Thus, prior symmetric-function optimizations (Sinha's O(n)-state branching programs) do not apply. Our MA-Program tracks partial sums modulus q with state space Z_q requiring O(log q) bits, yielding programs of state count O(lambda) with binary encoding O(log lambda) and length O(lambda log lambda). This reduces the quantum gadget size from O(lambda^2) to O(lambda log^2 lambda) EPR pairs. To achieve a fully classical client, we transfer all quantum resources (EPR preparation, Bell measurements, adaptive error correction) to the server via the MA-Program gadget framework. Clients only perform classical LWE key generation, Pauli key encryption under classical FHE, and no quantum operations; a layered key structure further eliminates circular security assumptions. For parallel computation, we adopt the MBQC framework with flow functions, supporting up to O(log lambda) parallel measurements per layer. This separates offline resource preparation from online adaptive measurement, enabling parallel processing while maintaining deterministic evaluation.",
+  "categories": [
+    "quant-ph",
+    "cs.CR"
+  ],
+  "primary_category": "quant-ph",
+  "published": "2026-04-26T01:48:28Z",
+  "updated": "2026-10-13T01:26:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "There are minor mistakes in the conclusion of the article that need to be corrected",
+  "abs_url": "https://arxiv.org/abs/2604.23490v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.23490v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.23490v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

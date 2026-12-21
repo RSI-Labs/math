@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.12407v2",
+  "arxiv_id_base": "2604.12407",
+  "version": 2,
+  "title": "Tamper-Proofing with Self-Modifying Code",
+  "authors": [
+    "Gregory Morse",
+    "Tamás Kozsik"
+  ],
+  "abstract": "Classical computability theory tells us that self-modifying code (SMC) on a deterministic universal Turing machine can be simulated by non-SMC code on the same model. That abstraction, however, omits the external timing inputs, concurrency, and microarchitectural state that dominate practical execution on modern processors. We argue that once timing, ordering, and self-introspective effects are treated as observables, a practically faithful non-SMC reproduction of timed SMC becomes detectably expensive on commodity systems. We present a tamper-proofing model that combines introspective and polymorphic SMC, reliable clocks, and runtime timing predicates to bind integrity checks to execution behavior. We distinguish static and dynamic SMC generation, characterize the timing semantics needed to avoid catastrophic pipeline clears, and give x86-64 design primitives for checksum-driven self-patching. We also report timer measurements, performance comparisons, and performance-monitoring counter evidence showing that careful engineering - especially loop unrolling and cross-page modification - substantially reduces the overhead of SMC while preserving its tamper-detection value. The paper concludes with an efficiency analysis, a threat model, and deployment guidance for trusted code executing in untrusted environments. The threat model is formalized in Lean 4, relative to an explicit platform contract: the security theorem, the necessity of each assumption and which assumptions each adversary level satisfies or breaks are machine-checked, and the development is registered with the Palomar registry.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-14T07:44:17Z",
+  "updated": "2026-11-11T19:09:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 5 figures, 6 tables. Lean 4 formalization (Palomar entry PALOMAR-2026-10-18-000004 v1): https://github.com/GregoryMorse/SelfModTamper , tag palomar-v1",
+  "abs_url": "https://arxiv.org/abs/2604.12407v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.12407v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.12407v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:24Z",
+  "is_verified": "not_verified_yet"
+}

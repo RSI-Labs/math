@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.04653v4",
+  "arxiv_id_base": "2602.04653",
+  "version": 4,
+  "title": "Inference-Time Backdoors via Chat Templates: From LLM Supply Chains to Agentic System Compromise",
+  "authors": [
+    "Ariel Fogel",
+    "Omer Hofman",
+    "Eilon Cohen",
+    "Roman Vainshtein"
+  ],
+  "abstract": "Open-weight language models are increasingly used in production settings, raising new security challenges. One prominent threat is backdoor attacks, in which adversaries embed hidden behaviors that activate under specific conditions. Previous work has assumed that adversaries have access to training pipelines or deployment infrastructure. We propose a novel attack surface requiring neither: the \"chat template\". Chat templates are executable programs invoked at every inference call, often implemented in Jinja2, that occupy a privileged position between user input and model processing. We show that an adversary who distributes a model with a maliciously modified template can implant an inference-time backdoor without modifying model weights, poisoning training data, or controlling runtime infrastructure. We evaluate this attack across three deployment tiers. At the LLM level, triggered backdoors reduce factual accuracy from 90% to 15% on average and induce attacker-controlled URL emission with success rates exceeding 80%, while benign inputs show no measurable degradation; these results hold across eighteen models. At the agent level, template backdoors hijack tool-use across two benchmarks spanning 3,868 episodes, bypassing every tested injection defense offered by the benchmarks while remaining fully dormant absent the trigger. At the multi-agent system level, we demonstrate how a single poisoned artifact compromises a real-world agentic deployment and propagates supply-chain code poisoning downstream. The poisoned artifacts evade all security scans on the largest open model distribution platform; and because the payload is rendered by the template before user input is processed, it is architecturally unreachable by input-level defenses such as prompt injection guardrails. These results establish chat templates as a reliable and undefended attack in the open-weight AI supply chain.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-04T15:28:53Z",
+  "updated": "2026-05-24T15:42:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "V3: Accepted to ICLR 2026 Trustworthy AI Workshop, V4: Submitted to CCS 2026",
+  "abs_url": "https://arxiv.org/abs/2602.04653v4",
+  "pdf_url": "https://arxiv.org/pdf/2602.04653v4.pdf",
+  "html_url": "https://arxiv.org/abs/2602.04653v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:38Z",
+  "is_verified": "not_verified_yet"
+}

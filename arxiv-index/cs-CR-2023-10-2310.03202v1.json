@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2310.03202v1",
+  "arxiv_id_base": "2310.03202",
+  "version": 1,
+  "title": "ResolverFuzz: Automated Discovery of DNS Resolver Vulnerabilities with Query-Response Fuzzing",
+  "authors": [
+    "Qifan Zhang",
+    "Xuesong Bai",
+    "Xiang Li",
+    "Haixin Duan",
+    "Qi Li",
+    "Zhou Li"
+  ],
+  "abstract": "Domain Name System (DNS) is a critical component of the Internet. DNS resolvers, which act as the cache between DNS clients and DNS nameservers, are the central piece of the DNS infrastructure, essential to the scalability of DNS. However, finding the resolver vulnerabilities is non-trivial, and this problem is not well addressed by the existing tools. To list a few reasons, first, most of the known resolver vulnerabilities are non-crash bugs that cannot be directly detected by the existing oracles (or sanitizers). Second, there lacks rigorous specifications to be used as references to classify a test case as a resolver bug. Third, DNS resolvers are stateful, and stateful fuzzing is still challenging due to the large input space. In this paper, we present a new fuzzing system termed ResolverFuzz to address the aforementioned challenges related to DNS resolvers, with a suite of new techniques being developed. First, ResolverFuzz performs constrained stateful fuzzing by focusing on the short query-response sequence, which has been demonstrated as the most effective way to find resolver bugs, based on our study of the published DNS CVEs. Second, to generate test cases that are more likely to trigger resolver bugs, we combine probabilistic context-free grammar (PCFG) based input generation with byte-level mutation for both queries and responses. Third, we leverage differential testing and clustering to identify non-crash bugs like cache poisoning bugs. We evaluated ResolverFuzz against 6 mainstream DNS software under 4 resolver modes. Overall, we identify 23 vulnerabilities that can result in cache poisoning, resource consumption, and crash attacks. After responsible disclosure, 19 of them have been confirmed or fixed, and 15 CVE numbers have been assigned.",
+  "categories": [
+    "cs.CR",
+    "cs.NI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-10-04T23:17:32Z",
+  "updated": "2023-10-04T23:17:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version. Accepted by USENIX Security 2024",
+  "abs_url": "https://arxiv.org/abs/2310.03202v1",
+  "pdf_url": "https://arxiv.org/pdf/2310.03202v1.pdf",
+  "html_url": "https://arxiv.org/abs/2310.03202v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:19:17Z",
+  "is_verified": "not_verified_yet"
+}

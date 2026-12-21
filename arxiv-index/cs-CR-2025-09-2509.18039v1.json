@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2509.18039v1",
+  "arxiv_id_base": "2509.18039",
+  "version": 1,
+  "title": "STAFF: Stateful Taint-Assisted Full-system Firmware Fuzzing",
+  "authors": [
+    "Alessio Izzillo",
+    "Riccardo Lazzeretti",
+    "Emilio Coppa"
+  ],
+  "abstract": "Modern embedded Linux devices, such as routers, IP cameras, and IoT gateways, rely on complex software stacks where numerous daemons interact to provide services. Testing these devices is crucial from a security perspective since vendors often use custom closed- or open-source software without documenting releases and patches. Recent coverage-guided fuzzing solutions primarily test individual processes, ignoring deep dependencies between daemons and their persistent internal state. This article presents STAFF, a firmware fuzzing framework for discovering bugs in Linux-based firmware built around three key ideas: (a) user-driven multi-request recording, which monitors user interactions with emulated firmware to capture request sequences involving application-layer protocols (e.g., HTTP); (b) intra- and inter-process dependency detection, which uses whole-system taint analysis to track how input bytes influence user-space states, including files, sockets, and memory areas; (c) protocol-aware taint-guided fuzzing, which applies mutations to request sequences based on identified dependencies, exploiting multi-staged forkservers to efficiently checkpoint protocol states. When evaluating STAFF on 15 Linux-based firmware targets, it identifies 42 bugs involving multiple network requests and different firmware daemons, significantly outperforming existing state-of-the-art fuzzing solutions in both the number and reproducibility of discovered bugs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-22T17:14:00Z",
+  "updated": "2025-09-22T17:14:00Z",
+  "doi": "10.1016/j.cose.2026.105003",
+  "journal_ref": "Computers & Security 170 (2026) 105003",
+  "comments": "This paper is currently under review at Computers & Security (Elsevier)",
+  "abs_url": "https://arxiv.org/abs/2509.18039v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.18039v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.18039v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:16:16Z",
+  "is_verified": "not_verified_yet"
+}

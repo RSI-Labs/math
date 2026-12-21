@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.16835v2",
+  "arxiv_id_base": "2602.16835",
+  "version": 2,
+  "title": "NeST: Neuron Selective Tuning for LLM Safety",
+  "authors": [
+    "Sasha Behrouzi",
+    "Lichao Wu",
+    "Mohamadreza Rostami",
+    "Ahmad-Reza Sadeghi"
+  ],
+  "abstract": "Safety alignment is essential for the responsible deployment of Large Language Models (LLMs). Yet, existing approaches often rely on heavyweight fine-tuning that is costly to update, audit, and maintain across model families. Full fine-tuning incurs substantial computational and storage overhead, while parameter-efficient methods, e.g., Low-Rank Adaptation (LoRA), trade efficiency for inconsistent safety gains and sensitivity to design choices. Safety intervention mechanisms reduce unsafe outputs without modifying model weights, but do not directly shape or preserve the internal representations that govern safety behavior. We present NeST, a Neuron-Selective Tuning framework for efficient post-hoc safety alignment. NeST identifies safety-relevant feed-forward neurons via activation probing on vanilla harmful and benign prompts, clusters neurons with similar activation profiles, and trains shared cluster-level updates while freezing the rest of the model. Importantly, NeST is trained only on vanilla malicious prompts, without using jailbreak-specific attack data, yet generalizes robustly to diverse jailbreaks. The learned updates are then folded into the original weights, incurring no inference-time overhead. Evaluated on 14 open-weight language and multimodal models, NeST outperforms lightweight baselines and approaches full fine-tuning robustness with significantly fewer trainable parameters. On text-only models, NeST reduces average jailbreak attack success rate from 44.5% to 1.1% while training only 0.4M parameters on average. Across multimodal settings, it reduces ASR from 55.3% to 1.1%, and for downstream fine-tuned variants, it restores safety by reducing ASR from 53.8% to 0.8%. These results show that robust, maintainable safety alignment can be achieved by concentrating adaptation on localized, functionally coherent safety structures.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-18T20:01:01Z",
+  "updated": "2026-06-12T11:06:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.16835v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.16835v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.16835v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:15Z",
+  "is_verified": "not_verified_yet"
+}

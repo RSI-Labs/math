@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2508.03879v1",
+  "arxiv_id_base": "2508.03879",
+  "version": 1,
+  "title": "RX-INT: A Kernel Engine for Real-Time Detection and Analysis of In-Memory Threats",
+  "authors": [
+    "Arjun Juneja"
+  ],
+  "abstract": "Malware and cheat developers use fileless execution techniques to evade traditional, signature-based security products. These methods include various types of manual mapping, module stomping, and threadless injection which work entirely within the address space of a legitimate process, presenting a challenge for detection due to ambiguity between what is legitimate and what isn't. Existing tools often have weaknesses, such as a dependency on Portable Executable (PE) structures or a vulnerability to time-of-check-to-time-of-use (TOCTOU) race conditions where an adversary cleans up before a periodic scan has the chance to occur. To address this gap, we present RX-INT, a kernel-assisted system featuring an architecture that provides resilience against TOCTOU attacks. RX-INT introduces a detection engine that combines a real-time thread creation monitor with a stateful Virtual Address Descriptor (VAD) scanner alongside various heuristics within. This engine snapshots both private and image-backed memory regions, using real-time memory hashing to detect illicit modifications like module stomping. Critically, we demonstrate a higher detection rate in certain benchmarks of this approach through a direct comparison with PE-sieve, a commonly used and powerful memory forensics tool. In our evaluation, RX-INT successfully detected a manually mapped region that was not identified by PE-sieve. We then conclude that our architecture represents a tangible difference in the detection of fileless threats, with direct applications in the fields of anti-cheat and memory security.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-05T19:43:25Z",
+  "updated": "2025-08-05T19:43:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 8 figures, 1 table. Presents RX-INT, a kernel-mode system for real-time detection of fileless malware using event-driven VAD scanning and automated import resolution. Demonstrates superior detection capabilities against PE-sieve on advanced evasion techniques including module stomping and headerless manual mapping",
+  "abs_url": "https://arxiv.org/abs/2508.03879v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.03879v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.03879v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:08Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2409.16675v2",
+  "arxiv_id_base": "2409.16675",
+  "version": 2,
+  "title": "CryptoTrain: Fast Secure Training on Encrypted Dataset",
+  "authors": [
+    "Jiaqi Xue",
+    "Yancheng Zhang",
+    "Yanshan Wang",
+    "Xueqiang Wang",
+    "Hao Zheng",
+    "Qian Lou"
+  ],
+  "abstract": "Secure training, while protecting the confidentiality of both data and model weights, typically incurs significant training overhead. Traditional Fully Homomorphic Encryption (FHE)-based non-inter-active training models are heavily burdened by computationally demanding bootstrapping. To develop an efficient secure training system, we established a foundational framework, CryptoTrain-B, utilizing a hybrid cryptographic protocol that merges FHE with Oblivious Transfer (OT) for handling linear and non-linear operations, respectively. This integration eliminates the need for costly bootstrapping. Although CryptoTrain-B sets a new baseline in performance, reducing its training overhead remains essential. We found that ciphertext-ciphertext multiplication (CCMul) is a critical bottleneck in operations involving encrypted inputs and models. Our solution, the CCMul-Precompute technique, involves precomputing CCMul offline and resorting to the less resource-intensive ciphertext-plaintext multiplication (CPMul) during private training. Furthermore, conventional polynomial convolution in FHE systems tends to encode irrelevant and redundant values into polynomial slots, necessitating additional polynomials and ciphertexts for input representation and leading to extra multiplications. Addressing this, we introduce correlated polynomial convolution, which encodes only related input values into polynomials, thus drastically reducing the number of computations and overheads. By integrating CCMul-Precompute and correlated polynomial convolution into CryptoTrain-B, we facilitate a rapid and efficient secure training framework, CryptoTrain. Extensive experiments demonstrate that CryptoTrain achieves a ~5.3X training time reduction compared to prior methods.",
+  "categories": [
+    "cs.CR",
+    "cs.DB",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-25T07:06:14Z",
+  "updated": "2024-09-26T19:20:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by CCS-LAMPS 2024",
+  "abs_url": "https://arxiv.org/abs/2409.16675v2",
+  "pdf_url": "https://arxiv.org/pdf/2409.16675v2.pdf",
+  "html_url": "https://arxiv.org/abs/2409.16675v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:45:19Z",
+  "is_verified": "not_verified_yet"
+}

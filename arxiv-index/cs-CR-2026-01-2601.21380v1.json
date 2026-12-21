@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21380v1",
+  "arxiv_id_base": "2601.21380",
+  "version": 1,
+  "title": "RerouteGuard: Understanding and Mitigating Adversarial Risks for LLM Routing",
+  "authors": [
+    "Wenhui Zhang",
+    "Huiyu Xu",
+    "Zhibo Wang",
+    "Zhichao Li",
+    "Zeqing He",
+    "Xuelin Wei",
+    "Kui Ren"
+  ],
+  "abstract": "Recent advancements in multi-model AI systems have leveraged LLM routers to reduce computational cost while maintaining response quality by assigning queries to the most appropriate model. However, as classifiers, LLM routers are vulnerable to novel adversarial attacks in the form of LLM rerouting, where adversaries prepend specially crafted triggers to user queries to manipulate routing decisions. Such attacks can lead to increased computational cost, degraded response quality, and even bypass safety guardrails, yet their security implications remain largely underexplored. In this work, we bridge this gap by systematizing LLM rerouting threats based on the adversary's objectives (i.e., cost escalation, quality hijacking, and safety bypass) and knowledge. Based on the threat taxonomy, we conduct a measurement study of real-world LLM routing systems against existing LLM rerouting attacks. The results reveal that existing routing systems are vulnerable to rerouting attacks, especially in the cost escalation scenario. We then characterize existing rerouting attacks using interpretability techniques, revealing that they exploit router decision boundaries through confounder gadgets that prepend queries to force misrouting. To mitigate these risks, we introduce RerouteGuard, a flexible and scalable guardrail framework for LLM rerouting. RerouteGuard filters adversarial rerouting prompts via dynamic embedding-based detection and adaptive thresholding. Extensive evaluations in three attack settings and four benchmarks demonstrate that RerouteGuard achieves over 99% detection accuracy against state-of-the-art rerouting attacks, while maintaining negligible impact on legitimate queries. The experimental results indicate that RerouteGuard offers a principled and practical solution for safeguarding multi-model AI systems against adversarial rerouting.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-29T08:17:08Z",
+  "updated": "2026-01-29T08:17:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 13 figures",
+  "abs_url": "https://arxiv.org/abs/2601.21380v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.21380v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.21380v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:26Z",
+  "is_verified": "not_verified_yet"
+}

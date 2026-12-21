@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.01923v1",
+  "arxiv_id_base": "2402.01923",
+  "version": 1,
+  "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings Through Function-Level Fuzzing",
+  "authors": [
+    "Aniruddhan Murali",
+    "Noble Saji Mathews",
+    "Mahmoud Alfadel",
+    "Meiyappan Nagappan",
+    "Meng Xu"
+  ],
+  "abstract": "Manual confirmation of static analysis reports is a daunting task. This is due to both the large number of warnings and the high density of false positives among them. Fuzzing techniques have been proposed to verify static analysis warnings. However, a major limitation is that fuzzing the whole project to reach all static analysis warnings is not feasible. This can take several days and exponential machine time to increase code coverage linearly. Therefore, we propose FuzzSlice, a novel framework that automatically prunes possible false positives among static analysis warnings. Unlike prior work that mostly focuses on confirming true positives among static analysis warnings, which requires end-to-end fuzzing, FuzzSlice focuses on ruling out potential false positives, which are the majority in static analysis reports. The key insight that we base our work on is that a warning that does not yield a crash when fuzzed at the function level in a given time budget is a possible false positive. To achieve this, FuzzSlice first aims to generate compilable code slices at the function level and then fuzzes these code slices instead of the entire binary. FuzzSlice is also unlikely to misclassify a true bug as a false positive because the crashing input can be reproduced by a fuzzer at the function level as well. We evaluate FuzzSlice on the Juliet synthetic dataset and real-world complex C projects. Our evaluation shows that the ground truth in the Juliet dataset had 864 false positives which were all detected by FuzzSlice. For the open-source repositories, we were able to get the developers from two of these open-source repositories to independently label these warnings. FuzzSlice automatically identifies 33 out of 53 false positives confirmed by developers in these two repositories. Thus FuzzSlice reduces false positives by 62.26% in the open-source repositories and by 100% in the Juliet dataset.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2024-02-02T21:49:24Z",
+  "updated": "2024-02-02T21:49:24Z",
+  "doi": "10.1145/3597503.3623321",
+  "journal_ref": null,
+  "comments": "The paper has been accepted for publication at ICSE 2024 (Research Track)",
+  "abs_url": "https://arxiv.org/abs/2402.01923v1",
+  "pdf_url": "https://arxiv.org/pdf/2402.01923v1.pdf",
+  "html_url": "https://arxiv.org/abs/2402.01923v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:26:53Z",
+  "is_verified": "not_verified_yet"
+}

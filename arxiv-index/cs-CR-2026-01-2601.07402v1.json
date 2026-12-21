@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.07402v1",
+  "arxiv_id_base": "2601.07402",
+  "version": 1,
+  "title": "Peacock: UEFI Firmware Runtime Observability Layer for Detection and Response",
+  "authors": [
+    "Hadar Cochavi Gorelik",
+    "Orel Fadlon",
+    "Denis Klimov",
+    "Oleg Brodt",
+    "Asaf Shabtai",
+    "Yuval Elovici"
+  ],
+  "abstract": "Modern computing platforms rely on the Unified Extensible Firmware Interface (UEFI) to initialize hardware and coordinate the transition to the operating system. Because this execution environment operates with high privileges and persists across reboots, it has increasingly become a target for advanced threats, including bootkits documented in real systems. Existing protections, including Secure Boot and static signature verification, are insufficient against adversaries who exploit runtime behavior or manipulate firmware components after signature checks have completed. In contrast to operating system (OS) environments, where mature tools provide dynamic inspection and incident response, the pre-OS stage lacks practical mechanisms for real-time visibility and threat detection. We present Peacock, a modular framework that introduces integrity-assured monitoring and remote verification for the UEFI boot process. Peacock consists of three components: (i) a UEFI-based agent that records Boot and Runtime Service activity with cryptographic protection against tampering; (ii) a cross-platform OS Agent that extracts the recorded measurements and produces a verifiable attestation bundle using hardware-backed guarantees from the platform's trusted module; and (iii) a Peacock Server that verifies attestation results and exports structured telemetry for enterprise detection. Our evaluation shows that Peacock reliably detects multiple real-world UEFI bootkits, including Glupteba, BlackLotus, LoJax, and MosaicRegressor. Taken together, these results indicate that Peacock provides practical visibility and verification capabilities within the firmware layer, addressing threats that bypass traditional OS-level security mechanisms.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-12T10:38:43Z",
+  "updated": "2026-01-12T10:38:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.07402v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.07402v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.07402v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:17Z",
+  "is_verified": "not_verified_yet"
+}

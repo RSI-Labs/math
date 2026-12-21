@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.10778v2",
+  "arxiv_id_base": "2602.10778",
+  "version": 2,
+  "title": "GoodVibe: Security-by-Vibe for LLM-Based Code Generation",
+  "authors": [
+    "Maximilian Thang",
+    "Lichao Wu",
+    "Sasha Behrouzi",
+    "Mohamadreza Rostami",
+    "Jona te Lintelo",
+    "Stjepan Picek",
+    "Ahmad-Reza Sadeghi"
+  ],
+  "abstract": "Large language models (LLMs) are increasingly used for code generation in fast, informal development workflows, often referred to as vibe coding, where speed and convenience are prioritized, and security requirements are rarely made explicit. In this setting, models frequently produce functionally correct but insecure code, creating a growing security risk. Existing approaches to improving code security rely on full-parameter fine-tuning or parameter-efficient adaptations, which are either costly and prone to catastrophic forgetting or operate at coarse granularity with limited interpretability and control. We present GoodVibe, a neuron-level framework for improving the security of code language models by default. GoodVibe is based on the key insight that security-relevant reasoning is localized to a small subset of neurons. We identify these neurons using gradient-based attribution from a supervised security task and perform neuron-selective fine-tuning that updates only this security-critical subspace. To further reduce training cost, we introduce activation-driven neuron clustering, enabling structured updates with minimal overhead. We evaluate GoodVibe on six LLMs across security-critical programming languages, including C++, Java, Swift, and Go. GoodVibe substantially improves the security of generated code while preserving general model utility, achieving up to a 2.5x improvement over base models, achieving performance competitive with full fine-tuning while using over 4,700x fewer trainable parameters, and reducing training computation by more than 3.6x compared to the parameter-efficient baseline (LoRA). Our results demonstrate that neuron-level optimization offers an effective and scalable approach to securing code generation without sacrificing generality.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-11T12:10:14Z",
+  "updated": "2026-05-29T10:02:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.10778v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.10778v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.10778v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:57Z",
+  "is_verified": "not_verified_yet"
+}

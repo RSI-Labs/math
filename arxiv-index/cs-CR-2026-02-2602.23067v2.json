@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.23067v2",
+  "arxiv_id_base": "2602.23067",
+  "version": 2,
+  "title": "A High-Throughput AES-GCM Implementation on GPUs for Secure, Policy-Based Access to Massive Astronomical Catalogs",
+  "authors": [
+    "Samuel Lemes-Perera",
+    "Miguel R. Alarcon",
+    "Pino Caballero-Gil",
+    "Miquel Serra-Ricart"
+  ],
+  "abstract": "The era of large astronomical surveys generates massive image catalogs requiring efficient and secure access, particularly during pre-publication periods where data confidentiality and integrity are paramount. While Findable, Accessible, Interoperable, and Reusable (FAIR) principles guide the eventual public dissemination of data, traditional security methods for restricted phases often lack granularity or incur prohibitive performance penalties. To address this, we present a framework that integrates a flexible policy engine for fine-grained access control with a novel GPU-accelerated implementation of the AES-GCM authenticated encryption protocol. The novelty of this work lies in the adaptation and optimization of a parallel tree-reduction strategy to overcome the main performance bottleneck in authenticated encryption on GPUs: the inherently sequential Galois/Counter Mode (GCM) authentication hash (GHASH). We present both the algorithmic adaptation and its efficient execution on GPU architectures. Building on optimized GPU AES kernels from recent work in cryptographic acceleration, this work presents the first integration of these techniques into a high-throughput, FITS-aware encryption framework specifically designed for large-scale astronomical data, combining cryptographic authentication, dual-key access control, and direct compatibility with the standard astronomical Python ecosystem. Our implementation transforms the sequential GHASH computation into a highly parallelizable, logarithmic-time process, achieving authenticated encryption throughput suitable for petabyte-scale image analysis. Our solution provides a robust mechanism for data providers to enforce access policies, ensuring both confidentiality and integrity without hindering research workflows, thereby facilitating a secure and managed transition of data to public, FAIR archives.",
+  "categories": [
+    "astro-ph.IM",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "astro-ph.IM",
+  "published": "2026-02-26T14:54:24Z",
+  "updated": "2026-06-15T09:42:17Z",
+  "doi": "10.1016/j.ascom.2026.101153",
+  "journal_ref": "Astronomy and Computing 101153 (2026)",
+  "comments": "Submitted to Astronomy and Computing. 18 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2602.23067v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.23067v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.23067v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:20Z",
+  "is_verified": "not_verified_yet"
+}

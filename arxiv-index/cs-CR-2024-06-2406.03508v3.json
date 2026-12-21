@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2406.03508v3",
+  "arxiv_id_base": "2406.03508",
+  "version": 3,
+  "title": "Mutual Information Guided Backdoor Mitigation for Pre-trained Encoders",
+  "authors": [
+    "Tingxu Han",
+    "Weisong Sun",
+    "Ziqi Ding",
+    "Chunrong Fang",
+    "Hanwei Qian",
+    "Jiaxun Li",
+    "Zhenyu Chen",
+    "Xiangyu Zhang"
+  ],
+  "abstract": "Self-supervised learning (SSL) is increasingly attractive for pre-training encoders without requiring labeled data. Downstream tasks built on top of those pre-trained encoders can achieve nearly state-of-the-art performance. The pre-trained encoders by SSL, however, are vulnerable to backdoor attacks as demonstrated by existing studies. Numerous backdoor mitigation techniques are designed for downstream task models. However, their effectiveness is impaired and limited when adapted to pre-trained encoders, due to the lack of label information when pre-training. To address backdoor attacks against pre-trained encoders, in this paper, we innovatively propose a mutual information guided backdoor mitigation technique, named MIMIC. MIMIC treats the potentially backdoored encoder as the teacher net and employs knowledge distillation to distill a clean student encoder from the teacher net. Different from existing knowledge distillation approaches, MIMIC initializes the student with random weights, inheriting no backdoors from teacher nets. Then MIMIC leverages mutual information between each layer and extracted features to locate where benign knowledge lies in the teacher net, with which distillation is deployed to clone clean features from teacher to student. We craft the distillation loss with two aspects, including clone loss and attention loss, aiming to mitigate backdoors and maintain encoder performance at the same time. Our evaluation conducted on two backdoor attacks in SSL demonstrates that MIMIC can significantly reduce the attack success rate by only utilizing <5% of clean data, surpassing seven state-of-the-art backdoor mitigation techniques.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-06-05T07:27:15Z",
+  "updated": "2025-10-02T19:02:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2406.03508v3",
+  "pdf_url": "https://arxiv.org/pdf/2406.03508v3.pdf",
+  "html_url": "https://arxiv.org/abs/2406.03508v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:36:45Z",
+  "is_verified": "not_verified_yet"
+}

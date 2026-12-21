@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.16824v1",
+  "arxiv_id_base": "2604.16824",
+  "version": 1,
+  "title": "SafeDream: Safety World Model for Proactive Early Jailbreak Detection",
+  "authors": [
+    "Bo Yan",
+    "Weikai Lin",
+    "Yada Zhu",
+    "Song Wang"
+  ],
+  "abstract": "Multi-turn jailbreak attacks progressively erode LLM safety alignment across seemingly innocuous conversation turns, achieving success rates exceeding 90% against state-of-the-art models. Existing alignment-based and guardrail methods suffer from three key limitations: they require costly weight modification, evaluate each turn independently without modeling cumulative safety erosion, and detect attacks only after harmful content has been generated. To address these limitations, we first formulate the proactive early jailbreak detection problem with a new metric, detection lead, that measures how early an attack can be detected before the LLM complies. We then propose SAFEDREAM, a lightweight world-model-based framework that operates as an external module without modifying the LLM's weights. SAFEDREAM introduces three components: (1) a safety state world model that encodes LLM hidden states into a compact safety representation and predicts how it evolves across turns, (2) CUSUM detection that accumulates weak per-turn risk signals into reliable evidence, and (3) contrastive imagination that simultaneously rolls out attack and benign futures in latent space to issue early alarms before jailbreaks occur. On three multi-turn jailbreak benchmarks (XGuard-Train, SafeDialBench, SafeMTData) against 8 baselines, SAFEDREAM achieves the best detection timeliness across all benchmarks (1.06-1.20 turns before compliance) while maintaining competitive false positive rates and outperforming baselines in detection quality.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-18T04:31:33Z",
+  "updated": "2026-04-18T04:31:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.16824v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.16824v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.16824v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:28Z",
+  "is_verified": "not_verified_yet"
+}

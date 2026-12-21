@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.30040v2",
+  "arxiv_id_base": "2605.30040",
+  "version": 2,
+  "title": "Token Inflation: How Dishonest Providers Can Overcharge for Large Language Model Usage",
+  "authors": [
+    "Shahinul Hoque",
+    "Jinghuai Zhang",
+    "Jinyuan Sun",
+    "Fnu Suya"
+  ],
+  "abstract": "Per-token billing is now the standard pricing model for commercial large language models (LLMs), so the honesty of reported token counts directly affects what users pay. We show that this kind of billing is hard to audit by design: providers hide the model, the tokenizer, and the execution to protect their IP, mitigate jailbreaks, and preserve user privacy, which means an auditor can only inspect proofs the provider supplies. The audit therefore reduces to a consistency check on the provider's own reports. We call this a trust paradox: every audit must trust some artifact, but current frameworks trust exactly the ones a provider has the strongest reason to manipulate. We study three recent token auditing frameworks and show that a provider with ordinary commercial capabilities can systematically inflate billed token counts. In the most permissive setting, hidden reasoning usage can be inflated by 1,469% on average without detection. At current frontier reasoning prices, that turns a \\$100 honest bill into roughly a \\$1,569 bill on the same query. Even when the user can see the full reasoning string, tokenization ambiguity alone still allows 50.85% over-reporting below the detection threshold. These results suggest the problem is not in any specific auditor but in any audit whose evidence comes from the audited party. Restoring honest billing will require verification that ties reported token counts to evidence the provider does not control, such as trusted execution attestation, cryptographic proofs of inference, or third-party re-execution.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-28T14:57:06Z",
+  "updated": "2026-11-07T15:18:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.30040v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.30040v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.30040v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:48Z",
+  "is_verified": "not_verified_yet"
+}

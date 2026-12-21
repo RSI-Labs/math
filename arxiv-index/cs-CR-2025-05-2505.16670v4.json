@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.16670v4",
+  "arxiv_id_base": "2505.16670",
+  "version": 4,
+  "title": "BitHydra: Towards Bit-flip Inference Cost Attack against Large Language Models",
+  "authors": [
+    "Xiaobei Yan",
+    "Yiming Li",
+    "Hao Wang",
+    "Han Qiu",
+    "Tianwei Zhang"
+  ],
+  "abstract": "Large language models (LLMs) are widely deployed, but their substantial compute demands make them vulnerable to inference cost attacks that aim to deliberately maximize the output length. In this work, we investigate a distinct attack surface: maximizing inference cost by tampering with the model parameters instead of inputs. This approach leverages the established capability of Bit-Flip Attacks (BFAs) to persistently alter model behavior via minute weight perturbations, effectively decoupling the attack from specific input queries. To realize this, we propose BitHydra, a framework that addresses the unique optimization challenge of identifying the exact weight bits that maximize generation cost. We formulate the attack as a constrained Binary Integer Programming (BIP) problem designed to systematically suppress the end-of-sequence (i.e., <eos>) probability. To overcome the intractability of the discrete search space, we relax the problem into a continuous optimization task and solve it via the Alternating Direction Method of Multipliers (ADMM). We evaluate BitHydra across 10 LLMs (1.5B-16B). Our results demonstrate that the proposed optimization method efficiently achieves endless generation with as few as 1-4 bit flips on all testing models, verifying the effectiveness of the ADMM-based formulation against both standard models and potential defenses.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-05-22T13:36:00Z",
+  "updated": "2026-02-21T14:17:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2505.16670v4",
+  "pdf_url": "https://arxiv.org/pdf/2505.16670v4.pdf",
+  "html_url": "https://arxiv.org/abs/2505.16670v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:04:48Z",
+  "is_verified": "not_verified_yet"
+}

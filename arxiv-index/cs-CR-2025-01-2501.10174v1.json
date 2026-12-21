@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2501.10174v1",
+  "arxiv_id_base": "2501.10174",
+  "version": 1,
+  "title": "Michscan: Black-Box Neural Network Integrity Checking at Runtime Through Power Analysis",
+  "authors": [
+    "Robi Paul",
+    "Michael Zuzak"
+  ],
+  "abstract": "As neural networks are increasingly used for critical decision-making tasks, the threat of integrity attacks, where an adversary maliciously alters a model, has become a significant security and safety concern. These concerns are compounded by the use of licensed models, where end-users purchase third-party models with only black-box access to protect model intellectual property (IP). In such scenarios, conventional approaches to verify model integrity require knowledge of model parameters or cooperative model owners. To address this challenge, we propose Michscan, a methodology leveraging power analysis to verify the integrity of black-box TinyML neural networks designed for resource-constrained devices. Michscan is based on the observation that modifications to model parameters impact the instantaneous power consumption of the device. We leverage this observation to develop a runtime model integrity-checking methodology that employs correlational power analysis using a golden template or signature to mathematically quantify the likelihood of model integrity violations at runtime through the Mann-Whitney U-Test. Michscan operates in a black-box environment and does not require a cooperative or trustworthy model owner. We evaluated Michscan using an STM32F303RC microcontroller with an ARM Cortex-M4 running four TinyML models in the presence of three model integrity violations. Michscan successfully detected all integrity violations at runtime using power data from five inferences. All detected violations had a negligible probability P < 10^(-5) of being produced from an unmodified model (i.e., false positive).",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-17T13:17:02Z",
+  "updated": "2025-01-17T13:17:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 7 figures. To appear in IEEE International Symposium on Hardware Oriented Security and Trust (HOST) 2025. This material is based upon work supported by the National Science Foundation under Grant No. 2245573",
+  "abs_url": "https://arxiv.org/abs/2501.10174v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.10174v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.10174v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:53:54Z",
+  "is_verified": "not_verified_yet"
+}

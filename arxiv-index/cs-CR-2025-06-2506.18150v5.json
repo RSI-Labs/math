@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.18150v5",
+  "arxiv_id_base": "2506.18150",
+  "version": 5,
+  "title": "HE-LRM: Encrypted Deep Learning Recommendation Models using Fully Homomorphic Encryption",
+  "authors": [
+    "Akshath Mahajan",
+    "Karthik Garimella",
+    "Austin Ebel",
+    "Gabrielle De Micheli",
+    "Brandon Reagen"
+  ],
+  "abstract": "FHE inference systems primarily target models with dense inputs, while Deep Learning Recommendation Models (DLRMs) contain sparse categorical features that require lookups into embedding tables. Encrypted lookups are challenging because indexing is not natively supported and must be expressed using SIMD arithmetic. A direct one-hot formulation does not scale. Prior work addresses parts of this problem through embedding compression or compact encrypted queries. However, it does not address complete DLRM inference, leaving open how private lookup interacts with downstream computation and memory constraints. We present HE-LRM, the first end-to-end FHE system for private DLRM inference. We use deterministic compositional embedding compression with client-side digit decomposition, avoiding expensive homomorphic selector construction while consuming only one multiplicative level. We further develop a block-diagonal packing strategy that performs lookups across multiple embedding tables using optimized BSGS linear transformations and produces encrypted embeddings directly compatible with downstream inference. We extend Orion with a high-performance GPU backend and achieve 9 ms for single-inference embedding lookup. We also show that GPU memory capacity limits batching and therefore the latency-bound throughput in such systems. On Criteo, HE-LRM achieves complete encrypted inference with server-side latencies of 154-247 ms on a single GPU. We open-source HE-LRM at https://github.com/baahl-nyu/orion",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-22T19:40:04Z",
+  "updated": "2026-11-17T01:51:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 12 figures, 2 tables. Akshath Mahajan and Karthik Garimella contributed equally",
+  "abs_url": "https://arxiv.org/abs/2506.18150v5",
+  "pdf_url": "https://arxiv.org/pdf/2506.18150v5.pdf",
+  "html_url": "https://arxiv.org/abs/2506.18150v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:08:08Z",
+  "is_verified": "not_verified_yet"
+}

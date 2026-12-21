@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2503.05850v1",
+  "arxiv_id_base": "2503.05850",
+  "version": 1,
+  "title": "Encrypted Vector Similarity Computations Using Partially Homomorphic Encryption: Applications and Performance Analysis",
+  "authors": [
+    "Sefik Serengil",
+    "Alper Ozpinar"
+  ],
+  "abstract": "This paper explores the use of partially homomorphic encryption (PHE) for encrypted vector similarity search, with a focus on facial recognition and broader applications like reverse image search, recommendation engines, and large language models (LLMs). While fully homomorphic encryption (FHE) exists, we demonstrate that encrypted cosine similarity can be computed using PHE, offering a more practical alternative. Since PHE does not directly support cosine similarity, we propose a method that normalizes vectors in advance, enabling dot product calculations as a proxy. We also apply min-max normalization to handle negative dimension values. Experiments on the Labeled Faces in the Wild (LFW) dataset use DeepFace's FaceNet128d, FaceNet512d, and VGG-Face (4096d) models in a two-tower setup. Pre-encrypted embeddings are stored in one tower, while an edge device captures images, computes embeddings, and performs encrypted-plaintext dot products via additively homomorphic encryption. We implement this with LightPHE, evaluating Paillier, Damgard-Jurik, and Okamoto-Uchiyama schemes, excluding others due to performance or decryption complexity. Tests at 80-bit and 112-bit security (NIST-secure until 2030) compare PHE against FHE (via TenSEAL), analyzing encryption, decryption, operation time, cosine similarity loss, key/ciphertext sizes. Results show PHE is less computationally intensive, faster, and produces smaller ciphertexts/keys, making it well-suited for memory-constrained environments and real-world privacy-preserving encrypted similarity search.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-03-07T09:52:16Z",
+  "updated": "2025-03-07T09:52:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.05850v1",
+  "pdf_url": "https://arxiv.org/pdf/2503.05850v1.pdf",
+  "html_url": "https://arxiv.org/abs/2503.05850v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:58:31Z",
+  "is_verified": "not_verified_yet"
+}

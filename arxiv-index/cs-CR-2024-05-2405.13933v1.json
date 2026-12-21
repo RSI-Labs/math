@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.13933v1",
+  "arxiv_id_base": "2405.13933",
+  "version": 1,
+  "title": "Resurrection Attack: Defeating Xilinx MPU's Memory Protection",
+  "authors": [
+    "Bharadwaj Madabhushi",
+    "Chandra Sekhar Mummidi",
+    "Sandip Kundu",
+    "Daniel Holcomb"
+  ],
+  "abstract": "Memory protection units (MPUs) are hardware-assisted security features that are commonly used in embedded processors such as the ARM 940T, Infineon TC1775, and Xilinx Zynq. MPUs partition the memory statically, and set individual protection attributes for each partition. MPUs typically define two protection domains: user mode and supervisor mode. Normally, this is sufficient for protecting the kernel and applications. However, we have discovered a way to access a process memory due to a vulnerability in Xilinx MPU (XMPU) implementation that we call Resurrection Attack. We find that XMPU security policy protects user memory from unauthorized access when the user is active. However, when a user's session is terminated, the contents of the memory region of the terminated process are not cleared. An attacker can exploit this vulnerability by gaining access to the memory region after it has been reassigned. The attacker can read the data from the previous user's memory region, thereby compromising the confidentiality. To prevent the Resurrection Attack, the memory region of a terminated process must be cleared. However, this is not the case in the XMPU implementation, which allows our attack to succeed. The Resurrection Attack is a serious security flaw that could be exploited to steal sensitive data or gain unauthorized access to a system. It is important for users of Xilinx FPGAs to be aware of this vulnerability until this flaw is addressed.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-22T19:05:21Z",
+  "updated": "2024-05-22T19:05:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2405.13933v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.13933v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.13933v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:29Z",
+  "is_verified": "not_verified_yet"
+}

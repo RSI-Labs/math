@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.00422v2",
+  "arxiv_id_base": "2607.00422",
+  "version": 2,
+  "title": "KidnapRAG: A Black-Box Attack for Hijacking Reasoning in Agentic Retrieval-Augmented Generation Systems",
+  "authors": [
+    "Chanwoo Choi",
+    "Euntae Kim",
+    "Kyuho Lee",
+    "Youngsam Chun",
+    "Jinhee Jeong",
+    "Eunmi Kim",
+    "Myunggyo Oh",
+    "Junseo Jang",
+    "Buru Chang"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) systems are vulnerable to poisoning attacks that inject malicious documents into the retrieval process to manipulate model outputs. Recent Agentic RAG systems are more robust to such attacks because they iteratively perform retrieval and reasoning, allowing them to ignore weakly relevant poisoned documents and preserve the reasoning chain induced by the user query. However, existing attacks on Agentic RAG systems often assume white-box access to system prompts, reasoning traces, retrievers, or model parameters, limiting their applicability in realistic settings. In this paper, we study black-box poisoning attacks against Agentic RAG systems, where the attacker can only publish externally retrievable poisoned documents. We propose KidnapRAG, a sequential poisoning attack that hijacks the agent's multi-step reasoning chain using three role-specific documents: Bait, Chain-Link, and Mal-Ins, which attract initial retrieval, induce query reformulation, and provide attacker-controlled evidence, respectively. Experiments across multiple Agentic RAG frameworks, LLM backbones, and benchmarks show that KidnapRAG consistently outperforms existing poisoning baselines under black-box conditions. Further analyses show that KidnapRAG progressively weakens the original retrieval intent, redirects retrieval behavior, and increases reliance on attacker-controlled evidence. Our code is publicly available at https://github.com/chanwoochoi316/KidnapRAG.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-01T04:32:17Z",
+  "updated": "2026-08-28T04:35:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to the Main Conference of EMNLP 2026",
+  "abs_url": "https://arxiv.org/abs/2607.00422v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.00422v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.00422v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:38Z",
+  "is_verified": "not_verified_yet"
+}

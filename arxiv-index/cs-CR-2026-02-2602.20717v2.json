@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.20717v2",
+  "arxiv_id_base": "2602.20717",
+  "version": 2,
+  "title": "PackMonitor: Enabling Zero Package Hallucinations Through Decoding-Time Monitoring",
+  "authors": [
+    "Xiting Liu",
+    "Yuetong Liu",
+    "Yitong Zhang",
+    "Jia Li",
+    "Shi-Min Hu"
+  ],
+  "abstract": "As Large Language Models (LLMs) are increasingly integrated into software development workflows, their trustworthiness has become a critical concern. However, in dependency recommendation scenarios, the reliability of LLMs is undermined by widespread package hallucinations, where models often recommend hallucinated packages. Recent studies have proposed a range of approaches to mitigate this issue. Nevertheless, existing approaches typically merely reduce hallucination rates rather than eliminate them, leaving persistent software security risks. In this work, we argue that package hallucinations are theoretically preventable based on the key insight that package validity is decidable through finite and enumerable authoritative package lists. Building on this, we propose PackMonitor, the first approach capable of fundamentally eliminating package hallucinations by continuously monitoring the model's decoding process and intervening when necessary. To implement this in practice, PackMonitor addresses three key challenges: (1) determining when to trigger intervention via a Context-Aware Parser that continuously monitors model outputs and selectively activates intervening only during installation command generation; (2) resolving how to intervene by employing a Package-Name Intervenor that strictly limits the decoding space to an authoritative package list; and (3) ensuring monitoring efficiency through a DFA-Caching Mechanism that enables scalability to millions of packages with negligible overhead. Extensive experiments on five widely used LLMs demonstrate that PackMonitor is a training-free, plug-and-play solution that consistently reduces package hallucination rates to zero while maintaining low-latency inference and preserving original model capabilities.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-02-24T09:26:11Z",
+  "updated": "2026-10-08T05:36:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.20717v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.20717v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.20717v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:20Z",
+  "is_verified": "not_verified_yet"
+}

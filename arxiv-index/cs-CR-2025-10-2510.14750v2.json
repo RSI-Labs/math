@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.14750v2",
+  "arxiv_id_base": "2510.14750",
+  "version": 2,
+  "title": "ColumnDisturb: Understanding Column-based Read Disturbance in Real DRAM Chips and Implications for Future Systems",
+  "authors": [
+    "İsmail Emir Yüksel",
+    "Ataberk Olgun",
+    "F. Nisa Bostancı",
+    "Haocong Luo",
+    "A. Giray Yağlıkçı",
+    "Onur Mutlu"
+  ],
+  "abstract": "We experimentally demonstrate a new widespread read disturbance phenomenon, ColumnDisturb, in real commodity DRAM chips. By repeatedly opening or keeping a DRAM row (aggressor row) open, we show that it is possible to disturb DRAM cells through a DRAM column (i.e., bitline) and induce bitflips in DRAM cells sharing the same columns as the aggressor row (across multiple DRAM subarrays). With ColumnDisturb, the activation of a single row concurrently disturbs cells across as many as three subarrays (e.g., 3072 rows) as opposed to RowHammer/RowPress, which affect only a few neighboring rows of the aggressor row in a single subarray. We rigorously characterize ColumnDisturb and its characteristics under various operational conditions using 216 DDR4 and 4 HBM2 chips from three major manufacturers. Among our 27 key experimental observations, we highlight two major results and their implications. First, ColumnDisturb affects chips from all three major manufacturers and worsens as DRAM technology scales down to smaller node sizes (e.g., the minimum time to induce the first ColumnDisturb bitflip reduces by up to 5.06x). We observe that, in existing DRAM chips, ColumnDisturb induces bitflips within a standard DDR4 refresh window (e.g., in 63.6 ms) in multiple cells. We predict that, as DRAM technology node size reduces, ColumnDisturb would worsen in future DRAM chips, likely causing many more bitflips in the standard refresh window. Second, ColumnDisturb induces bitflips in many (up to 198x) more rows than retention failures. Therefore, ColumnDisturb has strong implications for retention-aware refresh mechanisms that leverage the heterogeneity in cell retention times: our detailed analyses show that ColumnDisturb greatly reduces the benefits of such mechanisms.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2025-10-16T14:52:41Z",
+  "updated": "2025-10-17T09:37:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of our publication at the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO-58), 2025",
+  "abs_url": "https://arxiv.org/abs/2510.14750v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.14750v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.14750v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:19:29Z",
+  "is_verified": "not_verified_yet"
+}

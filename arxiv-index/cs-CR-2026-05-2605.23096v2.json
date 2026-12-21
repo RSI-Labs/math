@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.23096v2",
+  "arxiv_id_base": "2605.23096",
+  "version": 2,
+  "title": "Encrypted Neural Networks without Overflows",
+  "authors": [
+    "Philipp Kern",
+    "Lorenzo Rovida",
+    "Samuel Teuber",
+    "Edoardo Manino",
+    "Carsten Sinz",
+    "Alberto Leporati"
+  ],
+  "abstract": "The popular Cheon-Kim-Kim-Song (CKKS) scheme enables efficient private inference in neural networks by evaluating them on encrypted data. Since CKKS only supports addition, multiplication, and array rotation operations, turning neural networks into CKKS circuits requires approximating all activation functions (e.g. ReLU) with polynomials over fixed input ranges. Traditionally, these ranges are estimated via heuristic sampling techniques. In this paper, we empirically demonstrate that sampled ranges leave the CKKS network exposed to overflow events, i.e. legitimate inputs that exceed the ranges of the circuit and cause corrupted outputs, and propose an improved design technique that completely avoids them. First, we propose a practical algorithm to induce overflow events in a CKKS circuit, i.e. we automatically craft legitimate inputs that exceed the design ranges within the circuit and cause corrupted outputs. As an example, our algorithm can quickly corrupt around 47% of benign inputs in a CIFAR10 neural network. Second, we propose an end-to-end formal verification approach that constructs executable CKKS circuits. These circuits are guaranteed to be overflow-free and come with certified error bounds on the output difference w.r.t. the original neural network. Our experiments demonstrate that our approach supports a larger set of neural network architectures than prior certified techniques, while also delivering executable CKKS artifacts.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-21T23:08:23Z",
+  "updated": "2026-08-25T09:54:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint",
+  "abs_url": "https://arxiv.org/abs/2605.23096v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.23096v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.23096v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:41Z",
+  "is_verified": "not_verified_yet"
+}

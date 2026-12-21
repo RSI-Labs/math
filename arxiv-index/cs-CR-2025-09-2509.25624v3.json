@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.25624v3",
+  "arxiv_id_base": "2509.25624",
+  "version": 3,
+  "title": "STAC: When Innocent Tools Form Dangerous Chains for LLM Agents",
+  "authors": [
+    "Jing-Jing Li",
+    "Jianfeng He",
+    "Chao Shang",
+    "Devang Kulshreshtha",
+    "Xun Xian",
+    "Yi Zhang",
+    "Hang Su",
+    "Sandesh Swamy",
+    "Yanjun Qi"
+  ],
+  "abstract": "As LLMs advance into autonomous agents with tool-use capabilities, they introduce security challenges that extend beyond traditional content-based LLM safety concerns. This paper introduces Sequential Tool Attack Chaining (\\STAC), a novel multi-turn attack framework that exploits agent tool use. \\STAC chains together tool calls that each appear harmless in isolation but, when combined, collectively enable harmful operations that only become apparent at the final execution step. At the core of \\STAC is an automated, closed-loop pipeline that synthesizes executable multi-step tool chains, validates them through in-environment execution, and reverse-engineers stealthy multi-turn prompts that reliably induce agents to execute the verified malicious sequence. Using this framework, we generate and systematically evaluate 483 \\STAC cases, featuring 1,352 sets of user-agent-environment interactions and spanning diverse domains, tasks, agent types, and 10 failure modes. Our evaluations show that state-of-the-art LLM agents are highly vulnerable to \\STAC, with an average final attack success rate (ASR) of 91.2\\% -- exceeding 90\\% for all but one of the eight agents evaluated. We further perform defense analysis and find that existing prompt-based defenses provide limited protection. To address this gap, we propose a new reasoning-driven defense prompt that achieves the strongest initial-turn protection, cutting ASR by up to 28.8\\%; however, this advantage erodes sharply under adaptive attacks, and an experience-based defense (ToolShield) proves more durable over sustained multi-turn interactions. These results highlight a crucial gap: defending tool-enabled agents requires reasoning over entire action sequences and their cumulative effects, rather than evaluating isolated prompts or responses.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-30T00:31:44Z",
+  "updated": "2026-07-19T03:06:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Long version with 15 pages in main draft and a total of 39 pages including references and appendix. Data and code \\url{https://github.com/amazon-science/MultiTurnAgentAttack}",
+  "abs_url": "https://arxiv.org/abs/2509.25624v3",
+  "pdf_url": "https://arxiv.org/pdf/2509.25624v3.pdf",
+  "html_url": "https://arxiv.org/abs/2509.25624v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:17:52Z",
+  "is_verified": "not_verified_yet"
+}

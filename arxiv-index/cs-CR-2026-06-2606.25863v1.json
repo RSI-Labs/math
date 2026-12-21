@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.25863v1",
+  "arxiv_id_base": "2606.25863",
+  "version": 1,
+  "title": "Automated Detection of Configuration-Specific Security Vulnerabilities via Patch Analysis",
+  "authors": [
+    "Felipe de Sant'Anna Paixão",
+    "Joanna C. S. Santos",
+    "Paulo Anselmo da Mota Silveira Neto",
+    "Daniel Sadoc Menasche",
+    "Gustavo Bittencourt Figueiredo",
+    "Eduardo Santana de Almeida"
+  ],
+  "abstract": "We study how security patches in highly configurable C/C++ systems map onto the space of compile-time variants. We formalize the Vulnerability Impact Condition (VIC) - a Boolean predicate over configuration options that denotes all variants that contained the original flaw - and introduce PatchLens, a purely static technique that recovers VICs by aligning AST-level patch hunks with source-level presence conditions and resolving file inclusion via lightweight build system analysis. Evaluating PatchLens on 1,192 Linux kernel, 289 FFmpeg, and 100 PHP patches, we compute precise, human-readable VICs without the need to compile any system variant. The resulting predicates are compact (avg. 1.84 variables for Linux, 3.23 for FFmpeg, 1.04 for PHP) and show that only a small fraction of vulnerabilities are system-wide, which carry higher CVSS scores; meanwhile, CVE texts almost never encode the required options ($\\approx$ 1% average recall), motivating automated enrichment of CVE descriptions with VICs. PatchLens and the accompanying dataset enable immediate applications in CI (variant-aware triage and test selection), targeted sampling and fuzzing, and feature risk scoring, offering a scalable, explainable path to vulnerability assessment in highly configurable software.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2026-06-24T14:10:29Z",
+  "updated": "2026-06-24T14:10:29Z",
+  "doi": "10.1145/3808126",
+  "journal_ref": null,
+  "comments": "Accepted at FSE 2026",
+  "abs_url": "https://arxiv.org/abs/2606.25863v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.25863v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.25863v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:33Z",
+  "is_verified": "not_verified_yet"
+}

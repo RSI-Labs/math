@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.11029v1",
+  "arxiv_id_base": "2605.11029",
+  "version": 1,
+  "title": "FragBench: Cross-Session Attacks Hidden in Benign-Looking Fragments",
+  "authors": [
+    "Astha Mehta",
+    "Niruthiha Selvanayagam",
+    "Cedric Lam",
+    "Hengxu Li",
+    "Phuc-Nguyen Nguyen",
+    "Raymond Lee",
+    "Olivia McGoffin",
+    "My",
+    "Luong",
+    "Arthur Collé",
+    "Jamie Johnson",
+    "David Williams-King",
+    "Linh Le"
+  ],
+  "abstract": "An attacker can split a malicious goal into sub-prompts that each look benign on their own and only become harmful in combination. Existing LLM safety benchmarks evaluate prompts one at a time, or across turns of a single chat, and so do not look for a malicious signal spread across separate sessions with no shared context. We build FragBench, a benchmark drawn from 24 real-world cyber-incident campaigns, which keeps the full attack trail: the multi-fragment kill chain, the per-fragment safety-judge verdicts, sandboxed execution traces, and a matched set of benign cover sessions. FragBench splits this trail into two paired tasks: an adversarial rewriter that hardens fragments against a single-turn safety judge (FragBench Attack), and a graph-based user-level detector trained on the resulting interactions (FragBench Defense). The single-turn judge is near chance on the released corpus by construction, but four GNN variants and three classical-ML baselines all recover the cross-session feature, reaching aggregate event-level F1 = 0.88-0.96. Defending against fragmented LLM misuse therefore requires modeling the cross-session interaction graph, rather than isolated prompts. Our generator, rewriter, sandbox harness, and detector are released at https://github.com/LidaSafety/fragbench.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-10T21:06:48Z",
+  "updated": "2026-05-10T21:06:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "preprint of submission",
+  "abs_url": "https://arxiv.org/abs/2605.11029v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.11029v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.11029v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:15Z",
+  "is_verified": "not_verified_yet"
+}

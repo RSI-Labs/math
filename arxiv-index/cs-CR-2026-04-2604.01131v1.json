@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.01131v1",
+  "arxiv_id_base": "2604.01131",
+  "version": 1,
+  "title": "Obfuscating Code Vulnerabilities against Static Analysis in JavaScript Code",
+  "authors": [
+    "Francesco Pagano",
+    "Lorenzo Pisu",
+    "Leonardo Regano",
+    "Davide Maiorca",
+    "Alessio Merlo",
+    "Giorgio Giacinto"
+  ],
+  "abstract": "Code obfuscation is widely adopted in modern software development to protect intellectual property and hinder reverse engineering, but it also provides attackers with a powerful means to conceal malicious logic inside otherwise legitimate JavaScript code. In a software supply chain where a single compromised package can affect thousands of applications, this raises a critical question: how robust are the Static Application Security Testing (SAST) tools that CI/CD pipelines rely on as automated security gatekeepers? This paper answers that question by empirically quantifying the impact of JavaScript obfuscation on state-of-practice SAST. We define a realistic supply-chain threat model in which an adversary injects vulnerable code and iteratively obfuscates it until the pipeline reports a clean scan. To measure the resulting degradation, we introduce the Vulnerability Detection Loss (VDL) metric and conduct a two-phase study. First, we analyze 16 vulnerable-by-design Node.js web applications from the OWASP directory; second, we extend the analysis to 260 in-the-wild JavaScript/Node.js projects from GitHub. Across both datasets, we apply eight semantics-preserving obfuscation techniques and their combinations and evaluate two representative SAST tools, Njsscan and Bearer. Even a single obfuscation technique typically suppresses most baseline findings, including high-severity issues, while stacking techniques yield near-total evasion, with VDL often approaching 100%. Our results show that current JavaScript SAST is fundamentally not robust against commonplace obfuscations and that \"clean\" reports on obfuscated code may offer only a false sense of security. Finally, we discuss practical mitigation guidelines and directions for obfuscation-aware analysis.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-01T16:52:37Z",
+  "updated": "2026-04-01T16:52:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.01131v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.01131v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.01131v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:28Z",
+  "is_verified": "not_verified_yet"
+}

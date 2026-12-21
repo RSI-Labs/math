@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.05292v1",
+  "arxiv_id_base": "2505.05292",
+  "version": 1,
+  "title": "QUIC-Exfil: Exploiting QUIC's Server Preferred Address Feature to Perform Data Exfiltration Attacks",
+  "authors": [
+    "Thomas Grübl",
+    "Weijie Niu",
+    "Jan von der Assen",
+    "Burkhard Stiller"
+  ],
+  "abstract": "The QUIC protocol is now widely adopted by major tech companies and accounts for a significant fraction of today's Internet traffic. QUIC's multiplexing capabilities, encrypted headers, dynamic IP address changes, and encrypted parameter negotiations make the protocol not only more efficient, secure, and censorship-resistant, but also practically unmanageable by firewalls. This opens doors for attackers who may exploit certain traits of the QUIC protocol to perform targeted attacks, such as data exfiltration attacks. Whereas existing data exfiltration techniques, such as TLS and DNS-based exfiltration, can be detected on a firewall level, QUIC-based data exfiltration is more difficult to detect, since changes in IP addresses and ports are inherent to the protocol's normal behavior. To show the feasibility of a QUIC-based data exfiltration attack, we introduce a novel method leveraging the server preferred address feature of the QUIC protocol and, thus, allows an attacker to exfiltrate sensitive data from an infected machine to a malicious server, disguised as a server-side connection migration. The attack is implemented as a proof of concept tool in Rust. We evaluated the performance of five anomaly detection classifiers - Random Forest, Multi-Layer Perceptron, Support Vector Machine, Autoencoder, and Isolation Forest - trained on datasets collected from three network traffic scenarios. The classifiers were trained on over 700K benign and malicious QUIC packets and 786 connection migration events, but were unable to detect the data exfiltration attempts. Furthermore, post-analysis of the traffic captures did not reveal any identifiable fingerprint. As part of our evaluation, we also interviewed five leading firewall vendors and found that, as of today, no major firewall vendor implements functionality capable of distinguishing between benign and malicious QUIC connection migrations.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-05-08T14:31:28Z",
+  "updated": "2025-05-08T14:31:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the 20th ACM ASIA Conference on Computer and Communications Security (ACM ASIACCS 2025)",
+  "abs_url": "https://arxiv.org/abs/2505.05292v1",
+  "pdf_url": "https://arxiv.org/pdf/2505.05292v1.pdf",
+  "html_url": "https://arxiv.org/abs/2505.05292v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:03:32Z",
+  "is_verified": "not_verified_yet"
+}

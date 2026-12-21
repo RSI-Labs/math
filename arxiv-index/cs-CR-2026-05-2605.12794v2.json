@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.12794v2",
+  "arxiv_id_base": "2605.12794",
+  "version": 2,
+  "title": "Dynamic Transaction Scheduling and Pricing in the Ethereum Mempool",
+  "authors": [
+    "Fatemeh Fardno",
+    "S. Rasoul Etesami"
+  ],
+  "abstract": "The Ethereum blockchain utilizes the EIP-1559 algorithm to manage transaction inclusion and block assembly. However, EIP-1559 and much of the existing literature study this problem from a static perspective, focusing on price evolution without modelling transaction dynamics within the mempool. Motivated by this limitation, we study a dynamic transaction scheduling problem in which transactions with heterogeneous sizes and per-unit values arrive over time and remain in the mempool until scheduled. To capture the stochastic mempool evolution, we formulate the problem as a Markov Decision Process (MDP) whose state represents the mempool configuration and whose actions correspond to block prices. We first provide a primal-dual interpretation of the static EIP-1559 mechanism, showing that block prices arise naturally as dual variables of a social-welfare maximization problem. Building on this perspective, we extend the framework to the dynamic setting and formulate an objective that maximizes long-run discounted reward while incorporating holding costs and overshoot penalties. We then employ a Natural Policy Gradient (NPG) algorithm to compute the optimal policy. Our results show that dynamic pricing stabilizes the mempool while maximizing long-run discounted reward. In particular, as the overshoot penalty increases, the average scheduled transaction volume converges to the target block capacity, and the resulting NPG updates closely resemble the EIP-1559 price update rule. Finally, we study two special cases of the MDP formulation: homogeneous transactions and uniform arrivals. In the homogeneous setting, where the protocol directly controls scheduled volume, we show that the optimal policy has a threshold structure. We then propose a bang-bang pricing mechanism for uniform arrivals and derive a lower bound on the block capacity needed to ensure system stability.",
+  "categories": [
+    "cs.GT",
+    "cs.CR",
+    "cs.DC",
+    "cs.NI",
+    "eess.SY"
+  ],
+  "primary_category": "cs.GT",
+  "published": "2026-05-12T22:20:29Z",
+  "updated": "2026-09-28T00:20:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.12794v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.12794v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.12794v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

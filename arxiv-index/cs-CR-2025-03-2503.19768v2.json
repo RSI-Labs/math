@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2503.19768v2",
+  "arxiv_id_base": "2503.19768",
+  "version": 2,
+  "title": "A Managed Tokens Service for Securely Keeping and Distributing Grid Tokens",
+  "authors": [
+    "Shreyas Bhat",
+    "Dave Dykstra"
+  ],
+  "abstract": "Fermilab is transitioning authentication and authorization for grid operations to using bearer tokens based on the WLCG Common JWT (JSON Web Token) Profile. One of the functionalities that Fermilab experimenters rely on is the ability to automate batch job submission, which in turn depends on the ability to securely refresh and distribute the necessary credentials to experiment job submit points. Thus, with the transition to using tokens for grid operations, we needed to create a service that would obtain, refresh, and distribute tokens for experimenters' use. This service would avoid the need for experimenters to be experts in obtaining their own tokens and would better protect the most sensitive long-lived credentials. Further, the service needed to be widely scalable, as Fermilab hosts many experiments, each of which would need their own credentials. To address these issues, we created and deployed a Managed Tokens service. The service is written in Go, taking advantage of that language's native concurrency primitives to easily be able to scale operations as we onboard experiments. The service uses as its first credentials a set of kerberos keytabs, stored on the same secure machine that the Managed Tokens service runs on. These kerberos credentials allow the service to use htgettoken via condor_vault_storer to store vault tokens in the HTCondor credential managers (credds) that run on the batch system scheduler machines (HTCondor schedds); as well as downloading a local, shorter-lived copy of the vault token. The kerberos credentials are then also used to distribute copies of the locally-stored vault tokens to experiment submit points.",
+  "categories": [
+    "cs.CR",
+    "physics.ins-det"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-03-25T15:37:45Z",
+  "updated": "2025-04-07T16:50:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "27th International Conference on Computing in High Energy and Nuclear Physics (CHEP 2024)",
+  "abs_url": "https://arxiv.org/abs/2503.19768v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.19768v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.19768v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:59:46Z",
+  "is_verified": "not_verified_yet"
+}

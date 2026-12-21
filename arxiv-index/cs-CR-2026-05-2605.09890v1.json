@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.09890v1",
+  "arxiv_id_base": "2605.09890",
+  "version": 1,
+  "title": "Deep Learning under Fractional-Order Differential Privacy",
+  "authors": [
+    "Mohammad Partohaghighi",
+    "Roummel Marcia"
+  ],
+  "abstract": "Differentially private stochastic gradient descent (DP-SGD) is a standard approach to privacy-preserving learning based on per-example clipping, subsampling, Gaussian perturbation, and privacy accounting. Classical DP-SGD releases a noisy version of the current clipped subsampled gradient sum. We propose Fractional-Order Differentially Private Stochastic Gradient Descent (\\textbf{FO-DP-SGD}), a mechanism-level extension that replaces this current-only query, before Gaussian noise is added, with a fractional recursive query combining the current clipped sum with a finite-window, power-law-weighted aggregation of previously released private sum-level outputs. This injects fractional memory into the release mechanism while preserving the standard \\emph{sum-then-noise-then-divide} structure. Under add/remove adjacency with Poisson subsampling, the current-step sensitivity analysis shows that the only newly data-dependent term is the scaled current clipped sum. Hence, conditioned on the private history, the effective \\(\\ell_2\\)-sensitivity is at most \\(βC\\), where \\(C\\) is the clipping threshold and \\(β\\in(0,1]\\) controls the current-step contribution. Thus, FO-DP-SGD admits standard per-step Rényi differential privacy accounting via a Poisson-subsampled Gaussian mechanism with effective noise-to-sensitivity ratio \\(σ/β\\), and composes to yield overall \\((\\varepsilon,δ)\\)-differential privacy guarantees. FO-DP-SGD provides a framework for studying long-memory effects in private optimization. The fractional order, memory window, and mixing coefficient govern the trade-off among current-step sensitivity, signal retention, and private-history influence. Experiments on SVHN, CIFAR-10, and CIFAR-100 show improved test accuracy and privacy--utility performance over DP-SGD and private baselines including DP-Adam, DP-IS, SA-DP-SGD, ADP-AdamW, DP-SAT, and DP-Adam-AC.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-11T02:29:13Z",
+  "updated": "2026-05-11T02:29:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.09890v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.09890v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.09890v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:15Z",
+  "is_verified": "not_verified_yet"
+}

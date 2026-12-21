@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.04040v1",
+  "arxiv_id_base": "2409.04040",
+  "version": 1,
+  "title": "A First Look At Efficient And Secure On-Device LLM Inference Against KV Leakage",
+  "authors": [
+    "Huan Yang",
+    "Deyu Zhang",
+    "Yudong Zhao",
+    "Yuanchun Li",
+    "Yunxin Liu"
+  ],
+  "abstract": "Running LLMs on end devices has garnered significant attention recently due to their advantages in privacy preservation. With the advent of lightweight LLM models and specially designed GPUs, on-device LLM inference has achieved the necessary accuracy and performance metrics. However, we have identified that LLM inference on GPUs can leak privacy-sensitive intermediate information, specifically the KV pairs. An attacker could exploit these KV pairs to reconstruct the entire user conversation, leading to significant vulnerabilities. Existing solutions, such as Fully Homomorphic Encryption (FHE) and Trusted Execution Environments (TEE), are either too computation-intensive or resource-limited. To address these issues, we designed KV-Shield, which operates in two phases. In the initialization phase, it permutes the weight matrices so that all KV pairs are correspondingly permuted. During the runtime phase, the attention vector is inversely permuted to ensure the correctness of the layer output. All permutation-related operations are executed within the TEE, ensuring that insecure GPUs cannot access the original KV pairs, thus preventing conversation reconstruction. Finally, we theoretically analyze the correctness of KV-Shield, along with its advantages and overhead.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-06T06:16:55Z",
+  "updated": "2024-09-06T06:16:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2409.04040v1",
+  "pdf_url": "https://arxiv.org/pdf/2409.04040v1.pdf",
+  "html_url": "https://arxiv.org/abs/2409.04040v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:43:36Z",
+  "is_verified": "not_verified_yet"
+}

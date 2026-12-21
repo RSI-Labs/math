@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2606.27803v2",
+  "arxiv_id_base": "2606.27803",
+  "version": 2,
+  "title": "Reliable Homomorphic Matching for Fuzzy Labeled PSI at Scale",
+  "authors": [
+    "Erkam Uzun"
+  ],
+  "abstract": "Fuzzy Labeled Private Set Intersection (FLPSI) lets a receiver learn the labels of enrolled records similar to its query, and nothing else. Constructions based on a set-threshold reduction reach practical performance: a query matches a record when the two agree on a threshold number of components, and the private matching is delegated to an inner set-threshold kernel. We study its homomorphic form, which combines leveled-BFV homomorphic encryption (HE), a garbled circuit, and secret sharing to decide the match under encryption and release the record's label. We identify a composition gap in this kernel: efficiency is bought with a per-trial false-accept probability, but one query runs a trial for every record, so the error compounds with the database size into the kernel's realization soundness error (RSE), the rate at which it accepts a query the plaintext matcher would reject. The RSE is a reliability property of the cryptographic matching layer, not the matcher's accuracy, and a sound kernel must contribute zero or negligible RSE of its own. We formalize this as a composable security property, give a closed-form bound on the receiver's advantage, and close the gap with CSTPSI, a kernel that runs independent token rounds and raises the per-trial bound to a matching power. We prove CSTPSI secure in the semi-honest model. The bound sets the round count: two token rounds suffice for million-scale databases and three for billion-scale at the $10^{-6}$ engineering threshold. Our evaluation confirms this: at a million records the baseline kernel's RSE reaches 100% while CSTPSI holds it at 0 in every measured configuration. For large labels at small to moderate scale CSTPSI is more than 20x faster than the baseline, with up to 93% less communication, converging to the baseline only at million-scale. Our implementation, with a one-command reproducibility harness, is publicly available.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-26T07:40:03Z",
+  "updated": "2026-07-03T00:41:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Full version. Code: https://github.com/euzun/cstpsi . Also available as IACR Cryptology ePrint Archive, Paper 2026/1322: https://eprint.iacr.org/2026/1322",
+  "abs_url": "https://arxiv.org/abs/2606.27803v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.27803v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.27803v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

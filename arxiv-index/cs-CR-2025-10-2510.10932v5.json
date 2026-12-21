@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.10932v5",
+  "arxiv_id_base": "2510.10932",
+  "version": 5,
+  "title": "DropVLA: An Action-Level Backdoor Attack on Vision-Language-Action Models",
+  "authors": [
+    "Zonghuan Xu",
+    "Jiayu Li",
+    "Yunhan Zhao",
+    "Xiang Zheng",
+    "Xingjun Ma",
+    "Yu-Gang Jiang"
+  ],
+  "abstract": "Vision-Language-Action (VLA) models map multimodal perception and language instructions to executable robot actions, making them particularly vulnerable to behavioral backdoor manipulation: a hidden trigger introduced during training can induce unintended physical actions while nominal task performance remains intact. Prior work on VLA backdoors primarily studies untargeted attacks or task-level hijacking, leaving fine-grained control over individual actions largely unexplored. In this work, we present DropVLA, an action-level backdoor attack that forces a reusable action primitive (e.g., open_gripper) to execute at attacker-chosen decision points under a realistic pipeline-black-box setting with limited data-poisoning access, using a window-consistent relabeling scheme for chunked fine-tuning. On OpenVLA-7B evaluated with LIBERO, vision-only poisoning achieves 98.67%-99.83% attack success rate (ASR) with only 0.31% poisoned episodes while preserving 98.50%-99.17% clean-task retention, and successfully triggers the targeted action within 25 control steps at 500 Hz (0.05 s). Text-only triggers are unstable at low poisoning budgets, and combining text with vision provides no consistent ASR improvement over vision-only attacks. The backdoor remains robust to moderate trigger variations and transfers across evaluation suites (96.27%, 99.09%), whereas text-only largely fails (0.72%). We further validate physical-world feasibility on a 7-DoF Franka arm with pi0-fast, demonstrating non-trivial attack efficacy under camera-relative motion that induces image-plane trigger drift. These results reveal that VLA models can be covertly steered at the granularity of safety-critical actions with minimal poisoning and without observable degradation of nominal performance.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.RO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-13T02:45:48Z",
+  "updated": "2026-09-10T21:00:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 6 tables, 3 figures. Accepted at IROS 2026",
+  "abs_url": "https://arxiv.org/abs/2510.10932v5",
+  "pdf_url": "https://arxiv.org/pdf/2510.10932v5.pdf",
+  "html_url": "https://arxiv.org/abs/2510.10932v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:19:06Z",
+  "is_verified": "not_verified_yet"
+}

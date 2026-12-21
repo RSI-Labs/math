@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2502.13075v1",
+  "arxiv_id_base": "2502.13075",
+  "version": 1,
+  "title": "Variable Read Disturbance: An Experimental Analysis of Temporal Variation in DRAM Read Disturbance",
+  "authors": [
+    "Ataberk Olgun",
+    "F. Nisa Bostanci",
+    "Ismail Emir Yuksel",
+    "Oguzhan Canpolat",
+    "Haocong Luo",
+    "Geraldo F. Oliveira",
+    "A. Giray Yaglikci",
+    "Minesh Patel",
+    "Onur Mutlu"
+  ],
+  "abstract": "Modern DRAM chips are subject to read disturbance errors. State-of-the-art read disturbance mitigations rely on accurate and exhaustive characterization of the read disturbance threshold (RDT) (e.g., the number of aggressor row activations needed to induce the first RowHammer or RowPress bitflip) of every DRAM row (of which there are millions or billions in a modern system) to prevent read disturbance bitflips securely and with low overhead. We experimentally demonstrate for the first time that the RDT of a DRAM row significantly and unpredictably changes over time. We call this new phenomenon variable read disturbance (VRD). Our experiments using 160 DDR4 chips and 4 HBM2 chips from three major manufacturers yield two key observations. First, it is very unlikely that relatively few RDT measurements can accurately identify the RDT of a DRAM row. The minimum RDT of a DRAM row appears after tens of thousands of measurements (e.g., up to 94,467), and the minimum RDT of a DRAM row is 3.5X smaller than the maximum RDT observed for that row. Second, the probability of accurately identifying a row's RDT with a relatively small number of measurements reduces with increasing chip density or smaller technology node size. Our empirical results have implications for the security guarantees of read disturbance mitigation techniques: if the RDT of a DRAM row is not identified accurately, these techniques can easily become insecure. We discuss and evaluate using a guardband for RDT and error-correcting codes for mitigating read disturbance bitflips in the presence of RDTs that change unpredictably over time. We conclude that a >10% guardband for the minimum observed RDT combined with SECDED or Chipkill-like SSC error-correcting codes could prevent read disturbance bitflips at the cost of large read disturbance mitigation performance overheads (e.g., 45% performance loss for an RDT guardband of 50%).",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2025-02-18T17:22:42Z",
+  "updated": "2025-02-18T17:22:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of our publication at the 31st IEEE International Symposium on High-Performance Computer Architecture (HPCA-31), 2025",
+  "abs_url": "https://arxiv.org/abs/2502.13075v1",
+  "pdf_url": "https://arxiv.org/pdf/2502.13075v1.pdf",
+  "html_url": "https://arxiv.org/abs/2502.13075v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:56:53Z",
+  "is_verified": "not_verified_yet"
+}

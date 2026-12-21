@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.01218v3",
+  "arxiv_id_base": "2403.01218",
+  "version": 3,
+  "title": "Inexact Unlearning Needs More Careful Evaluations to Avoid a False Sense of Privacy",
+  "authors": [
+    "Jamie Hayes",
+    "Ilia Shumailov",
+    "Eleni Triantafillou",
+    "Amr Khalifa",
+    "Nicolas Papernot"
+  ],
+  "abstract": "The high cost of model training makes it increasingly desirable to develop techniques for unlearning. These techniques seek to remove the influence of a training example without having to retrain the model from scratch. Intuitively, once a model has unlearned, an adversary that interacts with the model should no longer be able to tell whether the unlearned example was included in the model's training set or not. In the privacy literature, this is known as membership inference. In this work, we discuss adaptations of Membership Inference Attacks (MIAs) to the setting of unlearning (leading to their \"U-MIA\" counterparts). We propose a categorization of existing U-MIAs into \"population U-MIAs\", where the same attacker is instantiated for all examples, and \"per-example U-MIAs\", where a dedicated attacker is instantiated for each example. We show that the latter category, wherein the attacker tailors its membership prediction to each example under attack, is significantly stronger. Indeed, our results show that the commonly used U-MIAs in the unlearning literature overestimate the privacy protection afforded by existing unlearning techniques on both vision and language models. Our investigation reveals a large variance in the vulnerability of different examples to per-example U-MIAs. In fact, several unlearning algorithms lead to a reduced vulnerability for some, but not all, examples that we wish to unlearn, at the expense of increasing it for other examples. Notably, we find that the privacy protection for the remaining training examples may worsen as a consequence of unlearning. We also discuss the fundamental difficulty of equally protecting all examples using existing unlearning schemes, due to the different rates at which examples are unlearned. We demonstrate that naive attempts at tailoring unlearning stopping criteria to different examples fail to alleviate these issues.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-03-02T14:22:40Z",
+  "updated": "2024-05-21T17:08:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2403.01218v3",
+  "pdf_url": "https://arxiv.org/pdf/2403.01218v3.pdf",
+  "html_url": "https://arxiv.org/abs/2403.01218v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:29:32Z",
+  "is_verified": "not_verified_yet"
+}

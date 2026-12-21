@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.05285v4",
+  "arxiv_id_base": "2407.05285",
+  "version": 4,
+  "title": "Mjolnir: Breaking the Shield of Perturbation-Protected Gradients via Adaptive Diffusion",
+  "authors": [
+    "Xuan Liu",
+    "Siqi Cai",
+    "Qihua Zhou",
+    "Song Guo",
+    "Ruibin Li",
+    "Kaiwei Lin"
+  ],
+  "abstract": "Perturbation-based mechanisms, such as differential privacy, mitigate gradient leakage attacks by introducing noise into the gradients, thereby preventing attackers from reconstructing clients' private data from the leaked gradients. However, can gradient perturbation protection mechanisms truly defend against all gradient leakage attacks? In this paper, we present the first attempt to break the shield of gradient perturbation protection in Federated Learning for the extraction of private information. We focus on common noise distributions, specifically Gaussian and Laplace, and apply our approach to DNN and CNN models. We introduce Mjolnir, a perturbation-resilient gradient leakage attack that is capable of removing perturbations from gradients without requiring additional access to the original model structure or external data. Specifically, we leverage the inherent diffusion properties of gradient perturbation protection to develop a novel diffusion-based gradient denoising model for Mjolnir. By constructing a surrogate client model that captures the structure of perturbed gradients, we obtain crucial gradient data for training the diffusion model. We further utilize the insight that monitoring disturbance levels during the reverse diffusion process can enhance gradient denoising capabilities, allowing Mjolnir to generate gradients that closely approximate the original, unperturbed versions through adaptive sampling steps. Extensive experiments demonstrate that Mjolnir effectively recovers the protected gradients and exposes the Federated Learning process to the threat of gradient leakage, achieving superior performance in gradient denoising and private data recovery.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-07-07T07:06:49Z",
+  "updated": "2025-01-06T14:37:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by AAAI 2025",
+  "abs_url": "https://arxiv.org/abs/2407.05285v4",
+  "pdf_url": "https://arxiv.org/pdf/2407.05285v4.pdf",
+  "html_url": "https://arxiv.org/abs/2407.05285v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:39:19Z",
+  "is_verified": "not_verified_yet"
+}

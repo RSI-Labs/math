@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.15020v1",
+  "arxiv_id_base": "2502.15020",
+  "version": 1,
+  "title": "MACPruning: Dynamic Operation Pruning to Mitigate Side-Channel DNN Model Extraction",
+  "authors": [
+    "Ruyi Ding",
+    "Cheng Gongye",
+    "Davis Ranney",
+    "Aidong Adam Ding",
+    "Yunsi Fei"
+  ],
+  "abstract": "As deep learning gains popularity, edge IoT devices have seen proliferating deployment of pre-trained Deep Neural Network (DNN) models. These DNNs represent valuable intellectual property and face significant confidentiality threats from side-channel analysis (SCA), particularly non-invasive Differential Electromagnetic (EM) Analysis (DEMA), which retrieves individual model parameters from EM traces collected during model inference. Traditional SCA mitigation methods, such as masking and shuffling, can still be applied to DNN inference, but will incur significant performance degradation due to the large volume of operations and parameters. Based on the insight that DNN models have high redundancy and are robust to input variation, we introduce MACPruning, a novel lightweight defense against DEMA-based parameter extraction attacks, exploiting specific characteristics of DNN execution. The design principle of MACPruning is to randomly deactivate input pixels and prune the operations (typically multiply-accumulate-MAC) on those pixels. The technique removes certain leakages and overall redistributes weight-dependent EM leakages temporally, and thus effectively mitigates DEMA. To maintain DNN performance, we propose an importance-aware pixel map that preserves critical input pixels, keeping randomness in the defense while minimizing its impact on DNN performance due to operation pruning. We conduct a comprehensive security analysis of MACPruning on various datasets for DNNs on edge devices. Our evaluations demonstrate that MACPruning effectively reduces EM leakages with minimal impact on the model accuracy and negligible computational overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-02-20T20:14:53Z",
+  "updated": "2025-02-20T20:14:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper is accepted by HOST 2025",
+  "abs_url": "https://arxiv.org/abs/2502.15020v1",
+  "pdf_url": "https://arxiv.org/pdf/2502.15020v1.pdf",
+  "html_url": "https://arxiv.org/abs/2502.15020v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:56:53Z",
+  "is_verified": "not_verified_yet"
+}

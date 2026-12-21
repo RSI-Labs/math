@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.15769v2",
+  "arxiv_id_base": "2512.15769",
+  "version": 2,
+  "title": "Data-Chain Backdoor: Do You Trust Diffusion Models as Generative Data Supplier?",
+  "authors": [
+    "Junchi Lu",
+    "Xinke Li",
+    "Yuheng Liu",
+    "Qi Alfred Chen"
+  ],
+  "abstract": "The increasing use of generative models such as diffusion models for synthetic data augmentation has greatly reduced the cost of data collection and labeling in downstream perception tasks. However, this new data source paradigm may introduce important security concerns. Publicly available generative models are often reused without verification, raising a fundamental question of their safety and trustworthiness. This work investigates backdoor propagation in such emerging generative data supply chain, namely, Data-Chain Backdoor (DCB). Specifically, we find that open-source diffusion models can become hidden carriers of backdoors. Their strong distribution-fitting ability causes them to memorize and reproduce backdoor triggers in generation, which are subsequently inherited by downstream models, resulting in severe security risks. This threat is particularly concerning under clean-label attack scenarios, as it remains effective while having negligible impact on the utility of the synthetic data. We study two attacker choices to obtain a backdoor-carried generator, training from scratch and fine-tuning. While naive fine-tuning leads to weak inheritance of the backdoor, we find that novel designs in the loss objectives and trigger processing can substantially improve the generator's ability to preserve trigger patterns, making fine-tuning a low-cost attack path. We evaluate the effectiveness of DCB under the standard augmentation protocol and further assess data-scarce settings. Across multiple trigger types, we observe that the trigger pattern can be consistently retained in the synthetic data with attack efficacy comparable to the conventional backdoor attack.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-12T18:53:38Z",
+  "updated": "2026-02-09T03:06:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.15769v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.15769v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.15769v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:22Z",
+  "is_verified": "not_verified_yet"
+}

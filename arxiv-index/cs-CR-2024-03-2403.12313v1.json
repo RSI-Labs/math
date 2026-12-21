@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.12313v1",
+  "arxiv_id_base": "2403.12313",
+  "version": 1,
+  "title": "Improving LoRA in Privacy-preserving Federated Learning",
+  "authors": [
+    "Youbang Sun",
+    "Zitao Li",
+    "Yaliang Li",
+    "Bolin Ding"
+  ],
+  "abstract": "Low-rank adaptation (LoRA) is one of the most popular task-specific parameter-efficient fine-tuning (PEFT) methods on pre-trained language models for its good performance and computational efficiency. LoRA injects a product of two trainable rank decomposition matrices over the top of each frozen pre-trained model module. However, when applied in the setting of privacy-preserving federated learning (FL), LoRA may become unstable due to the following facts: 1) the effects of data heterogeneity and multi-step local updates are non-negligible, 2) additive noise enforced on updating gradients to guarantee differential privacy (DP) can be amplified and 3) the final performance is susceptible to hyper-parameters. A key factor leading to these phenomena is the discordance between jointly optimizing the two low-rank matrices by local clients and separately aggregating them by the central server. Thus, this paper proposes an efficient and effective version of LoRA, Federated Freeze A LoRA (FFA-LoRA), to alleviate these challenges and further halve the communication cost of federated fine-tuning LLMs. The core idea of FFA-LoRA is to fix the randomly initialized non-zero matrices and only fine-tune the zero-initialized matrices. Compared to LoRA, FFA-LoRA is motivated by practical and theoretical benefits in privacy-preserved FL. Our experiments demonstrate that FFA-LoRA provides more consistent performance with better computational efficiency over vanilla LoRA in various FL tasks.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-03-18T23:20:08Z",
+  "updated": "2024-03-18T23:20:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "published at ICLR 2024, full paper 17 pages",
+  "abs_url": "https://arxiv.org/abs/2403.12313v1",
+  "pdf_url": "https://arxiv.org/pdf/2403.12313v1.pdf",
+  "html_url": "https://arxiv.org/abs/2403.12313v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:30:50Z",
+  "is_verified": "not_verified_yet"
+}

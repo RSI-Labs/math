@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.29504v1",
+  "arxiv_id_base": "2606.29504",
+  "version": 1,
+  "title": "Empirical Evaluation of Multi-Modal Touch Detection in Over-the-Shoulder Video Surveillance",
+  "authors": [
+    "Mohammadreza Rashidi"
+  ],
+  "abstract": "Video Intelligence Surveillance (VIDINT) on over-the-shoulder footage is a proposed vector for monitoring human-computer interaction patterns without direct screen recording access. In this paper, we evaluate a Behavioral Intelligence (BEHINT) touch-detection framework designed to reconstruct keystroke events on mobile keypad interfaces from physical finger interactions. Our system integrates four parallel detection modalities: (1) anatomical hand landmarks via MediaPipe, (2) HSV skin color filtering, (3) temporal frame differencing for motion detection, and (4) shape-guided Canny edge analysis. We map relative touch coordinates to a reference screen layout to reconstruct typing sequences. Evaluation on a 120-frame first-person staged video of passcode entry reveals that while MediaPipe and Skin Detection fail to run autonomously due to partial hand occlusion and ambient noise, Motion-Only and Edge-Only configurations achieve F1-scores of 18.5% and 18.2%, respectively. The combined multi-modal configuration achieves an F1-score of 16.7% and a sequence similarity of 3.0% when mapped to the iOS passcode layout. We conduct ablation, resolution decay, noise sensitivity, and proximity threshold tuning to characterize the system's operational envelope. We then audit generalization on 5 real, publicly licensed third-person phone videos and find that the detector emits a median of 57 touch points per frame (peaking at 205), one to three orders of magnitude more than the rate of real taps, because the skin filter responds to the whole hand rather than to fingertip contact. The staged keystroke result does not survive contact with uncontrolled footage; the system does not achieve reliable keystroke reconstruction outside the calibrated staged setting.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-06-28T17:05:56Z",
+  "updated": "2026-06-28T17:05:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 5 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2606.29504v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.29504v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.29504v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

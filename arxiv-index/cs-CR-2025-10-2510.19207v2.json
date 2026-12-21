@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.19207v2",
+  "arxiv_id_base": "2510.19207",
+  "version": 2,
+  "title": "Defending Against Prompt Injection with DataFilter",
+  "authors": [
+    "Yizhu Wang",
+    "Sizhe Chen",
+    "Raghad Alkhudair",
+    "Basel Alomair",
+    "David Wagner"
+  ],
+  "abstract": "When large language model (LLM) agents are increasingly deployed to automate tasks and interact with untrusted external data, prompt injection emerges as a significant security threat. By injecting malicious instructions into the data that LLMs access, an attacker can arbitrarily override the original user task and redirect the agent toward unintended, potentially harmful actions. Existing defenses either require access to model weights (fine-tuning), incur substantial utility loss (detection-based), or demand non-trivial system redesign (system-level). Motivated by this, we propose DataFilter, a test-time model-agnostic defense that removes malicious instructions from the data before it reaches the backend LLM. DataFilter is trained with supervised fine-tuning on simulated injections and leverages both the user's instruction and the data to selectively strip adversarial content while preserving benign information. Across multiple benchmarks, DataFilter consistently reduces the prompt injection attack success rates to near zero while maintaining the LLMs' utility. DataFilter delivers strong security, high utility, and plug-and-play deployment, making it a strong practical defense to secure black-box commercial LLMs against prompt injection. Our DataFilter model is released at https://huggingface.co/JoyYizhu/DataFilter for immediate use, with the code to reproduce our results at https://github.com/yizhu-joy/DataFilter.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-22T03:30:49Z",
+  "updated": "2026-02-04T07:26:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.19207v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.19207v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.19207v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:20:20Z",
+  "is_verified": "not_verified_yet"
+}

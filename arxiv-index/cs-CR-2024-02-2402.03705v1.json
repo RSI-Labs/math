@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.03705v1",
+  "arxiv_id_base": "2402.03705",
+  "version": 1,
+  "title": "FoolSDEdit: Deceptively Steering Your Edits Towards Targeted Attribute-aware Distribution",
+  "authors": [
+    "Qi Zhou",
+    "Dongxia Wang",
+    "Tianlin Li",
+    "Zhihong Xu",
+    "Yang Liu",
+    "Kui Ren",
+    "Wenhai Wang",
+    "Qing Guo"
+  ],
+  "abstract": "Guided image synthesis methods, like SDEdit based on the diffusion model, excel at creating realistic images from user inputs such as stroke paintings. However, existing efforts mainly focus on image quality, often overlooking a key point: the diffusion model represents a data distribution, not individual images. This introduces a low but critical chance of generating images that contradict user intentions, raising ethical concerns. For example, a user inputting a stroke painting with female characteristics might, with some probability, get male faces from SDEdit. To expose this potential vulnerability, we aim to build an adversarial attack forcing SDEdit to generate a specific data distribution aligned with a specified attribute (e.g., female), without changing the input's attribute characteristics. We propose the Targeted Attribute Generative Attack (TAGA), using an attribute-aware objective function and optimizing the adversarial noise added to the input stroke painting. Empirical studies reveal that traditional adversarial noise struggles with TAGA, while natural perturbations like exposure and motion blur easily alter generated images' attributes. To execute effective attacks, we introduce FoolSDEdit: We design a joint adversarial exposure and blur attack, adding exposure and motion blur to the stroke painting and optimizing them together. We optimize the execution strategy of various perturbations, framing it as a network architecture search problem. We create the SuperPert, a graph representing diverse execution strategies for different perturbations. After training, we obtain the optimized execution strategy for effective TAGA against SDEdit. Comprehensive experiments on two datasets show our method compelling SDEdit to generate a targeted attribute-aware data distribution, significantly outperforming baselines.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2024-02-06T04:56:43Z",
+  "updated": "2024-02-06T04:56:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2402.03705v1",
+  "pdf_url": "https://arxiv.org/pdf/2402.03705v1.pdf",
+  "html_url": "https://arxiv.org/abs/2402.03705v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:27:19Z",
+  "is_verified": "not_verified_yet"
+}

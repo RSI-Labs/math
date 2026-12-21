@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.19774v1",
+  "arxiv_id_base": "2508.19774",
+  "version": 1,
+  "title": "The Art of Hide and Seek: Making Pickle-Based Model Supply Chain Poisoning Stealthy Again",
+  "authors": [
+    "Tong Liu",
+    "Guozhu Meng",
+    "Peng Zhou",
+    "Zizhuang Deng",
+    "Shuaiyin Yao",
+    "Kai Chen"
+  ],
+  "abstract": "Pickle deserialization vulnerabilities have persisted throughout Python's history, remaining widely recognized yet unresolved. Due to its ability to transparently save and restore complex objects into byte streams, many AI/ML frameworks continue to adopt pickle as the model serialization protocol despite its inherent risks. As the open-source model ecosystem grows, model-sharing platforms such as Hugging Face have attracted massive participation, significantly amplifying the real-world risks of pickle exploitation and opening new avenues for model supply chain poisoning. Although several state-of-the-art scanners have been developed to detect poisoned models, their incomplete understanding of the poisoning surface leaves the detection logic fragile and allows attackers to bypass them. In this work, we present the first systematic disclosure of the pickle-based model poisoning surface from both model loading and risky function perspectives. Our research demonstrates how pickle-based model poisoning can remain stealthy and highlights critical gaps in current scanning solutions. On the model loading surface, we identify 22 distinct pickle-based model loading paths across five foundational AI/ML frameworks, 19 of which are entirely missed by existing scanners. We further develop a bypass technique named Exception-Oriented Programming (EOP) and discover 9 EOP instances, 7 of which can bypass all scanners. On the risky function surface, we discover 133 exploitable gadgets, achieving almost a 100% bypass rate. Even against the best-performing scanner, these gadgets maintain an 89% bypass rate. By systematically revealing the pickle-based model poisoning surface, we achieve practical and robust bypasses against real-world scanners. We responsibly disclose our findings to corresponding vendors, receiving acknowledgments and a $6000 bug bounty.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-27T10:59:34Z",
+  "updated": "2025-08-27T10:59:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.19774v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.19774v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.19774v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:13:48Z",
+  "is_verified": "not_verified_yet"
+}

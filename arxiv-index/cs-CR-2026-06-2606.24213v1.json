@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.24213v1",
+  "arxiv_id_base": "2606.24213",
+  "version": 1,
+  "title": "Kops: Safely Extending the eBPF Compilation Pipeline with Native Operations",
+  "authors": [
+    "Yusheng Zheng",
+    "Zhengjie Ji",
+    "Weichen Tao",
+    "Hao Sun",
+    "Wei Zhang",
+    "Dan Williams",
+    "Andi Quinn"
+  ],
+  "abstract": "eBPF safely extends OS kernels in domains such as networking, observability, and security. The safety comes from an in-kernel compilation pipeline where a verifier checks every program, and a kernel just-in-time compiler (JIT) translates the verified bytecode to native code. The kernel keeps the JIT simple to stay trustworthy, translating one bytecode instruction at a time in a single pass. This single-pass design misses optimization opportunities, so eBPF runs up to twice as slow as natively compiled code in our characterization. Adding optimizations to the kernel JIT directly requires upstream acceptance and a long release cycle, enlarges the trusted computing base (TCB), and grows the per-architecture kernel code. To address this, we present Kops, an extension interface that lets userspace compilers and kernel modules introduce new operations without modifying the kernel core, while keeping a minimal trusted computing base (TCB). Each operation has two forms, a proof sequence of vanilla eBPF instructions that the existing verifier checks and a native emit of machine instructions that the JIT compiles. Because the verifier checks the proof sequence, the native emit is the only per-operation addition to the TCB. Hardware idioms are the lowest-hanging fruit for this interface. With Kops, we build EInsn, seven operations such as rotate and conditional select that CPUs execute as single instructions. Lean 4 proofs show that each native emit computes the same result as its proof sequence. On x86-64 and ARM64, EInsn speeds up eBPF microbenchmarks by up to 24% and production applications by up to 12%. The same interface also supports whole-program native replacement, reaching 2.358x at the cost of a larger TCB.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2026-06-23T06:55:36Z",
+  "updated": "2026-06-23T06:55:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Yusheng Zheng and Zhengjie Ji contributed equally to this work",
+  "abs_url": "https://arxiv.org/abs/2606.24213v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.24213v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.24213v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:33Z",
+  "is_verified": "not_verified_yet"
+}

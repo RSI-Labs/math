@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2310.19733v1",
+  "arxiv_id_base": "2310.19733",
+  "version": 1,
+  "title": "Differentially Private Reward Estimation with Preference Feedback",
+  "authors": [
+    "Sayak Ray Chowdhury",
+    "Xingyu Zhou",
+    "Nagarajan Natarajan"
+  ],
+  "abstract": "Learning from preference-based feedback has recently gained considerable traction as a promising approach to align generative models with human interests. Instead of relying on numerical rewards, the generative models are trained using reinforcement learning with human feedback (RLHF). These approaches first solicit feedback from human labelers typically in the form of pairwise comparisons between two possible actions, then estimate a reward model using these comparisons, and finally employ a policy based on the estimated reward model. An adversarial attack in any step of the above pipeline might reveal private and sensitive information of human labelers. In this work, we adopt the notion of label differential privacy (DP) and focus on the problem of reward estimation from preference-based feedback while protecting privacy of each individual labelers. Specifically, we consider the parametric Bradley-Terry-Luce (BTL) model for such pairwise comparison feedback involving a latent reward parameter $θ^* \\in \\mathbb{R}^d$. Within a standard minimax estimation framework, we provide tight upper and lower bounds on the error in estimating $θ^*$ under both local and central models of DP. We show, for a given privacy budget $ε$ and number of samples $n$, that the additional cost to ensure label-DP under local model is $Θ\\big(\\frac{1}{ e^ε-1}\\sqrt{\\frac{d}{n}}\\big)$, while it is $Θ\\big(\\frac{\\text{poly}(d)}{εn} \\big)$ under the weaker central model. We perform simulations on synthetic data that corroborate these theoretical results.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-10-30T16:58:30Z",
+  "updated": "2023-10-30T16:58:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.19733v1",
+  "pdf_url": "https://arxiv.org/pdf/2310.19733v1.pdf",
+  "html_url": "https://arxiv.org/abs/2310.19733v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:20:57Z",
+  "is_verified": "not_verified_yet"
+}

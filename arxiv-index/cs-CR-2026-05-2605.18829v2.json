@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.18829v2",
+  "arxiv_id_base": "2605.18829",
+  "version": 2,
+  "title": "Lossless Anti-Distillation Sampling",
+  "authors": [
+    "Zibo Diao",
+    "Jingchu Gai",
+    "Xinyue Ai",
+    "Zhang Zhang",
+    "Zhenyu He",
+    "Di He"
+  ],
+  "abstract": "Frontier commercial generative models face a growing threat from distillation, whereby a distiller harvests generated responses and trains a competing model at drastically lower cost. Existing defenses either modify the generation to degrade distillation performance, sacrificing response quality, or rely on behavioral detection mechanisms that can be readily bypassed through multi-account querying. In this work, we propose Lossless Anti-Distillation Sampling (LADS), which leaves the generation itself unchanged while substantially reducing the effectiveness of distillation. Concretely, LADS controls the latent randomness underlying inference through a coupling mechanism that preserves within-account generation independence while inducing cross-account dependence. By construction, each benign user, who typically holds only a single account, receives the same experience under LADS as they would without any defense, thereby enjoying a lossless experience. However, for a multi-account task-specific distiller, semantically similar queries submitted across different accounts are assigned coupled randomness, inducing dependence in the harvested data and thereby degrading the generalization performance of the distilled model. Using uniform convergence theory, we show that LADS provably degrades the distiller's generalization gap relative to standard i.i.d. sampling. Experiments on image generation, mathematical reasoning, and code generation confirm that LADS substantially degrades the performance of distilled students while preserving exact statistical fidelity for individual users.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-05-12T21:34:21Z",
+  "updated": "2026-09-24T07:16:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.18829v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.18829v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.18829v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

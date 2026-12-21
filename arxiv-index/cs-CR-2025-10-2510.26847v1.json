@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.26847v1",
+  "arxiv_id_base": "2510.26847",
+  "version": 1,
+  "title": "Broken-Token: Filtering Obfuscated Prompts by Counting Characters-Per-Token",
+  "authors": [
+    "Shaked Zychlinski",
+    "Yuval Kainan"
+  ],
+  "abstract": "Large Language Models (LLMs) are susceptible to jailbreak attacks where malicious prompts are disguised using ciphers and character-level encodings to bypass safety guardrails. While these guardrails often fail to interpret the encoded content, the underlying models can still process the harmful instructions. We introduce CPT-Filtering, a novel, model-agnostic with negligible-costs and near-perfect accuracy guardrail technique that aims to mitigate these attacks by leveraging the intrinsic behavior of Byte-Pair Encoding (BPE) tokenizers. Our method is based on the principle that tokenizers, trained on natural language, represent out-of-distribution text, such as ciphers, using a significantly higher number of shorter tokens. Our technique uses a simple yet powerful artifact of using language models: the average number of Characters Per Token (CPT) in the text. This approach is motivated by the high compute cost of modern methods - relying on added modules such as dedicated LLMs or perplexity models. We validate our approach across a large dataset of over 100,000 prompts, testing numerous encoding schemes with several popular tokenizers. Our experiments demonstrate that a simple CPT threshold robustly identifies encoded text with high accuracy, even for very short inputs. CPT-Filtering provides a practical defense layer that can be immediately deployed for real-time text filtering and offline data curation.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.IT"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-30T12:42:45Z",
+  "updated": "2025-10-30T12:42:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 9 figures",
+  "abs_url": "https://arxiv.org/abs/2510.26847v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.26847v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.26847v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:21:10Z",
+  "is_verified": "not_verified_yet"
+}

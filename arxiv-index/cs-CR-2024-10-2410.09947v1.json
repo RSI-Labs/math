@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2410.09947v1",
+  "arxiv_id_base": "2410.09947",
+  "version": 1,
+  "title": "Efficient Federated Unlearning under Plausible Deniability",
+  "authors": [
+    "Ayush K. Varshney",
+    "Vicenç Torra"
+  ],
+  "abstract": "Privacy regulations like the GDPR in Europe and the CCPA in the US allow users the right to remove their data ML applications. Machine unlearning addresses this by modifying the ML parameters in order to forget the influence of a specific data point on its weights. Recent literature has highlighted that the contribution from data point(s) can be forged with some other data points in the dataset with probability close to one. This allows a server to falsely claim unlearning without actually modifying the model's parameters. However, in distributed paradigms such as FL, where the server lacks access to the dataset and the number of clients are limited, claiming unlearning in such cases becomes a challenge. This paper introduces an efficient way to achieve federated unlearning, by employing a privacy model which allows the FL server to plausibly deny the client's participation in the training up to a certain extent. We demonstrate that the server can generate a Proof-of-Deniability, where each aggregated update can be associated with at least x number of client updates. This enables the server to plausibly deny a client's participation. However, in the event of frequent unlearning requests, the server is required to adopt an unlearning strategy and, accordingly, update its model parameters. We also perturb the client updates in a cluster in order to avoid inference from an honest but curious server. We show that the global model satisfies differential privacy after T number of communication rounds. The proposed methodology has been evaluated on multiple datasets in different privacy settings. The experimental results show that our framework achieves comparable utility while providing a significant reduction in terms of memory (30 times), as well as retraining time (1.6-500769 times). The source code for the paper is available.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-13T18:08:24Z",
+  "updated": "2024-10-13T18:08:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper has been accepted for publication in the journal track (Springer Machine Learning) of ACML 2024. Published version will be available after the conference. The source code is available at https://github.com/Ayush-Umu/Federated-Unlearning-under-Plausible-Deniability",
+  "abs_url": "https://arxiv.org/abs/2410.09947v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.09947v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.09947v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:46:59Z",
+  "is_verified": "not_verified_yet"
+}

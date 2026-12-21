@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.02404v1",
+  "arxiv_id_base": "2409.02404",
+  "version": 1,
+  "title": "Learning Privacy-Preserving Student Networks via Discriminative-Generative Distillation",
+  "authors": [
+    "Shiming Ge",
+    "Bochao Liu",
+    "Pengju Wang",
+    "Yong Li",
+    "Dan Zeng"
+  ],
+  "abstract": "While deep models have proved successful in learning rich knowledge from massive well-annotated data, they may pose a privacy leakage risk in practical deployment. It is necessary to find an effective trade-off between high utility and strong privacy. In this work, we propose a discriminative-generative distillation approach to learn privacy-preserving deep models. Our key idea is taking models as bridge to distill knowledge from private data and then transfer it to learn a student network via two streams. First, discriminative stream trains a baseline classifier on private data and an ensemble of teachers on multiple disjoint private subsets, respectively. Then, generative stream takes the classifier as a fixed discriminator and trains a generator in a data-free manner. After that, the generator is used to generate massive synthetic data which are further applied to train a variational autoencoder (VAE). Among these synthetic data, a few of them are fed into the teacher ensemble to query labels via differentially private aggregation, while most of them are embedded to the trained VAE for reconstructing synthetic data. Finally, a semi-supervised student learning is performed to simultaneously handle two tasks: knowledge transfer from the teachers with distillation on few privately labeled synthetic data, and knowledge enhancement with tangent-normal adversarial regularization on many triples of reconstructed synthetic data. In this way, our approach can control query cost over private data and mitigate accuracy degradation in a unified manner, leading to a privacy-preserving student model. Extensive experiments and analysis clearly show the effectiveness of the proposed approach.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-09-04T03:06:13Z",
+  "updated": "2024-09-04T03:06:13Z",
+  "doi": "10.1109/TIP.2022.3226416",
+  "journal_ref": null,
+  "comments": "This paper is accepted by IEEE Transactions on Image Processing (TIP)",
+  "abs_url": "https://arxiv.org/abs/2409.02404v1",
+  "pdf_url": "https://arxiv.org/pdf/2409.02404v1.pdf",
+  "html_url": "https://arxiv.org/abs/2409.02404v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:43:36Z",
+  "is_verified": "not_verified_yet"
+}

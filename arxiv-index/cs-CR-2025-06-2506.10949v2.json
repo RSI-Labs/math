@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.10949v2",
+  "arxiv_id_base": "2506.10949",
+  "version": 2,
+  "title": "Monitoring Decomposition Attacks in LLMs with Lightweight Sequential Monitors",
+  "authors": [
+    "Chen Yueh-Han",
+    "Nitish Joshi",
+    "Yulin Chen",
+    "Maksym Andriushchenko",
+    "Rico Angell",
+    "He He"
+  ],
+  "abstract": "Current LLM safety defenses fail under decomposition attacks, where a malicious goal is decomposed into benign subtasks that circumvent refusals. The challenge lies in the existing shallow safety alignment techniques: they only detect harm in the immediate prompt and do not reason about long-range intent, leaving them blind to malicious intent that emerges over a sequence of seemingly benign instructions. We therefore propose adding an external monitor that observes the conversation at a higher granularity. To facilitate our study of monitoring decomposition attacks, we curate the largest and most diverse dataset to date, including question-answering, text-to-image, and agentic tasks. We verify our datasets by testing them on frontier LLMs and show an 87% attack success rate on average on GPT-4o. This confirms that decomposition attack is broadly effective. Additionally, we find that random tasks can be injected into the decomposed subtasks to further obfuscate malicious intents. To defend in real time, we propose a lightweight sequential monitoring framework that cumulatively evaluates each subtask. We show that a carefully prompt engineered lightweight monitor achieves a 93% defense success rate, beating reasoning models like o3 mini as a monitor. Moreover, it remains robust against random task injection and cuts cost by 90% and latency by 50%. Our findings suggest that lightweight sequential monitors are highly effective in mitigating decomposition attacks and are viable in deployment.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-12T17:50:58Z",
+  "updated": "2025-06-14T15:17:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.10949v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.10949v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.10949v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:07:18Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.06368v4",
+  "arxiv_id_base": "2405.06368",
+  "version": 4,
+  "title": "DP-DyLoRA: Fine-Tuning Transformer-Based Models On-Device under Differentially Private Federated Learning using Dynamic Low-Rank Adaptation",
+  "authors": [
+    "Jie Xu",
+    "Karthikeyan Saravanan",
+    "Rogier van Dalen",
+    "Haaris Mehmood",
+    "David Tuckey",
+    "Mete Ozay"
+  ],
+  "abstract": "Federated learning (FL) allows clients to collaboratively train a global model without sharing their local data with a server. However, clients' contributions to the server can still leak sensitive information. Differential privacy (DP) addresses such leakage by providing formal privacy guarantees, with mechanisms that add randomness to the clients' contributions. The randomness makes it infeasible to train large transformer-based models, common in modern federated learning systems. In this work, we empirically evaluate the practicality of fine-tuning large scale on-device transformer-based models with differential privacy in a federated learning system. We conduct comprehensive experiments on various system properties for tasks spanning a multitude of domains: speech recognition, computer vision (CV) and natural language understanding (NLU). Our results show that full fine-tuning under differentially private federated learning (DP-FL) generally leads to huge performance degradation which can be alleviated by reducing the dimensionality of contributions through parameter-efficient fine-tuning (PEFT). Our benchmarks of existing DP-PEFT methods show that DP-Low-Rank Adaptation (DP-LoRA) consistently outperforms other methods. An even more promising approach, DyLoRA, which makes the low rank variable, when naively combined with FL would straightforwardly break differential privacy. We therefore propose an adaptation method that can be combined with differential privacy and call it DP-DyLoRA. Finally, we are able to reduce the accuracy degradation and word error rate (WER) increase due to DP to less than 2% and 7% respectively with 1 million clients and a stringent privacy budget of $ε=2$.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-05-10T10:10:37Z",
+  "updated": "2025-02-17T11:23:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages, 10 figures, 5 tables",
+  "abs_url": "https://arxiv.org/abs/2405.06368v4",
+  "pdf_url": "https://arxiv.org/pdf/2405.06368v4.pdf",
+  "html_url": "https://arxiv.org/abs/2405.06368v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:02Z",
+  "is_verified": "not_verified_yet"
+}

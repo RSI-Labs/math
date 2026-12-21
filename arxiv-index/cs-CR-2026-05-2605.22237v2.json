@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.22237v2",
+  "arxiv_id_base": "2605.22237",
+  "version": 2,
+  "title": "Decision-Aware Quadratic ReLU Replacement for HE-Friendly Inference",
+  "authors": [
+    "Rui Li",
+    "Wenyuan Wu",
+    "Weijie Miao"
+  ],
+  "abstract": "Fully homomorphic encryption (FHE) supports only additions and multiplications, so FHE-only neural-network inference typically replaces ReLU with polynomials fitted over empirical activation intervals. Such interval fitting often requires higher-degree polynomials to control activation error, incurring homomorphic evaluation costs, while classification is determined by the final logit decision. We revisit ReLU replacement from a decision-aware perspective: given a trained single-hidden-layer ReLU MLP and a specified calibration set, can an HE-friendly low-degree polynomial replace ReLU without retraining while preserving calibration-set decisions? We focus on quadratic replacement, the lowest-degree that retains a genuine per-unit nonlinearity. For calibration sets positive-margin separable in the lifted space, we formulate quadratic replacement as a linear separation problem, yielding necessary and sufficient conditions for calibration-lossless replacement and a constructive algorithm for the coefficients. When the positive-margin condition fails -- often because a few near-boundary or misclassified calibration samples bring the lifted hulls into contact -- we extend the same geometric framework via reduced convex hulls and Lagrangian-dual soft-margin relaxations. These cap the weight any single sample can carry, converting the problem into smaller convex quadratic programs that yield approximately feasible coefficients with high empirical agreement on calibration-set decisions. In particular, at the maximal weight cap $μ=1$, the reduced-convex-hull relaxation reduces to standard convex-hull separation; the relaxation thus continuously extends the positive-margin exact theory. Under CKKS, the quadratic replacement matches plaintext top-1 accuracy on multiple benchmarks, running 3.7--4.1$\\times$ faster than Remez-7 in the activation module and 1.18--1.68$\\times$ faster end-to-end.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-21T09:37:05Z",
+  "updated": "2026-05-22T03:40:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 2 figures",
+  "abs_url": "https://arxiv.org/abs/2605.22237v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.22237v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.22237v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:41Z",
+  "is_verified": "not_verified_yet"
+}

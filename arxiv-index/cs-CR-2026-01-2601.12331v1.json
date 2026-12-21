@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.12331v1",
+  "arxiv_id_base": "2601.12331",
+  "version": 1,
+  "title": "Efficient Privacy-Preserving Retrieval Augmented Generation with Distance-Preserving Encryption",
+  "authors": [
+    "Huanyi Ye",
+    "Jiale Guo",
+    "Ziyao Liu",
+    "Kwok-Yan Lam"
+  ],
+  "abstract": "RAG has emerged as a key technique for enhancing response quality of LLMs without high computational cost. In traditional architectures, RAG services are provided by a single entity that hosts the dataset within a trusted local environment. However, individuals or small organizations often lack the resources to maintain data storage servers, leading them to rely on outsourced cloud storage. This dependence on untrusted third-party services introduces privacy risks. Embedding-based retrieval mechanisms, commonly used in RAG systems, are vulnerable to privacy leakage such as vector-to-text reconstruction attacks and structural leakage via vector analysis. Several privacy-preserving RAG techniques have been proposed but most existing approaches rely on partially homomorphic encryption, which incurs substantial computational overhead. To address these challenges, we propose an efficient privacy-preserving RAG framework (ppRAG) tailored for untrusted cloud environments that defends against vector-to-text attack, vector analysis, and query analysis. We propose Conditional Approximate Distance-Comparison-Preserving Symmetric Encryption (CAPRISE) that encrypts embeddings while still allowing the cloud to compute similarity between an encrypted query and the encrypted database embeddings. CAPRISE preserves only the relative distance ordering between the encrypted query and each encrypted database embedding, without exposing inter-database distances, thereby enhancing both privacy and efficiency. To mitigate query analysis, we introduce DP by perturbing the query embedding prior to encryption, preventing the cloud from inferring sensitive patterns. Experimental results show that ppRAG achieves efficient processing throughput, high retrieval accuracy, strong privacy guarantees, making it a practical solution for resource-constrained users seeking secure cloud-augmented LLMs.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-18T09:29:50Z",
+  "updated": "2026-01-18T09:29:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.12331v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.12331v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.12331v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:19Z",
+  "is_verified": "not_verified_yet"
+}

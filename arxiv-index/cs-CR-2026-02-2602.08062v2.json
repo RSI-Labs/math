@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.08062v2",
+  "arxiv_id_base": "2602.08062",
+  "version": 2,
+  "title": "Efficient and Adaptable Detection of Malicious LLM Prompts via Bootstrap Aggregation",
+  "authors": [
+    "Shayan Ali Hassan",
+    "Zaeem Mohtashim Khan",
+    "Tao Ni",
+    "Zafar Ayyub Qazi",
+    "Marco Canini"
+  ],
+  "abstract": "Large Language Models have demonstrated remarkable capabilities in natural language understanding. However, they remain susceptible to malicious prompts that induce unsafe or policy-violating behavior. Existing defenses in black-box moderation APIs offer limited transparency and adapt poorly to evolving threats, while white-box approaches using large LLM judges impose prohibitive computational costs and require expensive retraining for new attacks. We present BAGEL (Bootstrap AGgregated Ensemble Layer), a modular, lightweight, and incrementally updatable framework for malicious prompt detection. BAGEL employs a bootstrap aggregation and mixture-of-experts-inspired ensemble of finetuned models, each specialized on a different attack dataset. At inference, BAGEL aggregates predictions from a stochastically selected subset of ensemble members, optionally augmented by a lightweight learned router that predicts the most suitable member to include. When new attacks emerge, BAGEL updates incrementally by finetuning just a single small classifier (86M parameters) and adding it to the ensemble. We evaluate BAGEL on a held-out, source-disjoint set constructed from datasets never used for training or calibration, ensuring that performance reflects generalization to out-of-distribution attacks. In single-turn evaluation, BAGEL achieves an F1 score of 0.757 at a size equivalent to 430M parameters, improving to 0.772 when augmented with the router using fewer ensemble members (324M parameters). These results outperform popular black-box moderation APIs and most white-box baselines at lower costs. In multi-turn evaluation, BAGEL achieves an F1 score of 0.660, outperforming billion-parameter methods. Our results show ensembles of small finetuned classifiers can match or exceed the performance of billion-parameter guardrails while offering the adaptability and efficiency required for production systems.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-02-08T17:11:33Z",
+  "updated": "2026-10-20T12:12:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.08062v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.08062v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.08062v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:50Z",
+  "is_verified": "not_verified_yet"
+}

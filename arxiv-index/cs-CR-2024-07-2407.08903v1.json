@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2407.08903v1",
+  "arxiv_id_base": "2407.08903",
+  "version": 1,
+  "title": "TensorTEE: Unifying Heterogeneous TEE Granularity for Efficient Secure Collaborative Tensor Computing",
+  "authors": [
+    "Husheng Han",
+    "Xinyao Zheng",
+    "Yuanbo Wen",
+    "Yifan Hao",
+    "Erhu Feng",
+    "Ling Liang",
+    "Jianan Mu",
+    "Xiaqing Li",
+    "Tianyun Ma",
+    "Pengwei Jin",
+    "Xinkai Song",
+    "Zidong Du",
+    "Qi Guo",
+    "Xing Hu"
+  ],
+  "abstract": "Heterogeneous collaborative computing with NPU and CPU has received widespread attention due to its substantial performance benefits. To ensure data confidentiality and integrity during computing, Trusted Execution Environments (TEE) is considered a promising solution because of its comparatively lower overhead. However, existing heterogeneous TEE designs are inefficient for collaborative computing due to fine and different memory granularities between CPU and NPU. 1) The cacheline granularity of CPU TEE intensifies memory pressure due to its extra memory access, and 2) the cacheline granularity MAC of NPU escalates the pressure on the limited memory storage. 3) Data transfer across heterogeneous enclaves relies on the transit of non-secure regions, resulting in cumbersome re-encryption and scheduling. To address these issues, we propose TensorTEE, a unified tensor-granularity heterogeneous TEE for efficient secure collaborative tensor computing. First, we virtually support tensor granularity in CPU TEE to eliminate the off-chip metadata access by detecting and maintaining tensor structures on-chip. Second, we propose tensor-granularity MAC management with predictive execution to avoid computational stalls while eliminating off-chip MAC storage and access. Moreover, based on the unified granularity, we enable direct data transfer without re-encryption and scheduling dilemmas. Our evaluation is built on enhanced Gem5 and a cycle-accurate NPU simulator. The results show that TensorTEE improves the performance of Large Language Model (LLM) training workloads by 4.0x compared to existing work and incurs only 2.1% overhead compared to non-secure training, offering a practical security assurance for LLM training.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-12T00:35:18Z",
+  "updated": "2024-07-12T00:35:18Z",
+  "doi": "10.1145/3622781.3674168",
+  "journal_ref": null,
+  "comments": "Accepted by ASPLOS 2024",
+  "abs_url": "https://arxiv.org/abs/2407.08903v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.08903v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.08903v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:39:44Z",
+  "is_verified": "not_verified_yet"
+}

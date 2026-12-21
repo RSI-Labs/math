@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.11741v2",
+  "arxiv_id_base": "2505.11741",
+  "version": 2,
+  "title": "MTRE: Multi-Token Reliability Estimation for Hallucination Detection in VLMs",
+  "authors": [
+    "Geigh Zollicoffer",
+    "Minh Vu",
+    "Manish Bhattarai"
+  ],
+  "abstract": "Vision-language models (VLMs) now rival human performance on many multimodal tasks, yet they still hallucinate objects or generate unsafe text. Current hallucination detectors, e.g., single-token linear probing (LP) and PTrue, typically analyze only the logit of the first generated token or just its highest-scoring component, overlooking richer signals embedded within earlier token distributions. We demonstrate that analyzing the complete sequence of early logits potentially provides substantially more diagnostic information. We emphasize that hallucinations may only emerge after several tokens, as subtle inconsistencies accumulate over time. By analyzing the Kullback-Leibler (KL) divergence between logits corresponding to hallucinated and non-hallucinated tokens, we underscore the importance of incorporating later-token logits to more accurately capture the reliability dynamics of VLMs. In response, we introduce Multi-Token Reliability Estimation (MTRE), a lightweight, white-box method that aggregates logits from the first ten tokens using multi-token log-likelihood ratios and self-attention. Despite the challenges posed by large vocabulary sizes and long logit sequences, MTRE remains efficient and tractable. Across MAD-Bench, MM-SafetyBench, MathVista, and four compositional-geometry benchmarks, MTRE achieves a 9.4% gain in accuracy and a 14.8% gain in AUROC over standard detection methods, establishing a new state of the art in hallucination detection for open-source VLMs.",
+  "categories": [
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2025-05-16T23:00:19Z",
+  "updated": "2025-10-20T18:38:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2505.11741v2",
+  "pdf_url": "https://arxiv.org/pdf/2505.11741v2.pdf",
+  "html_url": "https://arxiv.org/abs/2505.11741v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:04:22Z",
+  "is_verified": "not_verified_yet"
+}

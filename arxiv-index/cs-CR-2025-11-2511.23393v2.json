@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.23393v2",
+  "arxiv_id_base": "2511.23393",
+  "version": 2,
+  "title": "FedSGT: Exact Federated Unlearning via Sequential Group-based Training",
+  "authors": [
+    "Bokang Zhang",
+    "Hong Guan",
+    "Hong kyu Lee",
+    "Ruixuan Liu",
+    "Jia Zou",
+    "Li Xiong"
+  ],
+  "abstract": "Federated Learning (FL) enables collaborative, privacy-preserving model training, but supporting the \"Right to be Forgotten\" is especially challenging because data influences the model through distributed and interleaved client updates. Existing exact unlearning methods typically require frequent retraining from scratch, resulting in high communication cost and long service downtime. To address this, we propose Federated Sequential Group-based Training (FedSGT), an exact unlearning framework for FL. FedSGT partitions the data into uniform groups, and each client may participate in multiple groups. To control communication overhead, each client can limit the number of groups it contributes to. FedSGT then trains multiple sequences of Parameter-Efficient Fine-Tuning (PEFT) modules, each corresponding to a different group permutation. Since the PEFT modules are lightweight and maintained server-side, FedSGT isolates the influence of different data groups into independent modules without incurring significant storage overhead and communication cost. Exact unlearning is thus achieved instantly by deactivating the modules corresponding to the group containing the unlearned data. Furthermore, using multiple training sequences helps maintain high model utility as deletion requests accumulate. We provide a rigorous theoretical analysis of both the deletion rate -- expected number of deletions before retraining is needed -- and the expected model performance. Experiments on various tasks demonstrate that FedSGT achieves a significantly longer service maintenance under multiple unlearning requests while maintaining comparable learning performance and training efficiency to other exact unlearning baselines. Extensive ablation studies validate the robustness of our method across a wide range of parameter settings.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-28T17:36:03Z",
+  "updated": "2026-03-02T01:25:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2511.23393v2",
+  "pdf_url": "https://arxiv.org/pdf/2511.23393v2.pdf",
+  "html_url": "https://arxiv.org/abs/2511.23393v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:05Z",
+  "is_verified": "not_verified_yet"
+}

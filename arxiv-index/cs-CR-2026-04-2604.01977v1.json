@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.01977v1",
+  "arxiv_id_base": "2604.01977",
+  "version": 1,
+  "title": "RuleForge: Automated Generation and Validation for Web Vulnerability Detection at Scale",
+  "authors": [
+    "Ayush Garg",
+    "Sophia Hager",
+    "Jacob Montiel",
+    "Aditya Tiwari",
+    "Michael Gentile",
+    "Zach Reavis",
+    "David Magnotti",
+    "Wayne Fullen"
+  ],
+  "abstract": "Security teams face a challenge: the volume of newly disclosed Common Vulnerabilities and Exposures (CVEs) far exceeds the capacity to manually develop detection mechanisms. In 2025, the National Vulnerability Database published over 48,000 new vulnerabilities, motivating the need for automation. We present RuleForge, an AWS internal system that automatically generates detection rules--JSON-based patterns that identify malicious HTTP requests exploiting specific vulnerabilities--from structured Nuclei templates describing CVE details. Nuclei templates provide standardized, YAML-based vulnerability descriptions that serve as the structured input for our rule generation process. This paper focuses on RuleForge's architecture and operational deployment for CVE-related threat detection, with particular emphasis on our novel LLM-as-a-judge (Large Language Model as judge) confidence validation system and systematic feedback integration mechanism. This validation approach evaluates candidate rules across two dimensions--sensitivity (avoiding false negatives) and specificity (avoiding false positives)--achieving AUROC of 0.75 and reducing false positives by 67% compared to synthetic-test-only validation in production. Our 5x5 generation strategy (five parallel candidates with up to five refinement attempts each) combined with continuous feedback loops enables systematic quality improvement. We also present extensions enabling rule generation from unstructured data sources and demonstrate a proof-of-concept agentic workflow for multi-event-type detection. Our lessons learned highlight critical considerations for applying LLMs to cybersecurity tasks, including overconfidence mitigation and the importance of domain expertise in both prompt design and quality review of generated rules through human-in-the-loop validation.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-02T12:39:26Z",
+  "updated": "2026-04-02T12:39:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 10 figures. To be submitted to CAMLIS 2026",
+  "abs_url": "https://arxiv.org/abs/2604.01977v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.01977v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.01977v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:28Z",
+  "is_verified": "not_verified_yet"
+}

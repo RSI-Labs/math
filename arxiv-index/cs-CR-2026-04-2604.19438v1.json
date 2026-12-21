@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.19438v1",
+  "arxiv_id_base": "2604.19438",
+  "version": 1,
+  "title": "Malicious ML Model Detection by Learning Dynamic Behaviors",
+  "authors": [
+    "Sarang Nambiar",
+    "Dhruv Pradhan",
+    "Ezekiel Soremekun"
+  ],
+  "abstract": "Pre-trained machine learning models (PTMs) are commonly provided via Model Hubs (e.g., Hugging Face) in standard formats like Pickles to facilitate accessibility and reuse. However, this ML supply chain setting is susceptible to malicious attacks that are capable of executing arbitrary code on trusted user environments, e.g., during model loading. To detect malicious PTMs, state-of-the-art detectors (e.g., PickleScan) rely on rules, heuristics, or static analysis, but ignore runtime model behaviors. Consequently, they either miss malicious models due to under-approximation (blacklisting) or miscategorize benign models due to over-approximation (static analysis or whitelisting). To address this challenge, we propose a novel technique (DynaHug) which detects malicious PTMs by learning the behavior of benign PTMs using dynamic analysis and machine learning (ML). DynaHug trains an ML classifier (one-class SVM (OCSVM)) on the runtime behaviours of task-specific benign models. We evaluate DynaHug using over 25,000 benign and malicious PTMs from different sources including Hugging Face and MalHug. We also compare DynaHug to several state-of-the-art detectors including static, dynamic and LLM-based detectors. Results show that DynaHug is up to 44% more effective than existing baselines in terms of F1-score. Our ablation study demonstrates that our design decisions (dynamic analysis, OCSVM, clustering) contribute positively to DynaHug's effectiveness.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-21T13:12:42Z",
+  "updated": "2026-04-21T13:12:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Currently under review at the International Symposium on Research in Attacks, Intrusions and Defenses 2026",
+  "abs_url": "https://arxiv.org/abs/2604.19438v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.19438v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.19438v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:34Z",
+  "is_verified": "not_verified_yet"
+}

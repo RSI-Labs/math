@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.16353v3",
+  "arxiv_id_base": "2303.16353",
+  "version": 3,
+  "title": "FineIBT: Fine-grain Control-flow Enforcement with Indirect Branch Tracking",
+  "authors": [
+    "Alexander J. Gaidis",
+    "Joao Moreira",
+    "Ke Sun",
+    "Alyssa Milburn",
+    "Vaggelis Atlidakis",
+    "Vasileios P. Kemerlis"
+  ],
+  "abstract": "We present the design, implementation, and evaluation of FineIBT: a CFI enforcement mechanism that improves the precision of hardware-assisted CFI solutions, like Intel IBT, by instrumenting program code to reduce the valid/allowed targets of indirect forward-edge transfers. We study the design of FineIBT on the x86-64 architecture, and implement and evaluate it on Linux and the LLVM toolchain. We designed FineIBT's instrumentation to be compact, incurring low runtime and memory overheads, and generic, so as to support different CFI policies. Our prototype implementation incurs negligible runtime slowdowns ($\\approx$0%-1.94% in SPEC CPU2017 and $\\approx$0%-1.92% in real-world applications) outperforming Clang-CFI. Lastly, we investigate the effectiveness/security and compatibility of FineIBT using the ConFIRM CFI benchmarking suite, demonstrating that our instrumentation provides complete coverage in the presence of modern software features, while supporting a wide range of CFI policies with the same, predictable performance.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-03-28T23:21:10Z",
+  "updated": "2023-09-13T20:52:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at RAID 2023. Errata (reported by Lucas Becker): Section 2.4.1: \"in which every bit represents 8 bytes of (virtual) memory\" -> \"in which two bits represent 16 bytes of (virtual) memory\"",
+  "abs_url": "https://arxiv.org/abs/2303.16353v3",
+  "pdf_url": "https://arxiv.org/pdf/2303.16353v3.pdf",
+  "html_url": "https://arxiv.org/abs/2303.16353v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:05:03Z",
+  "is_verified": "not_verified_yet"
+}

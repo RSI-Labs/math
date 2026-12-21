@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.02686v1",
+  "arxiv_id_base": "2602.02686",
+  "version": 1,
+  "title": "Monotonicity as an Architectural Bias for Robust Language Models",
+  "authors": [
+    "Patrick Cooper",
+    "Alireza Nadali",
+    "Ashutosh Trivedi",
+    "Alvaro Velasquez"
+  ],
+  "abstract": "Large language models (LLMs) are known to exhibit brittle behavior under adversarial prompts and jailbreak attacks, even after extensive alignment and fine-tuning. This fragility reflects a broader challenge of modern neural language models: small, carefully structured perturbations in high-dimensional input spaces can induce large and unpredictable changes in internal semantic representations and output. We investigate monotonicity as an architectural inductive bias for improving the robustness of Transformer-based language models. Monotonicity constrains semantic transformations so that strengthening information, evidence, or constraints cannot lead to regressions in the corresponding internal representations. Such order-preserving behavior has long been exploited in control and safety-critical systems to simplify reasoning and improve robustness, but has traditionally been viewed as incompatible with the expressivity required by neural language models. We show that this trade-off is not inherent. By enforcing monotonicity selectively in the feed-forward sublayers of sequence-to-sequence Transformers -- while leaving attention mechanisms unconstrained -- we obtain monotone language models that preserve the performance of their pretrained counterparts. This architectural separation allows negation, contradiction, and contextual interactions to be introduced explicitly through attention, while ensuring that subsequent semantic refinement is order-preserving. Empirically, monotonicity substantially improves robustness: adversarial attack success rates drop from approximately 69% to 19%, while standard summarization performance degrades only marginally.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-02-02T19:03:19Z",
+  "updated": "2026-02-02T19:03:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 1 figure",
+  "abs_url": "https://arxiv.org/abs/2602.02686v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.02686v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.02686v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:38Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.01574v1",
+  "arxiv_id_base": "2603.01574",
+  "version": 1,
+  "title": "DualSentinel: A Lightweight Framework for Detecting Targeted Attacks in Black-box LLM via Dual Entropy Lull Pattern",
+  "authors": [
+    "Xiaoyi Pang",
+    "Xuanyi Hao",
+    "Pengyu Liu",
+    "Qi Luo",
+    "Song Guo",
+    "Zhibo Wang"
+  ],
+  "abstract": "Recent intelligent systems integrate powerful Large Language Models (LLMs) through APIs, but their trustworthiness may be critically undermined by targeted attacks like backdoor and prompt injection attacks, which secretly force LLMs to generate specific malicious sequences. Existing defensive approaches for such threats typically rely on high access rights, impose prohibitive costs, and hinder normal inference, rendering them impractical for real-world scenarios. To solve these limitations, we introduce DualSentinel, a lightweight and unified defense framework that can accurately and promptly detect the activation of targeted attacks alongside the LLM generation process. We first identify a characteristic of compromised LLMs, termed Entropy Lull: when a targeted attack successfully hijacks the generation process, the LLM exhibits a distinct period of abnormally low and stable token probability entropy, indicating it is following a fixed path rather than making creative choices. DualSentinel leverages this pattern by developing an innovative dual-check approach. It first employs a magnitude and trend-aware monitoring method to proactively and sensitively flag an entropy lull pattern at runtime. Upon such flagging, it triggers a lightweight yet powerful secondary verification based on task-flipping. An attack is confirmed only if the entropy lull pattern persists across both the original and the flipped task, proving that the LLM's output is coercively controlled. Extensive evaluations show that DualSentinel is both highly effective (superior detection accuracy with near-zero false positives) and remarkably efficient (negligible additional cost), offering a truly practical path toward securing deployed LLMs. The source code can be accessed at https://doi.org/10.5281/zenodo.18479273.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-02T08:02:47Z",
+  "updated": "2026-03-02T08:02:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2603.01574v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.01574v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.01574v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:35Z",
+  "is_verified": "not_verified_yet"
+}

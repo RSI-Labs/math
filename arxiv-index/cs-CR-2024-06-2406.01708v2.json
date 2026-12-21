@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.01708v2",
+  "arxiv_id_base": "2406.01708",
+  "version": 2,
+  "title": "SnatchML: Hijacking ML models without Training Access",
+  "authors": [
+    "Mahmoud Ghorbel",
+    "Halima Bouzidi",
+    "Ioan Marius Bilasco",
+    "Ihsen Alouani"
+  ],
+  "abstract": "Model hijacking can cause significant accountability and security risks since the owner of a hijacked model can be framed for having their model offer illegal or unethical services. Prior works consider model hijacking as a training time attack, whereby an adversary requires full access to the ML model training. In this paper, we consider a stronger threat model for an inference-time hijacking attack, where the adversary has no access to the training phase of the victim model. Our intuition is that ML models, which are typically over-parameterized, might have the capacity to (unintentionally) learn more than the intended task they are trained for. We propose SnatchML, a new training-free model hijacking attack, that leverages the extra capacity learnt by the victim model to infer different tasks that can be semantically related or unrelated to the original one. Our results on models deployed on AWS Sagemaker showed that SnatchML can deliver high accuracy on hijacking tasks. Interestingly, while all previous approaches are limited by the number of classes in the benign task, SnatchML can hijack models for tasks that contain more classes than the original. We explore different methods to mitigate this risk; We propose meta-unlearning, which is designed to help the model unlearn a potentially malicious task while training for the original task. We also provide insights on over-parametrization as a possible inherent factor that facilitates model hijacking, and accordingly, we propose a compression-based countermeasure to counteract this attack. We believe this work offers a previously overlooked perspective on model hijacking attacks, presenting a stronger threat model and higher applicability in real-world contexts.",
+  "categories": [
+    "cs.CR",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-06-03T18:04:37Z",
+  "updated": "2025-04-14T09:56:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 14 figures, 7 tables",
+  "abs_url": "https://arxiv.org/abs/2406.01708v2",
+  "pdf_url": "https://arxiv.org/pdf/2406.01708v2.pdf",
+  "html_url": "https://arxiv.org/abs/2406.01708v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:36:45Z",
+  "is_verified": "not_verified_yet"
+}

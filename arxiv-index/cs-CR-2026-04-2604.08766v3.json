@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.08766v3",
+  "arxiv_id_base": "2604.08766",
+  "version": 3,
+  "title": "Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction",
+  "authors": [
+    "Diana Romero",
+    "Mutahar Ali",
+    "Momin Ahmad Khan",
+    "Habiba Farrukh",
+    "Fatima Anwar",
+    "Salma Elmalaki"
+  ],
+  "abstract": "Scanpath prediction models forecast the sequence of fixations a person makes while searching a scene, and gaze-driven applications use their predictions to anticipate where users will look. Because eye-tracking data is expensive to collect, these models are routinely fine-tuned from public datasets or third-party pre-trained weights, exposing them to training-time poisoning. We present the first backdoor attacks on multimodal scanpath prediction. Unlike classification, this task outputs a continuous, variable-length sequence of fixations, introducing new attack surfaces. We find that a fixed-path backdoor is easy to implant, but clusters poisoned samples away from clean data, making it detectable. We design two backdoor attacks that condition the output to each scene, keeping the outputs diverse and plausible: a spatial misdirection attack that redirects the predicted search toward an attacker-chosen object instead of the queried one, and a duration inflation attack that lengthens the predicted search by inserting extra fixations while preserving correct localization. We show that our attacks are successful across visual, textual, and multimodal triggers, with the duration inflation attack reaching up to 93.5% attack success from as few as 540 poisoned samples (2.5% of the training data), and the spatial misdirection attack redirecting the search to an attacker-chosen object in up to 75.5% of triggered inputs. We evaluate our attacks against five existing backdoor defenses, including fine-tuning, fine-pruning, neural attention distillation, contrastive learning, and trigger inversion, and show that none removes the backdoor without degrading the model output below the usable threshold. Our attacks generalize across models and datasets, showing that scanpath prediction models are vulnerable to backdoors via data poisoning, and designing an effective defense remains an open problem.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-09T21:06:19Z",
+  "updated": "2026-12-15T22:51:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.08766v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.08766v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.08766v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:16Z",
+  "is_verified": "not_verified_yet"
+}

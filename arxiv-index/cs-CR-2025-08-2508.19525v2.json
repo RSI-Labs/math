@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.19525v2",
+  "arxiv_id_base": "2508.19525",
+  "version": 2,
+  "title": "Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC",
+  "authors": [
+    "Tianshi Xu",
+    "Wen-jie Lu",
+    "Jiangrui Yu",
+    "Chen Yi",
+    "Chenqi Lin",
+    "Runsheng Wang",
+    "Meng Li"
+  ],
+  "abstract": "This paper presents an efficient framework for private Transformer inference that combines Homomorphic Encryption (HE) and Secure Multi-party Computation (MPC) to protect data privacy. Existing methods often leverage HE for linear layers (e.g., matrix multiplications) and MPC for non-linear layers (e.g., Softmax activation functions), but the conversion between HE and MPC introduces significant communication costs. The proposed framework, dubbed BLB, overcomes this by breaking down layers into fine-grained operators and further fusing adjacent linear operators, reducing the need for HE/MPC conversions. To manage the increased ciphertext bit width from the fused linear operators, BLB proposes the first secure conversion protocol between CKKS and MPC and enables CKKS-based computation of the fused operators. Additionally, BLB proposes an efficient matrix multiplication protocol for fused computation in Transformers. Extensive evaluations on BERT-base, BERT-large, and GPT2-base show that BLB achieves a $21\\times$ reduction in communication overhead compared to BOLT (S\\&P'24) and a $2\\times$ reduction compared to Bumblebee (NDSS'25), along with latency reductions of $13\\times$ and $1.8\\times$, respectively, when leveraging GPU acceleration.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-27T02:40:50Z",
+  "updated": "2025-09-01T13:24:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "USENIX Security 2025",
+  "abs_url": "https://arxiv.org/abs/2508.19525v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.19525v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.19525v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:13:48Z",
+  "is_verified": "not_verified_yet"
+}

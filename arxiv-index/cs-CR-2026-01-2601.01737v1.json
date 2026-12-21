@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.01737v1",
+  "arxiv_id_base": "2601.01737",
+  "version": 1,
+  "title": "Local Layer-wise Differential Privacy in Federated Learning",
+  "authors": [
+    "Yunbo Li",
+    "Jiaping Gui",
+    "Fanchao Meng",
+    "Yue Wu"
+  ],
+  "abstract": "Federated Learning (FL) enables collaborative model training without direct data sharing, yet it remains vulnerable to privacy attacks such as model inversion and membership inference. Existing differential privacy (DP) solutions for FL often inject noise uniformly across the entire model, degrading utility while providing suboptimal privacy-utility tradeoffs. To address this, we propose LaDP, a novel layer-wise adaptive noise injection mechanism for FL that optimizes privacy protection while preserving model accuracy. LaDP leverages two key insights: (1) neural network layers contribute unevenly to model utility, and (2) layer-wise privacy leakage can be quantified via KL divergence between local and global model distributions. LaDP dynamically injects noise into selected layers based on their privacy sensitivity and importance to model performance. We provide a rigorous theoretical analysis, proving that LaDP satisfies $(ε, δ)$-DP guarantees and converges under bounded noise. Extensive experiments on CIFAR-10/100 datasets demonstrate that LaDP reduces noise injection by 46.14% on average compared to state-of-the-art (SOTA) methods while improving accuracy by 102.99%. Under the same privacy budget, LaDP outperforms SOTA solutions like Dynamic Privacy Allocation LDP and AdapLDP by 25.18% and 6.1% in accuracy, respectively. Additionally, LaDP robustly defends against reconstruction attacks, increasing the FID of the reconstructed private data by $>$12.84% compared to all baselines. Our work advances the practical deployment of privacy-preserving FL with minimal utility loss.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-05T02:23:31Z",
+  "updated": "2026-01-05T02:23:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.01737v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.01737v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.01737v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:05Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.16448v2",
+  "arxiv_id_base": "2601.16448",
+  "version": 2,
+  "title": "Ringmaster: How to juggle high-throughput host OS system calls from TrustZone TEEs",
+  "authors": [
+    "Richard Habeeb",
+    "Man-Ki Yoon",
+    "Hao Chen",
+    "Zhong Shao"
+  ],
+  "abstract": "Many safety-critical systems require timely processing of sensor inputs to avoid potential safety hazards. Additionally, to support useful application features, such systems increasingly have a large rich operating system (OS) at the cost of potential security bugs. Thus, if a malicious party gains supervisor privileges, they could cause real-world damage by denying service to time-sensitive programs. Many past approaches to this problem completely isolate time-sensitive programs with a hypervisor; however, this prevents the programs from accessing useful OS services. We introduce Ringmaster, a novel framework that enables enclaves or TEEs (Trusted Execution Environments) to asynchronously access rich, but potentially untrusted, OS services via Linux's io_uring. When service is denied by the untrusted OS, enclaves continue to operate on Ringmaster's minimal ARM TrustZone kernel with access to small, critical device drivers. This approach balances the need for secure, time-sensitive processing with the convenience of rich OS services. Additionally, Ringmaster supports large unmodified programs as enclaves, offering lower overhead compared to existing systems. We demonstrate how Ringmaster helps us build a working highly-secure system with minimal engineering. In our experiments with an unmanned aerial vehicle, Ringmaster achieved nearly 1GiB/sec of data into enclave on a Raspberry Pi4b, 0-3% throughput overhead compared to non-enclave tasks.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-23T05:01:45Z",
+  "updated": "2026-02-03T03:44:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.16448v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.16448v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.16448v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:23Z",
+  "is_verified": "not_verified_yet"
+}

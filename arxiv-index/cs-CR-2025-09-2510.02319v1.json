@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.02319v1",
+  "arxiv_id_base": "2510.02319",
+  "version": 1,
+  "title": "Modeling the Attack: Detecting AI-Generated Text by Quantifying Adversarial Perturbations",
+  "authors": [
+    "Lekkala Sai Teja",
+    "Annepaka Yadagiri",
+    "Sangam Sai Anish",
+    "Siva Gopala Krishna Nuthakki",
+    "Partha Pakray"
+  ],
+  "abstract": "The growth of highly advanced Large Language Models (LLMs) constitutes a huge dual-use problem, making it necessary to create dependable AI-generated text detection systems. Modern detectors are notoriously vulnerable to adversarial attacks, with paraphrasing standing out as an effective evasion technique that foils statistical detection. This paper presents a comparative study of adversarial robustness, first by quantifying the limitations of standard adversarial training and then by introducing a novel, significantly more resilient detection framework: Perturbation-Invariant Feature Engineering (PIFE), a framework that enhances detection by first transforming input text into a standardized form using a multi-stage normalization pipeline, it then quantifies the transformation's magnitude using metrics like Levenshtein distance and semantic similarity, feeding these signals directly to the classifier. We evaluate both a conventionally hardened Transformer and our PIFE-augmented model against a hierarchical taxonomy of character-, word-, and sentence-level attacks. Our findings first confirm that conventional adversarial training, while resilient to syntactic noise, fails against semantic attacks, an effect we term \"semantic evasion threshold\", where its True Positive Rate at a strict 1% False Positive Rate plummets to 48.8%. In stark contrast, our PIFE model, which explicitly engineers features from the discrepancy between a text and its canonical form, overcomes this limitation. It maintains a remarkable 82.6% TPR under the same conditions, effectively neutralizing the most sophisticated semantic attacks. This superior performance demonstrates that explicitly modeling perturbation artifacts, rather than merely training on them, is a more promising path toward achieving genuine robustness in the adversarial arms race.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-22T13:03:53Z",
+  "updated": "2025-09-22T13:03:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2510.02319v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.02319v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.02319v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:16:16Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.10491v1",
+  "arxiv_id_base": "2507.10491",
+  "version": 1,
+  "title": "BURN: Backdoor Unlearning via Adversarial Boundary Analysis",
+  "authors": [
+    "Yanghao Su",
+    "Jie Zhang",
+    "Yiming Li",
+    "Tianwei Zhang",
+    "Qing Guo",
+    "Weiming Zhang",
+    "Nenghai Yu",
+    "Nils Lukas",
+    "Wenbo Zhou"
+  ],
+  "abstract": "Backdoor unlearning aims to remove backdoor-related information while preserving the model's original functionality. However, existing unlearning methods mainly focus on recovering trigger patterns but fail to restore the correct semantic labels of poison samples. This limitation prevents them from fully eliminating the false correlation between the trigger pattern and the target label. To address this, we leverage boundary adversarial attack techniques, revealing two key observations. First, poison samples exhibit significantly greater distances from decision boundaries compared to clean samples, indicating they require larger adversarial perturbations to change their predictions. Second, while adversarial predicted labels for clean samples are uniformly distributed, those for poison samples tend to revert to their original correct labels. Moreover, the features of poison samples restore to closely resemble those of corresponding clean samples after adding adversarial perturbations. Building upon these insights, we propose Backdoor Unlearning via adversaRial bouNdary analysis (BURN), a novel defense framework that integrates false correlation decoupling, progressive data refinement, and model purification. In the first phase, BURN employs adversarial boundary analysis to detect poisoned samples based on their abnormal adversarial boundary distances, then restores their correct semantic labels for fine-tuning. In the second phase, it employs a feedback mechanism that tracks prediction discrepancies between the original backdoored model and progressively sanitized models, guiding both dataset refinement and model purification. Extensive evaluations across multiple datasets, architectures, and seven diverse backdoor attack types confirm that BURN effectively removes backdoor threats while maintaining the model's original performance.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-14T17:13:06Z",
+  "updated": "2025-07-14T17:13:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.10491v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.10491v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.10491v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:10:12Z",
+  "is_verified": "not_verified_yet"
+}

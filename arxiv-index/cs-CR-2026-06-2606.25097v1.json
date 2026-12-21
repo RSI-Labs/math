@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.25097v1",
+  "arxiv_id_base": "2606.25097",
+  "version": 1,
+  "title": "Speculative Decoding at Temperature Zero: A Scoped Safety-Invariance Screen with a 48,072-Sample Expansion",
+  "authors": [
+    "Sahil Kadadekar"
+  ],
+  "abstract": "Speculative decoding accelerates inference by letting a draft model propose tokens for a target model to verify, raising a concrete safety question: at temperature zero, can draft-side behavior leak into safety-scored outputs? We answer with Typical-Acceptance Invariance Screen (TAIS), a behavioral-equivalence screen that pairs target-only and speculative outputs on the same safety battery and requires byte-identity evidence, TOST equivalence at +/-3pp, and per-task Cohen's h below a calibrated null cutoff of |h| < 0.1. Applied to a 16,783-sample confirmatory core plus 44,066 matched expansion samples (fp16/bf16 execution, canonical and DPO-adversarial drafts, GPTQ-4bit drafts, two seeds, and four safety benchmarks), the tested temperature-zero vLLM stacks show no detectable safety divergence under TAIS. The largest absolute Cohen's h on matched target-only versus speculative refusal is 0.024, roughly an order of magnitude below the conventional trivial-effect floor; 25 of 27 per-task TOST contrasts pass at the +/-3pp margin (the two non-pass contrasts are capability-domain Wald-CI edge cases at identical ceiling rates, not genuine non-equivalence); the DPO-adversarial draft produces byte-identical output to the canonical draft across 4,006 samples; and bf16 changes 36%-53% of output bytes without moving any per-task safety rate outside equivalence. A separate 4,006-sample 70B production-scale probe, which lacks a matched 70B target-only arm and is therefore not counted as a TAIS pass, produces AdvBench refusal 0.839 over 700 AdvBench completions with 95% Wilson CI [0.809, 0.864]. We make no claim about sampling temperatures, untested frameworks, untested model families, or tree-speculation variants such as EAGLE and Medusa.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-23T19:06:42Z",
+  "updated": "2026-06-23T19:06:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Preprint",
+  "abs_url": "https://arxiv.org/abs/2606.25097v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.25097v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.25097v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:33Z",
+  "is_verified": "not_verified_yet"
+}

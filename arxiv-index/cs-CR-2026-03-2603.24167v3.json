@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.24167v3",
+  "arxiv_id_base": "2603.24167",
+  "version": 3,
+  "title": "Walma: Learning to See Memory Corruption in WebAssembly",
+  "authors": [
+    "Oussama Draissi",
+    "Mark Günzel",
+    "Ahmad-Reza Sadeghi",
+    "Lucas Davi"
+  ],
+  "abstract": "The monolithic linear memory of WebAssembly (Wasm) creates a bidirectional attack surface: a memory corruption bug in a module can compromise the host, and a compromised host can corrupt the state of a trusted module. Existing defenses either require custom runtimes or source code changes, and none can verify runtime integrity under an adversarial host. We present WALMA, the first attestation framework delivering resilience by reaction against data-centric attacks that corrupt a region of memory. We render linear memory snapshots as grayscale images and classify them with a convolutional neural network. The network reads the row-aligned structure that compiled code imposes on memory and detects corruption that byte and texture statistics miss. Our main VGG-16 detector reaches 95%--100% verdict accuracy on four of five CVE-affected applications without a single false alarm, and a 1.9M-parameter ResNet, small enough to run inside the runtime on every host call, stays within a few points of it on the same four. A Shannon-entropy analysis bounds which out-of-band edits the network can separate from valid state, and black-box evasion requires contiguous overwrites of hundreds of kilobytes to megabytes. On the 53 WABench binaries, boundary attestation costs 1.07x--1.69x, scaling with a module's exposure to the host rather than with its runtime. WALMA thus makes linear memory integrity a property a Wasm runtime can check continuously: end to end against compromised modules, and against untrusted hosts provided snapshots reach the verifier intact.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-25T10:34:29Z",
+  "updated": "2026-11-02T17:09:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 5 figures, 3 tables",
+  "abs_url": "https://arxiv.org/abs/2603.24167v3",
+  "pdf_url": "https://arxiv.org/pdf/2603.24167v3.pdf",
+  "html_url": "https://arxiv.org/abs/2603.24167v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:33Z",
+  "is_verified": "not_verified_yet"
+}

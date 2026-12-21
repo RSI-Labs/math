@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2403.12433v1",
+  "arxiv_id_base": "2403.12433",
+  "version": 1,
+  "title": "Algorithmic Complexity Attacks on Dynamic Learned Indexes",
+  "authors": [
+    "Rui Yang",
+    "Evgenios M. Kornaropoulos",
+    "Yue Cheng"
+  ],
+  "abstract": "Learned Index Structures (LIS) view a sorted index as a model that learns the data distribution, takes a data element key as input, and outputs the predicted position of the key. The original LIS can only handle lookup operations with no support for updates, rendering it impractical to use for typical workloads. To address this limitation, recent studies have focused on designing efficient dynamic learned indexes. ALEX, as the pioneering dynamic learned index structures, enables dynamism by incorporating a series of design choices, including adaptive key space partitioning, dynamic model retraining, and sophisticated engineering and policies that prioritize read/write performance. While these design choices offer improved average-case performance, the emphasis on flexibility and performance increases the attack surface by allowing adversarial behaviors that maximize ALEX's memory space and time complexity in worst-case scenarios. In this work, we present the first systematic investigation of algorithmic complexity attacks (ACAs) targeting the worst-case scenarios of ALEX. We introduce new ACAs that fall into two categories, space ACAs and time ACAs, which target the memory space and time complexity, respectively. First, our space ACA on data nodes exploits ALEX's gapped array layout and uses Multiple-Choice Knapsack (MCK) to generate an optimal adversarial insertion plan for maximizing the memory consumption at the data node level. Second, our space ACA on internal nodes exploits ALEX's catastrophic cost mitigation mechanism, causing an out-of-memory error with only a few hundred adversarial insertions. Third, our time ACA generates pathological insertions to increase the disparity between the actual key distribution and the linear models of data nodes, deteriorating the runtime performance by up to 1,641X compared to ALEX operating under legitimate workloads.",
+  "categories": [
+    "cs.DB",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2024-03-19T04:46:56Z",
+  "updated": "2024-03-19T04:46:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "VLDB 2024",
+  "abs_url": "https://arxiv.org/abs/2403.12433v1",
+  "pdf_url": "https://arxiv.org/pdf/2403.12433v1.pdf",
+  "html_url": "https://arxiv.org/abs/2403.12433v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:30:50Z",
+  "is_verified": "not_verified_yet"
+}

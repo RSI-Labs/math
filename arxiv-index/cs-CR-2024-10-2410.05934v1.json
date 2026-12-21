@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.05934v1",
+  "arxiv_id_base": "2410.05934",
+  "version": 1,
+  "title": "Chameleon: An Efficient FHE Scheme Switching Acceleration on GPUs",
+  "authors": [
+    "Zhiwei Wang",
+    "Haoqi He",
+    "Lutan Zhao",
+    "Peinan Li",
+    "Zhihao Li",
+    "Dan Meng",
+    "Rui Hou"
+  ],
+  "abstract": "Fully homomorphic encryption (FHE) enables direct computation on encrypted data, making it a crucial technology for privacy protection. However, FHE suffers from significant performance bottlenecks. In this context, GPU acceleration offers a promising solution to bridge the performance gap. Existing efforts primarily focus on single-class FHE schemes, which fail to meet the diverse requirements of data types and functions, prompting the development of hybrid multi-class FHE schemes. However, studies have yet to thoroughly investigate specific GPU optimizations for hybrid FHE schemes. In this paper, we present an efficient GPU-based FHE scheme switching acceleration named Chameleon. First, we propose a scalable NTT acceleration design that adapts to larger CKKS polynomials and smaller TFHE polynomials. Specifically, Chameleon tackles synchronization issues by fusing stages to reduce synchronization, employing polynomial coefficient shuffling to minimize synchronization scale, and utilizing an SM-aware combination strategy to identify the optimal switching point. Second, Chameleon is the first to comprehensively analyze and optimize critical switching operations. It introduces CMux-level parallelization to accelerate LUT evaluation and a homomorphic rotation-free matrix-vector multiplication to improve repacking efficiency. Finally, Chameleon outperforms the state-of-the-art GPU implementations by 1.23x in CKKS HMUL and 1.15x in bootstrapping. It also achieves up to 4.87x and 1.51x speedups for TFHE gate bootstrapping compared to CPU and GPU versions, respectively, and delivers a 67.3x average speedup for scheme switching over CPU-based implementation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-08T11:37:49Z",
+  "updated": "2024-10-08T11:37:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 14 figures",
+  "abs_url": "https://arxiv.org/abs/2410.05934v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.05934v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.05934v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:46:09Z",
+  "is_verified": "not_verified_yet"
+}

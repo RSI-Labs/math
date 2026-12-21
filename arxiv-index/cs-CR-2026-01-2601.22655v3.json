@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22655v3",
+  "arxiv_id_base": "2601.22655",
+  "version": 3,
+  "title": "Do Fine-Tuned LLMs Understand Vulnerabilities? An Investigation into the Semantic Trap",
+  "authors": [
+    "Feiyang Huang",
+    "Yuqiang Sun",
+    "Fan Zhang",
+    "Ziqi Yang",
+    "Han Liu",
+    "Yang Liu"
+  ],
+  "abstract": "Large Language Models (LLMs) have shown promising performance in software vulnerability detection, particularly after domain-specific Supervised Fine-Tuning (SFT). However, it remains unclear whether these models genuinely internalize vulnerability root causes or merely exploit surface-level functional patterns. While prior work documented related failures on pre-trained or zero-shot models, the SFT process itself, and how explicit reasoning supervision modulates it, remains under-explored. We study fine-tuned decoder-only LLMs under vanilla SFT and SFT with reasoning supervision, identifying a failure mode we term the Semantic Trap, characterized by three symptoms: pairing-sensitive performance, gap-dictated decisions, and fragility to semantic-preserving changes. To probe this, we propose TrapEval, an evaluation framework comprising two real-world datasets, V2P (vulnerable paired with patched code) and V2N (vulnerable paired with unrelated normal code), alongside semantic perturbations, CodeBLEU-based gap analysis, and an LLM-assisted reasoning failure taxonomy. Evaluating five representative LLMs fine-tuned with and without explicit reasoning (Chain-of-Thought), our results show vanilla SFT yields deceptively high scores on unpaired data (V2N) while failing all three symptoms. Models suffer high false-positive rates on V2P, degrade under perturbations, and exhibit a systematic dependency on the textual gap between vulnerable and patched code. Finetuning with explicit reasoning reduces these symptoms but costs recall; its lack of measurable gap-dependency partly reflects a floor effect rather than escaping the trap. Furthermore, our taxonomy reveals these models still misinterpret control flow and hallucinate API behavior, indicating current fine-tuning mitigates but does not eliminate reliance on surface features.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-30T07:19:17Z",
+  "updated": "2026-05-21T13:02:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "16 pages",
+  "abs_url": "https://arxiv.org/abs/2601.22655v3",
+  "pdf_url": "https://arxiv.org/pdf/2601.22655v3.pdf",
+  "html_url": "https://arxiv.org/abs/2601.22655v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:30Z",
+  "is_verified": "not_verified_yet"
+}

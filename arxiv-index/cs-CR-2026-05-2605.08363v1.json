@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.08363v1",
+  "arxiv_id_base": "2605.08363",
+  "version": 1,
+  "title": "Kettle: Attested builds for verifiable software provenance",
+  "authors": [
+    "Amean Asad",
+    "André Arko"
+  ],
+  "abstract": "Kettle is an attested build system that produces cryptographically verifiable provenance for software built inside Trusted Execution Environments (TEEs). A Kettle build records the source commit, dependency set, toolchain, build environment, and output artifact digests in a provenance document produced inside a measured confidential VM. The SHA-256 digest of that document is committed to the TEE platform's attestation report-data field, so the hardware-signed attestation report is itself the signature on the provenance, with the signing identity chaining to the TEE manufacturer's root of trust rather than to the build infrastructure operator. Because the CVM image is itself reproducible, its launch measurement is public and stable, which lets a build requester pre-attest the CVM before submitting any input and optionally deliver source over a TLS channel terminated inside it, so the build runs end-to-end confidentially without the host ever seeing source code in plaintext. Verification reduces to one signature check against the vendor root and a small set of digest comparisons, with no need to re-execute the build. The result removes the build infrastructure, its operators, and the artifact distribution channel from the trust surface a verifier must accept when deciding whether a binary corresponds to its claimed inputs.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-08T18:18:02Z",
+  "updated": "2026-05-08T18:18:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "26 pages, 10 figures",
+  "abs_url": "https://arxiv.org/abs/2605.08363v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.08363v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.08363v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

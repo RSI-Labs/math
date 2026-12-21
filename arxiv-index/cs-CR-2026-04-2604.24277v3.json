@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.24277v3",
+  "arxiv_id_base": "2604.24277",
+  "version": 3,
+  "title": "Resolving Conflicts Between RTOS Timekeeping and Uninterruptable Trusted Computing",
+  "authors": [
+    "Antonio Joia Neto",
+    "Amarin Laohajirapan",
+    "Norrathep Rattanavipanon",
+    "Ivan De Oliveira Nunes"
+  ],
+  "abstract": "Trusted Execution Environments (TEEs) on low-power microcontrollers (e.g., ARM TrustZone-M) enable isolation of Secure and Non-Secure software but still require both worlds to share resources, including interrupt controllers. In this model, real-time applications and real-time operating systems (RTOS-s) are executed in the Non-Secure sub-system, whereas the Secure sub-system is typically reserved for a small set of pre-defined security (e.g., cryptographic) operations referred to as trusted computing services. However, many RTOS-s rely on periodic interrupts (SysTicks) to advance their own notion of time (time-keeping), and the delivery of this interrupt is essential for preserving real-time behavior. On the other hand, the security of many trusted computing services requires atomicity vis-a-vis the Non-Secure sub-system (where the RTOS resides), precluding SysTick handling. This paper first characterizes this conflict and then introduces a Secure-driven time synchronization mechanism in which the Secure World measures elapsed time and compensates the Non-Secure RTOS by unobtrusively updating the RTOS time-keeping data structures with the appropriate number of missed ticks before re-enabling interrupts and resuming the execution of the Non-Secure system. This approach restores a consistent, monotonic notion of time across worlds and enables secure coexistence of trusted computing services and RTOS-s on microcontrollers. Importantly, the proposed approach requires no modifications to the underlying RTOS and yields no significant run-time overhead.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-27T10:10:29Z",
+  "updated": "2026-09-19T21:27:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "I need to withdraw this paper for privacy requirements",
+  "abs_url": "https://arxiv.org/abs/2604.24277v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.24277v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.24277v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

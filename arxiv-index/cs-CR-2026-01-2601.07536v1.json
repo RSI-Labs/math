@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.07536v1",
+  "arxiv_id_base": "2601.07536",
+  "version": 1,
+  "title": "A Protocol-Aware P4 Pipeline for MQTT Security and Anomaly Mitigation in Edge IoT Systems",
+  "authors": [
+    "Bui Ngoc Thanh Binh",
+    "Pham Hoai Luan",
+    "Le Vu Trung Duong",
+    "Vu Tuan Hai",
+    "Yasuhiko Nakashima"
+  ],
+  "abstract": "MQTT is the dominant lightweight publish--subscribe protocol for IoT deployments, yet edge security remains inadequate. Cloud-based intrusion detection systems add latency that is unsuitable for real-time control, while CPU-bound firewalls and generic SDN controllers lack MQTT awareness to enforce session validation, topic-based authorization, and behavioral anomaly detection. We propose a P4-based data-plane enforcement scheme for protocol-aware MQTT security and anomaly detection at the network edge. The design combines parser-safe MQTT header extraction with session-order validation, byte-level topic-prefix authorization with per-client rate limiting and soft-cap enforcement, and lightweight anomaly detection based on KeepAlive and Remaining Length screening with clone-to-CPU diagnostics. The scheme leverages stateful primitives in BMv2 (registers, meters, direct counters) to enable runtime policy adaptation with minimal per-packet latency. Experiments on a Mininet/BMv2 testbed demonstrate high policy enforcement accuracy (99.8%, within 95% CI), strong anomaly detection sensitivity (98\\% true-positive rate), and high delivery >99.9% for 100--5~kpps; 99.8% at 10~kpps; 99.6\\% at 16~kpps) with sub-millisecond per-packet latency. These results show that protocol-aware MQTT filtering can be efficiently realized in the programmable data plane, providing a practical foundation for edge IoT security. Future work will validate the design on production P4 hardware and integrate machine learning--based threshold adaptation.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-12T13:38:59Z",
+  "updated": "2026-01-12T13:38:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper is accepted at ICOIN 2026",
+  "abs_url": "https://arxiv.org/abs/2601.07536v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.07536v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.07536v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:17Z",
+  "is_verified": "not_verified_yet"
+}

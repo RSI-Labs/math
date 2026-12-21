@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.01989v3",
+  "arxiv_id_base": "2306.01989",
+  "version": 3,
+  "title": "Optimized Vectorization Implementation of CRYSTALS-Dilithium",
+  "authors": [
+    "Jieyu Zheng",
+    "Haoliang Zhu",
+    "Zhenyu Song",
+    "Zheng Wang",
+    "Yunlei Zhao"
+  ],
+  "abstract": "CRYSTALS-Dilithium is a lattice-based signature scheme to be standardized by NIST as the primary post-quantum signature algorithm. In this work, we make a thorough study of optimizing the implementations of Dilithium by utilizing the Advanced Vector Extension (AVX) instructions, specifically AVX2 and the latest AVX-512. We first present an improved parallel small polynomial multiplication with tailored early evaluation (PSPM-TEE) to further speed up the signing procedure. Our PSPM algorithm outperform the NTT by 47%-66% in AVX2 and AVX-512 implementation. We then present a tailored reduction method that is simpler and faster than Montgomery reduction. We minimize the CPU cycles of tailored reduction AVX-512 implementation by using AVX-512IFMA. Finally, we propose a fully and highly vectorized implementation of Dilithium using AVX-512. This is achieved by carefully vectorizing most of Dilithium functions with the AVX-512 instructions in order to improve efficiency both for time and for space simultaneously. With all the optimization efforts, our AVX-512 implementation improves the performance by 43.2%/39.3%/45.6% in key generation, 36.6%/41.6%/43.7% in signing, and 45.3%/46.5%/47.4% in verification for the parameter sets of Dilithium2/3/5 respectively. To the best of our knowledge, our AVX-512 implementation has the best performance for Dilithium on the Intel x86-64 CPU platform to date.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-06-03T03:26:00Z",
+  "updated": "2023-10-31T16:14:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2306.01989v3",
+  "pdf_url": "https://arxiv.org/pdf/2306.01989v3.pdf",
+  "html_url": "https://arxiv.org/abs/2306.01989v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:09:43Z",
+  "is_verified": "not_verified_yet"
+}

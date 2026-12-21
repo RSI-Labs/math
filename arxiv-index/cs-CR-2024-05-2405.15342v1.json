@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.15342v1",
+  "arxiv_id_base": "2405.15342",
+  "version": 1,
+  "title": "Implementation of New Security Features in CMSWEB Kubernetes Cluster at CERN",
+  "authors": [
+    "Aamir Ali",
+    "Muhammad Imran",
+    "Valentin Kuznetsov",
+    "Spyridon Trigazis",
+    "Aroosha Pervaiz",
+    "Andreas Pfeiffer",
+    "Marco Mascheroni"
+  ],
+  "abstract": "The CMSWEB cluster is pivotal to the activities of the Compact Muon Solenoid (CMS) experiment, as it hosts critical services required for the operational needs of the CMS experiment. The security of these services and the corresponding data is crucial to CMS. Any malicious attack can compromise the availability of our services. Therefore, it is important to construct a robust security infrastructure. In this work, we discuss new security features introduced to the CMSWEB Kubernetes (\"k8s\") cluster. The new features include the implementation of network policies, deployment of Open Policy Agent (OPA), enforcement of OPA policies, and the integration of Vault. The network policies act as an inside-the-cluster firewall to limit the network communication between the pods to the minimum necessary, and its dynamic nature allows us to work with microservices. The OPA validates the objects against some custom-defined policies during create, update, and delete operations to further enhance security. Without recompiling or changing the configuration of the Kubernetes API server, it can apply customized policies on Kubernetes objects and their audit functionality enabling us to detect pre-existing conflicts and issues. Although Kubernetes incorporates the concepts of secrets, they are only base64 encoded and are not dynamically configured. This is where Vault comes into play: Vault dynamically secures, stores, and tightly controls access to sensitive data. This way, the secret information is encrypted, secured, and centralized, making it more scalable and easier to manage. Thus, the implementation of these three security features corroborate the enhanced security and reliability of the CMSWEB Kubernetes infrastructure.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-24T08:22:22Z",
+  "updated": "2024-05-24T08:22:22Z",
+  "doi": "10.1051/epjconf/202429507026",
+  "journal_ref": null,
+  "comments": "26TH INTERNATIONAL CONFERENCE ON COMPUTING IN HIGH ENERGY & NUCLEAR PHYSICS - 2023",
+  "abs_url": "https://arxiv.org/abs/2405.15342v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.15342v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.15342v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:56Z",
+  "is_verified": "not_verified_yet"
+}

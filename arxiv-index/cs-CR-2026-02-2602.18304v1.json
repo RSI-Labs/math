@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.18304v1",
+  "arxiv_id_base": "2602.18304",
+  "version": 1,
+  "title": "FeatureBleed: Inferring Private Enriched Attributes From Sparsity-Optimized AI Accelerators",
+  "authors": [
+    "Darsh Asher",
+    "Farshad Dizani",
+    "Joshua Kalyanapu",
+    "Rosario Cammarota",
+    "Aydin Aysu",
+    "Samira Mirbagher Ajorpaz"
+  ],
+  "abstract": "Backend enrichment is now widely deployed in sensitive domains such as product recommendation pipelines, healthcare, and finance, where models are trained on confidential data and retrieve private features whose values influence inference behavior while remaining hidden from the API caller. This paper presents the first hardware-level backend retrieval data-stealing attack, showing that accelerator optimizations designed for performance can directly undermine data confidentiality and bypass state-of-the-art privacy defenses. Our attack, FEATUREBLEED, exploits zero-skipping in AI accelerators to infer private backend-retrieved features solely through end-to-end timing, without relying on power analysis, DVFS manipulation, or shared-cache side channels. We evaluate FEATUREBLEED on three datasets spanning medical and non-medical domains: Texas-100X (clinical records), OrganAMNIST (medical imaging), and Census-19 (socioeconomic data). We further evaluate FEATUREBLEED across three hardware backends (Intel AVX, Intel AMX, and NVIDIA A100) and three model architectures (DNNs, CNNs, and hybrid CNN-MLP pipelines), demonstrating that the leakage generalizes across CPU and GPU accelerators, data modalities, and application domains, with an adversarial advantage of up to 98.87 percentage points. Finally, we identify the root cause of the leakage as sparsity-driven zero-skipping in modern hardware. We quantify the privacy-performance-power trade-off: disabling zero-skipping increases Intel AMX per-operation energy by up to 25 percent and incurs 100 percent performance overhead. We propose a padding-based defense that masks timing leakage by equalizing responses to the worst-case execution time, achieving protection with only 7.24 percent average performance overhead and no additional power cost.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-20T16:01:16Z",
+  "updated": "2026-02-20T16:01:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "4 pages, 3 figures, 3 tables, Journal :- IEEE CAL",
+  "abs_url": "https://arxiv.org/abs/2602.18304v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.18304v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.18304v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:15Z",
+  "is_verified": "not_verified_yet"
+}

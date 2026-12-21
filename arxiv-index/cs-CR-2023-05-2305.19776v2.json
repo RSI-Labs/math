@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2305.19776v2",
+  "arxiv_id_base": "2305.19776",
+  "version": 2,
+  "title": "Off-By-One Implementation Error in J-UNIWARD",
+  "authors": [
+    "Benedikt Lorch"
+  ],
+  "abstract": "J-UNIWARD is a popular steganography method for hiding secret messages in JPEG cover images. As a content-adaptive method, J-UNIWARD aims to embed into textured image regions where changes are difficult to detect. To this end, J-UNIWARD first assigns to each DCT coefficient an embedding cost calculated based on the image's Wavelet residual, and then uses a coding method that minimizes the cost while embedding the desired payload. Changing one DCT coefficient affects a 23x23 window of Wavelet coefficients. To speed up the costmap computation, the original implementation pre-computes the Wavelet residual and then considers per changed DCT coefficient a 23x23 window of the Wavelet residual. However, the implementation accesses a window accidentally shifted by one pixel to the bottom right. In this report, we evaluate the effect of this off-by-one error on the resulting costmaps. Some image blocks are over-priced while other image blocks are under-priced, but the difference is relatively small. The off-by-one error seems to make little difference for learning-based steganalysis.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.MM"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-05-31T12:09:01Z",
+  "updated": "2023-12-08T10:50:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2305.19776v2",
+  "pdf_url": "https://arxiv.org/pdf/2305.19776v2.pdf",
+  "html_url": "https://arxiv.org/abs/2305.19776v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:09:16Z",
+  "is_verified": "not_verified_yet"
+}

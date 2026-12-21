@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2412.05164v1",
+  "arxiv_id_base": "2412.05164",
+  "version": 1,
+  "title": "A Differentially Private Kaplan-Meier Estimator for Privacy-Preserving Survival Analysis",
+  "authors": [
+    "Narasimha Raghavan Veeraragavan",
+    "Sai Praneeth Karimireddy",
+    "Jan Franz Nygård"
+  ],
+  "abstract": "This paper presents a differentially private approach to Kaplan-Meier estimation that achieves accurate survival probability estimates while safeguarding individual privacy. The Kaplan-Meier estimator is widely used in survival analysis to estimate survival functions over time, yet applying it to sensitive datasets, such as clinical records, risks revealing private information. To address this, we introduce a novel algorithm that applies time-indexed Laplace noise, dynamic clipping, and smoothing to produce a privacy-preserving survival curve while maintaining the cumulative structure of the Kaplan-Meier estimator. By scaling noise over time, the algorithm accounts for decreasing sensitivity as fewer individuals remain at risk, while dynamic clipping and smoothing prevent extreme values and reduce fluctuations, preserving the natural shape of the survival curve. Our results, evaluated on the NCCTG lung cancer dataset, show that the proposed method effectively lowers root mean squared error (RMSE) and enhances accuracy across privacy budgets ($ε$). At $ε= 10$, the algorithm achieves an RMSE as low as 0.04, closely approximating non-private estimates. Additionally, membership inference attacks reveal that higher $ε$ values (e.g., $ε\\geq 6$) significantly reduce influential points, particularly at higher thresholds, lowering susceptibility to inference attacks. These findings confirm that our approach balances privacy and utility, advancing privacy-preserving survival analysis.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-12-06T16:29:53Z",
+  "updated": "2024-12-06T16:29:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2412.05164v1",
+  "pdf_url": "https://arxiv.org/pdf/2412.05164v1.pdf",
+  "html_url": "https://arxiv.org/abs/2412.05164v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:51:12Z",
+  "is_verified": "not_verified_yet"
+}

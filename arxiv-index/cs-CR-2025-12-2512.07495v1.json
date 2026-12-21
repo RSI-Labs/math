@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.07495v1",
+  "arxiv_id_base": "2512.07495",
+  "version": 1,
+  "title": "Amulet: Fast TEE-Shielded Inference for On-Device Model Protection",
+  "authors": [
+    "Zikai Mao",
+    "Lingchen Zhao",
+    "Lei Xu",
+    "Wentao Dong",
+    "Shenyi Zhang",
+    "Cong Wang",
+    "Qian Wang"
+  ],
+  "abstract": "On-device machine learning (ML) introduces new security concerns about model privacy. Storing valuable trained ML models on user devices exposes them to potential extraction by adversaries. The current mainstream solution for on-device model protection is storing the weights and conducting inference within Trusted Execution Environments (TEEs). However, due to limited trusted memory that cannot accommodate the whole model, most existing approaches employ a partitioning strategy, dividing a model into multiple slices that are loaded into the TEE sequentially. This frequent interaction between untrusted and trusted worlds dramatically increases inference latency, sometimes by orders of magnitude. In this paper, we propose Amulet, a fast TEE-shielded on-device inference framework for ML model protection. Amulet incorporates a suite of obfuscation methods specifically designed for common neural network architectures. After obfuscation by the TEE, the entire transformed model can be securely stored in untrusted memory, allowing the inference process to execute directly in untrusted memory with GPU acceleration. For each inference request, only two rounds of minimal-overhead interaction between untrusted and trusted memory are required to process input samples and output results. We also provide theoretical proof from an information-theoretic perspective that the obfuscated model does not leak information about the original weights. We comprehensively evaluated Amulet using diverse model architectures ranging from ResNet-18 to GPT-2. Our approach incurs inference latency only 2.8-4.8x that of unprotected models with negligible accuracy loss, achieving an 8-9x speedup over baseline methods that execute inference entirely within TEEs, and performing approximately 2.2x faster than the state-of-the-art obfuscation-based method.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-08T12:22:51Z",
+  "updated": "2025-12-08T12:22:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.07495v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.07495v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.07495v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:57Z",
+  "is_verified": "not_verified_yet"
+}

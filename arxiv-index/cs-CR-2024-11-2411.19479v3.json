@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.19479v3",
+  "arxiv_id_base": "2411.19479",
+  "version": 3,
+  "title": "FLARE: Toward Universal Dataset Purification against Backdoor Attacks",
+  "authors": [
+    "Linshan Hou",
+    "Wei Luo",
+    "Zhongyun Hua",
+    "Songhua Chen",
+    "Leo Yu Zhang",
+    "Yiming Li"
+  ],
+  "abstract": "Deep neural networks (DNNs) are susceptible to backdoor attacks, where adversaries poison datasets with adversary-specified triggers to implant hidden backdoors, enabling malicious manipulation of model predictions. Dataset purification serves as a proactive defense by removing malicious training samples to prevent backdoor injection at its source. We first reveal that the current advanced purification methods rely on a latent assumption that the backdoor connections between triggers and target labels in backdoor attacks are simpler to learn than the benign features. We demonstrate that this assumption, however, does not always hold, especially in all-to-all (A2A) and untargeted (UT) attacks. As a result, purification methods that analyze the separation between the poisoned and benign samples in the input-output space or the final hidden layer space are less effective. We observe that this separability is not confined to a single layer but varies across different hidden layers. Motivated by this understanding, we propose FLARE, a universal purification method to counter various backdoor attacks. FLARE aggregates abnormal activations from all hidden layers to construct representations for clustering. To enhance separation, FLARE develops an adaptive subspace selection algorithm to isolate the optimal space for dividing an entire dataset into two clusters. FLARE assesses the stability of each cluster and identifies the cluster with higher stability as poisoned. Extensive evaluations on benchmark datasets demonstrate the effectiveness of FLARE against 22 representative backdoor attacks, including all-to-one (A2O), all-to-all (A2A), and untargeted (UT) attacks, and its robustness to adaptive attacks. Codes are available at \\href{https://github.com/THUYimingLi/BackdoorBox}{BackdoorBox} and \\href{https://github.com/vtu81/backdoor-toolbox}{backdoor-toolbox}.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-11-29T05:34:21Z",
+  "updated": "2025-06-22T13:19:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, This paper is accepted and will appear in TIFS (CCF-A)",
+  "abs_url": "https://arxiv.org/abs/2411.19479v3",
+  "pdf_url": "https://arxiv.org/pdf/2411.19479v3.pdf",
+  "html_url": "https://arxiv.org/abs/2411.19479v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:50:21Z",
+  "is_verified": "not_verified_yet"
+}

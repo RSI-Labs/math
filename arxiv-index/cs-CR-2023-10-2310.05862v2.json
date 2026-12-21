@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2310.05862v2",
+  "arxiv_id_base": "2310.05862",
+  "version": 2,
+  "title": "Better Safe than Sorry: Pre-training CLIP against Targeted Data Poisoning and Backdoor Attacks",
+  "authors": [
+    "Wenhan Yang",
+    "Jingdong Gao",
+    "Baharan Mirzasoleiman"
+  ],
+  "abstract": "Contrastive Language-Image Pre-training (CLIP) on large image-caption datasets has achieved remarkable success in zero-shot classification and enabled transferability to new domains. However, CLIP is extremely more vulnerable to targeted data poisoning and backdoor attacks, compared to supervised learning. Perhaps surprisingly, poisoning 0.0001% of CLIP pre-training data is enough to make targeted data poisoning attacks successful. This is four orders of magnitude smaller than what is required to poison supervised models. Despite this vulnerability, existing methods are very limited in defending CLIP models during pre-training. In this work, we propose a strong defense, SAFECLIP, to safely pre-train CLIP against targeted data poisoning and backdoor attacks. SAFECLIP warms up the model by applying unimodal contrastive learning (CL) on image and text modalities separately. Then, it divides the data into safe and risky sets, by applying a Gaussian Mixture Model to the cosine similarity of image-caption pair representations. SAFECLIP pre-trains the model by applying the CLIP loss to the safe set and applying unimodal CL to image and text modalities of the risky set separately. By gradually increasing the size of the safe set during pre-training, SAFECLIP effectively breaks targeted data poisoning and backdoor attacks without harming the CLIP performance. Our extensive experiments on CC3M, Visual Genome, and MSCOCO demonstrate that SAFECLIP significantly reduces the success rate of targeted data poisoning attacks from 93.75% to 0% and that of various backdoor attacks from up to 100% to 0%, without harming CLIP's performance.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-10-05T19:42:03Z",
+  "updated": "2024-06-10T21:01:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.05862v2",
+  "pdf_url": "https://arxiv.org/pdf/2310.05862v2.pdf",
+  "html_url": "https://arxiv.org/abs/2310.05862v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:19:17Z",
+  "is_verified": "not_verified_yet"
+}

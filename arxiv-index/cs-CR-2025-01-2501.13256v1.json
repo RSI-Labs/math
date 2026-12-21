@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2501.13256v1",
+  "arxiv_id_base": "2501.13256",
+  "version": 1,
+  "title": "Bypassing Array Canaries via Autonomous Function Call Resolution",
+  "authors": [
+    "Nathaniel Oh",
+    "Paul Attie",
+    "Anas Obeidat"
+  ],
+  "abstract": "We observed the Array Canary, a novel JavaScript anti-analysis technique currently exploited in-the-wild by the Phishing-as-a-Service framework Darcula. The Array Canary appears to be an advanced form of the array shuffling techniques employed by the Emotet JavaScript downloader. In practice, a series of Array Canaries are set within a string array and if modified will cause the program to endlessly loop. In this paper, we demonstrate how an Array Canary works and discuss Autonomous Function Call Resolution (AFCR), which is a method we created to bypass Array Canaries. We also introduce Arphsy, a proof-of-concept for AFCR designed to guide Large Language Models and security researchers in the deobfuscation of \"canaried\" JavaScript code. We accomplish this by (i) Finding and extracting all Immediately Invoked Function Expressions from a canaried file, (ii) parsing the file's Abstract Syntax Tree for any function that does not implement imported function calls, (iii) identifying the most reassigned variable and its corresponding function body, (iv) calculating the length of the largest string array and uses it to determine the offset values within the canaried file, (v) aggregating all the previously identified functions into a single file, and (vi) appending driver code into the verified file and using it to deobfuscate the canaried file.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-22T22:25:10Z",
+  "updated": "2025-01-22T22:25:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.13256v1",
+  "pdf_url": "https://arxiv.org/pdf/2501.13256v1.pdf",
+  "html_url": "https://arxiv.org/abs/2501.13256v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:54:19Z",
+  "is_verified": "not_verified_yet"
+}

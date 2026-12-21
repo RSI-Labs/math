@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2507.20851v1",
+  "arxiv_id_base": "2507.20851",
+  "version": 1,
+  "title": "An Open-source Implementation and Security Analysis of Triad's TEE Trusted Time Protocol",
+  "authors": [
+    "Matthieu Bettinger",
+    "Sonia Ben Mokhtar",
+    "Anthony Simonet-Boulogne"
+  ],
+  "abstract": "The logic of many protocols relies on time measurements. However, in Trusted Execution Environments (TEEs) like Intel SGX, the time source is outside the Trusted Computing Base: a malicious system hosting the TEE can manipulate that TEE's notion of time, e.g., jumping in time or affecting the perceived time speed. Previous work like Triad propose protocols for TEEs to maintain a trustworthy time source. However, in this paper, based on a public implementation of Triad that we contribute, we empirically showcase vulnerabilities to this protocol. For example, an attacker controlling the operating system, and consequently the scheduling algorithm, may arbitrarily manipulate their local TEE's clock speed. What is worse, in case of faster malicious clock speeds, an attacker on a single compromised machine may propagate the attack to honest machines participating in Triad's Trusted Time protocol, causing them to skip to timestamps arbitrarily far in the future. Then, infected honest machines propagate time-skips themselves to other honest machines interacting with them. We discuss protocol changes to Triad for higher resilience against such attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-28T14:02:59Z",
+  "updated": "2025-07-28T14:02:59Z",
+  "doi": "10.1109/DSN-S65789.2025.00053",
+  "journal_ref": "2025 55th Annual IEEE/IFIP International Conference on Dependable Systems and Networks - Supplemental Volume (DSN-S), Naples, Italy, 2025, pp. 133-139",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.20851v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.20851v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.20851v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:11:03Z",
+  "is_verified": "not_verified_yet"
+}

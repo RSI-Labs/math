@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.00766v3",
+  "arxiv_id_base": "2305.00766",
+  "version": 3,
+  "title": "Montsalvat: Partitioning Java Applications to Minimize the TCB in Intel SGX",
+  "authors": [
+    "Peterson Yuhala",
+    "Jämes Ménétrey",
+    "Pascal Felber",
+    "Valerio Schiavoni",
+    "Alain Tchana",
+    "Gaël Thomas",
+    "Hugo Guiroux",
+    "Jean-Pierre Lozi"
+  ],
+  "abstract": "The popularity of the Java programming language has led to its wide adoption in cloud computing infrastructures. However, Java applications running in untrusted clouds are vulnerable to various forms of privileged attacks. The emergence of trusted execution environments (TEEs) such as Intel SGX mitigates this problem. TEEs protect code and data in secure enclaves inaccessible to untrusted software, including the kernel and hypervisors. To efficiently use TEEs, developers must manually partition their applications into trusted and untrusted parts, in order to reduce the size of the trusted computing base (TCB) and minimise the risks of security vulnerabilities. However, partitioning applications poses two important challenges: (i) ensuring efficient object communication between the partitioned components, and (ii) ensuring the consistency of garbage collection between the parts, especially with memory-managed languages such as Java. We present Montsalvat, a tool which provides a practical and intuitive annotation-based partitioning approach for Java applications destined for secure enclaves. Montsalvat provides an RMI-like mechanism to ensure inter-object communication, as well as consistent garbage collection across the partitioned components. We implement Montsalvat with GraalVM native-image, a tool for compiling Java applications ahead-of-time into standalone native executables that do not require a JVM at runtime. Our extensive evaluation with micro- and macro-benchmarks shows our partitioning approach to boost performance in real-world applications",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-05-01T10:59:11Z",
+  "updated": "2025-10-12T08:17:11Z",
+  "doi": "10.1145/3464298.3493406",
+  "journal_ref": null,
+  "comments": "13 pages, Proceedings of the 22nd International Middleware Conference",
+  "abs_url": "https://arxiv.org/abs/2305.00766v3",
+  "pdf_url": "https://arxiv.org/pdf/2305.00766v3.pdf",
+  "html_url": "https://arxiv.org/abs/2305.00766v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:06:48Z",
+  "is_verified": "not_verified_yet"
+}

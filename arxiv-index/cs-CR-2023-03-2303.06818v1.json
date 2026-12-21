@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.06818v1",
+  "arxiv_id_base": "2303.06818",
+  "version": 1,
+  "title": "Backdoor Defense via Deconfounded Representation Learning",
+  "authors": [
+    "Zaixi Zhang",
+    "Qi Liu",
+    "Zhicai Wang",
+    "Zepu Lu",
+    "Qingyong Hu"
+  ],
+  "abstract": "Deep neural networks (DNNs) are recently shown to be vulnerable to backdoor attacks, where attackers embed hidden backdoors in the DNN model by injecting a few poisoned examples into the training dataset. While extensive efforts have been made to detect and remove backdoors from backdoored DNNs, it is still not clear whether a backdoor-free clean model can be directly obtained from poisoned datasets. In this paper, we first construct a causal graph to model the generation process of poisoned data and find that the backdoor attack acts as the confounder, which brings spurious associations between the input images and target labels, making the model predictions less reliable. Inspired by the causal understanding, we propose the Causality-inspired Backdoor Defense (CBD), to learn deconfounded representations for reliable classification. Specifically, a backdoored model is intentionally trained to capture the confounding effects. The other clean model dedicates to capturing the desired causal effects by minimizing the mutual information with the confounding representations from the backdoored model and employing a sample-wise re-weighting scheme. Extensive experiments on multiple benchmark datasets against 6 state-of-the-art attacks verify that our proposed defense method is effective in reducing backdoor threats while maintaining high accuracy in predicting benign samples. Further analysis shows that CBD can also resist potential adaptive attacks. The code is available at \\url{https://github.com/zaixizhang/CBD}.",
+  "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.AI",
+  "published": "2023-03-13T02:25:59Z",
+  "updated": "2023-03-13T02:25:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by CVPR 2023",
+  "abs_url": "https://arxiv.org/abs/2303.06818v1",
+  "pdf_url": "https://arxiv.org/pdf/2303.06818v1.pdf",
+  "html_url": "https://arxiv.org/abs/2303.06818v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:04:09Z",
+  "is_verified": "not_verified_yet"
+}

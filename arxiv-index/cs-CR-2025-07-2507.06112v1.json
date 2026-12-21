@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2507.06112v1",
+  "arxiv_id_base": "2507.06112",
+  "version": 1,
+  "title": "Fun with flags: How Compilers Break and Fix Constant-Time Code",
+  "authors": [
+    "Antoine Geimer",
+    "Clementine Maurice"
+  ],
+  "abstract": "Developers rely on constant-time programming to prevent timing side-channel attacks. But these efforts can be undone by compilers, whose optimizations may silently reintroduce leaks. While recent works have measured the extent of such leakage, they leave developers without actionable insights: which optimization passes are responsible, and how to disable them without modifying the compiler remains unclear. In this paper, we conduct a qualitative analysis of how compiler optimizations break constant-time code. We construct a dataset of compiler-introduced constant-time violations and analyze the internals of two widely used compilers, GCC and LLVM, to identify the specific optimization passes responsible. Our key insight is that a small set of passes are at the root of most leaks. To the best of our knowledge, we are also the first to characterize how the interactions between these passes contribute to leakage. Based on this analysis, we propose an original and practical mitigation that requires no source code modification or custom compiler: disabling selected optimization passes via compiler flags. We show that this approach significantly reduces leakage with minimal performance overhead, offering an immediately deployable defense for developers.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-08T15:52:17Z",
+  "updated": "2025-07-08T15:52:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages",
+  "abs_url": "https://arxiv.org/abs/2507.06112v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.06112v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.06112v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:47Z",
+  "is_verified": "not_verified_yet"
+}

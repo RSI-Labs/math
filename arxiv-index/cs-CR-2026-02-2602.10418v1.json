@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.10418v1",
+  "arxiv_id_base": "2602.10418",
+  "version": 1,
+  "title": "SecCodePRM: A Process Reward Model for Code Security",
+  "authors": [
+    "Weichen Yu",
+    "Ravi Mangal",
+    "Yinyi Luo",
+    "Kai Hu",
+    "Jingxuan He",
+    "Corina S. Pasareanu",
+    "Matt Fredrikson"
+  ],
+  "abstract": "Large Language Models are rapidly becoming core components of modern software development workflows, yet ensuring code security remains challenging. Existing vulnerability detection pipelines either rely on static analyzers or use LLM/GNN-based detectors trained with coarse program-level supervision. Both families often require complete context, provide sparse end-of-completion feedback, and can degrade as code length grows, making them ill-suited for real-time, prefix-level assessment during interactive coding and streaming generation. We propose SecCodePRM, a security-oriented process reward model that assigns a context-aware, step-level security score along a code trajectory. To train the model, we derive step-level supervision labels from static analyzers and expert annotations, allowing the model to attend more precisely to fine-grained regions associated with inter-procedural vulnerabilities. SecCodePRM has three applications: full-code vulnerability detection (VD), partial-code VD, and secure code generation (CG). For VD, SecCodePRM uses risk-sensitive aggregation that emphasizes high-risk steps; for CG, SecCodePRM supports inference-time scaling by ranking candidate continuations and favoring higher cumulative reward. This design yields dense, real-time feedback that scales to long-horizon generation. Empirically, SecCodePRM outperforms prior approaches in all three settings, while preserving code functional correctness, suggesting improved security without a safety-utility tradeoff.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-11T02:00:19Z",
+  "updated": "2026-02-11T02:00:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages",
+  "abs_url": "https://arxiv.org/abs/2602.10418v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.10418v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.10418v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:57Z",
+  "is_verified": "not_verified_yet"
+}

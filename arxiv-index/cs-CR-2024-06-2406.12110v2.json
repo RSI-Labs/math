@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2406.12110v2",
+  "arxiv_id_base": "2406.12110",
+  "version": 2,
+  "title": "CacheSquash: Making caches speculation-aware",
+  "authors": [
+    "Hossam ElAtali",
+    "N. Asokan"
+  ],
+  "abstract": "Speculation is key to achieving high CPU performance, yet it enables risks like Spectre attacks which remain a significant challenge to mitigate without incurring substantial performance overheads. These attacks typically unfold in three stages: access, transmit, and receive. Typically, they exploit a cache timing side channel during the transmit and receive phases: speculatively accessing sensitive data (access), altering cache state (transmit), and then utilizing a cache timing attack (e.g., Flush+Reload) to extract the secret (receive). Our key observation is that Spectre attacks only require the transmit instruction to execute and dispatch a request to the cache hierarchy. It need not complete before a misprediction is detected (and mis-speculated instructions squashed) because responses from memory that arrive at the cache after squashing still alter cache state. We propose a novel mitigation, CacheSquash, that cancels mis-speculated memory accesses. Immediately upon squashing, a cancellation is sent to the cache hierarchy, propagating downstream and preventing any changes to caches that have not yet received a response. This minimizes cache state changes, thereby reducing the likelihood of Spectre attacks succeeding. We implement CacheSquash on gem5 and show that it thwarts practical Spectre attacks, with near-zero performance overheads.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-06-17T21:43:39Z",
+  "updated": "2025-05-08T07:55:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2406.12110v2",
+  "pdf_url": "https://arxiv.org/pdf/2406.12110v2.pdf",
+  "html_url": "https://arxiv.org/abs/2406.12110v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:38:02Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.16223v1",
+  "arxiv_id_base": "2606.16223",
+  "version": 1,
+  "title": "did:crdt: Coordination-Free Decentralised Identifiers via Signed CRDTs",
+  "authors": [
+    "Hugo O'Connor",
+    "Claire Barnes"
+  ],
+  "abstract": "Existing Decentralised Identifier (DID) methods require coordination, an agreed global order of operations, to update a DID document: blockchain-anchored methods incur fees and latency; lightweight peer methods (did:key, did:peer) offer no update mechanism; and Sidetree methods still require blockchain ordering for finality. We present did:crdt, a DID method that targets W3C DID Core and removes the need for coordination entirely: there is no ledger, no sequencer, and no global total order. Each DID document is composed of signed Conflict-Free Replicated Data Types (CRDTs), one per document field, each chosen so that concurrent edits merge deterministically. By the CALM Theorem, the state-merge path is then confluent: replicas that see the same updates reach the same document in any arrival order. The signed-delta path needs only causal delivery, applying an update after those it builds on, which is far weaker than the total ordering ledgers impose and needs no agreement protocol. We are explicit about scope: every untrusted-peer path is authenticated, so Byzantine fault tolerance (safety even when peers lie or send malformed data) holds for signed deltas and verified-bundle replay, while the unauthenticated state-merge path is a trusted-domain optimisation and key-compromise recovery is bounded by revocation semantics. We give the data and threat model, CRUD semantics, conflict resolution, and a Rust reference implementation with property-based convergence tests and microsecond-scale merge latency.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-15T05:04:47Z",
+  "updated": "2026-06-15T05:04:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 1 figure. Accepted at IEEE DAPPS 2026: The 8th IEEE International Conference on Decentralized Applications and Infrastructures",
+  "abs_url": "https://arxiv.org/abs/2606.16223v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.16223v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.16223v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:23Z",
+  "is_verified": "not_verified_yet"
+}

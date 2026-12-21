@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.17174v2",
+  "arxiv_id_base": "2603.17174",
+  "version": 2,
+  "title": "Detecting Data Poisoning in Code Generation LLMs via Black-Box, Vulnerability-Oriented Scanning",
+  "authors": [
+    "Shenao Yan",
+    "Shan Jin",
+    "Shimaa Ahmed",
+    "Sunpreet Singh Arora",
+    "Yiwei Cai",
+    "Yizhen Wang",
+    "Yuan Hong"
+  ],
+  "abstract": "Code generation large language models (LLMs) are increasingly integrated into modern software development workflows. Recent work has shown that these models are vulnerable to backdoor and poisoning attacks that induce the generation of insecure code, yet effective defenses remain limited. Existing scanning approaches rely on token-level generation consistency to invert attack targets, which is ineffective for source code where identical semantics can appear in diverse syntactic forms. We present CodeScan, the first black-box, vulnerability-specific scanning framework for auditing code generation LLMs, assuming that the defender specifies the target vulnerability classes and provides corresponding task-relevant prompts. CodeScan identifies attack targets by analyzing structural similarities across multiple generations conditioned on different clean prompts. It combines iterative divergence analysis with abstract syntax tree (AST)-based normalization to abstract away surface-level variation and unify semantically equivalent code, isolating structures that recur consistently across generations. CodeScan then applies LLM-based vulnerability analysis to determine whether the extracted structures contain security vulnerabilities and flags the model as compromised when such a structure is found. We evaluate CodeScan against four representative attacks under both backdoor and poisoning settings across three real-world vulnerability classes. Experiments on 117 models spanning three architectures and multiple model sizes demonstrate 97%+ detection accuracy with substantially lower false positives than prior methods.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-17T22:08:45Z",
+  "updated": "2026-09-24T01:22:10Z",
+  "doi": "10.1145/3830454.3846687",
+  "journal_ref": null,
+  "comments": "To appear in ACM CCS '26",
+  "abs_url": "https://arxiv.org/abs/2603.17174v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.17174v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.17174v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:08Z",
+  "is_verified": "not_verified_yet"
+}

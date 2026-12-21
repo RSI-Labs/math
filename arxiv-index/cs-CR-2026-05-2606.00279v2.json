@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.00279v2",
+  "arxiv_id_base": "2606.00279",
+  "version": 2,
+  "title": "Bit-Exact AI Inference Verification Without Performance Tradeoffs",
+  "authors": [
+    "Naci Cankaya"
+  ],
+  "abstract": "Verifying claims about AI workloads is a prerequisite for credible AI governance of covert adversaries (who comply with monitoring only when detection likelihood is high), yet the apparent non-determinism of GPU floating-point arithmetic forces auditors to accept approximate output matches. Covert adversaries can exploit unverifiable degrees of freedom in monitored computation. Attack vectors include steganography, unreported modification of inference software, and covert computation via unreported batch elements. Empirically, we analyze how modern inference engines (vLLM, HF transformers) produce deterministic but non-invariant outputs, without needing to set performance-compromising determinism flags, if the right information is available for re-computation and no atomic functions are called in the backend. We demonstrate that such bitwise-precise re-computation does not require access to identical hardware, via a software-only emulation of LLM inference across multiple NVIDIA GPU variants. Thus, accumulated rounding errors can be an auditable signature of the software and hardware setup used for inference, instead of a constraint on verifiability.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-29T19:15:15Z",
+  "updated": "2026-06-05T13:54:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Best paper award, ICML 2026 TAIGR workshop. Code can be found at https://github.com/NaciCankaya/hardware_rounding_error_predictor",
+  "abs_url": "https://arxiv.org/abs/2606.00279v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.00279v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.00279v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:50Z",
+  "is_verified": "not_verified_yet"
+}

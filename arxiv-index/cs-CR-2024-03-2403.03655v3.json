@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.03655v3",
+  "arxiv_id_base": "2403.03655",
+  "version": 3,
+  "title": "Kronos: A Secure and Generic Sharding Blockchain Consensus with Optimized Overhead",
+  "authors": [
+    "Yizhong Liu",
+    "Andi Liu",
+    "Yuan Lu",
+    "Zhuocheng Pan",
+    "Yinuo Li",
+    "Jianwei Liu",
+    "Song Bian",
+    "Mauro Conti"
+  ],
+  "abstract": "Sharding enhances blockchain scalability by dividing the network into shards, each managing specific unspent transaction outputs or accounts. As an introduced new transaction type, cross-shard transactions pose a critical challenge to the security and efficiency of sharding blockchains. Currently, there is a lack of a generic sharding consensus pattern that achieves both security and low overhead. In this paper, we present Kronos, a secure sharding blockchain consensus achieving optimized overhead. In particular, we propose a new secure sharding consensus pattern, based on a buffer managed jointly by shard members. Valid transactions are transferred to the payee via the buffer, while invalid ones are rejected through happy or unhappy paths. Kronos is proved to achieve security with atomicity under malicious clients with optimal intra-shard overhead $kB$ ($k$ for involved shard number and $B$ for a Byzantine fault tolerance (BFT) cost). Besides, we propose secure cross-shard certification methods based on batch certification and reliable cross-shard transfer. The former combines hybrid trees or vector commitments, while the latter integrates erasure coding. Handling $b$ transactions, Kronos is proved to achieve reliability with low cross-shard overhead $O(n b λ)$ ($n$ for shard size and $λ$ for the security parameter). Notably, Kronos imposes no restrictions on BFT and does not rely on time assumptions, offering optional constructions in various modules. We implement Kronos using two prominent BFT protocols: asynchronous Speeding Dumbo and partial synchronous Hotstuff. Extensive experiments demonstrate Kronos scales the consensus nodes to thousands, achieving a substantial throughput of 320 ktx/sec with 2.0 sec latency. Compared with the past solutions, Kronos outperforms, achieving up to a 12* improvement in throughput and a 50% reduction in latency.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-03-06T12:26:04Z",
+  "updated": "2024-09-12T06:58:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "The algorithms in Section 4 contain defects and inaccurate descriptions that require correction",
+  "abs_url": "https://arxiv.org/abs/2403.03655v3",
+  "pdf_url": "https://arxiv.org/pdf/2403.03655v3.pdf",
+  "html_url": "https://arxiv.org/abs/2403.03655v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:29:57Z",
+  "is_verified": "not_verified_yet"
+}

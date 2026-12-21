@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.19011v3",
+  "arxiv_id_base": "2512.19011",
+  "version": 3,
+  "title": "Do You Really Need a GPU to Guard Your LLM? CPU-Class Classifiers and Multi-Stage Pipelines for Safety Enforcement at Scale",
+  "authors": [
+    "Vasudev Majhi",
+    "Dhruv Gupta",
+    "Advait Singh",
+    "Matthew Barker",
+    "Dhruv Kumar"
+  ],
+  "abstract": "Safety classifiers that screen LLM inputs for jailbreak attempts have become standard deployment components, yet almost all production systems rely on GPU-based models: fine-tuned transformers and LLM-as-a-judge pipelines. These approaches impose significant per-query latency and infrastructure cost. Very little research has asked whether CPU-based classifiers, such as support vector machines and gradient-boosted trees trained on TF-IDF features, can match their accuracy across the conditions that production deployments encounter. We evaluate five CPU classifier families, Mamba-130M as an SSM-based GPU classifier, and transformer-based GPU models (DeBERTa-v3 and Gemma-2B with LoRA) across nine jailbreak sources and three regimes: in-distribution (D1), out-of-distribution (D2), and adversarially obfuscated (D3). On D1, the best CPU classifier matches the best transformer GPU model at roughly one-fifth the deployment cost. On D2, CPU classifiers fail via confident miscalibration, producing high-confidence false negatives that bypass escalation entirely. On D3, CPU classifiers outperform transformer GPU models by more than 26 percentage points in F1. Based on these complementary failure modes, we design GuardChain, a three-stage safety pipeline (Regex -> CPU -> GPU) that routes each prompt to the cheapest stage capable of a confident decision. The CPU stage alone resolves 80\\% of in-distribution prompts at near-peak accuracy, and the GPU stage recovers the out-of-distribution failures. For practitioners deploying LLM safety at scale, this work provides evidence that GPU-class infrastructure is unnecessary for the majority of traffic.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-22T04:00:35Z",
+  "updated": "2026-06-13T05:46:54Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Under Review. 25 pages, 5 figures, 38 tables",
+  "abs_url": "https://arxiv.org/abs/2512.19011v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.19011v3.pdf",
+  "html_url": "https://arxiv.org/abs/2512.19011v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:26:11Z",
+  "is_verified": "not_verified_yet"
+}

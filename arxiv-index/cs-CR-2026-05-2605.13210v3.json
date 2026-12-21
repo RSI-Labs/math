@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.13210v3",
+  "arxiv_id_base": "2605.13210",
+  "version": 3,
+  "title": "PoisonCap: Efficient Hierarchical Temporal Safety for CHERI",
+  "authors": [
+    "Yuecheng Wang",
+    "Jonathan Woodruff",
+    "Alfredo Mazzinghi",
+    "Peter Rugg",
+    "Alexandre Joannou",
+    "Samuel W. Stark",
+    "Robert N. M. Watson",
+    "Simon W. Moore"
+  ],
+  "abstract": "In this paper, we present PoisonCap: scalable temporal safety with strict use-after-free protection and initialisation safety for CHERI systems. Efficient memory safety is an increasing priority for programming languages, operating systems, and hardware designs, and CHERI is a leading hardware/software system that provides native spatial safety and a foundation for temporal memory safety. Cornucopia Reloaded, the current state-of-the-art CHERI temporal safety solution, provides use-after-reallocation safety instead of stronger use-after-free safety, and is not able to enforce initialisation safety. We show that a new 'poison' capability format can be used to enforce strict use-after-free and initialisation safety, and also to communicate memory state to the microarchitecture for efficient cache management of quarantined memory. We enable elegant delegation of memory poisoning privilege using capability bounds to allow nested allocators to enforce safety on their consumers without disturbing upstream allocators. PoisonCap can replace the Cornucopia shadow bitmap, and also automatically zeros memory on reallocation, or optionally traps on read-before-write to enforce initialisation safety. As a result, it incurs no fundamental overhead relative to a Cornucopia baseline that zeros before reallocation, strengthening CHERI temporal safety without performance overhead.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2026-05-13T08:59:55Z",
+  "updated": "2026-09-29T15:48:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.13210v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.13210v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.13210v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

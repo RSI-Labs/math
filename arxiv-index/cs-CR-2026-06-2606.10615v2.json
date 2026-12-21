@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.10615v2",
+  "arxiv_id_base": "2606.10615",
+  "version": 2,
+  "title": "Two-Way Confidential VMs (2cVM): Collaborative Confidential Computing for Mutually Distrustful Parties",
+  "authors": [
+    "Jordi Thijsman",
+    "Merlijn Sebrechts",
+    "Stefan Lefever",
+    "Filip De Turck",
+    "Bruno Volckaert"
+  ],
+  "abstract": "Collaborative computation across organizations is often constrained by the need to process sensitive data and proprietary code without exposing them to untrusted infrastructure or participants. Cryptographic approaches such as fully homomorphic encryption and secure multi-party computation provide strong confidentiality but remain impractical for general workloads due to their extreme computational cost. We present the Two-Way Confidential Virtual Machine (2cVM), a two-layer architecture that pairs a hardware trusted execution environment with an intra-workload isolation layer. Unlike regular Confidential Virtual Machines, 2cVM enforces mutual isolation between co-resident workloads, ensuring that participants retain control over their data and code. All computation in 2cVM is governed by a Commitment Manifest that enumerates participants, component composition, permitted data channels, and authorized outputs; the manifest is locked to the VM and incorporated into attestation evidence, making the policy immutable and independently verifiable throughout the VM's lifetime. A proof-of-concept realization combines AMD SEV-SNP for hardware protection with the WebAssembly Component Model for fine-grained sandboxing of participant code. Evaluation on commodity hardware across four benchmark classes shows that the two isolation layers do not accumulate linearly: once a workload executes inside the WebAssembly sandbox, the marginal cost of enabling hardware memory protection is small. Overhead is workload-dependent, governed primarily by memory access pattern, ranging from negligible for sequential workloads to approximately 2x for irregular, pointer-chasing access patterns. These results indicate that 2cVM provides a practical and verifiable foundation for privacy-preserving collaborative computation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-09T09:15:15Z",
+  "updated": "2026-06-10T10:38:15Z",
+  "doi": "10.1109/ACCESS.2026.3702811",
+  "journal_ref": "IEEE Access, vol. 14, pp. 89461-89481, 2026",
+  "comments": "Accepted for publication in IEEE Access",
+  "abs_url": "https://arxiv.org/abs/2606.10615v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.10615v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.10615v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

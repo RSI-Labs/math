@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.10092v1",
+  "arxiv_id_base": "2603.10092",
+  "version": 1,
+  "title": "Execution Is the New Attack Surface: Survivability-Aware Agentic Crypto Trading with OpenClaw-Style Local Executors",
+  "authors": [
+    "Ailiya Borjigin",
+    "Igor Stadnyk",
+    "Ben Bilski",
+    "Serhii Hovorov",
+    "Sofiia Pidturkina"
+  ],
+  "abstract": "OpenClaw-style agent stacks turn language into privileged execution: LLM intents flow through tool interception, policy gates, and a local executor. In parallel, skill marketplaces such as skills.sh make capability acquisition as easy as installing skills and CLIs, creating a growing capability supply chain. Together, these trends shift the dominant safety failure mode from \"wrong answers\" to execution-induced loss, where untrusted prompts, compromised skills, or narrative manipulation can trigger real trades and irreversible side effects. We propose Survivability-Aware Execution (SAE), an execution-layer survivability standard for OpenClaw-style systems and skill-enabled agents. SAE sits as middleware between a strategy engine (LLM or non-LLM) and the exchange executor. It defines an explicit execution contract (ExecutionRequest, ExecutionContext, ExecutionDecision) and enforces non-bypassable last-mile invariants: projection-based exposure budgets, cooldown and order-rate limits, slippage bounds, staged execution, and tool/venue allowlists. To make delegated execution testable under supply-chain risk, we operationalize the Delegation Gap (DG) via a logged Intended Policy Spec that enables deterministic out-of-scope labeling and reproducible DG metrics. On an offline replay using official Binance USD-M BTCUSDT/ETHUSDT perpetual data (15m; 2025-09-01--2025-12-01, incl. funding), SAE improves survivability: MDD drops from 0.4643 to 0.0319 (Full; 93.1%), |CVaR_0.99| shrinks from 4.025e-3 to ~1.02e-4 (~97.5%), and DG loss proxy falls from 0.647 to 0.019 (~97.0%). AttackSuccess decreases from 1.00 to 0.728 with zero FalseBlock in this run. Block bootstrap, paired Wilcoxon, and two-proportion tests confirm the shifts. SAE reframes agentic trading safety for the OpenClaw+skills era: treat upstream intent and skills as untrusted, and enforce survivability where actions become side effects.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-10T15:54:01Z",
+  "updated": "2026-03-10T15:54:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "26 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2603.10092v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.10092v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.10092v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:52Z",
+  "is_verified": "not_verified_yet"
+}

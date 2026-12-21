@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2604.23205v1",
+  "arxiv_id_base": "2604.23205",
+  "version": 1,
+  "title": "Tessera: Secure, Near-Line-Rate Weight Streaming for UMA Edge Accelerators",
+  "authors": [
+    "Animan Naskar"
+  ],
+  "abstract": "Deploying proprietary Deep Neural Networks (DNNs) on commodity edge devices demands hardware-backed Digital Rights Management (DRM) capable of withstanding both software-level and physical adversaries. In Unified Memory Architecture (UMA) systems, the host CPU and Neural Processing Unit (NPU) share physical DRAM, leaving plaintext model weights directly readable by a compromised OS kernel. Existing defenses fail in this constrained setting: trusted execution environments monopolize scarce memory with permanently reserved regions, while full-memory encryption operates at page granularity. This forces the system to fetch massive 4 KB memory pages for sub-page tensor tiles, severely crippling bandwidth. We present Tessera, a reference architecture for inline, cache-line granularity weight decryption on UMA edge accelerators. The design intercepts 64-byte AXI bursts, computing AES-256-CTR keystreams in parallel with DRAM fetches. This streams plaintext directly into isolated NPU SRAM, creating a transient memory footprint confined to the active tile and eliminating the need for permanent memory carve-outs. Measurements across three distinct SoC platforms demonstrate that this parallelization hides cryptographic latency behind standard DRAM fetch times, a condition that holds even under worst-case timing variations. Consequently, Tessera is projected to achieve 98.4\\% of the theoretical memory bandwidth ceiling (a mere 1.6\\% overhead). Across standard vision and language models, page-level memory encryption suffers up to a 32x bandwidth penalty, whereas Tessera maintains an optimal 1x footprint for all layer geometries. Finally, Tessera neutralizes major UMA-specific attack vectors -- including physical DRAM extraction, rogue DMA, and compute hijacking -- and formally prevents plaintext leakage across sparse tensors.",
+  "categories": [
+    "cs.CR",
+    "cs.AR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-25T08:29:50Z",
+  "updated": "2026-04-25T08:29:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 2 figures, 4 tables, 2 algorithms",
+  "abs_url": "https://arxiv.org/abs/2604.23205v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.23205v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.23205v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:42Z",
+  "is_verified": "not_verified_yet"
+}

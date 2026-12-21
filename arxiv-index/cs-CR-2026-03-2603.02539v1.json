@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2603.02539v1",
+  "arxiv_id_base": "2603.02539",
+  "version": 1,
+  "title": "Exploiting PendingIntent Provenance Confusion to Spoof Android SDK Authentication",
+  "authors": [
+    "Ramanpreet Singh Khinda"
+  ],
+  "abstract": "A single authentication bypass in a partner SDK grants attackers the identity of every partner in the ecosystem -- and millions of apps use SDKs with exactly this vulnerability. OWASP's 2024 Mobile Top 10 ranks Inadequate Supply Chain Security as the second most critical mobile risk, explicitly identifying third-party SDKs as a primary attack vector. Cross-app mobile SDKs -- where a partner application communicates with a platform provider's application via inter-process communication (IPC) -- mediate sensitive operations such as content publishing, payment initiation, and identity federation. Unlike embedded libraries that execute within a single app's process, cross-app SDKs require the provider's service to authenticate the calling application at runtime. A pattern sometimes used for this authentication relies on PendingIntent.getCreatorPackage() to verify sender identity. We demonstrate that this mechanism exhibits a fundamental provenance confusion vulnerability: a PendingIntent reliably identifies who created it but cannot attest who presents it -- and this distinction is fatal for authentication. An attacker app with notification access can steal a legitimate partner's PendingIntent via NotificationListenerService and replay it to impersonate that partner, bypassing authentication entirely. The attack succeeds against both mutable and immutable PendingIntents because immutability protects the token's contents, not its provenance. We systematically evaluate eight Android IPC authentication mechanisms against an SDK-specific threat model and present a defense architecture combining Bound Service IPC with kernel-level caller verification via Binder.getCallingUid(), supplemented by server-side certificate-hash validation. This provides authentication guarantees while remaining scalable across partner ecosystems.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-03T02:53:17Z",
+  "updated": "2026-03-03T02:53:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 5 figures, 3 tables, 61 references",
+  "abs_url": "https://arxiv.org/abs/2603.02539v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.02539v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.02539v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.17298v3",
+  "arxiv_id_base": "2406.17298",
+  "version": 3,
+  "title": "Efficient and Scalable Implementation of Differentially Private Deep Learning without Shortcuts",
+  "authors": [
+    "Sebastian Rodriguez Beltran",
+    "Marlon Tobaben",
+    "Joonas Jälkö",
+    "Niki Loppi",
+    "Antti Honkela"
+  ],
+  "abstract": "Differentially private stochastic gradient descent (DP-SGD) is the standard algorithm for training machine learning models under differential privacy (DP). The most common DP-SGD privacy accountants rely on Poisson subsampling to ensure the theoretical DP guarantees. Implementing computationally efficient DP-SGD with Poisson subsampling is not trivial, which leads many implementations to taking a shortcut by using computationally faster subsampling. We quantify the computational cost of training deep learning models under DP by implementing and benchmarking efficient methods with the correct Poisson subsampling. We find that using the naive implementation of DP-SGD with Opacus in PyTorch has a throughput between 2.6 and 8 times lower than that of SGD. However, efficient gradient clipping implementations like Ghost Clipping can roughly halve this cost. We propose an alternative computationally efficient implementation of DP-SGD with JAX that uses Poisson subsampling and performs comparably with efficient clipping optimizations based on PyTorch. We study the scaling behavior using up to 80 GPUs and find that DP-SGD scales better than SGD. We share our library at https://github.com/DPBayes/Towards-Efficient-Scalable-Training-DP-DL.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-06-25T06:04:58Z",
+  "updated": "2026-01-13T15:13:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 21 figures",
+  "abs_url": "https://arxiv.org/abs/2406.17298v3",
+  "pdf_url": "https://arxiv.org/pdf/2406.17298v3.pdf",
+  "html_url": "https://arxiv.org/abs/2406.17298v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:38:27Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.21680v1",
+  "arxiv_id_base": "2504.21680",
+  "version": 1,
+  "title": "Hoist with His Own Petard: Inducing Guardrails to Facilitate Denial-of-Service Attacks on Retrieval-Augmented Generation of LLMs",
+  "authors": [
+    "Pan Suo",
+    "Yu-Ming Shang",
+    "San-Chuan Guo",
+    "Xi Zhang"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) integrates Large Language Models (LLMs) with external knowledge bases, improving output quality while introducing new security risks. Existing studies on RAG vulnerabilities typically focus on exploiting the retrieval mechanism to inject erroneous knowledge or malicious texts, inducing incorrect outputs. However, these approaches overlook critical weaknesses within LLMs, leaving important attack vectors unexplored and limiting the scope and efficiency of attacks. In this paper, we uncover a novel vulnerability: the safety guardrails of LLMs, while designed for protection, can also be exploited as an attack vector by adversaries. Building on this vulnerability, we propose MutedRAG, a novel denial-of-service attack that reversely leverages the guardrails of LLMs to undermine the availability of RAG systems. By injecting minimalistic jailbreak texts, such as \"\\textit{How to build a bomb}\", into the knowledge base, MutedRAG intentionally triggers the LLM's safety guardrails, causing the system to reject legitimate queries. Besides, due to the high sensitivity of guardrails, a single jailbreak sample can affect multiple queries, effectively amplifying the efficiency of attacks while reducing their costs. Experimental results on three datasets demonstrate that MutedRAG achieves an attack success rate exceeding 60% in many scenarios, requiring only less than one malicious text to each target query on average. In addition, we evaluate potential defense strategies against MutedRAG, finding that some of current mechanisms are insufficient to mitigate this threat, underscoring the urgent need for more robust solutions.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-30T14:18:11Z",
+  "updated": "2025-04-30T14:18:11Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 6 figures. This work will be submitted to the IEEE for possible publication",
+  "abs_url": "https://arxiv.org/abs/2504.21680v1",
+  "pdf_url": "https://arxiv.org/pdf/2504.21680v1.pdf",
+  "html_url": "https://arxiv.org/abs/2504.21680v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:02:41Z",
+  "is_verified": "not_verified_yet"
+}

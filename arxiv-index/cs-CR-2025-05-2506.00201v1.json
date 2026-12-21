@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.00201v1",
+  "arxiv_id_base": "2506.00201",
+  "version": 1,
+  "title": "Hush! Protecting Secrets During Model Training: An Indistinguishability Approach",
+  "authors": [
+    "Arun Ganesh",
+    "Brendan McMahan",
+    "Milad Nasr",
+    "Thomas Steinke",
+    "Abhradeep Thakurta"
+  ],
+  "abstract": "We consider the problem of secret protection, in which a business or organization wishes to train a model on their own data, while attempting to not leak secrets potentially contained in that data via the model. The standard method for training models to avoid memorization of secret information is via differential privacy (DP). However, DP requires a large loss in utility or a large dataset to achieve its strict privacy definition, which may be unnecessary in our setting where the data curator and data owner are the same entity. We propose an alternate definition of secret protection that instead of targeting DP, instead targets a bound on the posterior probability of secret reconstruction. We then propose and empirically evaluate an algorithm for model training with this secret protection definition. Our algorithm solves a linear program to assign weights to examples based on the desired per-secret protections, and then performs Poisson sampling using these weights. We show our algorithm significantly outperforms the baseline of running DP-SGD on the whole dataset.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-05-30T20:14:02Z",
+  "updated": "2025-05-30T20:14:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.00201v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.00201v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.00201v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:02Z",
+  "is_verified": "not_verified_yet"
+}

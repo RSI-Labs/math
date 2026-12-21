@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2406.02716v2",
+  "arxiv_id_base": "2406.02716",
+  "version": 2,
+  "title": "Optimal Rates for $O(1)$-Smooth DP-SCO with a Single Epoch and Large Batches",
+  "authors": [
+    "Christopher A. Choquette-Choo",
+    "Arun Ganesh",
+    "Abhradeep Thakurta"
+  ],
+  "abstract": "In this paper we revisit the DP stochastic convex optimization (SCO) problem. For convex smooth losses, it is well-known that the canonical DP-SGD (stochastic gradient descent) achieves the optimal rate of $O\\left(\\frac{LR}{\\sqrt{n}} + \\frac{LR \\sqrt{p \\log(1/δ)}}{εn}\\right)$ under $(ε, δ)$-DP, and also well-known that variants of DP-SGD can achieve the optimal rate in a single epoch. However, the batch gradient complexity (i.e., number of adaptive optimization steps), which is important in applications like federated learning, is less well-understood. In particular, all prior work on DP-SCO requires $Ω(n)$ batch gradient steps, multiple epochs, or convexity for privacy. We propose an algorithm, Accelerated-DP-SRGD (stochastic recursive gradient descent), which bypasses the limitations of past work: it achieves the optimal rate for DP-SCO (up to polylog factors), in a single epoch using $\\sqrt{n}$ batch gradient steps with batch size $\\sqrt{n}$, and can be made private for arbitrary (non-convex) losses via clipping. If the global minimizer is in the constraint set, we can further improve this to $n^{1/4}$ batch gradient steps with batch size $n^{3/4}$. To achieve this, our algorithm combines three key ingredients, a variant of stochastic recursive gradients (SRG), accelerated gradient descent, and correlated noise generation from DP continual counting.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-06-04T18:59:42Z",
+  "updated": "2024-10-02T18:14:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Differences from v1: Stronger results assuming global minimizer in constraint set, more detailed comparison to past work, cut empirical section",
+  "abs_url": "https://arxiv.org/abs/2406.02716v2",
+  "pdf_url": "https://arxiv.org/pdf/2406.02716v2.pdf",
+  "html_url": "https://arxiv.org/abs/2406.02716v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:36:45Z",
+  "is_verified": "not_verified_yet"
+}

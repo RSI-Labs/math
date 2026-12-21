@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.05277v1",
+  "arxiv_id_base": "2605.05277",
+  "version": 1,
+  "title": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy",
+  "authors": [
+    "Bogdan Minko",
+    "Sabrina Sadiekh",
+    "Evgeniy Kokuykin"
+  ],
+  "abstract": "Production LLM systems require both safety moderation and PII detection under strict latency and cost constraints. This creates a trade-off: autoregressive moderators are accurate but expensive, while lightweight encoders are faster but less capable. We present GLiNER Guard (GLiGuard), a unified encoder that performs safety classification and PII detection in a single forward pass, simplifying safety pipelines. We introduce three variants: compact uni- and bi-encoders (145-147M) for high-throughput serving, and GLiGuard Omni (209M) for stronger moderation quality. Under dynamic batching on a single A100, the compact model reaches 193 requests/sec with P99 latency below 1s, achieving 1.6x higher throughput than GLiNER2. Omni remains competitive with much larger moderators on public safety benchmarks. We also release PII-Bench, a span-level benchmark for evaluating PII detection in end-to-end pipelines. Overall, encoder-based guardrails offer a practical low-cost alternative for always-on moderation. Models and benchmarks are released on HuggingFace.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-06T15:22:40Z",
+  "updated": "2026-05-06T15:22:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Models: https://huggingface.co/collections/hivetrace/gliner-guard-v1 PII-Bench: https://huggingface.co/datasets/hivetrace/pii-bench",
+  "abs_url": "https://arxiv.org/abs/2605.05277v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.05277v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.05277v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

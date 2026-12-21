@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2505.01139v2",
+  "arxiv_id_base": "2505.01139",
+  "version": 2,
+  "title": "Active Sybil attack and efficient defense strategy in IPFS DHT",
+  "authors": [
+    "V. H. de Moura Netto",
+    "T. Cholez",
+    "C. -L. Ignat"
+  ],
+  "abstract": "The InterPlanetary File System (IPFS) is a decentralized peer-to-peer (P2P) storage built on Kademlia, a Distributed Hash Table (DHT) structure commonly used in P2P systems and known for its proved scalability. However, DHTs susceptible to Sybil attacks, where a single entity controls multiple malicious nodes. Recent studies have shown that IPFS is affected by a passive content eclipse attack, leveraging Sybils, in which adversarial nodes hide received indexed information from other peers, making the content appear unavailable. Fortunately, the latest mitigation strategy coupling an attack detection based on statistical tests and a wider publication strategy upon detection was able to circumvent it. In this work, we present a new active attack in which malicious nodes return semantically correct but intentionally false data. The attack leverages strategic Sybil placement to evade detection and exploits an early termination in the actual Kubo, the main IPFS implementation. It achieves to fully eclipse content on recent Kubo versions. When evaluated against the most recent known mitigation, it successfully denies access to the target content in approximately 80% of lookup attempts. To address this vulnerability, we propose a new mitigation called SR-DHT-Store, which enables efficient, Sybil-resistant content publication without relying on attack detection. Instead, it uses systematic and precise use of region-based queries based on a dynamically computed XOR distance to the target ID. SR-DHT-Store can be combined with other defense mechanisms, fully mitigating passive and active Sybil attacks at a lower overhead while supporting an incremental deployment.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-05-02T09:31:14Z",
+  "updated": "2026-04-22T09:30:31Z",
+  "doi": "10.1016/j.comnet.2026.112277",
+  "journal_ref": "Computer Networks 282C (2026) 112277",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2505.01139v2",
+  "pdf_url": "https://arxiv.org/pdf/2505.01139v2.pdf",
+  "html_url": "https://arxiv.org/abs/2505.01139v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:03:06Z",
+  "is_verified": "not_verified_yet"
+}

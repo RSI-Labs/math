@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2508.12220v2",
+  "arxiv_id_base": "2508.12220",
+  "version": 2,
+  "title": "Unlearning at Scale: State-Exact Trace-Preserving Deletion in Billion-Parameter Language Models",
+  "authors": [
+    "Abdullah X"
+  ],
+  "abstract": "Can a prospectively instrumented training continuation reproduce a deletion counterfactual exactly after selected examples leave its replay dataset? We study a trace-preserving counterfactual that fixes recorded execution controls while assigning requested identifiers zero contribution. The guarantee is prospective: the original run must record this execution provenance and retain an eligible uncontaminated checkpoint. Under pinned single-GPU environments, replay from a token store materialized without the requested rows reconstructs a separately executed trace oracle bit-for-bit in model and optimizer state. Pythia 160M is exact across four deletion geometries; Pythia 2.8B matches all 2,775,208,960 model-state elements for a random 5% request; and Llama 3.2 1B is exact after omitting 400 of 4,000 TOFU examples from replay storage. These results establish billion-parameter state exactness. They do not establish cheap deletion, because dispersed requests can force nearly full replay. We release standardized TOFU/OpenUnlearning measurements as descriptive diagnostics only because the frozen campaign lacks the matched controls required for a causal behavioral claim.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-08-17T03:29:22Z",
+  "updated": "2026-08-12T18:02:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 2 figures, 7 tables. Code and frozen research records available at https://github.com/abdullah-x-bd/unlearning (v0.3.1)",
+  "abs_url": "https://arxiv.org/abs/2508.12220v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.12220v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.12220v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:59Z",
+  "is_verified": "not_verified_yet"
+}

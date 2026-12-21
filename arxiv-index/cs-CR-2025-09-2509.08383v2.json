@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.08383v2",
+  "arxiv_id_base": "2509.08383",
+  "version": 2,
+  "title": "Efficient Decoding Methods for Language Models on Encrypted Data",
+  "authors": [
+    "Matan Avitan",
+    "Moran Baruch",
+    "Nir Drucker",
+    "Itamar Zimerman",
+    "Yoav Goldberg"
+  ],
+  "abstract": "Large language models (LLMs) power modern AI applications, but processing sensitive data on untrusted servers raises privacy concerns. Homomorphic encryption (HE) enables computation on encrypted data for secure inference. However, neural text generation requires decoding methods like argmax and sampling, which are non-polynomial and thus computationally expensive under encryption, creating a significant performance bottleneck. We introduce cutmax, an HE-friendly argmax algorithm that reduces ciphertext operations compared to prior methods, enabling practical greedy decoding under encryption. We also propose the first HE-compatible nucleus (top-p) sampling method, leveraging cutmax for efficient stochastic decoding with provable privacy guarantees. Both techniques are polynomial, supporting efficient inference in privacy-preserving settings. Moreover, their differentiability facilitates gradient-based sequence-level optimization as a polynomial alternative to straight-through estimators. We further provide strong theoretical guarantees for cutmax, proving its convergence via exponential amplification of the gap ratio between the maximum and runner-up elements. Evaluations on realistic LLM outputs show latency reductions of 24x-35x over baselines, advancing secure text generation.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-09-10T08:23:14Z",
+  "updated": "2025-11-17T20:14:58Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.08383v2",
+  "pdf_url": "https://arxiv.org/pdf/2509.08383v2.pdf",
+  "html_url": "https://arxiv.org/abs/2509.08383v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:15:02Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.16619v3",
+  "arxiv_id_base": "2501.16619",
+  "version": 3,
+  "title": "SHIELD: A Host-Independent Framework for Ransomware Detection using Deep Filesystem Features",
+  "authors": [
+    "Md Raz",
+    "Venkata Sai Charan Putrevu",
+    "Prashanth Krishnamurthy",
+    "Farshad Khorrami",
+    "Ramesh Karri"
+  ],
+  "abstract": "Ransomware's escalating sophistication necessitates tamper-resistant, off-host detection solutions that capture deep disk activity beyond the reach of a compromised operating system. Existing detection systems use host/kernel signals or rely on coarse block-I/O statistics, which are easy to evade and miss filesystem semantics. The filesystem layer itself remains underexplored as a source of robust indicators for storage-controller-level defense. To address this, we present SHIELD: a Secure Host-Independent Extensible Metric Logging Framework for Tamper-Proof Detection and Real-Time Mitigation of Ransomware Threats. SHIELD parses and logs filesystem-level features that cannot be evaded or obfuscated to expose deep disk activity for real-time ML-based detection and mitigation. We evaluate the efficacy of these metrics through experiments with both binary (benign vs. malicious behavior) and multiclass (ransomware strain identification) classifiers. In evaluations across diverse ransomware families, the best binary classifier achieves 97.29% accuracy in identifying malicious disk behavior. A hardware-only feature set that excludes all transport-layer metrics retains 95.97% accuracy, confirming feasibility for FPGA/ASIC deployment within the storage controller datapath. In a proof-of-concept closed-loop deployment, SHIELD halts disk operations within tens of disk actions, limiting targeted files affected to <0.4% for zero-shot strains at small action-windows, while maintaining low false-positive rates (<3.6%) on unseen benign applications. Results demonstrate that filesystem-aware, off-host telemetry enables accurate, resilient ransomware detection, including intermittent/partial encryption, and is practical for embedded integration in storage controllers or alongside other defense mechanisms.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-28T01:33:03Z",
+  "updated": "2026-03-12T01:43:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2501.16619v3",
+  "pdf_url": "https://arxiv.org/pdf/2501.16619v3.pdf",
+  "html_url": "https://arxiv.org/abs/2501.16619v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:54:44Z",
+  "is_verified": "not_verified_yet"
+}

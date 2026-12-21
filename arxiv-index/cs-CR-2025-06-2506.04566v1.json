@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2506.04566v1",
+  "arxiv_id_base": "2506.04566",
+  "version": 1,
+  "title": "Clustering and Median Aggregation Improve Differentially Private Inference",
+  "authors": [
+    "Kareem Amin",
+    "Salman Avestimehr",
+    "Sara Babakniya",
+    "Alex Bie",
+    "Weiwei Kong",
+    "Natalia Ponomareva",
+    "Umar Syed"
+  ],
+  "abstract": "Differentially private (DP) language model inference is an approach for generating private synthetic text. A sensitive input example is used to prompt an off-the-shelf large language model (LLM) to produce a similar example. Multiple examples can be aggregated together to formally satisfy the DP guarantee. Prior work creates inference batches by sampling sensitive inputs uniformly at random. We show that uniform sampling degrades the quality of privately generated text, especially when the sensitive examples concern heterogeneous topics. We remedy this problem by clustering the input data before selecting inference batches. Next, we observe that clustering also leads to more similar next-token predictions across inferences. We use this insight to introduce a new algorithm that aggregates next token statistics by privately computing medians instead of averages. This approach leverages the fact that the median has decreased local sensitivity when next token predictions are similar, allowing us to state a data-dependent and ex-post DP guarantee about the privacy properties of this algorithm. Finally, we demonstrate improvements in terms of representativeness metrics (e.g., MAUVE) as well as downstream task performance. We show that our method produces high-quality synthetic data at significantly lower privacy cost than a previous state-of-the-art method.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-06-05T02:34:50Z",
+  "updated": "2025-06-05T02:34:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.04566v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.04566v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.04566v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:27Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.03775v1",
+  "arxiv_id_base": "2512.03775",
+  "version": 1,
+  "title": "\"MCP Does Not Stand for Misuse Cryptography Protocol\": Uncovering Cryptographic Misuse in Model Context Protocol at Scale",
+  "authors": [
+    "Biwei Yan",
+    "Yue Zhang",
+    "Minghui Xu",
+    "Hao Wu",
+    "Yechao Zhang",
+    "Kun Li",
+    "Guoming Zhang",
+    "Xiuzhen Cheng"
+  ],
+  "abstract": "The Model Context Protocol (MCP) is rapidly emerging as the middleware for LLM-based applications, offering a standardized interface for tool integration. However, its built-in security mechanisms are minimal: while schemas and declarations prevent malformed requests, MCP provides no guarantees of authenticity or confidentiality, forcing developers to implement cryptography themselves. Such ad hoc practices are historically prone to misuse, and within MCP they threaten sensitive data and services. We present MICRYSCOPE, the first domain-specific framework for detecting cryptographic misuses in MCP implementations. MICRYSCOPE combines three key innovations: a cross-language intermediate representation that normalizes cryptographic APIs across diverse ecosystems, a hybrid dependency analysis that uncovers explicit and implicit function relationships (including insecure runtime compositions orchestrated by LLMs) and a taint-based misuse detector that tracks sensitive data flows and flags violations of established cryptographic rules. Applying MICRYSCOPE to 9,403 MCP servers, we identified 720 with cryptographic logic, of which 19.7% exhibited misuses. These flaws are concentrated in certain markets (e.g., Smithery Registry with 42% insecure servers), languages (Python at 34% misuse rate), and categories (Developer Tools and Data Science & ML accounting for over 50% of all misuses). Case studies reveal real-world consequences, including leaked API keys, insecure DES/ECB tools, and MD5-based authentication bypasses. Our study establishes the first ecosystem-wide view of cryptographic misuse in MCP and provides both tools and insights to strengthen the security foundations of this rapidly growing protocol.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-03T13:25:59Z",
+  "updated": "2025-12-03T13:25:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.03775v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.03775v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.03775v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:30Z",
+  "is_verified": "not_verified_yet"
+}

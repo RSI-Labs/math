@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2311.12850v4",
+  "arxiv_id_base": "2311.12850",
+  "version": 4,
+  "title": "PrivImage: Differentially Private Synthetic Image Generation using Diffusion Models with Semantic-Aware Pretraining",
+  "authors": [
+    "Kecen Li",
+    "Chen Gong",
+    "Zhixiang Li",
+    "Yuzhong Zhao",
+    "Xinwen Hou",
+    "Tianhao Wang"
+  ],
+  "abstract": "Differential Privacy (DP) image data synthesis, which leverages the DP technique to generate synthetic data to replace the sensitive data, allowing organizations to share and utilize synthetic images without privacy concerns. Previous methods incorporate the advanced techniques of generative models and pre-training on a public dataset to produce exceptional DP image data, but suffer from problems of unstable training and massive computational resource demands. This paper proposes a novel DP image synthesis method, termed PRIVIMAGE, which meticulously selects pre-training data, promoting the efficient creation of DP datasets with high fidelity and utility. PRIVIMAGE first establishes a semantic query function using a public dataset. Then, this function assists in querying the semantic distribution of the sensitive dataset, facilitating the selection of data from the public dataset with analogous semantics for pre-training. Finally, we pre-train an image generative model using the selected data and then fine-tune this model on the sensitive dataset using Differentially Private Stochastic Gradient Descent (DP-SGD). PRIVIMAGE allows us to train a lightly parameterized generative model, reducing the noise in the gradient during DP-SGD training and enhancing training stability. Extensive experiments demonstrate that PRIVIMAGE uses only 1% of the public dataset for pre-training and 7.6% of the parameters in the generative model compared to the state-of-the-art method, whereas achieves superior synthetic performance and conserves more computational resources. On average, PRIVIMAGE achieves 30.1% lower FID and 12.6% higher Classification Accuracy than the state-of-the-art method. The replication package and datasets can be accessed online.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2023-10-19T14:04:53Z",
+  "updated": "2024-10-07T19:51:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at USENIX Security 2024. The first two authors contributed equally. We communicated with the author of DPSDA and have added an explanation for why the FID scores in the DPSDA table are lower than those reported in the original paper",
+  "abs_url": "https://arxiv.org/abs/2311.12850v4",
+  "pdf_url": "https://arxiv.org/pdf/2311.12850v4.pdf",
+  "html_url": "https://arxiv.org/abs/2311.12850v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:20:07Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2310.07327v1",
+  "arxiv_id_base": "2310.07327",
+  "version": 1,
+  "title": "Code Polymorphism Meets Code Encryption: Confidentiality and Side-Channel Protection of Software Components",
+  "authors": [
+    "Lionel Morel",
+    "Damien Couroussé",
+    "Thomas Hiscock"
+  ],
+  "abstract": "In this paper, we consider that, in practice, attack scenarios involving side-channel analysis combine two successive phases:an analysis phase, targeting the extraction of information about the target and the identification of possible vulnerabilities;and an exploitation phase, applying attack techniques on candidate vulnerabilities. We advocate that protections need to coverthese two phases in order to be effective against real-life attacks. We present PolEn, a toolchain and a processor architecturethat combine countermeasures in order to provide an effective mitigation of side-channel attacks: as a countermeasure againstthe analysis phase, our approach considers the use of code encryption; as a countermeasure against the exploitation phase,our approach considers the use of code polymorphism, because it relies on runtime code generation, and its combinationwith code encryption is particularly challenging. Code encryption is supported by a processor extension such that machineinstructions are only decrypted inside the CPU, which effectively prevents reverse engineering or any extraction of usefulinformation from memory dumps. Code polymorphism is implemented by software means. It regularly changes the observablebehaviour of the program, making it unpredictable for an attacker, hence reducing the possibility to exploit side-channelleakages. We present a prototype implementation, based on the RISC-V Spike simulator and a modified LLVM toolchain. Inour experimental evaluation, we illustrate that PolEn effectively reduces side-channel leakages. For the protected functionsevaluated, static memory use increases by a factor of 5 to 22, corresponding to the joint application of code encryption andcode polymorphism. The overhead, in terms of execution time, ranges between a factor of 1.8 and 4.6.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-10-11T09:16:10Z",
+  "updated": "2023-10-11T09:16:10Z",
+  "doi": "10.1145/3487058",
+  "journal_ref": "Digital Threats: Research and Practice, 2021",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.07327v1",
+  "pdf_url": "https://arxiv.org/pdf/2310.07327v1.pdf",
+  "html_url": "https://arxiv.org/abs/2310.07327v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:19:42Z",
+  "is_verified": "not_verified_yet"
+}

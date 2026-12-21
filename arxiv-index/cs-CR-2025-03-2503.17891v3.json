@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.17891v3",
+  "arxiv_id_base": "2503.17891",
+  "version": 3,
+  "title": "Understanding and Mitigating Covert Channel and Side Channel Vulnerabilities Introduced by RowHammer Defenses",
+  "authors": [
+    "F. Nisa Bostancı",
+    "Oğuzhan Canpolat",
+    "Ataberk Olgun",
+    "İsmail Emir Yüksel",
+    "Konstantinos Kanellopoulos",
+    "Mohammad Sadrosadati",
+    "A. Giray Yağlıkçı",
+    "Onur Mutlu"
+  ],
+  "abstract": "DRAM chips are vulnerable to read disturbance phenomena (e.g., RowHammer and RowPress), where repeatedly accessing or keeping open a DRAM row causes bitflips in nearby rows. Attackers leverage RowHammer bitflips in real systems to take over systems and leak data. Consequently, many prior works propose defenses, including recent DDR specifications introducing new defenses (e.g., PRAC and RFM). For robust operation, it is critical to analyze other security implications of RowHammer defenses. Unfortunately, no prior work analyzes the timing covert and side channel vulnerabilities introduced by RowHammer defenses. This paper presents the first analysis and evaluation of timing covert and side channel vulnerabilities introduced by state-of-the-art RowHammer defenses. We demonstrate that RowHammer defenses' preventive actions have two fundamental features that enable timing channels. First, preventive actions reduce DRAM bandwidth availability, resulting in longer memory latencies. Second, preventive actions can be triggered on demand depending on memory access patterns. We introduce LeakyHammer, a new class of attacks that leverage the RowHammer defense-induced memory latency differences to establish communication channels and leak secrets. First, we build two covert channel attacks exploiting two state-of-the-art RowHammer defenses, achieving 39.0 Kbps and 48.7 Kbps channel capacity. Second, we demonstrate a website fingerprinting attack that identifies visited websites based on the RowHammer-preventive actions they cause. We propose and evaluate three countermeasures against LeakyHammer. Our results show that fundamentally mitigating LeakyHammer induces large performance overheads in highly RowHammer-vulnerable systems. We believe and hope our work can enable and aid future work on designing better solutions and more robust systems in the presence of such new vulnerabilities.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-03-23T00:26:47Z",
+  "updated": "2025-10-16T15:11:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Extended version of our publication at the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO 2025). An earlier version of this work was submitted to ISCA 2025 on November 22, 2024",
+  "abs_url": "https://arxiv.org/abs/2503.17891v3",
+  "pdf_url": "https://arxiv.org/pdf/2503.17891v3.pdf",
+  "html_url": "https://arxiv.org/abs/2503.17891v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:59:22Z",
+  "is_verified": "not_verified_yet"
+}

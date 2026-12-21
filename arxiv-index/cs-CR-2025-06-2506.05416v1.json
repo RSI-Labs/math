@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2506.05416v1",
+  "arxiv_id_base": "2506.05416",
+  "version": 1,
+  "title": "FERRET: Private Deep Learning Faster And Better Than DPSGD",
+  "authors": [
+    "David Zagardo"
+  ],
+  "abstract": "We revisit 1-bit gradient compression through the lens of mutual-information differential privacy (MI-DP). Building on signSGD, we propose FERRET--Fast and Effective Restricted Release for Ethical Training--which transmits at most one sign bit per parameter group with Bernoulli masking. Theory: We prove each fired group leaks at most ln 2 nats; after subsampling with rate s, the total privacy loss of G groups trained for T steps with firing probability p is epsilon = G * T * s * p * ln 2. Thus FERRET achieves MI-DP for epsilon in [0.1, 2] without additive noise. Practice: We evaluate three granularities--FERRET-MAX (finest), FERRET-EIGHTH (medium), and FERRET-2 (coarsest)--on five LLMs (137M-1.8B parameters) against DPSGD and Non-DP baselines. All methods trained for 1, 3, and 5 epochs. Utility: Across all settings, FERRET-MAX/EIGHTH beat DPSGD's perplexity. At epsilon=0.5, 5 epochs: FERRET-EIGHTH achieves 3.98 perplexity vs DPSGD's 11.61 (2.9x better), within 23% of Non-DP (3.25). Privacy: MI-AUC stays at chance for FERRET-MAX/EIGHTH (~0.51), matching DPSGD vs Non-DP's 0.76-0.99. FERRET-2 shows higher leakage (~0.55) due to lower headroom. Efficiency: Stricter budgets fire fewer signs, so FERRET uses 19-33% of DPSGD's training time and only 34-36% of Non-DP training time. Take-away: Sign-based MI-DP gets closer to achieving all three qualities of the privacy, utility, performance trilemma: FERRET trains up to 5x faster, achieves 3x lower perplexity compared to DPSGD and 1.2x greater than Non-DP, all while providing formal, mathematically provable privacy guarantees using zero additive noise. The results also show that, in certain instances, masked 1-bit updates can match non-private training utility while safeguarding data.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-04T21:18:45Z",
+  "updated": "2025-06-04T21:18:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2506.05416v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.05416v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.05416v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:27Z",
+  "is_verified": "not_verified_yet"
+}

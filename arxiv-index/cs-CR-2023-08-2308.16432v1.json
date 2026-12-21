@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2308.16432v1",
+  "arxiv_id_base": "2308.16432",
+  "version": 1,
+  "title": "Efficient Additions and Montgomery Reductions of Large Integers for SIMD",
+  "authors": [
+    "Pengchang Ren",
+    "Reiji Suda",
+    "Vorapong Suppakitpaisarn"
+  ],
+  "abstract": "This paper presents efficient algorithms, designed to leverage SIMD for performing Montgomery reductions and additions on integers larger than 512 bits. The existing algorithms encounter inefficiencies when parallelized using SIMD due to extensive dependencies in both operations, particularly noticeable in costly operations like ARM's SVE. To mitigate this problem, a novel addition algorithm is introduced that simulates the addition of large integers using a smaller addition, quickly producing the same set of carries. These carries are then utilized to perform parallel additions on large integers. For Montgomery reductions, serial multiplications are replaced with precomputations that can be effectively calculated using SIMD extensions. Experimental evidence demonstrates that these proposed algorithms substantially enhance the performance of state-of-the-art implementations of several post-quantum cryptography algorithms. Notably, they deliver a 30% speed-up from the latest CTIDH implementation, an 11% speed-up from the latest CSIDH implementation in AVX-512 processors, and a 7% speed-up from Microsoft's standard PQCrypto-SIDH for SIKEp503 on A64FX.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-08-31T03:44:49Z",
+  "updated": "2023-08-31T03:44:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2308.16432v1",
+  "pdf_url": "https://arxiv.org/pdf/2308.16432v1.pdf",
+  "html_url": "https://arxiv.org/abs/2308.16432v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:15:26Z",
+  "is_verified": "not_verified_yet"
+}

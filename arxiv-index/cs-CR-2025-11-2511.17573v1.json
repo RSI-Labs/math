@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.17573v1",
+  "arxiv_id_base": "2511.17573",
+  "version": 1,
+  "title": "Binary BPE: A Family of Cross-Platform Tokenizers for Binary Analysis",
+  "authors": [
+    "Michael J. Bommarito"
+  ],
+  "abstract": "Sequence models for binary analysis are bottlenecked by byte-level tokenization: raw bytes waste precious context window capacity for transformers and other neural network architectures, and many existing text-oriented tokenizers fail on arbitrary 0x00--0xFF sequences. To address this issue, we introduce the Binary BPE tokenizer family, a set of cross-platform Byte Pair Encoding (BPE) tokenizers for executables trained on a large corpus of binaries spanning multiple platforms, architectures, and operating systems, including Linux, Windows, macOS, Android, and malware sources. We release trained tokenizers with vocabularies of 4K, 8K, 16K, 32K, and 64K tokens, enabling both systematic scaling studies and practical deployment from resource-constrained edge devices to high-throughput datacenters. These tokenizers discover interpretable patterns (ELF/PE headers, instruction sequences, cross-platform strings) while yielding multi-byte compression per token. On representative uncompressed executables (e.g., ELF/PE/Mach-O rather than compressed APKs), the Binary BPE tokenizers typically allow for roughly 2-3x more binary content per fixed-length transformer context window than raw bytes, enabling more efficient research and practical deployment for content identification, malware detection, reverse engineering, and optimization. We release the trained Binary BPE tokenizers on HuggingFace, providing a drop-in, open-source foundation for binary-focused language models and context-efficient agentic tools.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-11-14T22:53:03Z",
+  "updated": "2025-11-14T22:53:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures, 9 tables. Paper source available at https://github.com/mjbommar/binary-tokenizer-paper ; tokenizers available at https://huggingface.co/mjbommar - mjbommar/binary-tokenizer-001-{4k,8k,16k,32k,64k}",
+  "abs_url": "https://arxiv.org/abs/2511.17573v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.17573v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.17573v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:22:48Z",
+  "is_verified": "not_verified_yet"
+}

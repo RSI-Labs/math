@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.15233v2",
+  "arxiv_id_base": "2403.15233",
+  "version": 2,
+  "title": "Attacking with Something That Does Not Exist: 'Proof of Non-Existence' Can Exhaust DNS Resolver CPU",
+  "authors": [
+    "Olivia Gruza",
+    "Elias Heftrig",
+    "Oliver Jacobsen",
+    "Haya Schulmann",
+    "Niklas Vogel",
+    "Michael Waidner"
+  ],
+  "abstract": "NSEC3 is a proof of non-existence in DNSSEC, which provides an authenticated assertion that a queried resource does not exist in the target domain. NSEC3 consists of alphabetically sorted hashed names before and after the queried hostname. To make dictionary attacks harder, the hash function can be applied in multiple iterations, which however also increases the load on the DNS resolver during the computation of the SHA-1 hashes in NSEC3 records. Concerns about the load created by the computation of NSEC3 records on the DNS resolvers were already considered in the NSEC3 specifications RFC5155 and RFC9276. In February 2024, the potential of NSEC3 to exhaust DNS resolvers' resources was assigned a CVE-2023-50868, confirming that extra iterations of NSEC3 created substantial load. However, there is no published evaluation of the attack and the impact of the attack on the resolvers was not clarified. In this work we perform the first evaluation of the NSEC3-encloser attack against DNS resolver implementations and find that the NSEC3-encloser attack can still create a 72x increase in CPU instruction count, despite the victim resolver following RFC5155 recommendations in limiting hash iteration counts. The impact of the attack varies across the different DNS resolvers, but we show that with a sufficient volume of DNS packets the attack can increase CPU load and cause packet loss. We find that at a rate of 150 malicious NSEC3 records per second, depending on the DNS implementation, the loss rate of benign DNS requests varies between 2.7% and 30%. We provide a detailed description and implementation of the NSEC3-encloser attack. We also develop the first analysis how each NSEC3 parameter impacts the load inflicted on the victim resolver during NSEC3-encloser attack.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-03-22T14:27:45Z",
+  "updated": "2024-06-17T18:57:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 7 figures for the associated zonefile generator implementation, see https://github.com/Goethe-Universitat-cybersecurity/NSEC3-Encloser-Attack submitted to USENIX WOOT '24",
+  "abs_url": "https://arxiv.org/abs/2403.15233v2",
+  "pdf_url": "https://arxiv.org/pdf/2403.15233v2.pdf",
+  "html_url": "https://arxiv.org/abs/2403.15233v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:31:15Z",
+  "is_verified": "not_verified_yet"
+}

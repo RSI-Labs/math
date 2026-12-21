@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2406.13119v1",
+  "arxiv_id_base": "2406.13119",
+  "version": 1,
+  "title": "GbHammer: Malicious Inter-process Page Sharing by Hammering Global Bits in Page Table Entries",
+  "authors": [
+    "Keigo Yoshioka",
+    "Soramichi Akiyama"
+  ],
+  "abstract": "RowHammer is a vulnerability inside DRAM chips where an attacker repeatedly accesses a DRAM row to flip bits in the nearby rows without directly accessing them. Several studies have found that flipping bits in the address part inside a page table entry (PTE) leads to serious security risks such as privilege escalation. However, the risk of management bits in a PTE being flipped by RowHammer has not yet been discussed as far as we know. In this paper, we point out a new vulnerability called GbHammer that allows an attacker to maliciously share a physical memory page with a victim by hammering the global bit in a PTE. GbHammer not only creates a shared page but also enables the attacker to (1) make the victim's process execute arbitrary binary and (2) snoop on the victim's secret data through the shared page. We demonstrate the two exploits on a real Linux kernel running on a cycle-accurate CPU simulator. We also discuss possible mitigation measures for GbHammer and the risk of GbHammer in non-x86 ISAs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-06-19T00:26:13Z",
+  "updated": "2024-06-19T00:26:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Presented in Fourth Workshop on DRAM Security (DRAMSec), June 29, 2024",
+  "abs_url": "https://arxiv.org/abs/2406.13119v1",
+  "pdf_url": "https://arxiv.org/pdf/2406.13119v1.pdf",
+  "html_url": "https://arxiv.org/abs/2406.13119v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:38:02Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2507.04357v2",
+  "arxiv_id_base": "2507.04357",
+  "version": 2,
+  "title": "Static Analysis for Detecting Transaction Conflicts in Ethereum Smart Contracts",
+  "authors": [
+    "Atefeh Zareh Chahoki",
+    "Marco Roveri"
+  ],
+  "abstract": "Ethereum smart contracts operate in a concurrent environment where multiple transactions can be submitted simultaneously. However, the Ethereum Virtual Machine (EVM) enforces sequential execution of transactions within each block to prevent conflicts arising from concurrent access to the same state variables. Although this approach guarantees correct behavior, it limits the ability of validators to leverage multi-core architectures for faster transaction processing, thus restricting throughput. Existing solutions introduce concurrency by allowing simultaneous transaction execution combined with runtime conflict detection and rollback mechanisms to maintain correctness. However, these methods incur significant overhead due to continuous conflict tracking and transaction reversion. Recently, alternative approaches have emerged that aim to predict conflicts statically, before execution, by analyzing smart contract code for potential transaction interactions. Despite their promise, there is a lack of comprehensive studies that examine static conflict detection and its broader implications in specific smart contracts. This paper fills this important gap by proposing a novel static analysis method to detect potential transaction conflicts in Ethereum smart contracts. Our method identifies read-write, write-write, and function call conflicts between transaction pairs by analyzing state variable access patterns in Solidity contracts. We implement a tool that parses contract code and performs conflict detection. Evaluation on a dataset of real-world Ethereum smart contracts demonstrates that our approach achieves high precision in identifying potential conflicts. By enabling proactive conflict detection, our tool supports further design of transaction scheduling strategies that reduce runtime failures, enhance validator throughput, and contribute to blockchain scalability.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-07-06T11:42:40Z",
+  "updated": "2025-07-22T11:40:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.04357v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.04357v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.04357v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:22Z",
+  "is_verified": "not_verified_yet"
+}

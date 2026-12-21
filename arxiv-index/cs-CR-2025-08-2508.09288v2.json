@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2508.09288v2",
+  "arxiv_id_base": "2508.09288",
+  "version": 2,
+  "title": "Can AI Keep a Secret? Contextual Integrity Verification: A Provable Security Architecture for LLMs",
+  "authors": [
+    "Aayush Gupta"
+  ],
+  "abstract": "Large language models (LLMs) remain acutely vulnerable to prompt injection and related jailbreak attacks; heuristic guardrails (rules, filters, LLM judges) are routinely bypassed. We present Contextual Integrity Verification (CIV), an inference-time security architecture that attaches cryptographically signed provenance labels to every token and enforces a source-trust lattice inside the transformer via a pre-softmax hard attention mask (with optional FFN/residual gating). CIV provides deterministic, per-token non-interference guarantees on frozen models: lower-trust tokens cannot influence higher-trust representations. On benchmarks derived from recent taxonomies of prompt-injection vectors (Elite-Attack + SoK-246), CIV attains 0% attack success rate under the stated threat model while preserving 93.1% token-level similarity and showing no degradation in model perplexity on benign tasks; we note a latency overhead attributable to a non-optimized data path. Because CIV is a lightweight patch -- no fine-tuning required -- we demonstrate drop-in protection for Llama-3-8B and Mistral-7B. We release a reference implementation, an automated certification harness, and the Elite-Attack corpus to support reproducible research.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-12T18:47:30Z",
+  "updated": "2025-08-18T18:20:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "2 figures, 3 tables; code and certification harness: https://github.com/ayushgupta4897/Contextual-Integrity-Verification ; Elite-Attack dataset: https://huggingface.co/datasets/zyushg/elite-attack",
+  "abs_url": "https://arxiv.org/abs/2508.09288v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.09288v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.09288v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:59Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2511.15517v2",
+  "arxiv_id_base": "2511.15517",
+  "version": 2,
+  "title": "Beluga: Block Synchronization for BFT Consensus Protocols",
+  "authors": [
+    "Tasos Kichidis",
+    "Lefteris Kokoris-Kogias",
+    "Arun Koshy",
+    "Ilya Sergey",
+    "Alberto Sonnino",
+    "Mingwei Tian",
+    "Jianting Zhang"
+  ],
+  "abstract": "Modern high-throughput BFT consensus protocols use streamlined push-pull mechanisms to disseminate blocks and keep happy-path performance optimal. Yet state-of-the-art designs lack a principled and efficient way to exchange blocks, which leaves them open to targeted attacks and performance collapse under network asynchrony. This work introduces the concept of a block synchronizer, a simple abstraction that drives incremental block retrieval and enforces resource-aware exchange. Its interface and role fit cleanly inside a modern BFT consensus stack. We also uncover a new attack, where an adversary steers honest validators into redundant, uncoordinated pulls that exhaust bandwidth and stall progress. Beluga is a modular and scarcity-aware instantiation of the block synchronizer. It achieves optimal common-case latency while bounding the cost of recovery under faults and adversarial behavior. We integrate Beluga into Mysticeti, the consensus core of the Sui blockchain, and show on a geo-distributed AWS deployment that Beluga sustains optimal performance in the optimistic path and, under attack, delivers up to 3x higher throughput and 25x lower latency than prior designs. The Sui blockchain adopted Beluga in production.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-19T15:12:16Z",
+  "updated": "2026-06-29T12:01:25Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2511.15517v2",
+  "pdf_url": "https://arxiv.org/pdf/2511.15517v2.pdf",
+  "html_url": "https://arxiv.org/abs/2511.15517v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:23:14Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.10185v4",
+  "arxiv_id_base": "2307.10185",
+  "version": 4,
+  "title": "BigDipper: Sharded Censorship Resistant Data Availability for Leader-Based BFT",
+  "authors": [
+    "Bowen Xue",
+    "Samuel Laferriere",
+    "Soubhik Deb",
+    "Sreeram Kannan"
+  ],
+  "abstract": "Leader-based Byzantine-fault-tolerant (BFT) protocols provide low latency and simple communication structure, but they give the leader short-term control over transaction inclusion. A malicious leader can keep the protocol live while delaying or excluding time-sensitive transactions such as auction bids, oracle updates, liquidations, and bridge messages. Existing responses often build a fixed censorship-resistance, hiding, or ordering mechanism into the protocol path, forcing all transactions to pay for the same protection level. name follows the end-to-end principle: the consensus layer exposes inclusion primitives rather than hardcoding stronger policies. Higher-layer protocols can then choose their own submission strategies and resources, whether through replication, erasure coding, or other mechanisms, to obtain the censorship-resistance, hiding, ordering, or execution guarantees they need. At the core of BigDipper is censorship-resistant data availability, or DA-CR, which certifies available replica-contributed mini-blocks for use by leader-based consensus. A central design goal is that data remains sharded on the consensus critical path: validators do not reconstruct or execute the full payload before voting, but instead check commitments, availability evidence, and the DA-CR inclusion rule. We define DA-CR guarantees for data-tampering resistance, honest mini-block inclusion, and residual leader influence. We then give concrete constructions based on erasure coding and linear commitments, analyze client-tunable transaction submission, and instantiate BigDipper inside HotStuff-2.",
+  "categories": [
+    "cs.CR",
+    "cs.NI",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-07-03T22:41:27Z",
+  "updated": "2026-06-02T02:19:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2307.10185v4",
+  "pdf_url": "https://arxiv.org/pdf/2307.10185v4.pdf",
+  "html_url": "https://arxiv.org/abs/2307.10185v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:11:27Z",
+  "is_verified": "not_verified_yet"
+}

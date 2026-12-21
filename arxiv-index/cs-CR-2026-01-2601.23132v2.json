@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.23132v2",
+  "arxiv_id_base": "2601.23132",
+  "version": 2,
+  "title": "Verifiable Manifest Signing and Transparency Enforcement for Secure MCP-Based LLM Pipelines",
+  "authors": [
+    "Saeid Jamshidi",
+    "Kawser Wazed Nafi",
+    "Arghavan Moradi Dakhel",
+    "Foutse Khomh",
+    "Mohammad Hamdaqa"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly deployed in tool-driven environments such as healthcare analytics, financial systems, retrieval-augmented generation (RAG), and multi-agent workflows. Although the Model Context Protocol (MCP) standardizes how LLM applications expose and invoke external tools, its baseline model does not require tool-use manifests to be cryptographically authenticated, freshness-checked, policy-bound, or independently auditable before execution. As a result, MCP pipelines may remain vulnerable to manifest tampering, unauthorized tool invocation, replay of stale requests, and weak accountability. This paper presents a manifest-level enforcement layer for MCP-based LLM pipelines. It treats each MCP tool-use manifest as a first-class security object whose canonical form must be policy-validated, freshness-checked, digitally signed, verified before execution, and linked to tamper-evident audit evidence. The framework binds tool invocation to verifiable manifest integrity and fail-closed authorization, separates user-visible request parameters from execution metadata, rejects non-compliant or stale manifests before execution, and records accepted invocations in a Merkle-based transparency log. Evaluation across GPT-5.3, LLaMA-3.5, and DeepSeek-V3 using up to 50,000 manifest instances shows near-linear scalability (R^2 = 0.998), bounded verification latency (<= 9.4 ms on edge devices), and rejection of expired, malformed, replayed, and policy-violating manifests, with rejection rates above 98.7%. Experiments in healthcare, finance, RAG, and multi-agent settings show that manifest-level cryptographic enforcement enables low-overhead, traceable, and auditable execution control for heterogeneous LLM-tool pipelines.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-30T16:22:21Z",
+  "updated": "2026-06-24T01:36:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.23132v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.23132v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.23132v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:30Z",
+  "is_verified": "not_verified_yet"
+}

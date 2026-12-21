@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.10571v1",
+  "arxiv_id_base": "2606.10571",
+  "version": 1,
+  "title": "Improving Adversarial Transferability on Vision-Language Pre-training Models via Surrogate-Specific Bias Correction",
+  "authors": [
+    "Lijia Yu",
+    "Jiuxin Cao",
+    "Yuchen Qiang",
+    "Changhao Chen",
+    "Yifei Huang",
+    "Bo Liu"
+  ],
+  "abstract": "Adversarial examples reveal vulnerabilities in Vision-Language Pre-training (VLP) models and provide insights for improving robustness. A key property is cross-model transferability, which enables transfer-based black-box attacks. However, existing attacks often rely heavily on the surrogate model, causing cross-model performance drops. One reason is that adversarial optimization may follow surrogate model responses more than input semantics, making the update direction effective on the surrogate but less transferable to unseen targets. We refer to this dependency as surrogate-specific bias. Motivated by this observation, DeBias-Attack improves transferability by correcting surrogate-specific bias in adversarial optimization directions. It maintains two perturbation branches. The main branch optimizes a perturbation on the original image and obtains the adversarial gradient used to disrupt image-text alignment. The reference branch optimizes a perturbation on a weak-semantic image constructed from the dataset mean image with small Gaussian noise resampled at each iteration. Since this weak-semantic image contains little clear visual content, its optimization reflects surrogate responses more than image semantics, and its reference gradient estimates surrogate-specific bias. DeBias-Attack removes the aligned projection of the main gradient on the reference gradient before updating the adversarial image, then performs context-aware text substitution using the updated adversarial image. DeBias-Attack is the first transfer-based VLP attack that corrects surrogate-specific bias through gradient correction. Experiments show strong performance across VLP models, downstream tasks, and open-source and closed-source multimodal large language models.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-06-09T08:34:01Z",
+  "updated": "2026-06-09T08:34:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 7 figures, 10 tables",
+  "abs_url": "https://arxiv.org/abs/2606.10571v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.10571v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.10571v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.07420v1",
+  "arxiv_id_base": "2606.07420",
+  "version": 1,
+  "title": "Lost in Migration: Exposing Android Framework Vulnerabilities in Parallel Java-Kotlin Implementations",
+  "authors": [
+    "Rui Li",
+    "Wenrui Diao",
+    "Debin Gao"
+  ],
+  "abstract": "Android has adopted Kotlin alongside Java across apps and core system components. During this shift, we observe parallel implementations in the Android Open Source Project (AOSP) where the same component is implemented in both Java and Kotlin. In principle, their functional purposes are identical. In practice, subtle semantic divergences can appear. Such divergences are not vulnerabilities by themselves, but they provide useful clues that may reveal flaws in surrounding enforcement logic. To the best of our knowledge, this paper presents the first systematic study of Java-Kotlin parallel implementations in the Android framework and examines their security implications. We design and build ParaDroid, an analysis framework that identifies parallel methods at scale and compares their behaviors. ParaDroid normalizes code into a bytecode-level intermediate representation, reconstructs class-to-source mappings, and uses large language models to reason about method semantics and identify behavioral divergences. Evaluated on AOSP Android 14-16, ParaDroid identified 329 parallel method pairs and 37 vulnerable divergences. We responsibly disclosed the exploitable issues to the Android Security Team. Three vulnerabilities and two bugs have been confirmed, and two CVE IDs have been assigned. Our results demonstrate that parallel Java-Kotlin code paths provide a practical surface for discovering security flaws in modern Android.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-05T16:15:03Z",
+  "updated": "2026-06-05T16:15:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages",
+  "abs_url": "https://arxiv.org/abs/2606.07420v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.07420v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.07420v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:16Z",
+  "is_verified": "not_verified_yet"
+}

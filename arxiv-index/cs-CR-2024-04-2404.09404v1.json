@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.09404v1",
+  "arxiv_id_base": "2404.09404",
+  "version": 1,
+  "title": "EQO: Exploring Ultra-Efficient Private Inference with Winograd-Based Protocol and Quantization Co-Optimization",
+  "authors": [
+    "Wenxuan Zeng",
+    "Tianshi Xu",
+    "Meng Li",
+    "Runsheng Wang"
+  ],
+  "abstract": "Private convolutional neural network (CNN) inference based on secure two-party computation (2PC) suffers from high communication and latency overhead, especially from convolution layers. In this paper, we propose EQO, a quantized 2PC inference framework that jointly optimizes the CNNs and 2PC protocols. EQO features a novel 2PC protocol that combines Winograd transformation with quantization for efficient convolution computation. However, we observe naively combining quantization and Winograd convolution is sub-optimal: Winograd transformations introduce extensive local additions and weight outliers that increase the quantization bit widths and require frequent bit width conversions with non-negligible communication overhead. Therefore, at the protocol level, we propose a series of optimizations for the 2PC inference graph to minimize the communication. At the network level, We develop a sensitivity-based mixed-precision quantization algorithm to optimize network accuracy given communication constraints. We further propose a 2PC-friendly bit re-weighting algorithm to accommodate weight outliers without increasing bit widths. With extensive experiments, EQO demonstrates 11.7x, 3.6x, and 6.3x communication reduction with 1.29%, 1.16%, and 1.29% higher accuracy compared to state-of-the-art frameworks SiRNN, COINN, and CoPriv, respectively.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-04-15T01:41:18Z",
+  "updated": "2024-04-15T01:41:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2404.09404v1",
+  "pdf_url": "https://arxiv.org/pdf/2404.09404v1.pdf",
+  "html_url": "https://arxiv.org/abs/2404.09404v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:32:57Z",
+  "is_verified": "not_verified_yet"
+}

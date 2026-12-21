@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.26159v1",
+  "arxiv_id_base": "2605.26159",
+  "version": 1,
+  "title": "Device Context Protocol: A Compact, Safety-First Architecture for LLM-Driven Control of Constrained Devices",
+  "authors": [
+    "Dongxu Yang"
+  ],
+  "abstract": "Large language models are increasingly used as orchestrators of external tools via the Model Context Protocol (MCP), but MCP is built for software services with megabytes of memory and does not descend to the microcontrollers that dominate the long tail of physical devices. Recent work (IoT-MCP) ports MCP to edge gateways at 74 KB peak memory; this still excludes the smallest commodity MCUs and, critically, does not address the safety problem of giving an unreliable caller (an LLM that may hallucinate or be prompt-injected) direct control of physical hardware. We present the Device Context Protocol (DCP): a sub-50-byte typical frame (6-byte header + CBOR payload + optional 16-byte HMAC), a manifest schema in which capability scoping, range and type checks, dry-run evaluation, and units-as-types are protocol-layer primitives, and a host-side Bridge that rejects malformed or hallucinated calls before any byte reaches the device. Reference firmware measures 27.6 KB flash / 0.6 KB RAM on ESP32; the Python Bridge, ESP32 firmware, and a language-neutral conformance suite are MIT-licensed and public. An empirical study -- 675 tool calls produced by five LLMs across four vendors (DeepSeek, Alibaba, Zhipu, MiniMax) against six categories of adversarial prompts, with the injection category instantiating AgentDojo's attack templates -- shows DCP rejects 100% of capability-escalation attempts and 78% of prompt-injection attempts, versus 0--1% for Raw MCP and IoT-MCP, matching the expressiveness of a well-formed OpenAPI 3 schema at three orders of magnitude less firmware footprint. We position DCP as the missing layer between MCP (which is moving toward enterprise SaaS connectivity) and the physical devices it does not reach.",
+  "categories": [
+    "cs.NI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.NI",
+  "published": "2026-05-24T12:37:19Z",
+  "updated": "2026-05-24T12:37:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 5 figures. Reference implementation, Python package (pip install pydcp), and reproduction scripts at https://github.com/device-context-protocol/dcp",
+  "abs_url": "https://arxiv.org/abs/2605.26159v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.26159v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.26159v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:42Z",
+  "is_verified": "not_verified_yet"
+}

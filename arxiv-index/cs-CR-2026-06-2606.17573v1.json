@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.17573v1",
+  "arxiv_id_base": "2606.17573",
+  "version": 1,
+  "title": "Cordon: Semantic Transactions for Tool-Using LLM Agents",
+  "authors": [
+    "Zheng Chen",
+    "Hanqing Liu",
+    "Duling Xu",
+    "Dong Dong",
+    "Jialin Li",
+    "Bangzheng Pu",
+    "Jidong Zhai"
+  ],
+  "abstract": "Tool-using LLM agents are shifting the unit of computation from explicit human-issued commands to model-driven tasks with stateful consequences. Yet today's agent runtimes still expose tools as isolated RPCs. This interface gives runtimes a convenient integration point, but it lacks a task-scoped execution boundary for commit, rollback, recovery, and audit across multi-step agent workflows. We argue that this mismatch calls for a runtime containment boundary rather than another per-call guardrail. This paper introduces Cordon, a transactional runtime system for staging and validating irreversible agent effects before commit. A semantic transaction is a task-level execution boundary that binds tool intents and runtime-tracked result lineage to reversible local state, staged external effects, delegated authority, and audit metadata. Cordon implements this abstraction with a transaction manager that tracks derived result objects, executes reversible mutations in shadow state, stages outward-facing actions in an effect outbox, and records recovery metadata. The runtime then validates the composed execution flow before it commits state or releases external effects. Our evaluation across adversarial and benign workflows shows that Cordon exposes cross-step violations missed by existing defenses. It also reduces irreversible-effect failures while preserving benign task completion with modest approval and latency overhead.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2026-06-16T06:21:14Z",
+  "updated": "2026-06-16T06:21:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.17573v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.17573v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.17573v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

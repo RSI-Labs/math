@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.23995v2",
+  "arxiv_id_base": "2512.23995",
+  "version": 2,
+  "title": "RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress",
+  "authors": [
+    "Ruixuan Huang",
+    "Qingyue Wang",
+    "Hantao Huang",
+    "Yudong Gao",
+    "Dong Chen",
+    "Shuai Wang",
+    "Wei Wang"
+  ],
+  "abstract": "Mixture-of-Experts architectures have become the standard for scaling large language models due to their superior parameter efficiency. To accommodate the growing number of experts in practice, modern inference systems commonly adopt expert parallelism to distribute experts across devices. However, the absence of explicit load balancing constraints during inference allows adversarial inputs to trigger severe routing concentration. We demonstrate that out-of-distribution prompts can manipulate the routing strategy such that all tokens are consistently routed to the same set of top-$k$ experts, which creates computational bottlenecks on certain devices while forcing others to idle. This converts an efficiency mechanism into a denial-of-service attack vector, leading to violations of service-level agreements for time to first token. We propose RepetitionCurse, a low-cost black-box strategy to exploit this vulnerability. By identifying a universal flaw in MoE router behavior, RepetitionCurse constructs adversarial prompts using simple repetitive token patterns in a model-agnostic manner. On widely deployed MoE models like Mixtral-8x7B, our method increases end-to-end inference latency by 3.063x, degrading service availability significantly.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-30T05:24:26Z",
+  "updated": "2026-05-23T04:11:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by ICML 2026",
+  "abs_url": "https://arxiv.org/abs/2512.23995v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.23995v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.23995v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:26:36Z",
+  "is_verified": "not_verified_yet"
+}

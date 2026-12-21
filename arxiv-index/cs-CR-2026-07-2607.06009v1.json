@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.06009v1",
+  "arxiv_id_base": "2607.06009",
+  "version": 1,
+  "title": "Multi-Channel Spread-Spectrum Code Watermarking",
+  "authors": [
+    "Soohyeon Choi",
+    "Debin Gao",
+    "Yue Duan"
+  ],
+  "abstract": "Attributing code to the large language model that produced it is essential for provenance, licensing, and misuse accountability, yet no deployed watermark meets this need. Generation-time schemes require access to the producing model and cannot be applied to third-party code, while post-hoc schemes work on any code but carry at most 4 bits of payload, far too few to distinguish the many deployed model configurations. We present multi-channel spread-spectrum watermarking, the first post-hoc, training-free code watermark with a 24-bit payload and formal robustness guarantees. The scheme encodes bits in variable naming conventions and in eight pairs of semantically equivalent code patterns, and a keyed pseudo-random permutation maps every site to a codeword bit so that each bit receives multiple independent votes. Majority voting absorbs distributed corruption, while an outer Reed-Solomon code recovers the identifier when concentrated channel attacks defeat the vote, yielding provable robustness bounds for formatting, syntactic, and structural attacks. Across 1,750 Python files from CodeNet and from GPT-4.1 and Llama-4 generations, the watermark achieves 100% clean-detection accuracy with zero false positives. Under 17 attack types, it recovers the identifier at 97.6% accuracy under 8 variable renames and 94.1% under 10% random per-site corruption, while the strongest post-hoc baseline collapses to 0% under any single-transform attack. Embedding and detection together take under 200 ms on CPU without training data or GPU.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-07T08:50:19Z",
+  "updated": "2026-07-07T08:50:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 3 figures, 16 tables, 2 algorithms",
+  "abs_url": "https://arxiv.org/abs/2607.06009v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.06009v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.06009v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:44Z",
+  "is_verified": "not_verified_yet"
+}

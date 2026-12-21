@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.02995v3",
+  "arxiv_id_base": "2606.02995",
+  "version": 3,
+  "title": "Patcher: Post-Hoc Patching of Backdoored Large Language Models",
+  "authors": [
+    "Anjun Gao",
+    "Yueyang Quan",
+    "Yufei Xia",
+    "Zhuqing Liu",
+    "Minghong Fang"
+  ],
+  "abstract": "Large language models remain vulnerable to jailbreak backdoor attacks, where adversaries poison safety alignment data to embed hidden triggers that bypass safety mechanisms. Existing defenses often require comprehensive attack information or multiple triggered examples, making them impractical when defenders only observe a single reported failure case without knowing whether it stems from a backdoor attack or a natural alignment bug. This paper presents Patcher, a post-hoc defense framework that repairs backdoored language models using only a single reported failure case and the model parameters. Patcher operates in two stages. First, it localizes backdoor triggers by computing response-conditioned gradient-based saliency scores and applying adaptive clustering to separate triggers from benign context. Second, it patches the model through a constrained fine-tuning objective that breaks the trigger-response association while preserving benign-task utility and robustness to non-triggered jailbreak attacks through KL-divergence constraints. We conduct extensive evaluations across multiple backdoor attack strategies and demonstrate that Patcher successfully localizes triggers and neutralizes backdoors while maintaining model utility. We further show robustness against adaptive attacks designed to evade our defense. This work represents a significant step toward practical defenses against training-time attacks in deployed language models.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.IR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-02T01:11:58Z",
+  "updated": "2026-12-09T23:46:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in the USENIX Security Symposium, 2026",
+  "abs_url": "https://arxiv.org/abs/2606.02995v3",
+  "pdf_url": "https://arxiv.org/pdf/2606.02995v3.pdf",
+  "html_url": "https://arxiv.org/abs/2606.02995v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

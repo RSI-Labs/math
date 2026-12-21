@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.03069v1",
+  "arxiv_id_base": "2605.03069",
+  "version": 1,
+  "title": "Distributed Deep Variational Approach for Privacy-preserving Data Release",
+  "authors": [
+    "Zahir Alsulaimawi",
+    "Huaping Liu"
+  ],
+  "abstract": "Federated learning (FL) lets distributed nodes train a shared model without exchanging their raw data, but in privacy-sensitive deployments medical sensors, IoT devices, wearables the protection offered by keeping data local is incomplete: gradients, model updates, and the released representations themselves can leak sensitive attributes. We propose the \\emph{Gaussian Privacy Protector} (GPP), a data-release framework for continuous, high-dimensional inputs that learns a stochastic encoder mapping raw data to a low-dimensional sanitized representation. The encoder is trained against a variational lower bound on the mutual information between the released representation and a designated sensitive attribute, while a separate cross-entropy term preserves a designated utility attribute, with a Lagrange multiplier $β$ controlling the trade-off. We then extend GPP to the federated setting, in which each client trains a local encoder, sensitive labels never leave the client, and the aggregator receives only sanitized representations giving instance-level privacy protection in addition to the standard ``raw data stays local'' guarantee of FL. We evaluate GPP on MNIST (digit-sum utility, parity sensitive), CelebA (smiling vs.\\ gender), and HAPT-Recognition (activity vs.\\ subject identity). Across all three benchmarks, GPP attains utility within roughly one percentage point of an unconstrained autoencoder baseline while reducing the adversary's AUC to near random guessing.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-04T18:41:37Z",
+  "updated": "2026-05-04T18:41:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.03069v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.03069v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.03069v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:59Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.10740v2",
+  "arxiv_id_base": "2407.10740",
+  "version": 2,
+  "title": "TME-Box: Scalable In-Process Isolation through Intel TME-MK Memory Encryption",
+  "authors": [
+    "Martin Unterguggenberger",
+    "Lukas Lamster",
+    "David Schrammel",
+    "Martin Schwarzl",
+    "Stefan Mangard"
+  ],
+  "abstract": "Efficient cloud computing relies on in-process isolation to optimize performance by running workloads within a single process. Without heavy-weight process isolation, memory safety errors pose a significant security threat by allowing an adversary to extract or corrupt the private data of other co-located tenants. Existing in-process isolation mechanisms are not suitable for modern cloud requirements, e.g., MPK's 16 protection domains are insufficient to isolate thousands of cloud workers per process. Consequently, cloud service providers have a strong need for lightweight in-process isolation on commodity x86 machines. This paper presents TME-Box, a novel isolation technique that enables fine-grained and scalable sandboxing on commodity x86 CPUs. By repurposing Intel TME-MK, which is intended for the encryption of virtual machines, TME-Box offers lightweight and efficient in-process isolation. TME-Box enforces that sandboxes use their designated encryption keys for memory interactions through compiler instrumentation. This cryptographic isolation enables fine-grained access control, from single cache lines to full pages, and supports flexible data relocation. In addition, the design of TME-Box allows the efficient isolation of up to 32K concurrent sandboxes. We present a performance-optimized TME-Box prototype, utilizing x86 segment-based addressing, that showcases geomean performance overheads of 5.2 % for data isolation and 9.7 % for code and data isolation, evaluated with the SPEC CPU2017 benchmark suite.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-15T14:09:00Z",
+  "updated": "2024-11-04T12:14:07Z",
+  "doi": "10.14722/ndss.2025.240277",
+  "journal_ref": "Network and Distributed System Security (NDSS) Symposium 2025",
+  "comments": "To appear in the Network and Distributed System Security (NDSS) Symposium, February 2025",
+  "abs_url": "https://arxiv.org/abs/2407.10740v2",
+  "pdf_url": "https://arxiv.org/pdf/2407.10740v2.pdf",
+  "html_url": "https://arxiv.org/abs/2407.10740v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:40:10Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.05493v4",
+  "arxiv_id_base": "2402.05493",
+  "version": 4,
+  "title": "Investigating White-Box Attacks for On-Device Models",
+  "authors": [
+    "Mingyi Zhou",
+    "Xiang Gao",
+    "Jing Wu",
+    "Kui Liu",
+    "Hailong Sun",
+    "Li Li"
+  ],
+  "abstract": "Numerous mobile apps have leveraged deep learning capabilities. However, on-device models are vulnerable to attacks as they can be easily extracted from their corresponding mobile apps. Existing on-device attacking approaches only generate black-box attacks, which are far less effective and efficient than white-box strategies. This is because mobile deep learning frameworks like TFLite do not support gradient computing, which is necessary for white-box attacking algorithms. Thus, we argue that existing findings may underestimate the harmfulness of on-device attacks. To this end, we conduct a study to answer this research question: Can on-device models be directly attacked via white-box strategies? We first systematically analyze the difficulties of transforming the on-device model to its debuggable version, and propose a Reverse Engineering framework for On-device Models (REOM), which automatically reverses the compiled on-device TFLite model to the debuggable model. Specifically, REOM first transforms compiled on-device models into Open Neural Network Exchange format, then removes the non-debuggable parts, and converts them to the debuggable DL models format that allows attackers to exploit in a white-box setting. Our experimental results show that our approach is effective in achieving automated transformation among 244 TFLite models. Compared with previous attacks using surrogate models, REOM enables attackers to achieve higher attack success rates with a hundred times smaller attack perturbations. In addition, because the ONNX platform has plenty of tools for model format exchanging, the proposed method based on the ONNX platform can be adapted to other model formats. Our findings emphasize the need for developers to carefully consider their model deployment strategies, and use white-box methods to evaluate the vulnerability of on-device models.",
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2024-02-08T09:03:17Z",
+  "updated": "2024-03-01T05:22:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Published in The International Conference on Software Engineering 2024 (ICSE'24)",
+  "abs_url": "https://arxiv.org/abs/2402.05493v4",
+  "pdf_url": "https://arxiv.org/pdf/2402.05493v4.pdf",
+  "html_url": "https://arxiv.org/abs/2402.05493v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:27:19Z",
+  "is_verified": "not_verified_yet"
+}

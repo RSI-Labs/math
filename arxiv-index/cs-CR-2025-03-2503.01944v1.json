@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2503.01944v1",
+  "arxiv_id_base": "2503.01944",
+  "version": 1,
+  "title": "Protecting DeFi Platforms against Non-Price Flash Loan Attacks",
+  "authors": [
+    "Abdulrahman Alhaidari",
+    "Balaji Palanisamy",
+    "Prashant Krishnamurthy"
+  ],
+  "abstract": "Smart contracts in Decentralized Finance (DeFi) platforms are attractive targets for attacks as their vulnerabilities can lead to massive amounts of financial losses. Flash loan attacks, in particular, pose a major threat to DeFi protocols that hold a Total Value Locked (TVL) exceeding \\$106 billion. These attacks use the atomicity property of blockchains to drain funds from smart contracts in a single transaction. While existing research primarily focuses on price manipulation attacks, such as oracle manipulation, mitigating non-price flash loan attacks that often exploit smart contracts' zero-day vulnerabilities remains largely unaddressed. These attacks are challenging to detect because of their unique patterns, time sensitivity, and complexity. In this paper, we present FlashGuard, a runtime detection and mitigation method for non-price flash loan attacks. Our approach targets smart contract function signatures to identify attacks in real-time and counterattack by disrupting the attack transaction atomicity by leveraging the short window when transactions are visible in the mempool but not yet confirmed. When FlashGuard detects an attack, it dispatches a stealthy dusting counterattack transaction to miners to change the victim contract's state which disrupts the attack's atomicity and forces the attack transaction to revert. We evaluate our approach using 20 historical attacks and several unseen attacks. FlashGuard achieves an average real-time detection latency of 150.31ms, a detection accuracy of over 99.93\\%, and an average disruption time of 410.92ms. FlashGuard could have potentially rescued over \\$405.71 million in losses if it were deployed prior to these attack instances. FlashGuard demonstrates significant potential as a DeFi security solution to mitigate and handle rising threats of non-price flash loan attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-03-03T18:18:05Z",
+  "updated": "2025-03-03T18:18:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted paper to appear in the 15th ACM Conference on Data and Application Security and Privacy (CODASPY 2025)",
+  "abs_url": "https://arxiv.org/abs/2503.01944v1",
+  "pdf_url": "https://arxiv.org/pdf/2503.01944v1.pdf",
+  "html_url": "https://arxiv.org/abs/2503.01944v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:58:06Z",
+  "is_verified": "not_verified_yet"
+}

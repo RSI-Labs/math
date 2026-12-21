@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2403.02694v4",
+  "arxiv_id_base": "2403.02694",
+  "version": 4,
+  "title": "MeanCache: User-Centric Semantic Caching for LLM Web Services",
+  "authors": [
+    "Waris Gill",
+    "Mohamed Elidrisi",
+    "Pallavi Kalapatapu",
+    "Ammar Ahmed",
+    "Ali Anwar",
+    "Muhammad Ali Gulzar"
+  ],
+  "abstract": "Large Language Models (LLMs) like ChatGPT and Llama have revolutionized natural language processing and search engine dynamics. However, these models incur exceptionally high computational costs. For instance, GPT-3 consists of 175 billion parameters, where inference demands billions of floating-point operations. Caching is a natural solution to reduce LLM inference costs on repeated queries, which constitute about 31% of the total queries. However, existing caching methods are incapable of finding semantic similarities among LLM queries nor do they operate on contextual queries, leading to unacceptable false hit-and-miss rates. This paper introduces MeanCache, a user-centric semantic cache for LLM-based services that identifies semantically similar queries to determine cache hit or miss. Using MeanCache, the response to a user's semantically similar query can be retrieved from a local cache rather than re-querying the LLM, thus reducing costs, service provider load, and environmental impact. MeanCache leverages Federated Learning (FL) to collaboratively train a query similarity model without violating user privacy. By placing a local cache in each user's device and using FL, MeanCache reduces the latency and costs and enhances model performance, resulting in lower false hit rates. MeanCache also encodes context chains for every cached query, offering a simple yet highly effective mechanism to discern contextual query responses from standalone. Our experiments benchmarked against the state-of-the-art caching method, reveal that MeanCache attains an approximately 17% higher F-score and a 20% increase in precision during semantic cache hit-and-miss decisions while performing even better on contextual queries. It also reduces the storage requirement by 83% and accelerates semantic cache hit-and-miss decisions by 11%.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-03-05T06:23:50Z",
+  "updated": "2025-03-07T14:49:07Z",
+  "doi": "10.1109/IPDPS64566.2025.00117",
+  "journal_ref": "2025 IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+  "comments": "Accepted at 2025 IEEE 39th International Parallel and Distributed Processing Symposium (IPDPS)",
+  "abs_url": "https://arxiv.org/abs/2403.02694v4",
+  "pdf_url": "https://arxiv.org/pdf/2403.02694v4.pdf",
+  "html_url": "https://arxiv.org/abs/2403.02694v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:29:57Z",
+  "is_verified": "not_verified_yet"
+}

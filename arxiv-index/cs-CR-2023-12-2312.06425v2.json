@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2312.06425v2",
+  "arxiv_id_base": "2312.06425",
+  "version": 2,
+  "title": "Numeric Truncation Security Predicate",
+  "authors": [
+    "Timofey Mezhuev",
+    "Ilay Kobrin",
+    "Alexey Vishnyakov",
+    "Daniil Kuts"
+  ],
+  "abstract": "Numeric truncation is a widely spread error in software written in languages with static data typing, such as C/C++ or Java. It occurs when the significant bits of the value with a bigger type size are truncated during value conversion to the smaller type. Utilizing one of the most powerful methods for path exploration and automated bug detection called dynamic symbolic execution (DSE), we propose the symbolic security predicate for numeric truncation error detection, developed on top of DSE tool Sydr. Firstly, we execute the program on the data, which does not lead to any errors. During program execution we update symbolic shadow stack and shadow registers to track symbolic sizes of the symbolic variables to avoid false positives. Then, if we meet the instruction, which truncates the symbolic variable, we build the security predicate, try to solve it with the SMT-solver and in case of success save new input file to reproduce the error. We tested our approach on Juliet Dynamic test suite for CWE-197 and achieved 100% accuracy. We approved the workability of our approach by detecting 12 new errors of numeric truncation in 5 different real-world open source projects within OSS-Sydr-Fuzz project. All of the errors were reported, most of the reports were equipped with appropriate fixes, successfully confirmed and applied by project maintainers.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-12-11T14:49:26Z",
+  "updated": "2024-05-02T20:17:28Z",
+  "doi": "10.1109/ISPRAS60948.2023.10508174",
+  "journal_ref": "2023 Ivannikov ISPRAS Open Conference (ISPRAS), IEEE, 2023, pp. 84-92",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2312.06425v2",
+  "pdf_url": "https://arxiv.org/pdf/2312.06425v2.pdf",
+  "html_url": "https://arxiv.org/abs/2312.06425v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:23:31Z",
+  "is_verified": "not_verified_yet"
+}

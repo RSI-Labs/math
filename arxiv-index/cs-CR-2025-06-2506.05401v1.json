@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.05401v1",
+  "arxiv_id_base": "2506.05401",
+  "version": 1,
+  "title": "Robust Anti-Backdoor Instruction Tuning in LVLMs",
+  "authors": [
+    "Yuan Xun",
+    "Siyuan Liang",
+    "Xiaojun Jia",
+    "Xinwei Liu",
+    "Xiaochun Cao"
+  ],
+  "abstract": "Large visual language models (LVLMs) have demonstrated excellent instruction-following capabilities, yet remain vulnerable to stealthy backdoor attacks when finetuned using contaminated data. Existing backdoor defense techniques are usually developed for single-modal visual or language models under fully parameter-adjustable settings or rely on supervisory knowledge during training. However, in real-world scenarios, defenders cannot modify frozen visual encoders or core LLM parameters, nor possess prior knowledge of unknown trigger patterns or target responses. Motivated by the empirical finding that LVLMs readily overfit to fixed, unknown triggers, which can embed malicious associations during adapter-level tuning, we aim to design a defense that operates without access to core weights or attack priors. To this end, we introduce a lightweight, certified-agnostic defense framework, Robust Instruction Tuning, that finetunes only adapter modules and text embedding layers under instruction tuning. Our method integrates two complementary regularizations: (1) Input Diversity Regularization, which perturbs trigger components across training samples to disrupt consistent spurious cues; and (2) Anomalous Activation Regularization, which dynamically sparses adapter weights exhibiting abnormally sharp activations linked to backdoor patterns. These mechanisms jointly guide the model toward learning semantically grounded representations rather than memorizing superficial trigger-response mappings. Extensive experiments against seven attacks on Flickr30k and MSCOCO demonstrate that ours reduces their attack success rate to nearly zero, with an increase in training cost of less than 15%.",
+  "categories": [
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-04T01:23:35Z",
+  "updated": "2025-06-04T01:23:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.05401v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.05401v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.05401v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:27Z",
+  "is_verified": "not_verified_yet"
+}

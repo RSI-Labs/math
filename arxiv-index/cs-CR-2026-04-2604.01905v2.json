@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.01905v2",
+  "arxiv_id_base": "2604.01905",
+  "version": 2,
+  "title": "From Component Manipulation to System Compromise: Understanding and Detecting Malicious MCP Servers",
+  "authors": [
+    "Yiheng Huang",
+    "Zhijia Zhao",
+    "Bihuan Chen",
+    "Susheng Wu",
+    "Zhuotong Zhou",
+    "Yiheng Cao",
+    "Xin Hu",
+    "Xin Peng"
+  ],
+  "abstract": "The model context protocol (MCP) standardizes how LLMs connect to external tools and data sources, enabling faster integration but introducing new attack vectors. Despite the growing adoption of MCP, existing MCP security studies classify attacks by their observable effects, obscuring how attacks behave across different MCP server components and overlooking multi-component attack chains. Meanwhile, existing defenses are less effective when facing multi-component attacks or previously unknown malicious behaviors. This work presents a component-centric perspective for understanding and detecting malicious MCP servers. First, we build the first component-centric PoC dataset of 114 malicious MCP servers where attacks are achieved as manipulation over MCP components and their compositions. We evaluate these attacks' effectiveness across two MCP hosts and five LLMs, and uncover that (1) component position shapes attack success rate; and (2) multi-component compositions often outperform single-component attacks by distributing malicious logic. Second, we propose and implement Connor, a two-stage behavioral deviation detector for malicious MCP servers. It first performs pre-execution analysis to detect malicious shell commands and extract each tool's function intent, and then conducts step-wise in-execution analysis to trace each tool's behavioral trajectories and detect deviations from its function intent. Evaluation on our curated dataset indicates that Connor achieves an F1-score of 94.6%, outperforming the state of the art by 8.9% to 59.6%. In real-world detection, Connor identifies two malicious servers.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-02T11:22:07Z",
+  "updated": "2026-05-19T08:31:57Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.01905v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.01905v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.01905v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:28Z",
+  "is_verified": "not_verified_yet"
+}

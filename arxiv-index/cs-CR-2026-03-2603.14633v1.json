@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.14633v1",
+  "arxiv_id_base": "2603.14633",
+  "version": 1,
+  "title": "When Scanners Lie: Evaluator Instability in LLM Red-Teaming",
+  "authors": [
+    "Lidor Erez",
+    "Omer Hofman",
+    "Tamir Nizri",
+    "Roman Vainshtein"
+  ],
+  "abstract": "Automated LLM vulnerability scanners are increasingly used to assess security risks by measuring different attack type success rates (ASR). Yet the validity of these measurements hinges on an often-overlooked component: the evaluator who determines whether an attack has succeeded. In this study, we demonstrate that commonly used open-source scanners exhibit measurement instability that depends on the evaluator component. Consequently, changing the evaluator while keeping the attacks and model outputs constant can significantly alter the reported ASR. To tackle this problem, we present a two-phase, reliability-aware evaluation framework. In the first phase, we quantify evaluator disagreement to identify attack categories where ASR reliability cannot be assumed. In the second phase, we propose a verification-based evaluation method where evaluators are validated by an independent verifier, enabling reliability assessment without relying on extensive human annotation. Applied to the widely used Garak scanner, we observe that 22 of 25 attack categories exhibit evaluator instability, reflected in high disagreement among evaluators. Our approach raises evaluator accuracy from 72% to 89% while enabling selective deployment to control cost and computational overhead. We further quantify evaluator uncertainty in ASR estimates, showing that reported vulnerability scores can vary by up to 33% depending on the evaluator. Our results indicate that the outputs of vulnerability scanners are highly sensitive to the choice of evaluators. Our framework offers a practical approach to quantify unreliable evaluations and enhance the reliability of measurements in automated LLM security assessments.",
+  "categories": [
+    "cs.CR",
+    "cs.PF"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-15T22:08:16Z",
+  "updated": "2026-03-15T22:08:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to the EvalEval Workshop at ACL 2026",
+  "abs_url": "https://arxiv.org/abs/2603.14633v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.14633v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.14633v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:08Z",
+  "is_verified": "not_verified_yet"
+}

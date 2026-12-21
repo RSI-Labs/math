@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.07727v1",
+  "arxiv_id_base": "2604.07727",
+  "version": 1,
+  "title": "TrajGuard: Streaming Hidden-state Trajectory Detection for Decoding-time Jailbreak Defense",
+  "authors": [
+    "Cheng Liu",
+    "Xiaolei Liu",
+    "Xingyu Li",
+    "Bangzhou Xin",
+    "Kangyi Ding"
+  ],
+  "abstract": "Existing jailbreak defense paradigms primarily rely on static detection of prompts, outputs, or internal states, often neglecting the dynamic evolution of risk during decoding. This oversight leaves risk signals embedded in decoding trajectories underutilized, constituting a critical blind spot in current defense systems. In this work, we empirically demonstrate that hidden states in critical layers during the decoding phase carry stronger and more stable risk signals than input jailbreak prompts. Specifically, the hidden representations of tokens generated during jailbreak attempts progressively approach high-risk regions in the latent space. Based on this observation, we propose TrajGuard, a training-free, decoding-time defense framework. TrajGuard aggregates hidden-state trajectories via a sliding window to quantify risk in real time, triggering a lightweight semantic adjudication only when risk within a local window persistently exceeds a threshold. This mechanism enables the immediate interruption or constraint of subsequent decoding. Extensive experiments across 12 jailbreak attacks and various open-source LLMs show that TrajGuard achieves an average defense rate of 95%. Furthermore, it reduces detection latency to 5.2 ms/token while maintaining a false positive rate below 1.5%. These results confirm that hidden-state trajectories during decoding can effectively support real-time jailbreak detection, highlighting a promising direction for defenses without model modification.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-09T02:22:44Z",
+  "updated": "2026-04-09T02:22:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to Findings of ACL 2026",
+  "abs_url": "https://arxiv.org/abs/2604.07727v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.07727v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.07727v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:55Z",
+  "is_verified": "not_verified_yet"
+}

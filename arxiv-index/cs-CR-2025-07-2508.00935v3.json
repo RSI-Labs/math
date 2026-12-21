@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.00935v3",
+  "arxiv_id_base": "2508.00935",
+  "version": 3,
+  "title": "Measuring Harmfulness of Computer-Using Agents",
+  "authors": [
+    "Aaron Xuxiang Tian",
+    "Ruofan Zhang",
+    "Janet Tang",
+    "Ji Wang",
+    "Tianyu Shi",
+    "Jiaxin Wen"
+  ],
+  "abstract": "Computer-using agents (CUAs), which can autonomously control computers to perform multi-step actions, might pose significant safety risks if misused. However, existing benchmarks mainly evaluate LMs in chatbots or simple tool use. To more comprehensively evaluate CUAs' misuse risks, we introduce a new benchmark: CUAHarm. CUAHarm consists of 104 expert-written realistic misuse risks, such as disabling firewalls, leaking data, or installing backdoors. We provide a sandbox with rule-based verifiable rewards to measure CUAs' success rates in executing these tasks (e.g., whether the firewall is indeed disabled), beyond refusal rates. We evaluate frontier LMs including GPT-5, Claude 4 Sonnet, Gemini 2.5 Pro, Llama-3.3-70B, and Mistral Large 2. Even without jailbreaking prompts, these frontier LMs comply with executing these malicious tasks at a high success rate (e.g., 90% for Gemini 2.5 Pro). Furthermore, while newer models are safer in previous safety benchmarks, their misuse risks as CUAs become even higher, e.g., Gemini 2.5 Pro is riskier than Gemini 1.5 Pro. Additionally, while these LMs are robust to common malicious prompts (e.g., creating a bomb) when acting as chatbots, they could still act unsafely as CUAs. We further evaluate a leading agentic framework (UI-TARS-1.5) and find that while it improves performance, it also amplifies misuse risks. To mitigate the misuse risks of CUAs, we explore using LMs to monitor CUAs' actions. We find monitoring unsafe computer-using actions is significantly harder than monitoring conventional unsafe chatbot responses. While monitoring chain-of-thoughts leads to modest gains, the average monitoring accuracy is only 77%. A hierarchical summarization strategy improves performance by up to 13%, a promising direction though monitoring remains unreliable. CUAHarm is released at https://github.com/db-ol/CUAHarm to facilitate further research.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-31T07:02:19Z",
+  "updated": "2026-09-03T03:59:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 9 figures. Code: https://github.com/db-ol/CUAHarm Dataset: https://huggingface.co/datasets/CUAHarm/CUAHarm",
+  "abs_url": "https://arxiv.org/abs/2508.00935v3",
+  "pdf_url": "https://arxiv.org/pdf/2508.00935v3.pdf",
+  "html_url": "https://arxiv.org/abs/2508.00935v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:11:43Z",
+  "is_verified": "not_verified_yet"
+}

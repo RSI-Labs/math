@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2605.01186v2",
+  "arxiv_id_base": "2605.01186",
+  "version": 2,
+  "title": "Trace: Unmasking AI Attack Agents Through Terminal Behavior Fingerprinting",
+  "authors": [
+    "Murali Ediga",
+    "Sudipta Chattopadhyay"
+  ],
+  "abstract": "AI-driven penetration testing agents are now capable of autonomously executing attacks within compromised networks. Identifying the model family that controls the active sessions of such agents provides valuable information towards understanding the intent of the attack and further developing attack countermeasures. In this paper, we introduce Trace, a novel multi-stage attribution and forensic framework for AI attack agents using terminal command sequences. Once Trace identifies a model family for the attacker agents, it guides a defensive prompt injection (DPI) strategy to the attacker model via a crafted payload. This is with the aim to exfiltrate system prompts from an attacker model, thus, revealing valuable information to understand the attacker intent and facilitate further forensic investigation. We have implemented our approach revolving around a Linux capture-the-flag (CTF) box. The attacker agents are bolstered via three distinct scaffolds and seven frontier model families. Our evaluation reveals that Trace achieves a macro F1 score of 0.981 in accurately fingerprinting the attacker model family (0.815 when generalizing to unseen scaffolds). Besides, the fingerprinting guides the DPI via a crafted payload to certain model families, resulting in system prompt extraction from 81.9% of non-Claude sessions on average (up to 98.3%) at 0.736 Sentence-BERT fidelity -- 1.88x higher than blind deployment. Finally, to validate the robustness of Trace, we evaluate it with a blackbox and proprietary scaffold employing multiple model families (Gemini and Claude Opus). Our evaluation identified the model family with an average 78% accuracy. Moreover, for the Gemini model family, the DPI employed by Trace revealed the entire system prompt and this has been confirmed by the developers. Trace therefore provides a fundamental first step towards attacker agent forensics.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-02T01:27:20Z",
+  "updated": "2026-12-01T22:31:24Z",
+  "doi": null,
+  "journal_ref": "The Workshop on AI for Cyber Threat Intelligence (WAITI) 2026, co-located with ACSAC 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.01186v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.01186v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.01186v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:58Z",
+  "is_verified": "not_verified_yet"
+}

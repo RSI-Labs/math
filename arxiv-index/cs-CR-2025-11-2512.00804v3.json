@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.00804v3",
+  "arxiv_id_base": "2512.00804",
+  "version": 3,
+  "title": "Epistemic Bias Injection: Manipulating LLM Opinion via Selective Context Retrieval",
+  "authors": [
+    "Hao Wu",
+    "Prateek Saxena"
+  ],
+  "abstract": "When answering user queries, LLMs often retrieve knowledge from external sources stored in retrieval-augmented generation (RAG) databases. These are often populated from unvetted sources, e.g. the open web, and can contain maliciously crafted data. This paper studies attacks that can manipulate the context retrieved by LLMs from such RAG databases. Prior work on such context manipulation primarily injects false or toxic content, which can often be detected by fact-checking or linguistic analysis. A more subtle threat, which we call epistemic bias injection (EBI), is where adversaries inject factually correct yet epistemically biased passages that systematically favor one side of an open-ended issue. Although linguistically coherent and truthful, such adversarial passages effectively crowd out alternative viewpoints during retrieval from the RAG and push LLM outputs towards an attack-desired stance. As a core contribution, we propose a novel characterization of the problem: We give a geometric metric that quantifies stance polarity and epistemic bias. This metric can be computed directly on embeddings of text passages. Leveraging it, we construct EBI attacks and develop a lightweight prototype defense called BiasDef for them. We evaluate them both on a comprehensive benchmark constructed from public question answering datasets. Our results show that: (1) the proposed attack induces significant stance polarity shifts, effectively evading existing retrieval-based sanitization defenses, and (2) BiasDef substantially reduces adversarial retrieval and epistemic bias in LLM's answers. Overall, this demonstrates the new threat as well as the ease of employing epistemic bias metrics for filtering in RAG-enabled LLMs.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.DB"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-30T09:27:18Z",
+  "updated": "2026-06-24T09:21:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.00804v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.00804v3.pdf",
+  "html_url": "https://arxiv.org/abs/2512.00804v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:05Z",
+  "is_verified": "not_verified_yet"
+}

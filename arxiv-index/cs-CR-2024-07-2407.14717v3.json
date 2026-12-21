@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.14717v3",
+  "arxiv_id_base": "2407.14717",
+  "version": 3,
+  "title": "Provable Differentially Private Computation of the Cross-Attention Mechanism",
+  "authors": [
+    "Yekun Ke",
+    "Yingyu Liang",
+    "Zhenmei Shi",
+    "Zhao Song",
+    "Jiahao Zhang"
+  ],
+  "abstract": "Cross-attention has emerged as a cornerstone module in modern artificial intelligence, underpinning critical applications such as retrieval-augmented generation (RAG), system prompting, and guided stable diffusion. However, this is a rising concern about securing the privacy of cross-attention, as the underlying key and value matrices frequently encode sensitive data or private user information. In this work, we introduce a novel data structure designed to enforce differential privacy (DP) for cross-attention mechanisms, accompanied by provable theoretical guarantees. Specifically, letting $n$ denote the input sequence length, $d$ the feature dimension, $R$ the maximum magnitude of query and key matrices, $R_w$ the maximum magnitude of the value matrix, and $r, s, ε_s$ the parameters for polynomial kernel methods, our proposed structure achieves $\\widetilde{O}(ndr^2)$ space and initialization complexity, with a query time of $\\widetilde{O}(d r^2)$ per token. Moreover, we demonstrate that our mechanism satisfies $(ε, δ)$-DP, incurring an additive error of $\\widetilde{O}((1-ε_s)^{-1} n^{-1} ε^{-1} R^{2s} R_w r^2)$ and a relative error of $2ε_s/(1-ε_s)$ with respect to the ground truth. Crucially, our framework maintains robustness against adaptive queries, ensuring security even in adversarial settings. To the best of our knowledge, this constitutes the first approach providing provable differential privacy for cross-attention, establishing a foundation for future privacy-preserving algorithms in large generative models (LGMs).",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-07-20T01:02:27Z",
+  "updated": "2026-01-23T18:38:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2407.14717v3",
+  "pdf_url": "https://arxiv.org/pdf/2407.14717v3.pdf",
+  "html_url": "https://arxiv.org/abs/2407.14717v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:40:10Z",
+  "is_verified": "not_verified_yet"
+}

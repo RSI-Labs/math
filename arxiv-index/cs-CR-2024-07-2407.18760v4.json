@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.18760v4",
+  "arxiv_id_base": "2407.18760",
+  "version": 4,
+  "title": "Maven-Hijack: Software Supply Chain Attack Exploiting Packaging Order",
+  "authors": [
+    "Frank Reyes",
+    "Federico Bono",
+    "Aman Sharma",
+    "Benoit Baudry",
+    "Martin Monperrus"
+  ],
+  "abstract": "Java projects frequently rely on package managers such as Maven to manage complex webs of external dependencies. While these tools streamline development, they also introduce subtle risks to the software supply chain. In this paper, we present Maven-Hijack, a novel attack that exploits the order in which Maven packages dependencies and the way the Java Virtual Machine resolves classes at runtime. By injecting a malicious class with the same fully qualified name as a legitimate one into a dependency that is packaged earlier, an attacker can silently override core application behavior without modifying the main codebase or library names. We demonstrate the real-world feasibility of this attack by compromising the Corona-Warn-App, a widely used open-source COVID-19 contact tracing system, and gaining control over its database connection logic. We evaluate three mitigation strategies, such as sealed JARs, Java Modules, and the Maven Enforcer plugin. Our results show that, while Java Modules offer strong protection, the Maven Enforcer plugin with duplicate class detection provides the most practical and effective defense for current Java projects. These findings highlight the urgent need for improved safeguards in Java's build and dependency management processes to prevent stealthy supply chain attacks.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-26T14:17:47Z",
+  "updated": "2025-10-29T22:49:20Z",
+  "doi": "10.1145/3733827.3765523",
+  "journal_ref": "Proceedings of ACM Workshop on Software Supply Chain Offensive Research and Ecosystem Defenses (SCORED), 2025",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2407.18760v4",
+  "pdf_url": "https://arxiv.org/pdf/2407.18760v4.pdf",
+  "html_url": "https://arxiv.org/abs/2407.18760v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:41:00Z",
+  "is_verified": "not_verified_yet"
+}

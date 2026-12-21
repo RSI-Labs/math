@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.01251v1",
+  "arxiv_id_base": "2407.01251",
+  "version": 1,
+  "title": "QUEEN: Query Unlearning against Model Extraction",
+  "authors": [
+    "Huajie Chen",
+    "Tianqing Zhu",
+    "Lefeng Zhang",
+    "Bo Liu",
+    "Derui Wang",
+    "Wanlei Zhou",
+    "Minhui Xue"
+  ],
+  "abstract": "Model extraction attacks currently pose a non-negligible threat to the security and privacy of deep learning models. By querying the model with a small dataset and usingthe query results as the ground-truth labels, an adversary can steal a piracy model with performance comparable to the original model. Two key issues that cause the threat are, on the one hand, accurate and unlimited queries can be obtained by the adversary; on the other hand, the adversary can aggregate the query results to train the model step by step. The existing defenses usually employ model watermarking or fingerprinting to protect the ownership. However, these methods cannot proactively prevent the violation from happening. To mitigate the threat, we propose QUEEN (QUEry unlEarNing) that proactively launches counterattacks on potential model extraction attacks from the very beginning. To limit the potential threat, QUEEN has sensitivity measurement and outputs perturbation that prevents the adversary from training a piracy model with high performance. In sensitivity measurement, QUEEN measures the single query sensitivity by its distance from the center of its cluster in the feature space. To reduce the learning accuracy of attacks, for the highly sensitive query batch, QUEEN applies query unlearning, which is implemented by gradient reverse to perturb the softmax output such that the piracy model will generate reverse gradients to worsen its performance unconsciously. Experiments show that QUEEN outperforms the state-of-the-art defenses against various model extraction attacks with a relatively low cost to the model accuracy. The artifact is publicly available at https://anonymous.4open.science/r/queen implementation-5408/.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-01T13:01:41Z",
+  "updated": "2024-07-01T13:01:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2407.01251v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.01251v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.01251v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:38:53Z",
+  "is_verified": "not_verified_yet"
+}

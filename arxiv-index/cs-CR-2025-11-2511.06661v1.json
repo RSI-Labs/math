@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2511.06661v1",
+  "arxiv_id_base": "2511.06661",
+  "version": 1,
+  "title": "PhaseSeed: Precise Call Graph Construction for Split-Phase Applications using Dynamic Seeding",
+  "authors": [
+    "Tapti Palit",
+    "Seyedhamed Ghavamnia",
+    "Michalis Polychronakis"
+  ],
+  "abstract": "Precise and sound call graph construction is crucial for many software security mechanisms. Unfortunately, traditional static pointer analysis techniques used to generate application call graphs suffer from imprecision. These techniques are agnostic to the application's architecture and are designed for broad applicability. To mitigate this precision problem, we propose PhaseSeed, a novel technique that improves the accuracy of pointer analysis for split-phase applications, which have distinct initialization and processing phases. PhaseSeed analyzes the initialization phase dynamically, collecting the points-to relationships established at runtime. At the end of the initialization phase, it then seeds this information to a static analysis stage that performs pointer analysis for all code that stays in scope during the processing phase, improving precision. Our observations show that, given the same runtime configuration options, the points-to relationships established during the initialization phase remain constant across multiple runs. Therefore, PhaseSeed is sound with respect to a given initial configuration. We apply PhaseSeed to three security mechanisms: control flow integrity (CFI), software debloating, and system call filtering. PhaseSeed provides up to 92.6% precision improvement for CFI compared to static call graph construction techniques, and filters nine additional security-critical system calls when used to generate Seccomp profiles.",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2025-11-10T03:17:09Z",
+  "updated": "2025-11-10T03:17:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2511.06661v1",
+  "pdf_url": "https://arxiv.org/pdf/2511.06661v1.pdf",
+  "html_url": "https://arxiv.org/abs/2511.06661v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:21:35Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.02924v2",
+  "arxiv_id_base": "2511.02924",
+  "version": 2,
+  "title": "Lightweight Session-Key Rekeying Framework for Secure IoT-Edge Communication",
+  "authors": [
+    "Haranath Rakshit",
+    "Rajkumar Bhandari",
+    "Subhasis Banerjee"
+  ],
+  "abstract": "The proliferation of Internet of Things (IoT) networks demands security mechanisms that protect constrained devices without the computational cost of public-key cryptography. Conventional Pre-Shared Key (PSK) encryption, while efficient, remains vulnerable due to static key reuse, replay attacks, and the lack of key freshness. This paper presents the Dynamic Session Enhanced Key Protocol (DSEKP), a lightweight session-key rekeying framework that derives per-session AES-GCM keys using the HMAC-based Key Derivation Function (HKDF-SHA256) and authenticates session establishment through an HMAC proof in a single init-ack exchange. DSEKP was implemented on an ESP32 IoT sensor node and a Raspberry Pi 5 edge server communicating through a Mosquitto MQTT broker, and benchmarked against a static PSK baseline over more than 6,500 encrypted packets per configuration. The results demonstrate nearly identical throughput and reliability, with minimal runtime impact (approximately 27 percent one-time session-establishment latency and 10 percent per-packet payload overhead), while delivering per-session key isolation (assuming the long-term secret remains uncompromised) and built-in replay protection. The PSK baseline and DSEKP datasets are publicly archived on IEEE DataPort to enable full reproducibility and comparative benchmarking. These findings confirm that dynamic symmetric rekeying can substantially strengthen IoT-Edge links with minimal computational and bandwidth cost, offering a practical migration path from static PSK to session-aware and scalable IoT security.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-04T19:12:18Z",
+  "updated": "2025-12-06T15:15:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 8 figures, includes graphical abstract and public benchmark datasets for reproducibility. Hardware: ESP32 and Raspberry Pi 5. Benchmark datasets available on IEEE DataPort: DOI 10.21227/rg5z-ge26 and DOI 10.21227/3vw8-3a13",
+  "abs_url": "https://arxiv.org/abs/2511.02924v2",
+  "pdf_url": "https://arxiv.org/pdf/2511.02924v2.pdf",
+  "html_url": "https://arxiv.org/abs/2511.02924v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:21:35Z",
+  "is_verified": "not_verified_yet"
+}

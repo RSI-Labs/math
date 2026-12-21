@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.07008v1",
+  "arxiv_id_base": "2605.07008",
+  "version": 1,
+  "title": "Pomegranate: A Lightweight Compartmentalization Architecture using Virtualization Extensions",
+  "authors": [
+    "Shriram Raja",
+    "Zhiyuan Ruan",
+    "Richard West"
+  ],
+  "abstract": "The monolithic nature of widely used commodity operating systems means that vulnerabilities in one software component potentially compromise the entire kernel. Formally verifying these systems, or redesigning them altogether as microkernels, according to the principle of least privilege, requires significant effort. Researchers have therefore considered compartmentalization techniques that minimize or totally avoid changes to existing systems. However, current approaches use techniques such as Memory Protection Keys (MPKs), necessitating extensive code analysis to ensure security, or use virtualization by instrumenting the kernel with calls to the glue code that switches compartments. In this work, we present Pomegranate, a framework that uses hardware-assisted virtualization to securely compartmentalize an existing system with minimal to no modifications to its source code. Allowed interactions between compartments are defined using an access-control policy and strictly enforced using Extended Page Tables. Using special sentry functions, Pomegranate is able to check all cross-compartment transitions without trapping into the hypervisor. We demonstrate the efficacy of Pomegranate on a compartmentalized Linux network stack using the igc NIC driver. Experiments show the overheads of our approach are negligible at MTU-sized packets when compartment boundaries are carefully established to avoid excessive inter-compartment communication.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-07T22:44:40Z",
+  "updated": "2026-05-07T22:44:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.07008v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.07008v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.07008v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

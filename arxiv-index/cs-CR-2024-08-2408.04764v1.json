@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2408.04764v1",
+  "arxiv_id_base": "2408.04764",
+  "version": 1,
+  "title": "AddressWatcher: Sanitizer-Based Localization of Memory Leak Fixes",
+  "authors": [
+    "Aniruddhan Murali",
+    "Mahmoud Alfadel",
+    "Meiyappan Nagappan",
+    "Meng Xu",
+    "Chengnian Sun"
+  ],
+  "abstract": "Memory leak bugs are a major problem in C/C++ programs. They occur when memory objects are not deallocated.Developers need to manually deallocate these objects to prevent memory leaks. As such, several techniques have been proposed to automatically fix memory leaks. Although proposed approaches have merit in automatically fixing memory leaks, they present limitations. Static-based approaches attempt to trace the complete semantics of memory object across all paths. However, they have scalability-related challenges when the target program has a large number of leaked paths. On the other hand, dynamic approaches can spell out precise semantics of memory object only on a single execution path (not considering multiple execution paths). In this paper, we complement prior approaches by designing and implementing a novel framework named AddressWatcher. AddressWatcher allows the semantics of a memory object to be tracked on multiple execution paths as a dynamic approach. Addresswatcher accomplishes this by using a leak database that is designed to allow storing and comparing different execution paths of a leak over several test cases. We conduct an evaluation of AddressWatcher on a benchmark of five open-source packages, namely binutils, openssh, tmux, openssl and git. In 23 out of the 50 examined memory leak bugs, AddressWatcher correctly points to a free location to fix memory leaks. Moreover, we submitted 25 new pull requests (PRs) to 12 popular open-source project repositories. These PRs targeted the resolution of memory leaks within these repositories. Among these, 21 PRs were merged, addressing 5 open GitHub issues. In fact, a critical fix prompted a new version release for the calc repository, a program used to find large primes. Furthermore, our contributions through these PRs sparked intense discussions and appreciation in various repositories such as coturn, h2o, and radare2.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-08-08T21:40:22Z",
+  "updated": "2024-08-08T21:40:22Z",
+  "doi": "10.1109/TSE.2024.3438119",
+  "journal_ref": null,
+  "comments": "Accepted in Transactions in Software Engineering",
+  "abs_url": "https://arxiv.org/abs/2408.04764v1",
+  "pdf_url": "https://arxiv.org/pdf/2408.04764v1.pdf",
+  "html_url": "https://arxiv.org/abs/2408.04764v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:41:29Z",
+  "is_verified": "not_verified_yet"
+}

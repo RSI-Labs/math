@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.05649v2",
+  "arxiv_id_base": "2507.05649",
+  "version": 2,
+  "title": "DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning",
+  "authors": [
+    "Kaixiang Zhao",
+    "Joseph Yousry Attalla",
+    "Qian Lou",
+    "Yushun Dong"
+  ],
+  "abstract": "Graph Neural Networks (GNNs) have achieved state-of-the-art performance in various graph-based learning tasks. However, enabling privacy-preserving GNNs in encrypted domains, such as under Fully Homomorphic Encryption (FHE), typically incurs substantial computational overhead, rendering real-time and privacy-preserving inference impractical. In this work, we propose DESIGN (EncrypteD GNN Inference via sErver-Side Input Graph pruNing), a novel framework for efficient encrypted GNN inference. DESIGN tackles the critical efficiency limitations of existing FHE GNN approaches, which often overlook input data redundancy and apply uniform computational strategies. Our framework achieves significant performance gains through a hierarchical optimization strategy executed entirely on the server: first, FHE-compatible node importance scores (based on encrypted degree statistics) are computed from the encrypted graph. These scores then guide a homomorphic partitioning process, generating multi-level importance masks directly under FHE. This dynamically generated mask facilitates both input graph pruning (by logically removing unimportant elements) and a novel adaptive polynomial activation scheme, where activation complexity is tailored to node importance levels. Empirical evaluations demonstrate that DESIGN substantially accelerates FHE GNN inference compared to state-of-the-art methods while maintaining competitive model accuracy, presenting a robust solution for secure graph analytics. Our implementation is publicly available at https://github.com/LabRAI/DESIGN.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-08T04:01:53Z",
+  "updated": "2025-07-14T14:12:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Under Review in Conference on Neural Information Processing Systems (NeurIPS 2025)",
+  "abs_url": "https://arxiv.org/abs/2507.05649v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.05649v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.05649v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:47Z",
+  "is_verified": "not_verified_yet"
+}

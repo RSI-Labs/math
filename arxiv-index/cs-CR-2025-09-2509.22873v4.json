@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.22873v4",
+  "arxiv_id_base": "2509.22873",
+  "version": 4,
+  "title": "AntiFLipper: A Secure and Efficient Defense Against Label-Flipping Attacks in Federated Learning",
+  "authors": [
+    "Aashnan Rahman",
+    "Abid Hasan",
+    "Sherajul Arifin",
+    "Faisal Haque Bappy",
+    "Tahrim Hossain",
+    "Tariqul Islam",
+    "Abu Raihan Mostofa Kamal",
+    "Md. Azam Hossain"
+  ],
+  "abstract": "In federated learning, malicious clients can corrupt a shared classifier by flipping the labels of their local training data. A natural way to detect them is to ask each client how accurately the global model predicts its local labels. However, because the global model is more accurate on some classes than others, honest clients with different class proportions can report very different accuracies. Malicious clients can also falsify their reports. We present AntiFLipper, a lightweight defense that needs no clean validation data at the server. Each client reports its per-class sample and correct-prediction counts, from which the server estimates the global model's accuracy on every class. The server then compares each client's reported accuracy with the accuracy expected for its class proportions, and a check on the direction of each client's final-layer update provides a second detection signal. On MNIST and CIFAR-10, the 84-byte report adds less than 0.1% to each model upload, and server processing time is comparable to FedAvg in a matched benchmark. On CIFAR-10 with moderate label skew and 40% of clients flipping all their labels, AntiFLipper reaches 72.0% mean test accuracy, versus 69.2% for the strongest of six baselines, and detects every attacker without excluding any honest client. In the same setting, detection remains complete in separate tests with falsified reports, partial label flipping and 50% client participation. Under severe label skew without attackers, AntiFLipper reduces wrongful exclusions of honest clients from 18.3 of 20 on average with unadjusted accuracy feedback to zero.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-26T19:36:52Z",
+  "updated": "2026-12-02T17:39:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.22873v4",
+  "pdf_url": "https://arxiv.org/pdf/2509.22873v4.pdf",
+  "html_url": "https://arxiv.org/abs/2509.22873v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:17:07Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.12006v2",
+  "arxiv_id_base": "2512.12006",
+  "version": 2,
+  "title": "MVP-ORAM: a Wait-free Concurrent ORAM for Confidential BFT Storage",
+  "authors": [
+    "Robin Vassantlal",
+    "Hasan Heydari",
+    "Bernardo Ferreira",
+    "Alysson Bessani"
+  ],
+  "abstract": "It is well known that encryption alone is not enough to protect data privacy. Access patterns, revealed when operations are performed, can also be leveraged in inference attacks. Oblivious RAM (ORAM) hides access patterns by making client requests oblivious. However, existing protocols are still limited in supporting concurrent clients and Byzantine fault tolerance (BFT). We present MVP-ORAM, the first wait-free ORAM protocol that supports concurrent fail-prone clients. In contrast to previous works, MVP-ORAM avoids using trusted proxies, which require additional security assumptions, and concurrency control mechanisms based on inter-client communication or distributed locks, which limit overall throughput and the capability of tolerating faulty clients. Instead, MVP-ORAM enables clients to perform concurrent requests and merge conflicting updates as they happen, satisfying wait-freedom, i.e., clients make progress independently of the performance or failures of other clients. Since wait and collision freedom are fundamentally contradictory goals that cannot be achieved simultaneously in an asynchronous concurrent ORAM service, we define a weaker notion of obliviousness that depends on the application workload and number of concurrent clients, and prove MVP-ORAM is secure in practical scenarios where clients perform skewed block accesses. By being wait-free, MVP-ORAM can be seamlessly integrated into existing confidential BFT data stores, creating the first BFT ORAM construction. We implement MVP-ORAM on top of a confidential BFT data store and show our prototype can process hundreds of 4KB accesses per second in modern clouds.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.DS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-12T19:39:10Z",
+  "updated": "2025-12-27T14:59:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This is the extended version of the paper published at the Proc. of the 33rd Network and Distributed System Security Symposium (NDSS 2026)",
+  "abs_url": "https://arxiv.org/abs/2512.12006v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.12006v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.12006v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:22Z",
+  "is_verified": "not_verified_yet"
+}

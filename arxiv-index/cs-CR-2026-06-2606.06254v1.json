@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.06254v1",
+  "arxiv_id_base": "2606.06254",
+  "version": 1,
+  "title": "SecRL-Prune: Structured Reinforcement Learning-Based Pruning of CodeLLMs for Preserving Adversarial Code Mutation",
+  "authors": [
+    "Parsa Memarzadehsaghezi",
+    "Pooria Madani",
+    "Khalil El-Khatib"
+  ],
+  "abstract": "Large code language models (CodeLLMs) can generate and rewrite programs, enabling functionality-preserving code mutation that may be used to create diverse malware variants and evade signature-based detection. A key security question is whether this mutation capability survives model compression, which would make deployment feasible under limited hardware budgets. We propose SecRL-Prune, a structured pruning framework for CodeLLMs that operates on feed-forward (MLP/FFN) channels. Starting from a pretrained teacher, it learns a layer-wise pruning policy with reinforcement learning using a teacher-student KL-divergence reward. To improve efficiency, we cache the teacher's top-P predictions once and compare the pruned student against this compact target, avoiding simultaneous teacher-student residency in GPU memory. We evaluate SecRL-Prune on HumanEval using pass@k for execution correctness and var@k for code diversity across three 7B CodeLLMs at 10-30% compression. SecRL-Prune consistently preserves higher pass@k and var@k than recent structured pruning baselines under aggressive pruning. In a case study on real malware samples, semantics-preserving mutations from 20%-pruned models substantially reduced detections. These results show that code mutation capability can survive significant structured pruning, highlighting the security relevance of compressed CodeLLMs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-04T14:55:14Z",
+  "updated": "2026-06-04T14:55:14Z",
+  "doi": "10.1145/3800506.3803508",
+  "journal_ref": "In Proceedings of the Sixteenth ACM Conference on Data and Application Security and Privacy (CODASPY '26), June 23-25, 2026, Frankfurt am Main, Germany",
+  "comments": "Accepted at CODASPY 2026. 9 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2606.06254v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.06254v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.06254v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:16Z",
+  "is_verified": "not_verified_yet"
+}

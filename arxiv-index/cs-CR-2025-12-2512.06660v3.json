@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.06660v3",
+  "arxiv_id_base": "2512.06660",
+  "version": 3,
+  "title": "Effective and Efficient Threat Hunting with Small Language Models",
+  "authors": [
+    "Saleha Muzammil",
+    "Rahul Reddy",
+    "Vishal Kamalakrishnan",
+    "Hadi Ahmadi",
+    "Wajih Ul Hassan"
+  ],
+  "abstract": "Analysts in Security Operations Centers query massive telemetry streams using Kusto Query Language (KQL), but writing correct KQL demands specialized expertise that bottlenecks scaling security teams. We investigate how Small Language Models (SLMs) can enable accurate, cost-effective translation from natural language queries (NLQs) to KQL. We propose a three-knob framework spanning prompting, fine-tuning, and architecture. First, we adapt NL2KQL for SLMs with lightweight retrieval and introduce error-aware prompting that targets common parser failures with a handful of mined tips, at a fraction of the tokens KQL's full rule set would require. Second, we apply LoRA fine-tuning with rationale distillation augmenting each NLQ-KQL pair with a brief chain-of-thought to transfer teacher reasoning. This yields an informative negative result, as neither variant surpasses targeted prompting. Third, we propose a two-stage architecture pairing an SLM drafter with a low-cost LLM judge for schema-aware refinement. We evaluate nine models (five SLMs, four LLMs) on syntax correctness, semantic accuracy, table selection, filter precision, latency, and token cost. On Microsoft's NL2KQL Defender Evaluation dataset, our two-stage approach reaches 0.987 syntax and 0.906 schema-valid (\"semantic\") accuracy, exceeding every baseline we run under equivalent infrastructure, and it generalizes to independently authored queries over the same schema (0.964 syntax, 0.831 schema-valid). The only baselines within 0.05 schema-valid are NL2KQL+GPT-4o (0.878) and NL2KQL+GPT-5 (0.861), which cost USD 2.998 and USD 2.018 for 230 queries against USD 0.213 for ours, a 9.5-14x reduction at matched accuracy. These results establish SLMs as a practical foundation for natural-language querying in security operations.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-07T05:18:27Z",
+  "updated": "2026-09-17T04:52:55Z",
+  "doi": null,
+  "journal_ref": "International Symposium on Research in Attacks, Intrusions and Defenses, 2026",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.06660v3",
+  "pdf_url": "https://arxiv.org/pdf/2512.06660v3.pdf",
+  "html_url": "https://arxiv.org/abs/2512.06660v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:57Z",
+  "is_verified": "not_verified_yet"
+}

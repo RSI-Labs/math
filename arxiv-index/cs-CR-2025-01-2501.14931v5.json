@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.14931v5",
+  "arxiv_id_base": "2501.14931",
+  "version": 5,
+  "title": "Pod: An Optimal-Latency, Censorship-Free, and Accountable Generalized Consensus Layer",
+  "authors": [
+    "Orestis Alpos",
+    "Bernardo David",
+    "Jakov Mitrovski",
+    "Odysseas Sofikitis",
+    "Dionysis Zindros"
+  ],
+  "abstract": "This work addresses the inherent issues of high latency in blockchains and low scalability in traditional consensus protocols. We present pod, a novel notion of consensus whose first priority is to achieve the physically-optimal latency of $2δ$, or one round-trip, i.e., requiring only one network trip (duration $δ$) for writing a transaction and one for reading it. To accomplish this, we first eliminate inter-replica communication. Instead, clients send transactions directly to all replicas, which independently process transactions and append them to local logs. Replicas assigns a timestamp and a sequence number to each transaction in their logs, allowing clients to extract valuable metadata about the transactions and the system state. Later on, clients retrieve these logs and extract transactions (and associated metadata) from them. Necessarily, this construction achieves weaker properties than a total-order broadcast protocol, due to existing lower bounds. Our work models the primitive of pod and defines its security properties. We then show pod-core, a protocol that satisfies properties such as transaction confirmation within $2δ$, censorship resistance against Byzantine replicas, and accountability for safety violations. We show that single-shot auctions can be realized using the pod notion and observe that it is also sufficient for other popular applications.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2025-01-24T21:41:03Z",
+  "updated": "2026-01-02T13:34:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Updated license from previous version",
+  "abs_url": "https://arxiv.org/abs/2501.14931v5",
+  "pdf_url": "https://arxiv.org/pdf/2501.14931v5.pdf",
+  "html_url": "https://arxiv.org/abs/2501.14931v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:54:19Z",
+  "is_verified": "not_verified_yet"
+}

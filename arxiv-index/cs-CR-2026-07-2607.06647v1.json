@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.06647v1",
+  "arxiv_id_base": "2607.06647",
+  "version": 1,
+  "title": "ORAN-DEFEND: Subspace Detection and Sanitization of Backdoor DRL xApps in Open RAN",
+  "authors": [
+    "Md Raihan Uddin",
+    "Fatemeh Lotfi",
+    "Tolunay Seyfi",
+    "Fatemeh Afghah"
+  ],
+  "abstract": "Open Radio Access Networks (O-RAN) increasingly delegate near-real-time control to deep reinforcement learning (DRL) xApps obtained from third-party vendors, creating a new supply-chain attack surface. A backdoor policy behaves optimally until an adversary injects a covert trigger into the observed key performance indicator (KPI) telemetry, at which point it issues harmful control actions that degrade quality of service (QoS). We present ORAN-DEFEND, a retraining-free wrapper that sanitizes a frozen, potentially compromised xApp by projecting each KPI window onto a safe subspace estimated from a small number of trusted clean rollouts via singular value decomposition (SVD). We establish, both analytically and empirically, a precise recovery condition: the defense succeeds if the trigger energy concentrates in the orthogonal complement of the safe subspace, and we quantify this boundary through the trigger's $\\Eperp$ energy fraction. On the Colosseum COLORAN dataset, we evaluate four structurally distinct DRL backdoor attacks, like TrojDRL, SleeperNets, BadRL, and Q-Incept, spanning inner-loop and outer-loop poisoning regimes and demonstrate $100\\%$ return recovery and $\\geq99.5\\%$ defense success rate across all four when the subspace assumption holds. A geometry ablation reveals an intrinsic and previously uncharacterized limit of any linear projection defense: when the trigger collocates with the legitimate signal, the $\\Eperp$ energy fraction governs recovery monotonically, and the linear residual detector collapses to chance even while a nonlinear classifier retains perfect separability.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-07T16:06:05Z",
+  "updated": "2026-07-07T16:06:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 1 figure",
+  "abs_url": "https://arxiv.org/abs/2607.06647v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.06647v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.06647v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:44Z",
+  "is_verified": "not_verified_yet"
+}

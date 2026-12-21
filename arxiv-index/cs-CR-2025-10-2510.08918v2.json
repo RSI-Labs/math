@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.08918v2",
+  "arxiv_id_base": "2510.08918",
+  "version": 2,
+  "title": "Psyzkaller: Learning from Historical and On-the-Fly Execution Data for Smarter Seed Generation in OS kernel Fuzzing",
+  "authors": [
+    "Boyu Liu",
+    "Yang Zhang",
+    "Liang Cheng",
+    "Yi Zhang",
+    "Junjie Fan",
+    "Xiaoshan Sun",
+    "Yu Fu",
+    "Zhen Li",
+    "Dengguo Feng"
+  ],
+  "abstract": "OS Kernel fuzzers such as Syzkaller often struggle to generate syscall sequences that respect intrinsic Syscall Dependency Relations (SDRs), resulting in seeds that either violate kernel constraints or fail to reach deep execution paths. We propose leveraging an N-gram model to learn SDRs from both kernel execution history and ongoing fuzzing results. This enables the fuzzer to capture dependencies in similar kernel versions while adapting to target-specific behaviors, thereby improving the validity of generated seeds. Additionally, we introduce a bidirectional Random Walk strategy to enhance the diversity of generated seeds. We implement this approach in a prototype, Psyzkaller, on top of Syzkaller. Experiments show that, trained with the large-scale DongTing dataset and continuously updated with ongoing fuzzing results, Psyzkaller improves Syzkaller's code coverage by 4.6%-7.0%, triggers 110.4%-187.2% more crashes, and discovers eight previously unknown kernel vulnerabilities. Furthermore, Psyzkaller outperforms state-of-the-art fuzzers such as ACTOR and SyzDescribe in both coverage and crashes.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-10T02:01:38Z",
+  "updated": "2026-06-16T05:23:15Z",
+  "doi": "10.1109/DSN69566.2026.00024",
+  "journal_ref": null,
+  "comments": "Accepted by 2026 56th Annual IEEE International Conference on Dependable Systems and Networks (DSN)",
+  "abs_url": "https://arxiv.org/abs/2510.08918v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.08918v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.08918v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:18:40Z",
+  "is_verified": "not_verified_yet"
+}

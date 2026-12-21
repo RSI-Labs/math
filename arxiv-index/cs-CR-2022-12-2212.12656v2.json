@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2212.12656v2",
+  "arxiv_id_base": "2212.12656",
+  "version": 2,
+  "title": "Efficiently Hardening SGX Enclaves against Memory Access Pattern Attacks via Dynamic Program Partitioning",
+  "authors": [
+    "Yuzhe Tang",
+    "Kai Li",
+    "Yibo Wang",
+    "Jiaqi Chen",
+    "Cheng Xu"
+  ],
+  "abstract": "Intel SGX is known to be vulnerable to a class of practical attacks exploiting memory access pattern side-channels, notably page-fault attacks and cache timing attacks. A promising hardening scheme is to wrap applications in hardware transactions, enabled by Intel TSX, that return control to the software upon unexpected cache misses and interruptions so that the existing side-channel attacks exploiting these micro-architectural events can be detected and mitigated. However, existing hardening schemes scale only to small-data computation, with a typical working set smaller than one or few times (e.g., $8$ times) of a CPU data cache. This work tackles the data scalability and performance efficiency of security hardening schemes of Intel SGX enclaves against memory-access pattern side channels. The key insight is that the size of TSX transactions in the target computation is critical, both performance- and security-wise. Unlike the existing designs, this work dynamically partitions target computations to enlarge transactions while avoiding aborts, leading to lower performance overhead and improved side-channel security. We materialize the dynamic partitioning scheme and build a C++ library to monitor and model cache utilization at runtime. We further build a data analytical system using the library and implement various external oblivious algorithms. Performance evaluation shows that our work can effectively increase transaction size and reduce the execution time by up to two orders of magnitude compared with the state-of-the-art solutions.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2022-12-24T05:12:56Z",
+  "updated": "2022-12-27T20:27:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2212.12656v2",
+  "pdf_url": "https://arxiv.org/pdf/2212.12656v2.pdf",
+  "html_url": "https://arxiv.org/abs/2212.12656v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T08:59:50Z",
+  "is_verified": "not_verified_yet"
+}

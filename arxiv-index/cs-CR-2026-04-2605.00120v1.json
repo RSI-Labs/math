@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.00120v1",
+  "arxiv_id_base": "2605.00120",
+  "version": 1,
+  "title": "GAFSV-Net: A Vision Framework for Online Signature Verification",
+  "authors": [
+    "Himanshu Singhal",
+    "Suresh Sundaram"
+  ],
+  "abstract": "Online signature verification (OSV) requires distinguishing skilled forgeries from genuine samples under high intra-class variability and with very few enrollment samples. Existing deep learning methods operate directly on raw temporal sequences, restricting them to 1D architectures and preventing the use of pretrained 2D vision backbones. We bridge this gap with GAFSV-Net, which represents each signature as a six-channel asymmetric Gramian Angular Field image: three kinematic channels (pen speed, pressure derivative, direction angle) are each encoded into complementary GASF and GADF matrices that capture pairwise temporal co-occurrence and directional transition structure respectively. A dual-branch ConvNeXt-Tiny encoder processes GASF and GADF independently, with bidirectional cross-attention enabling each branch to query discriminative patterns from the other before metric-space projection. Training uses semi-hard triplet loss with skilled-forgery hard-negative injection; verification is performed via cosine similarity against a small enrollment prototype. We evaluate on DeepSignDB and BiosecurID, outperforming all sequence-based baselines trained under identical objectives, demonstrating that the representational gain of 2D temporal encoding is consistent and independent of training procedure, with ablations characterising each design choice's contribution.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-04-30T18:21:07Z",
+  "updated": "2026-04-30T18:21:07Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.00120v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.00120v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.00120v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:49Z",
+  "is_verified": "not_verified_yet"
+}

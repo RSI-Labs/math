@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.23519v2",
+  "arxiv_id_base": "2509.23519",
+  "version": 2,
+  "title": "ReliabilityRAG: Effective and Provably Robust Defense for RAG-based Web-Search",
+  "authors": [
+    "Zeyu Shen",
+    "Basileal Imana",
+    "Tong Wu",
+    "Chong Xiang",
+    "Prateek Mittal",
+    "Aleksandra Korolova"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) enhances Large Language Models by grounding their outputs in external documents. These systems, however, remain vulnerable to attacks on the retrieval corpus, such as prompt injection. RAG-based search systems (e.g., Google's Search AI Overview) present an interesting setting for studying and protecting against such threats, as defense algorithms can benefit from built-in reliability signals -- like document ranking -- and represent a non-LLM challenge for the adversary due to decades of work to thwart SEO. Motivated by, but not limited to, this scenario, this work introduces ReliabilityRAG, a framework for adversarial robustness that explicitly leverages reliability information of retrieved documents. Our first contribution adopts a graph-theoretic perspective to identify a \"consistent majority\" among retrieved documents to filter out malicious ones. We introduce a novel algorithm based on finding a Maximum Independent Set (MIS) on a document graph where edges encode contradiction. Our MIS variant explicitly prioritizes higher-reliability documents and provides provable robustness guarantees against bounded adversarial corruption under natural assumptions. Recognizing the computational cost of exact MIS for large retrieval sets, our second contribution is a scalable weighted sample and aggregate framework. It explicitly utilizes reliability information, preserving some robustness guarantees while efficiently handling many documents. We present empirical results showing ReliabilityRAG provides superior robustness against adversarial attacks compared to prior methods, maintains high benign accuracy, and excels in long-form generation tasks where prior robustness-focused methods struggled. Our work is a significant step towards more effective, provably robust defenses against retrieved corpus corruption in RAG.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-27T22:36:42Z",
+  "updated": "2026-02-15T21:02:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to NeurIPS 2025",
+  "abs_url": "https://arxiv.org/abs/2509.23519v2",
+  "pdf_url": "https://arxiv.org/pdf/2509.23519v2.pdf",
+  "html_url": "https://arxiv.org/abs/2509.23519v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:17:07Z",
+  "is_verified": "not_verified_yet"
+}

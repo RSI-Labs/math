@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.03967v1",
+  "arxiv_id_base": "2508.03967",
+  "version": 1,
+  "title": "RAVID: Retrieval-Augmented Visual Detection: A Knowledge-Driven Approach for AI-Generated Image Identification",
+  "authors": [
+    "Mamadou Keita",
+    "Wassim Hamidouche",
+    "Hessen Bougueffa Eutamene",
+    "Abdelmalik Taleb-Ahmed",
+    "Abdenour Hadid"
+  ],
+  "abstract": "In this paper, we introduce RAVID, the first framework for AI-generated image detection that leverages visual retrieval-augmented generation (RAG). While RAG methods have shown promise in mitigating factual inaccuracies in foundation models, they have primarily focused on text, leaving visual knowledge underexplored. Meanwhile, existing detection methods, which struggle with generalization and robustness, often rely on low-level artifacts and model-specific features, limiting their adaptability. To address this, RAVID dynamically retrieves relevant images to enhance detection. Our approach utilizes a fine-tuned CLIP image encoder, RAVID CLIP, enhanced with category-related prompts to improve representation learning. We further integrate a vision-language model (VLM) to fuse retrieved images with the query, enriching the input and improving accuracy. Given a query image, RAVID generates an embedding using RAVID CLIP, retrieves the most relevant images from a database, and combines these with the query image to form an enriched input for a VLM (e.g., Qwen-VL or Openflamingo). Experiments on the UniversalFakeDetect benchmark, which covers 19 generative models, show that RAVID achieves state-of-the-art performance with an average accuracy of 93.85%. RAVID also outperforms traditional methods in terms of robustness, maintaining high accuracy even under image degradations such as Gaussian blur and JPEG compression. Specifically, RAVID achieves an average accuracy of 80.27% under degradation conditions, compared to 63.44% for the state-of-the-art model C2P-CLIP, demonstrating consistent improvements in both Gaussian blur and JPEG compression scenarios. The code will be publicly available upon acceptance.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2025-08-05T23:10:56Z",
+  "updated": "2025-08-05T23:10:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.03967v1",
+  "pdf_url": "https://arxiv.org/pdf/2508.03967v1.pdf",
+  "html_url": "https://arxiv.org/abs/2508.03967v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:08Z",
+  "is_verified": "not_verified_yet"
+}

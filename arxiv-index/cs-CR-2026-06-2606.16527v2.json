@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.16527v2",
+  "arxiv_id_base": "2606.16527",
+  "version": 2,
+  "title": "DoubtProbe: Black-Box Jailbreak Defense via Structural Verification and Semantic Auditing",
+  "authors": [
+    "Xuanyu Yin",
+    "Yilin Jiang",
+    "Qi Hu",
+    "Jun Zhou",
+    "Xiaolei Dong",
+    "Zhenfu Cao"
+  ],
+  "abstract": "As large language models (LLMs) are increasingly deployed in user-facing systems, black-box jailbreak defense has become an important practical problem. Existing defenses often rely on guard models trained on known attacks, semantic assessment of the input prompt, or intervention during generation, but their performance can degrade when attackers alter wording, encoding, or structure. We observe that many such attacks preserve the harmful goal while reorganizing the information needed to express it, so that the harmful task stays recoverable during generation even as its surface form changes. Motivated by this observation, we propose DoubtProbe, a dual-branch inference-time defense that formulates black-box jailbreak defense as consistency checking under controlled transformation and reconstruction of the request. The structural branch extracts a structured representation from the request, reconstructs the prompt under representation constraints, and detects information loss between the original and reconstructed requests; the parallel semantic branch audits the original prompt directly. The former targets attacks that transform the representation of harmful requests, while the latter targets harmful requests presented directly or wrapped in instructions designed to override refusal. On Qwen2.5-72B, DoubtProbe reduces the mean attack success rate from 0.381 to 0.000 for the former group and from 0.145 to 0.012 for the latter at a benign macro false positive rate of 0.019. These gains persist across a full Llama-3.1-70B configuration and compact defense backbones such as Qwen3.8-27B, establishing structural verification as a model-agnostic basis for black-box safety.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-15T10:30:29Z",
+  "updated": "2026-12-13T13:27:55Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at AAAI-27 (Main Technical Track). Extended version with full technical appendices (23 pages, 2 figures)",
+  "abs_url": "https://arxiv.org/abs/2606.16527v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.16527v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.16527v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:23Z",
+  "is_verified": "not_verified_yet"
+}

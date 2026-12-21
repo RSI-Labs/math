@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2501.06807v2",
+  "arxiv_id_base": "2501.06807",
+  "version": 2,
+  "title": "MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference",
+  "authors": [
+    "Wenxuan Zeng",
+    "Ye Dong",
+    "Jinjin Zhou",
+    "Jin Tan",
+    "Lei Wang",
+    "Tao Wei",
+    "Runsheng Wang",
+    "Meng Li"
+  ],
+  "abstract": "Private large language model (LLM) inference based on secure multi-party computation (MPC) achieves formal data privacy protection but suffers from significant latency overhead, especially for long input sequences. While key-value (KV) cache eviction and sparse attention algorithms have been proposed for efficient LLM inference in plaintext, they are not designed for MPC and cannot benefit private LLM inference directly. In this paper, we propose an accurate and MPC-friendly KV cache eviction framework, dubbed MPCache, building on the observation that historical tokens in a long sequence may have different effects on the downstream decoding. Hence, MPCache combines a look-once static eviction algorithm to discard unimportant KV cache and a query-aware dynamic selection algorithm to activate only a small subset of KV cache for attention computation. MPCache further incorporates a series of optimizations for efficient dynamic KV cache selection, including MPC-friendly similarity approximation, hierarchical KV cache clustering, and cross-layer index-sharing strategy. Extensive experiments demonstrate that MPCache consistently outperforms prior-art KV cache eviction baselines across different generation tasks and achieves 1.8 ~ 2.01x and 3.39 ~ 8.37x decoding latency and communication reduction on different sequence lengths, respectively.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-12T13:18:04Z",
+  "updated": "2025-10-18T06:04:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by NeurIPS 2025",
+  "abs_url": "https://arxiv.org/abs/2501.06807v2",
+  "pdf_url": "https://arxiv.org/pdf/2501.06807v2.pdf",
+  "html_url": "https://arxiv.org/abs/2501.06807v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:53:29Z",
+  "is_verified": "not_verified_yet"
+}

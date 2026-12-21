@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.11451v1",
+  "arxiv_id_base": "2509.11451",
+  "version": 1,
+  "title": "MAUI: Reconstructing Private Client Data in Federated Transfer Learning",
+  "authors": [
+    "Ahaan Dabholkar",
+    "Atul Sharma",
+    "Z. Berkay Celik",
+    "Saurabh Bagchi"
+  ],
+  "abstract": "Recent works in federated learning (FL) have shown the utility of leveraging transfer learning for balancing the benefits of FL and centralized learning. In this setting, federated training happens after a stable point has been reached through conventional training. Global model weights are first centrally pretrained by the server on a public dataset following which only the last few linear layers (the classification head) of the model are finetuned across clients. In this scenario, existing data reconstruction attacks (DRAs) in FL show two key weaknesses. First, strongly input-correlated gradient information from the initial model layers is never shared, significantly degrading reconstruction accuracy. Second, DRAs in which the server makes highly specific, handcrafted manipulations to the model structure or parameters (for e.g., layers with all zero weights, identity mappings and rows with identical weight patterns) are easily detectable by an active client. Improving on these, we propose MAUI, a stealthy DRA that does not require any overt manipulations to the model architecture or weights, and relies solely on the gradients of the classification head. MAUI first extracts \"robust\" feature representations of the input batch from the gradients of the classification head and subsequently inverts these representations to the original inputs. We report highly accurate reconstructions on the CIFAR10 and ImageNet datasets on a variety of model architectures including convolution networks (CNN, VGG11), ResNets (18, 50), ShuffleNet-V2 and Vision Transformer (ViT B-32), regardless of the batch size. MAUI significantly outperforms prior DRAs in reconstruction quality, achieving 40-120% higher PSNR scores.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-14T21:52:47Z",
+  "updated": "2025-09-14T21:52:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.11451v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.11451v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.11451v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:15:51Z",
+  "is_verified": "not_verified_yet"
+}

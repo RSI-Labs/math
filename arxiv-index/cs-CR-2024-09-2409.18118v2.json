@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.18118v2",
+  "arxiv_id_base": "2409.18118",
+  "version": 2,
+  "title": "Slowly Scaling Per-Record Differential Privacy",
+  "authors": [
+    "Brian Finley",
+    "Anthony M Caruso",
+    "Justin C Doty",
+    "Ashwin Machanavajjhala",
+    "Mikaela R Meyer",
+    "David Pujol",
+    "William Sexton",
+    "Zachary Terner"
+  ],
+  "abstract": "We develop formal privacy mechanisms for releasing statistics from data with many outlying values, such as income data. These mechanisms ensure that a per-record differential privacy guarantee degrades slowly in the protected records' influence on the statistics being released. Formal privacy mechanisms generally add randomness, or \"noise,\" to published statistics. If a noisy statistic's distribution changes little with the addition or deletion of a single record in the underlying dataset, an attacker looking at this statistic will find it plausible that any particular record was present or absent, preserving the records' privacy. More influential records -- those whose addition or deletion would change the statistics' distribution more -- typically suffer greater privacy loss. The per-record differential privacy framework quantifies these record-specific privacy guarantees, but existing mechanisms let these guarantees degrade rapidly (linearly or quadratically) with influence. While this may be acceptable in cases with some moderately influential records, it results in unacceptably high privacy losses when records' influence varies widely, as is common in economic data. We develop mechanisms with privacy guarantees that instead degrade as slowly as logarithmically with influence. These mechanisms allow for the accurate, unbiased release of statistics, while providing meaningful protection for highly influential records. As an example, we consider the private release of sums of unbounded establishment data such as payroll, where our mechanisms extend meaningful privacy protection even to very large establishments. We evaluate these mechanisms empirically and demonstrate their utility.",
+  "categories": [
+    "cs.CR",
+    "stat.ME"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-26T17:56:11Z",
+  "updated": "2025-05-02T16:46:28Z",
+  "doi": "10.29012/jpc.992",
+  "journal_ref": null,
+  "comments": "This version fixes a mistaken variance formula in the first column of Table 3 and updates Figure 1 to use this variance formula",
+  "abs_url": "https://arxiv.org/abs/2409.18118v2",
+  "pdf_url": "https://arxiv.org/pdf/2409.18118v2.pdf",
+  "html_url": "https://arxiv.org/abs/2409.18118v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:45:19Z",
+  "is_verified": "not_verified_yet"
+}

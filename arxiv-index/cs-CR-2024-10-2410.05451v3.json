@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.05451v3",
+  "arxiv_id_base": "2410.05451",
+  "version": 3,
+  "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+  "authors": [
+    "Sizhe Chen",
+    "Arman Zharmagambetov",
+    "Saeed Mahloujifar",
+    "Kamalika Chaudhuri",
+    "David Wagner",
+    "Chuan Guo"
+  ],
+  "abstract": "Large language models (LLMs) are becoming increasingly prevalent in modern software systems, interfacing between the user and the Internet to assist with tasks that require advanced language understanding. To accomplish these tasks, the LLM often uses external data sources such as user documents, web retrieval, results from API calls, etc. This opens up new avenues for attackers to manipulate the LLM via prompt injection. Adversarial prompts can be injected into external data sources to override the system's intended instruction and instead execute a malicious instruction. To mitigate this vulnerability, we propose a new defense called SecAlign based on the technique of preference optimization. Our defense first constructs a preference dataset with prompt-injected inputs, secure outputs (ones that respond to the legitimate instruction), and insecure outputs (ones that respond to the injection). We then perform preference optimization on this dataset to teach the LLM to prefer the secure output over the insecure one. This provides the first known method that reduces the success rates of various prompt injections to <10%, even against attacks much more sophisticated than ones seen during training. This indicates our defense generalizes well against unknown and yet-to-come attacks. Also, SecAlign models are still practical with similar utility to the one before defensive training in our evaluations. Our code is at https://github.com/facebookresearch/SecAlign",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-07T19:34:35Z",
+  "updated": "2025-07-03T05:45:41Z",
+  "doi": "10.1145/3719027.3744836",
+  "journal_ref": null,
+  "comments": "ACM CCS 2025. Key words: prompt injection defense, LLM security, LLM-integrated applications",
+  "abs_url": "https://arxiv.org/abs/2410.05451v3",
+  "pdf_url": "https://arxiv.org/pdf/2410.05451v3.pdf",
+  "html_url": "https://arxiv.org/abs/2410.05451v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:46:09Z",
+  "is_verified": "not_verified_yet"
+}

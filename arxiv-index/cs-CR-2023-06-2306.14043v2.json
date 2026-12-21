@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.14043v2",
+  "arxiv_id_base": "2306.14043",
+  "version": 2,
+  "title": "Machine Learning needs Better Randomness Standards: Randomised Smoothing and PRNG-based attacks",
+  "authors": [
+    "Pranav Dahiya",
+    "Ilia Shumailov",
+    "Ross Anderson"
+  ],
+  "abstract": "Randomness supports many critical functions in the field of machine learning (ML) including optimisation, data selection, privacy, and security. ML systems outsource the task of generating or harvesting randomness to the compiler, the cloud service provider or elsewhere in the toolchain. Yet there is a long history of attackers exploiting poor randomness, or even creating it -- as when the NSA put backdoors in random number generators to break cryptography. In this paper we consider whether attackers can compromise an ML system using only the randomness on which they commonly rely. We focus our effort on Randomised Smoothing, a popular approach to train certifiably robust models, and to certify specific input datapoints of an arbitrary model. We choose Randomised Smoothing since it is used for both security and safety -- to counteract adversarial examples and quantify uncertainty respectively. Under the hood, it relies on sampling Gaussian noise to explore the volume around a data point to certify that a model is not vulnerable to adversarial examples. We demonstrate an entirely novel attack, where an attacker backdoors the supplied randomness to falsely certify either an overestimate or an underestimate of robustness for up to 81 times. We demonstrate that such attacks are possible, that they require very small changes to randomness to succeed, and that they are hard to detect. As an example, we hide an attack in the random number generator and show that the randomness tests suggested by NIST fail to detect it. We advocate updating the NIST guidelines on random number testing to make them more appropriate for safety-critical and security-critical machine-learning applications.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-06-24T19:50:08Z",
+  "updated": "2024-02-10T14:22:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "USENIX Security 2024 (https://www.usenix.org/conference/usenixsecurity24/presentation/dahiya)",
+  "abs_url": "https://arxiv.org/abs/2306.14043v2",
+  "pdf_url": "https://arxiv.org/pdf/2306.14043v2.pdf",
+  "html_url": "https://arxiv.org/abs/2306.14043v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:11:00Z",
+  "is_verified": "not_verified_yet"
+}

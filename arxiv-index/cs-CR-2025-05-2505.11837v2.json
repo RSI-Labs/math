@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.11837v2",
+  "arxiv_id_base": "2505.11837",
+  "version": 2,
+  "title": "On Membership Inference Attacks in Knowledge Distillation",
+  "authors": [
+    "Ziyao Cui",
+    "Minxing Zhang",
+    "Jian Pei"
+  ],
+  "abstract": "Large language models (LLMs) are trained on massive corpora that may contain sensitive information, creating privacy risks under membership inference attacks (MIAs). Knowledge distillation is widely used to compress LLMs into smaller student models, but its privacy implications are poorly understood. We systematically evaluate how distillation affects MIA vulnerability across six teacher-student model pairs and six attack methods. We find that distilled student models do not consistently exhibit lower MIA success than their teacher models, and in some cases demonstrate substantially higher member-specific attack success, challenging the assumption that knowledge distillation inherently improves privacy. We attribute this to mixed supervision in distillation: for vulnerable training data points, teacher predictions often align with ground-truth labels, causing student models to learn overly confident predictions that amplify the separability between members and non-members; conversely, for non-vulnerable points, teacher predictions and ground truth frequently diverge, providing inconsistent learning signals. To mitigate this, we propose three practical interventions -- restricting distillation to non-vulnerable points, adding a low-dimensional Bottleneck Projection, and a normalization variant (NoNorm). Experiments show these methods reduce both aggregate and member-specific MIA success while preserving model utility, improving privacy-utility trade-offs for distilled LLMs.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-05-17T04:54:26Z",
+  "updated": "2026-01-10T20:34:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2505.11837v2",
+  "pdf_url": "https://arxiv.org/pdf/2505.11837v2.pdf",
+  "html_url": "https://arxiv.org/abs/2505.11837v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:04:22Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2407.16038v1",
+  "arxiv_id_base": "2407.16038",
+  "version": 1,
+  "title": "MINT: Securely Mitigating Rowhammer with a Minimalist In-DRAM Tracker",
+  "authors": [
+    "Moinuddin Qureshi",
+    "Salman Qazi",
+    "Aamer Jaleel"
+  ],
+  "abstract": "This paper investigates secure low-cost in-DRAM trackers for mitigating Rowhammer (RH). In-DRAM solutions have the advantage that they can solve the RH problem within the DRAM chip, without relying on other parts of the system. However, in-DRAM mitigation suffers from two key challenges: First, the mitigations are synchronized with refresh, which means we cannot mitigate at arbitrary times. Second, the SRAM area available for aggressor tracking is severely limited, to only a few bytes. Existing low-cost in-DRAM trackers (such as TRR) have been broken by well-crafted access patterns, whereas prior counter-based schemes require impractical overheads of hundreds or thousands of entries per bank. The goal of our paper is to develop an ultra low-cost secure in-DRAM tracker. Our solution is based on a simple observation: if only one row can be mitigated at refresh, then we should ideally need to track only one row. We propose a Minimalist In-DRAM Tracker (MINT), which provides secure mitigation with just a single entry. At each refresh, MINT probabilistically decides which activation in the upcoming interval will be selected for mitigation at the next refresh. MINT provides guaranteed protection against classic single and double-sided attacks. We also derive the minimum RH threshold (MinTRH) tolerated by MINT across all patterns. MINT has a MinTRH of 1482 which can be lowered to 356 with RFM. The MinTRH of MINT is lower than a prior counter-based design with 677 entries per bank, and is within 2x of the MinTRH of an idealized design that stores one-counter-per-row. We also analyze the impact of refresh postponement on the MinTRH of low-cost in-DRAM trackers, and propose an efficient solution to make such trackers compatible with refresh postponement.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-22T20:29:56Z",
+  "updated": "2024-07-22T20:29:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages including appendix",
+  "abs_url": "https://arxiv.org/abs/2407.16038v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.16038v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.16038v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:40:35Z",
+  "is_verified": "not_verified_yet"
+}

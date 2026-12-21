@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.23516v3",
+  "arxiv_id_base": "2602.23516",
+  "version": 3,
+  "title": "Lap2: Revisiting Laplace DP-SGD for High Dimensions via Majorization Theory",
+  "authors": [
+    "Meisam Mohammady",
+    "Qin Yang",
+    "Nicholas Stout",
+    "Ayesha Samreen",
+    "Han Wang",
+    "Christopher J Quinn",
+    "Yuan Hong"
+  ],
+  "abstract": "Differentially Private Stochastic Gradient Descent (DP-SGD) is a cornerstone technique for ensuring privacy in deep learning, widely used in both training from scratch and fine-tuning large-scale language models. While DP-SGD predominantly relies on the Gaussian mechanism, the Laplace mechanism remains underutilized due to its reliance on L1 norm clipping. This constraint severely limits its practicality in high-dimensional models because the L1 norm of an n-dimensional gradient can be up to sqrt(n) times larger than its L2 norm. As a result, the required noise scale grows significantly with model size, leading to poor utility or untrainable models. In this work, we introduce Lap2, a new solution that enables L2 clipping for Laplace DP-SGD while preserving strong privacy guarantees. We overcome the dimensionality-driven clipping barrier by computing coordinate-wise moment bounds and applying majorization theory to construct a tight, data-independent upper bound over the full model. By exploiting the Schur-convexity of the moment accountant function, we aggregate these bounds using a carefully designed majorization set that respects the L2 clipping constraint. This yields a multivariate privacy accountant that scales gracefully with model dimension and enables the use of thousands of moments. Empirical evaluations demonstrate that our approach significantly improves the performance of Laplace DP-SGD, achieving results comparable to or better than Gaussian DP-SGD under strong privacy constraints. For instance, fine-tuning RoBERTa-base (125M parameters) on SST-2 achieves 87.88% accuracy at epsilon=0.54, outperforming Gaussian (87.16%) and standard Laplace (48.97%) under the same budget.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-26T21:40:36Z",
+  "updated": "2026-03-07T19:24:30Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at IEEE CSF 2026; Corrected version; 16 pages including appendix",
+  "abs_url": "https://arxiv.org/abs/2602.23516v3",
+  "pdf_url": "https://arxiv.org/pdf/2602.23516v3.pdf",
+  "html_url": "https://arxiv.org/abs/2602.23516v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:20Z",
+  "is_verified": "not_verified_yet"
+}

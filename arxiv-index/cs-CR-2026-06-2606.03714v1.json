@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.03714v1",
+  "arxiv_id_base": "2606.03714",
+  "version": 1,
+  "title": "Don't Trust Us: A privacy-by-design android malware detection pipeline",
+  "authors": [
+    "Emmanuele Massidda",
+    "Diego Soi",
+    "Giorgio Giacinto"
+  ],
+  "abstract": "Android malware detection increasingly relies on collecting and processing sensitive user data, including device identifiers, network artifacts, and runtime traces, while privacy is too often treated as a secondary concern. Existing privacy-aware approaches typically enforce privacy after data collection, for example, through anonymization, encryption, or federated learning, yet still require access to user information and therefore demand a high level of user trust in systems that already operate with privileged access to device activity. We argue that this requirement should be removed rather than managed. Android malware detection should be privacy-aware by design, so that effective analysis does not depend on sensitive data being accessed in the first place. To this end, we first formalize a set of design requirements for privacy-by-design detection and then implement each requirement in a comprehensive pipeline. First, static analysis is performed to extract relevant data from each APK, following the Drebin representation, which is then submitted to an SVM after vectorization. The model is equipped with a dual-reject threshold rule that either commits to a confident decision or defers uncertain samples to a dynamic analysis stage within a sandboxed environment, so that genuine user information never enters the analysis loop. Results confirm that, on a temporally split dataset spanning from 2024 to 2025, the pipeline achieves an F1 score of 0.87 with the first static analysis stage, deferring only 6.7% of test samples to secondary dynamic analysis. Additionally, dynamic sandboxing helps recognize applications' maliciousness with high confidence without extracting any sensitive data. These results demonstrate that strong detection performance is achievable without sacrificing user privacy.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-02T14:36:31Z",
+  "updated": "2026-06-02T14:36:31Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 3 figures. Submitted to International Journal of Information Security - Springer Nature",
+  "abs_url": "https://arxiv.org/abs/2606.03714v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.03714v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.03714v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

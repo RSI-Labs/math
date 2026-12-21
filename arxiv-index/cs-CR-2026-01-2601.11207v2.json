@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2601.11207v2",
+  "arxiv_id_base": "2601.11207",
+  "version": 2,
+  "title": "LoRA as Oracle",
+  "authors": [
+    "Marco Arazzi",
+    "Antonino Nocera"
+  ],
+  "abstract": "Practitioners increasingly deploy neural networks they did not train, and must audit them after the fact for hidden backdoors, without the training pipeline, the poisoned data, or knowledge of any trigger. We introduce a low-rank auditing lens built on a single observation: what a model has internalized and how it behaves are distinct axes that can diverge. Fitting a small low-rank adapter toward a hypothesis and reading the geometry of the resulting update, its energy relative to, and its alignment with, the frozen weights, measures internalization directly, independently of the model's output behavior. The lens earns its value where the two axes diverge: a backdoor is malicious internalization, a learned trigger-to-target shortcut, that behavioral auditing can miss. Reading it, we identify the backdoor's target class label-free and without any triggered data when the backdoor leaves a legible internalization signature, then erase the identified shortcut within the same low-rank subspace, uniquely coupling detection confidence to the size of the repair. Across four datasets and four architectures, our lens is the most consistent target identifier among defenses in its threat model; its rank-r repair removes backdoors while preserving clean accuracy where full-model baselines collapse it, at orders-of-magnitude lower parameter and memory cost; and it is the only method that both erases the backdoor and leaves a benign model intact, because it can decline to act when uncertain.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-16T11:32:32Z",
+  "updated": "2026-08-27T12:33:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.11207v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.11207v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.11207v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:19Z",
+  "is_verified": "not_verified_yet"
+}

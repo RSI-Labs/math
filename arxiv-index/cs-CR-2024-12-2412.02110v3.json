@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.02110v3",
+  "arxiv_id_base": "2412.02110",
+  "version": 3,
+  "title": "Retrofitting XoM for Stripped Binaries without Embedded Data Relocation",
+  "authors": [
+    "Chenke Luo",
+    "Jiang Ming",
+    "Mengfei Xie",
+    "Guojun Peng",
+    "Jianming Fu"
+  ],
+  "abstract": "In this paper, we present PXoM, a practical technique to seamlessly retrofit XoM into stripped binaries on the x86-64 platform. As handling the mixture of code and data is a well-known challenge for XoM, most existing methods require the strict separation of code and data areas via either compile-time transformation or binary patching, so that the unreadable permission can be safely enforced at the granularity of memory pages. In contrast to previous approaches, we provide a fine-grained memory permission control mechanism to restrict the read permission of code while allowing legitimate data reads within code pages. This novelty enables PXoM to harden stripped binaries but without resorting to error-prone embedded data relocation. We leverage Intel's hardware feature, Memory Protection Keys, to offer an efficient fine-grained permission control. We measure PXoM's performance with both micro- and macro-benchmarks, and it only introduces negligible runtime overhead. Our security evaluation shows that PXoM leaves adversaries with little wiggle room to harvest all of the required gadgets, suggesting PXoM is practical for real-world deployment.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-12-03T03:08:27Z",
+  "updated": "2025-10-06T03:22:44Z",
+  "doi": "10.14722/ndss.2025.240825",
+  "journal_ref": null,
+  "comments": "Accepted by NDSS 2025",
+  "abs_url": "https://arxiv.org/abs/2412.02110v3",
+  "pdf_url": "https://arxiv.org/pdf/2412.02110v3.pdf",
+  "html_url": "https://arxiv.org/abs/2412.02110v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:50:47Z",
+  "is_verified": "not_verified_yet"
+}

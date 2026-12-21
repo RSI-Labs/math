@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.03711v1",
+  "arxiv_id_base": "2509.03711",
+  "version": 1,
+  "title": "Reactive Bottom-Up Testing",
+  "authors": [
+    "Siddharth Muralee",
+    "Sourag Cherupattamoolayil",
+    "James C. Davis",
+    "Antonio Bianchi",
+    "Aravind Machiry"
+  ],
+  "abstract": "Modern computing systems remain rife with software vulnerabilities. Engineers apply many means to detect them, of which dynamic testing is one of the most common and effective. However, most dynamic testing techniques follow a top-down paradigm, and struggle to reach and exercise functions deep within the call graph. While recent works have proposed Bottom-Up approaches to address these limitations, they face challenges with false positives and generating valid inputs that adhere to the context of the entire program. In this work, we introduce a new paradigm that we call Reactive Bottom-Up Testing. Our insight is that function-level testing is necessary but not sufficient for the validation of vulnerabilities in functions. What we need is a systematic approach that not only tests functions in isolation but also validates their behavior within the broader program context, ensuring that detected vulnerabilities are both reachable and triggerable. We develop a three-stage bottom-up testing scheme: (1) identify likely-vulnerable functions and generate type- and context-aware harnesses; (2) fuzz to find crashes and extract input constraints via symbolic execution; (3) verify crashes by combining constraints to remove false positives. We implemented an automated prototype, which we call Griller. We evaluated Griller in a controlled setting using a benchmark of 48 known vulnerabilities across 5 open-source projects, where we successfully detected 28 known vulnerabilities. Additionally, we evaluated Griller on several real-world applications such as Pacman, and it discovered 6 previously unknown vulnerabilities. Our findings suggest that Reactive Bottom-Up Testing can significantly enhance the detection of vulnerabilities in complex systems, paving the way for more robust security practices.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-03T20:54:43Z",
+  "updated": "2025-09-03T20:54:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.03711v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.03711v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.03711v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:14:38Z",
+  "is_verified": "not_verified_yet"
+}

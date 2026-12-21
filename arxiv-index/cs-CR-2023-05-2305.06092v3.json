@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.06092v3",
+  "arxiv_id_base": "2305.06092",
+  "version": 3,
+  "title": "SafeLLVM: LLVM Without The ROP Gadgets!",
+  "authors": [
+    "Federico Cassano",
+    "Charles Bershatsky",
+    "Jacob Ginesin",
+    "Sasha Bashenko"
+  ],
+  "abstract": "Memory safety is a cornerstone of secure and robust software systems, as it prevents a wide range of vulnerabilities and exploitation techniques. Among these, we focus on Return-Oriented Programming (ROP). ROP works as such: the attacker takes control of the program's execution flow via a memory corruption attack, then takes advantages of code snippets already in the program's memory, dubbed \"gadgets,\" to achieve the attacker's desired effect. In this paper, we introduce SafeLLVM, an approach to minimize the number of gadgets in x86-64 binaries compiled with the LLVM infrastructure. Building upon the techniques outlined in previous works, we implement a series of passes within the LLVM compiler's backend to minimize the number of gadgets present and thus prevent ROP attacks. We evaluated our approach by compiling a number of real-world applications, including cJSON, zlib, curl, and mimalloc. The results show our solution is able to prevent any form of ROP on the binaries compiled with SafeLLVM while maintaining the same functionality as the original binaries.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-05-10T12:18:47Z",
+  "updated": "2023-11-02T03:57:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2305.06092v3",
+  "pdf_url": "https://arxiv.org/pdf/2305.06092v3.pdf",
+  "html_url": "https://arxiv.org/abs/2305.06092v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:07:40Z",
+  "is_verified": "not_verified_yet"
+}

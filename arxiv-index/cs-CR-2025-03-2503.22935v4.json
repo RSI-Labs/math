@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.22935v4",
+  "arxiv_id_base": "2503.22935",
+  "version": 4,
+  "title": "SPFinder: Improving the Context Length and Scalability for Tracing Known Vulnerability Patches",
+  "authors": [
+    "Jiangrui Zheng",
+    "Xueqing Liu",
+    "Guanqun Yang",
+    "Siyan Wen",
+    "Qiushi Liu",
+    "Xiaoyin Wang"
+  ],
+  "abstract": "An upstream task for vulnerability management is the accurate localization of the patch that fixes a vulnerability. Existing works have proposed several approaches to trace or retrieve the patching commit for fixing a CVE. However, they suffer from two major challenges: (1) they cannot effectively handle the long diff code in patch commits, which is common when commit messages are non-informative; and (2) they do not scale to the full repository with satisfactory accuracy in realistic settings. We propose SPFinder, a scalable and effective retrieval framework for tracing known vulnerability patches. To address the long-context challenge, SPFinder introduces a hierarchical embedding technique that efficiently extends context coverage while mitigating long-context degradation, enabling effective modeling of all files in the commit. To address the scalability challenge, SPFinder adopts a three-phase retrieval framework that balances effectiveness and efficiency, achieving high recall at the full-repository level. Our evaluation on two datasets shows that SPFinder outperforms state-of-the-art patch tracing methods, including PatchFinder, PatchScout, and VFCFinder, by a large margin, and surpasses VoyageAI, a leading commercial code embedding model, on MRR and Recall@10 by 18% and 28%, respectively. Using SPFinder, we successfully traced and merged patch links for 35 CVEs in the GitHub Advisory Database, demonstrating its practical applicability. An ablation study further confirms that hierarchical embedding is a practically effective solution for handling long context in patch retrieval. Our artifacts and online demo are publicly available at https://github.com/AnonySE26/SPFinder and http://spfinder.org/.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-03-29T01:53:07Z",
+  "updated": "2026-08-01T22:15:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2503.22935v4",
+  "pdf_url": "https://arxiv.org/pdf/2503.22935v4.pdf",
+  "html_url": "https://arxiv.org/abs/2503.22935v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:00:10Z",
+  "is_verified": "not_verified_yet"
+}

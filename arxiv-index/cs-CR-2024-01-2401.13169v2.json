@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2401.13169v2",
+  "arxiv_id_base": "2401.13169",
+  "version": 2,
+  "title": "ReposVul: A Repository-Level High-Quality Vulnerability Dataset",
+  "authors": [
+    "Xinchen Wang",
+    "Ruida Hu",
+    "Cuiyun Gao",
+    "Xin-Cheng Wen",
+    "Yujia Chen",
+    "Qing Liao"
+  ],
+  "abstract": "Open-Source Software (OSS) vulnerabilities bring great challenges to the software security and pose potential risks to our society. Enormous efforts have been devoted into automated vulnerability detection, among which deep learning (DL)-based approaches have proven to be the most effective. However, the current labeled data present the following limitations: (1) Tangled Patches: Developers may submit code changes unrelated to vulnerability fixes within patches, leading to tangled patches. (2) Lacking Inter-procedural Vulnerabilities: The existing vulnerability datasets typically contain function-level and file-level vulnerabilities, ignoring the relations between functions, thus rendering the approaches unable to detect the inter-procedural vulnerabilities. (3) Outdated Patches: The existing datasets usually contain outdated patches, which may bias the model during training. To address the above limitations, in this paper, we propose an automated data collection framework and construct the first repository-level high-quality vulnerability dataset named ReposVul. The proposed framework mainly contains three modules: (1) A vulnerability untangling module, aiming at distinguishing vulnerability-fixing related code changes from tangled patches, in which the Large Language Models (LLMs) and static analysis tools are jointly employed. (2) A multi-granularity dependency extraction module, aiming at capturing the inter-procedural call relationships of vulnerabilities, in which we construct multiple-granularity information for each vulnerability patch, including repository-level, file-level, function-level, and line-level. (3) A trace-based filtering module, aiming at filtering the outdated patches, which leverages the file path trace-based filter and commit time trace-based filter to construct an up-to-date dataset.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-01-24T01:27:48Z",
+  "updated": "2024-02-08T05:06:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by ICSE 2024 Industry Challenge Track",
+  "abs_url": "https://arxiv.org/abs/2401.13169v2",
+  "pdf_url": "https://arxiv.org/pdf/2401.13169v2.pdf",
+  "html_url": "https://arxiv.org/abs/2401.13169v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:26:27Z",
+  "is_verified": "not_verified_yet"
+}

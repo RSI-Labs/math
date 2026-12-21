@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2504.07578v1",
+  "arxiv_id_base": "2504.07578",
+  "version": 1,
+  "title": "Privacy-Preserving Vertical K-Means Clustering",
+  "authors": [
+    "Federico Mazzone",
+    "Trevor Brown",
+    "Florian Kerschbaum",
+    "Kevin H. Wilson",
+    "Maarten Everts",
+    "Florian Hahn",
+    "Andreas Peter"
+  ],
+  "abstract": "Clustering is a fundamental data processing task used for grouping records based on one or more features. In the vertically partitioned setting, data is distributed among entities, with each holding only a subset of those features. A key challenge in this scenario is that computing distances between records requires access to all distributed features, which may be privacy-sensitive and cannot be directly shared with other parties. The goal is to compute the joint clusters while preserving the privacy of each entity's dataset. Existing solutions using secret sharing or garbled circuits implement privacy-preserving variants of Lloyd's algorithm but incur high communication costs, scaling as O(nkt), where n is the number of data points, k the number of clusters, and t the number of rounds. These methods become impractical for large datasets or several parties, limiting their use to LAN settings only. On the other hand, a different line of solutions rely on differential privacy (DP) to outsource the local features of the parties to a central server. However, they often significantly degrade the utility of the clustering outcome due to excessive noise. In this work, we propose a novel solution based on homomorphic encryption and DP, reducing communication complexity to O(n+kt). In our method, parties securely outsource their features once, allowing a computing party to perform clustering operations under encryption. DP is applied only to the clusters' centroids, ensuring privacy with minimal impact on utility. Our solution clusters 100,000 two-dimensional points into five clusters using only 73MB of communication, compared to 101GB for existing works, and completes in just under 3 minutes on a 100Mbps network, whereas existing works take over 1 day. This makes our solution practical even for WAN deployments, all while maintaining accuracy comparable to plaintext k-means algorithms.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-10T09:20:56Z",
+  "updated": "2025-04-10T09:20:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2504.07578v1",
+  "pdf_url": "https://arxiv.org/pdf/2504.07578v1.pdf",
+  "html_url": "https://arxiv.org/abs/2504.07578v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:01:01Z",
+  "is_verified": "not_verified_yet"
+}

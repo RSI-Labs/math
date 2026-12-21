@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.04285v2",
+  "arxiv_id_base": "2508.04285",
+  "version": 2,
+  "title": "Per-element Secure Aggregation against Data Reconstruction Attacks in Federated Learning",
+  "authors": [
+    "Takumi Suimon",
+    "Yuki Koizumi",
+    "Junji Takemasa",
+    "Toru Hasegawa"
+  ],
+  "abstract": "Federated learning (FL) enables collaborative model training without sharing raw data, but individual model updates may still leak sensitive information. Secure aggregation (SecAgg) mitigates this risk by allowing the server to access only the sum of client updates, thereby concealing individual contributions. However, a significant vulnerability has recently attracted increasing attention: when model updates are sparse vectors, a non-zero value contributed by a single client at a given index can be directly revealed in the aggregate, enabling precise data reconstruction attacks. In this paper, we propose a novel enhancement to SecAgg that reveals aggregated values only at indices with at least $t$ non-zero contributions. Our mechanism introduces a per-element masking strategy to prevent the exposure of under-contributed elements, while maintaining modularity and compatibility with many existing SecAgg implementations by relying solely on cryptographic primitives already employed in a typical setup. We integrate this mechanism into Flamingo, a low-round SecAgg protocol, to provide a robust defense against such attacks. Our analysis and experimental results indicate that the additional computational and communication overhead introduced by our mechanism remains within an acceptable range, supporting the practicality of our approach.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-06T10:16:40Z",
+  "updated": "2025-08-18T07:59:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 5 figures",
+  "abs_url": "https://arxiv.org/abs/2508.04285v2",
+  "pdf_url": "https://arxiv.org/pdf/2508.04285v2.pdf",
+  "html_url": "https://arxiv.org/abs/2508.04285v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:12:33Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.25411v2",
+  "arxiv_id_base": "2605.25411",
+  "version": 2,
+  "title": "Heimdall: Formally Verified Automated Migration of Legacy eBPF Programs to Rust",
+  "authors": [
+    "Vishnu Asutosh Dasu",
+    "Monika Santra",
+    "Md Rafi Ur Rashid",
+    "Ashish Kumar",
+    "Saeid Tizpaz-Niari",
+    "Gang Tan"
+  ],
+  "abstract": "Extended Berkeley Packet Filter (eBPF) programs are kernel extensions used for networking, observability, and security enforcement in the Linux kernel. The in-kernel eBPF verifier checks low-level memory safety and termination on eBPF programs, but it does not enforce many higher-level source-level properties, such as initialization discipline, schema consistency, or error handling. We document nine classes of source-level bugs that compile, pass the kernel verifier, and can silently corrupt data, leak kernel memory to userspace, or yield incorrect enforcement outcomes. To harden such verifier-accepted buggy programs and support safe migration, we present Heimdall, an automated pipeline that uses large language models to translate legacy libbpf C programs to Aya Rust. Heimdall iteratively repairs compilation and kernel-verifier failures, rejects unsafe escape hatches in Rust-Aya with a static analysis safety engine, and proves per-program equivalence to the original via symbolic execution and Z3-based equivalence checking. Across 115 eBPF programs, Heimdall generates 109 formally proven-equivalent translations (94.8%). In the process, Heimdall identifies nine bugs in real-world eBPF programs and fixes all of them, two of which leak randomized kernel addresses to userspace and break KASLR. Eight of the nine have also been acknowledged and fixed upstream by the developers. Heimdall is the first system to automate memory-safe-language migration of production eBPF programs with per-program formal guarantees that the migration preserves observable behavior.",
+  "categories": [
+    "cs.CR",
+    "cs.SC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-25T04:23:29Z",
+  "updated": "2026-08-26T16:46:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.25411v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.25411v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.25411v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:42Z",
+  "is_verified": "not_verified_yet"
+}

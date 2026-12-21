@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2604.11430v2",
+  "arxiv_id_base": "2604.11430",
+  "version": 2,
+  "title": "Hardening x402: PII-Safe Agentic Payments via Pre-Execution Metadata Filtering",
+  "authors": [
+    "Vladimir Stantchev"
+  ],
+  "abstract": "AI agents that pay for resources via the x402 protocol embed payment metadata - resource URLs, descriptions, and reason strings - in every HTTP payment request. This metadata is transmitted to the payment server and to the centralised facilitator API before any on-chain settlement occurs; neither party is typically bound by a data processing agreement. We present presidio-hardened-x402, the first open-source middleware that intercepts x402 payment requests before transmission to detect and redact personally identifiable information (PII), enforce declarative spending policies, and block duplicate replay attempts. To evaluate the PII filter, we construct a labeled synthetic corpus of 2,000 x402 metadata triples spanning seven use-case categories, and run a 42-configuration precision/recall sweep across two detection modes (regex, NLP) and five confidence thresholds. The recommended configuration (mode=nlp, min_score=0.4, all entity types) achieves micro-F1 = 0.894 with precision 0.972, at a p99 latency of 5.73ms - well within the 50ms overhead budget. The middleware, corpus, and all experiment code are publicly available at https://github.com/presidio-v/presidio-hardened-x402.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-13T13:17:12Z",
+  "updated": "2026-06-30T22:03:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "2: corrected NLP-mode precision/recall after a recogniser fix that lifts the US_SSN and PHONE detection v1 understated, and revised the recommended threshold to min_score=0.5 (the curve is flat, not peaked). Section 5 tables, the threshold analysis, and Figures 1-2 are updated; headline micro-F1 = 0.898",
+  "abs_url": "https://arxiv.org/abs/2604.11430v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.11430v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.11430v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:16Z",
+  "is_verified": "not_verified_yet"
+}

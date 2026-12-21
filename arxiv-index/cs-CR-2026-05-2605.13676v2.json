@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.13676v2",
+  "arxiv_id_base": "2605.13676",
+  "version": 2,
+  "title": "EBCC: Enclave-Backed Confidential Containers via OCI-Compatible Runtime Integration",
+  "authors": [
+    "Di Lu",
+    "Qingwen Zhang",
+    "Yujia Liu",
+    "Xuewen Dong",
+    "Yulong Shen",
+    "Zhiquan Liu",
+    "Jianfeng Ma"
+  ],
+  "abstract": "Container runtimes provide a stable operational interface for deploying, monitoring, and controlling modern workloads, while trusted execution environments (TEEs) provide hardware-enforced isolation for sensitive computation. Existing confidential-container systems often rely on VM-backed deployment stacks or TEE-specific execution substrates, which can separate confidential execution from the conventional OCI runtime lifecycle. This paper presents EBCC (Enclave-Backed Confidential Containers), an OCI-compatible runtime architecture for managing composite confidential-computing workloads. EBCC treats the REE-side anchor and TEE-side confidential stages as a single containerized confidential-computing composite, preserves standard OCI lifecycle operations, and keeps TEE-specific execution behind a backend adapter. It also maintains persistent per-instance state and per-stage artifacts for request handling, response generation, logging, and evidence binding. We implement EBCC on a Keystone backend and evaluate its correctness, performance, footprint, and concurrent execution behavior. The results show that EBCC introduces additional latency over native Keystone execution, mainly due to lifecycle mediation, request validation, EID allocation, backend dispatch, and artifact persistence, while keeping the added footprint concentrated on host-side management state. Cross-TEE case studies on SGX, TDX, and OP-TEE show that the same lifecycle and stage abstraction can be mapped to enclave-style, VM-style, and embedded-style TEEs. These results indicate that EBCC can make TEE-backed execution manageable through an OCI-style lifecycle without materially enlarging the protected-side TCB.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-13T15:35:12Z",
+  "updated": "2026-07-28T02:20:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.13676v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.13676v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.13676v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

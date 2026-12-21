@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2409.06446v1",
+  "arxiv_id_base": "2409.06446",
+  "version": 1,
+  "title": "HexaCoder: Secure Code Generation via Oracle-Guided Synthetic Training Data",
+  "authors": [
+    "Hossein Hajipour",
+    "Lea Schönherr",
+    "Thorsten Holz",
+    "Mario Fritz"
+  ],
+  "abstract": "Large language models (LLMs) have shown great potential for automatic code generation and form the basis for various tools such as GitHub Copilot. However, recent studies highlight that many LLM-generated code contains serious security vulnerabilities. While previous work tries to address this by training models that generate secure code, these attempts remain constrained by limited access to training data and labor-intensive data preparation. In this paper, we introduce HexaCoder, a novel approach to enhance the ability of LLMs to generate secure codes by automatically synthesizing secure codes, which reduces the effort of finding suitable training data. HexaCoder comprises two key components: an oracle-guided data synthesis pipeline and a two-step process for secure code generation. The data synthesis pipeline generates pairs of vulnerable and fixed codes for specific Common Weakness Enumeration (CWE) types by utilizing a state-of-the-art LLM for repairing vulnerable code. A security oracle identifies vulnerabilities, and a state-of-the-art LLM repairs them by extending and/or editing the codes, creating data pairs for fine-tuning using the Low-Rank Adaptation (LoRA) method. Each example of our fine-tuning dataset includes the necessary security-related libraries and code that form the basis of our novel two-step generation approach. This allows the model to integrate security-relevant libraries before generating the main code, significantly reducing the number of generated vulnerable codes by up to 85% compared to the baseline methods. We perform extensive evaluations on three different benchmarks for four LLMs, demonstrating that HexaCoder not only improves the security of the generated code but also maintains a high level of functional correctness.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-10T12:01:43Z",
+  "updated": "2024-09-10T12:01:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 16 tables, 8 figures",
+  "abs_url": "https://arxiv.org/abs/2409.06446v1",
+  "pdf_url": "https://arxiv.org/pdf/2409.06446v1.pdf",
+  "html_url": "https://arxiv.org/abs/2409.06446v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:44:01Z",
+  "is_verified": "not_verified_yet"
+}

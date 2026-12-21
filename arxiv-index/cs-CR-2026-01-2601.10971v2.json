@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2601.10971v2",
+  "arxiv_id_base": "2601.10971",
+  "version": 2,
+  "title": "AJAR: Adaptive Jailbreak Architecture for Red-teaming",
+  "authors": [
+    "Yipu Dou",
+    "Wang Yang"
+  ],
+  "abstract": "Large language model (LLM) safety evaluation is moving from content moderation to action security as modern systems gain persistent state, tool access, and autonomous control loops. Existing jailbreak frameworks still leave a gap between adaptive multi-turn attacks and agentic runtimes: attack algorithms are usually packaged as monolithic scripts, while agent harnesses rarely expose explicit abstractions for rollback, tool simulation, or strategy switching. We present AJAR, a red-teaming framework that exposes multi-turn jailbreak algorithms as callable MCP services and lets an Auditor Agent orchestrate them inside a tool-aware runtime built on Petri. AJAR integrates three representative attacks, namely Crescendo, ActorAttack, and X-Teaming, under a shared service interface for planning, prompt generation, optimization, evaluation, and context control. On 200 HarmBench validation behaviors, AJAR improves X-Teaming from 65.0% to 76.0% attack success rate (ASR), reaches 80% cumulative success one turn earlier than the native implementation, and reproduces Crescendo more effectively than PyRIT (91.0% vs. 87.5% ASR). Behavior-level analysis shows that these gains are concentrated in hard categories and frequently depend on rollback-enabled transcript repair. We further show that tool access reshapes rather than uniformly enlarges the attack surface: ActorAttack rises from 51.0% to 56.0% ASR with tools, whereas Crescendo drops from 91.0% to 78.0% and X-Teaming from 76.0% to 55.5%, with the sharpest declines appearing in categories that rely on long semantic buildup. These results position AJAR as a practical foundation for evaluating multi-turn jailbreaks under realistic agent constraints. Code and data are available at https://github.com/douyipu/ajar.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-16T03:30:40Z",
+  "updated": "2026-03-19T05:58:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "7 pages, 3 figures. Code and data available at https://github.com/douyipu/ajar",
+  "abs_url": "https://arxiv.org/abs/2601.10971v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.10971v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.10971v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:19Z",
+  "is_verified": "not_verified_yet"
+}

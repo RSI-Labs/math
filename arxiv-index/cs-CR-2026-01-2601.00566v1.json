@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.00566v1",
+  "arxiv_id_base": "2601.00566",
+  "version": 1,
+  "title": "Low Rank Comes with Low Security: Gradient Assembly Poisoning Attacks against Distributed LoRA-based LLM Systems",
+  "authors": [
+    "Yueyan Dong",
+    "Minghui Xu",
+    "Qin Hu",
+    "Yinhao Xiao",
+    "Qi Luo",
+    "Yechao Zhang",
+    "Yue Zhang",
+    "Xiuzhen Cheng"
+  ],
+  "abstract": "Low-Rank Adaptation (LoRA) has become a popular solution for fine-tuning large language models (LLMs) in federated settings, dramatically reducing update costs by introducing trainable low-rank matrices. However, when integrated with frameworks like FedIT, LoRA introduces a critical vulnerability: clients submit $A$ and $B$ matrices separately, while only their product $AB$ determines the model update, yet this composite is never directly verified. We propose Gradient Assembly Poisoning (GAP), a novel attack that exploits this blind spot by crafting individually benign $A$ and $B$ matrices whose product yields malicious updates. GAP operates without access to training data or inter-client coordination and remains undetected by standard anomaly detectors. We identify four systemic vulnerabilities in LoRA-based federated systems and validate GAP across LLaMA, ChatGLM, and GPT-2. GAP consistently induces degraded or biased outputs while preserving surface fluency, reducing BLEU by up to 14.5\\%, increasing factual and grammatical errors by over 800\\%, and maintaining 92.6\\% long-form response length. These results reveal a new class of stealthy, persistent threats in distributed LoRA fine-tuning.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-02T04:42:56Z",
+  "updated": "2026-01-02T04:42:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "8 figures, 8 tables",
+  "abs_url": "https://arxiv.org/abs/2601.00566v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.00566v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.00566v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:05Z",
+  "is_verified": "not_verified_yet"
+}

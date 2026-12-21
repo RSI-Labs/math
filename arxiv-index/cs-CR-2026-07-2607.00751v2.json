@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2607.00751v2",
+  "arxiv_id_base": "2607.00751",
+  "version": 2,
+  "title": "FactGate: A Task-Scoped Data Gateway for AI Agents with Cumulative Exposure Accounting",
+  "authors": [
+    "Minmin Wu"
+  ],
+  "abstract": "Per-query authorization does not compose across an adaptive agent's pages, retries, rewrites, and delegated subtasks, and row or query counters are order-dependent. FactGate is a release layer for immutable reporting publications that turns one approved task into a cumulative contract: three set-valued budgets over declared identities (result, positive-output dependency, and outcome facts) shared by the root task and descendants. Exact set novelty against the root-family ledger is settled atomically on one PostgreSQL snapshot before any result becomes retrievable. The guarantee is bounded release: within one root family and publication epoch, at most the approved number of distinct declared facts of each kind becomes available, whatever the admitted sequence; inference from answered or refused predicates is not bounded. Accounting is exact under declared rules over a closed fragment (connected equijoins, grouping, bounded unions, nested Views, derived-cell arithmetic) that admits 55% of 40 held-out LLM-written statements (70% of a development set adapted during construction). Ordinals, bitmaps, and a Merkle-radix set keep novelty exact at 10^7 facts. A single-host campaign (9,393 samples) charges every scripted decomposition once, keeps an adaptive trace within its budgets, and costs 21.8-144.0x a direct query; settlement takes a median 163 ms against a million-fact history at zero overlap.",
+  "categories": [
+    "cs.DB",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DB",
+  "published": "2026-07-01T10:36:34Z",
+  "updated": "2026-10-11T05:17:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages plus a 37-page supplement. This version supersedes the earlier draft titled \"SessionBound\" (v1) with a new title, system and evaluation. Code: https://github.com/minmin-lab/factgate . Raw evaluation evidence: https://doi.org/10.5281/zenodo.23149437",
+  "abs_url": "https://arxiv.org/abs/2607.00751v2",
+  "pdf_url": "https://arxiv.org/pdf/2607.00751v2.pdf",
+  "html_url": "https://arxiv.org/abs/2607.00751v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:38Z",
+  "is_verified": "not_verified_yet"
+}

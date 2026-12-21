@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.22700v1",
+  "arxiv_id_base": "2606.22700",
+  "version": 1,
+  "title": "SCRUB-FL: Sanitizing and Cleansing Representations via Unlearning of Backdoors",
+  "authors": [
+    "Osama Wehbi",
+    "Sarhad Arisdakessian",
+    "Omar Abdel Wahab",
+    "Azzam Mourad",
+    "Hadi Otrok"
+  ],
+  "abstract": "Federated Learning (FL) enables collaborative model training without sharing raw data, making it a promising paradigm for privacy-sensitive applications. However, its decentralized nature makes it inherently vulnerable to backdoor attacks, where malicious clients embed hidden triggers into local training data to manipulate model predictions. Existing defenses mainly operate during before and during aggregation cannot fully eliminate backdoor behaviors that persist in the converged global model. Moreover, the effectiveness of post-training sanitization is often limited by the server's lack of knowledge of trigger patterns or poisoned clients after convergence, resulting in residual backdoor behaviors or accuracy degradation due to neuron entanglement. To address this limitation, we propose SCRUB-FL (Sanitizing and Cleansing Representations via Unlearning of Backdoors), a two-phase solution for post-training backdoor removal in FL. During training, clients identify suspicious samples using spectral analysis and activation clustering, then train lightweight Wasserstein Generative Adversarial Network with Gradient Penalty (WGAN-GP) models to capture trigger-related distributions. The generator parameters are aggregated server-side to construct a global representation of suspicious patterns without exposing raw data. After convergence, the server synthesizes trigger-approximating samples and applies machine unlearning to erase the trigger-target association by redistributing predictions toward a uniform distribution. Experimental evaluations on CIFAR-10 and GTSRB across three attack types and up to 40% malicious participation demonstrate that SCRUB-FL reduces the backdoor attack success rate to as low as 3.88% while maintaining over 91% normal task accuracy, outperforming state-of-the-art defenses without requiring prior trigger knowledge or a large clean proxy dataset at the server.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "cs.CV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-21T22:34:34Z",
+  "updated": "2026-06-21T22:34:34Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 3 tables, 1 algorithm, 4 figures",
+  "abs_url": "https://arxiv.org/abs/2606.22700v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.22700v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.22700v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:30Z",
+  "is_verified": "not_verified_yet"
+}

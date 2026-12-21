@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2602.09707v2",
+  "arxiv_id_base": "2602.09707",
+  "version": 2,
+  "title": "upTPM: Unbounded Preprocessing for Schnorr Multi-Signatures on TPM",
+  "authors": [
+    "Yunusa Simpa Abdulsalam",
+    "Mustapha Hedabou"
+  ],
+  "abstract": "Schnorr-based multi-signature schemes support offline preprocessing of nonce commitments to reduce online signing to a single round. However, preprocessing is inherently bounded: each preprocessed nonce pair consumes signer-side storage, and once exhausted, an interactive commitment round is required to refill. This limitation is particularly severe for TPM~2.0 devices, where usable NVRAM is typically 6--16\\,KB and connectivity is intermittent. This paper presents upTPM, a framework that achieves unbounded preprocessing with constant signer storage. Each TPM stores a single 32-byte secret seed from which an unlimited sequence of nonce commitments is deterministically derived. Commitments are published to an untrusted coordinator before use; nonce scalars never leave the TPM. We formalize three properties not provided by existing schemes: (1)~unbounded deterministic preprocessing with constant storage; (2)~asynchronous commitment refill, allowing any signer to unilaterally extend its commitment pool; and (3)~TPM-attested commitments, a hardware-backed authenticity and state-binding mechanism that strengthens resistance to host-software compromise. We prove EU-CMA security in the random oracle model under the discrete logarithm assumption and Pseudo Random Function (PRF) security, with a one-time-use invariant enforced by TPM hardware state. We extend the construction to $(t,n)$-threshold signatures and provide a detailed analysis of coordinator trust, crash recovery, and performance evaluations.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-10T12:09:05Z",
+  "updated": "2026-04-27T14:04:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This version substantially revises the earlier PiTPM design. The protocol and security model were redesigned to remove the earlier dependences and security flaws",
+  "abs_url": "https://arxiv.org/abs/2602.09707v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.09707v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.09707v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:57Z",
+  "is_verified": "not_verified_yet"
+}

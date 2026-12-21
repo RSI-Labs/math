@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.11173v3",
+  "arxiv_id_base": "2509.11173",
+  "version": 3,
+  "title": "Your Compiler is Backdooring Your Model: Understanding and Exploiting Compilation Inconsistency Vulnerabilities in Deep Learning Compilers",
+  "authors": [
+    "Simin Chen",
+    "Jinjun Peng",
+    "Yixin He",
+    "Junfeng Yang",
+    "Baishakhi Ray"
+  ],
+  "abstract": "Deep learning (DL) compilers are core infrastructure in modern DL systems, offering flexibility and scalability beyond vendor-specific libraries. This work uncovers a fundamental vulnerability in their design: can an official, unmodified compiler alter a model's semantics during compilation and introduce hidden backdoors? We study both adversarial and natural settings. In the adversarial case, we craft benign models where triggers have no effect pre-compilation but become effective backdoors after compilation. Tested on six models, three commercial compilers, and two hardware platforms, our attack yields 100% success on triggered inputs while preserving normal accuracy and remaining undetected by state-of-the-art detectors. The attack generalizes across compilers, hardware, and floating-point settings. In the natural setting, we analyze the top 100 HuggingFace models (including one with 220M+ downloads) and find natural triggers in 31 models. This shows that compilers can introduce risks even without adversarial manipulation. Our results reveal an overlooked threat: unmodified DL compilers can silently alter model semantics. To our knowledge, this is the first work to expose inherent security risks in DL compiler design, opening a new direction for secure and trustworthy ML.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-14T09:11:49Z",
+  "updated": "2025-10-27T03:04:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper is accepted to IEEE S&P 2026, the code is available at https://github.com/SeekingDream/DLCompilerAttack",
+  "abs_url": "https://arxiv.org/abs/2509.11173v3",
+  "pdf_url": "https://arxiv.org/pdf/2509.11173v3.pdf",
+  "html_url": "https://arxiv.org/abs/2509.11173v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:15:27Z",
+  "is_verified": "not_verified_yet"
+}

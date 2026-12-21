@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.27934v1",
+  "arxiv_id_base": "2606.27934",
+  "version": 1,
+  "title": "Self-Verifying Measurement Records: Hash-Linked Evidence Graphs for Hardware Benchmarking",
+  "authors": [
+    "Faruk Alpay",
+    "Baris Basaran"
+  ],
+  "abstract": "Performance numbers reported for hardware are accepted on trust: the reader cannot recompute them, the apparatus is gone, and the silicon itself can be silently wrong, with fleet studies reporting on the order of one core in a thousand returning incorrect arithmetic with no error raised. We make a reported hardware measurement a tamper-evident, independently checkable record. Every quantity in the text, a table, or a figure is bound, by its content hash, to the observation and the verification behind it; the whole is a hash-linked, append-only structure (a transparency log for measurement) that a verifier audits offline without trusting its producer. Matrix products are verified by a probabilistic identity (Freivalds) at O(k n^2) cost under a tolerance we derive from floating-point error analysis and calibrate to the device's own measured residual floor, so a wrong product is rejected with probability 1 - 2^(-k); quantities with no such identity carry an algebraic checksum and a measured reproducibility class. We then treat the check itself as a security object: a probe seed committed for offline reproducibility is an attack surface, and a probe-aware adversary can hide a corruption in the probe's null space, fooling even a quorum of bit-identical witnesses, while a Fiat-Shamir challenge derived from the claimed output closes this. Driving the device from an unprivileged tenant's reach, with a di/dt power virus and a thermal soak, neither moves the calibrated tolerance nor produces a silent error, placing the physical-fault threat at the rare defective part or the privileged attacker and marking the boundary at which the record must compose with a hardware root of trust. We demonstrate the construction across Blackwell and Hopper GPUs and report a residual-floor and reproducibility map by precision, size, and device.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-26T10:26:50Z",
+  "updated": "2026-06-26T10:26:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 3 figures, 7 tables. Ancillary files (anc/) contain the full source code, the raw observations, the hash-linked evidence graph, and a SHA-256 manifest; the record audits offline with a standard-library script",
+  "abs_url": "https://arxiv.org/abs/2606.27934v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.27934v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.27934v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

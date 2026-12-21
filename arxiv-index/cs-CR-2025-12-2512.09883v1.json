@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2512.09883v1",
+  "arxiv_id_base": "2512.09883",
+  "version": 1,
+  "title": "ByteShield: Adversarially Robust End-to-End Malware Detection through Byte Masking",
+  "authors": [
+    "Daniel Gibert",
+    "Felip Manyà"
+  ],
+  "abstract": "Research has proven that end-to-end malware detectors are vulnerable to adversarial attacks. In response, the research community has proposed defenses based on randomized and (de)randomized smoothing. However, these techniques remain susceptible to attacks that insert large adversarial payloads. To address these limitations, we propose a novel defense mechanism designed to harden end-to-end malware detectors by leveraging masking at the byte level. This mechanism operates by generating multiple masked versions of the input file, independently classifying each version, and then applying a threshold-based voting mechanism to produce the final classification. Key to this defense is a deterministic masking strategy that systematically strides a mask across the entire input file. Unlike randomized smoothing defenses, which randomly mask or delete bytes, this structured approach ensures coverage of the file over successive versions. In the best-case scenario, this strategy fully occludes the adversarial payload, effectively neutralizing its influence on the model's decision. In the worst-case scenario, it partially occludes the adversarial payload, reducing its impact on the model's predictions. By occluding the adversarial payload in one or more masked versions, this defense ensures that some input versions remain representative of the file's original intent, allowing the voting mechanism to suppress the influence of the adversarial payload. Results achieved on the EMBER and BODMAS datasets demonstrate the suitability of our defense, outperforming randomized and (de)randomized smoothing defenses against adversarial examples generated with a wide range of functionality-preserving manipulations while maintaining high accuracy on clean examples.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-10T18:13:28Z",
+  "updated": "2025-12-10T18:13:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.09883v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.09883v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.09883v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:57Z",
+  "is_verified": "not_verified_yet"
+}

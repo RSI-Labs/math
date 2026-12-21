@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2504.20376v3",
+  "arxiv_id_base": "2504.20376",
+  "version": 3,
+  "title": "When Memory Becomes a Vulnerability: Towards Multi-turn Jailbreak Attacks against Text-to-Image Generation Systems",
+  "authors": [
+    "Shiqian Zhao",
+    "Jiayang Liu",
+    "Yiming Li",
+    "Runyi Hu",
+    "Xiaojun Jia",
+    "Wenshu Fan",
+    "Xiao Bao",
+    "Xinfeng Li",
+    "Jie Zhang",
+    "Wei Dong",
+    "Tianwei Zhang",
+    "Luu Anh Tuan"
+  ],
+  "abstract": "Modern text-to-image (T2I) generation systems (e.g., DALL$\\cdot$E 3) exploit the memory mechanism, which captures key information in multi-turn interactions for faithful generation. Despite its practicality, the security analyses of this mechanism have fallen far behind. In this paper, we reveal that it can exacerbate the risk of jailbreak attacks. Previous attacks fuse the unsafe target prompt into one ultimate adversarial prompt, which can be easily detected or lead to the generation of non-unsafe images due to under- or over-detoxification. In contrast, we propose embedding the malice at the inception of the chat session in memory, addressing the above limitations. Specifically, we propose Inception, the first multi-turn jailbreak attack against real-world text-to-image generation systems that explicitly exploits their memory mechanisms. Inception is composed of two key modules: segmentation and recursion. We introduce Segmentation, a semantic-preserving method that generates multi-round prompts. By leveraging NLP analysis techniques, we design policies to decompose a prompt, together with its malicious intent, according to sentence structure, thereby evading safety filters. Recursion further addresses the challenge posed by unsafe sub-prompts that cannot be separated through simple segmentation. It firstly expands the sub-prompt, then invokes segmentation recursively. To facilitate multi-turn adversarial prompts crafting, we build VisionFlow, an emulation T2I system that integrates two-stage safety filters and industrial-grade memory mechanisms. The experiment results show that Inception successfully allures unsafe image generation, surpassing the SOTA by a 20.0\\% margin in attack success rate. We also conduct experiments on the real-world commercial T2I generation platforms, further validating the threats of Inception in practice.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2025-04-29T02:40:36Z",
+  "updated": "2026-03-04T06:57:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This work proposes a multi-turn jailbreak attack against real-world chat-based T2I generation systems that intergrate memory mechanism. It also constructed a simulation system, with considering three industrial-grade memory mechanisms, 7 kinds of safety filters (both input and output); It is going to appear on USENIX 2026",
+  "abs_url": "https://arxiv.org/abs/2504.20376v3",
+  "pdf_url": "https://arxiv.org/pdf/2504.20376v3.pdf",
+  "html_url": "https://arxiv.org/abs/2504.20376v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:02:41Z",
+  "is_verified": "not_verified_yet"
+}

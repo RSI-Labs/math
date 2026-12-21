@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2408.13277v3",
+  "arxiv_id_base": "2408.13277",
+  "version": 3,
+  "title": "An Improved Phase Coding Audio Steganography Algorithm",
+  "authors": [
+    "Guang Yang"
+  ],
+  "abstract": "Advances in speech synthesis have made voice cloning inexpensive and convincing, and fraud built on synthetic audio is now a practical concern. Embedding verifiable information directly in an audio signal is one response to this problem. This paper revisits phase coding, a classical audio steganography method that modifies the phase spectrum of a carrier. Traditional phase coding places the entire payload in the first segment of the signal and propagates the resulting phase difference through the remaining segments, which limits capacity and degrades audio quality. We describe a segment-distributed variant that spreads the payload across every segment and updates each segment independently, and we pair it with a framing layer that adds a synchronization word, a length field, a CRC-16 checksum, and Hamming(7,4) error correction. We identify and correct a quantization defect that causes the method to fail on speech, where a magnitude floor referenced to the whole signal is required for the embedded phase to survive conversion to 16-bit samples. Measured over four carriers, including real speech, the method recovers every message on a clean channel while the classical baseline recovers none of the speech messages, and it improves the stego signal-to-noise ratio by approximately 24 dB. Usable capacity rises from 1023 bits to 32768 bits on a five second carrier at equivalent embedding time. Under amplitude scaling and moderate requantization the framing layer raises message recovery from 75% to 100%. We also report the limits of the method. Because the payload occupies a narrow band below the Nyquist frequency, it does not survive lossy compression, resampling, or broadband additive noise, and the fixed bin placement offers no resistance to a blind detector. We state these boundaries explicitly and outline keyed bin selection as the path to addressing them.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-08-21T19:25:31Z",
+  "updated": "2026-08-09T21:27:15Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 6 figures. Substantially revised: adds a measured evaluation over four carriers including real speech, a framing layer with CRC-16 and Hamming(7,4), and a limitations section. Corrects a quantization defect that caused failure on speech. Bibliography expanded from 6 to 23 verified references",
+  "abs_url": "https://arxiv.org/abs/2408.13277v3",
+  "pdf_url": "https://arxiv.org/pdf/2408.13277v3.pdf",
+  "html_url": "https://arxiv.org/abs/2408.13277v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:42:44Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.19550v1",
+  "arxiv_id_base": "2602.19550",
+  "version": 1,
+  "title": "Hardware-Friendly Randomization: Enabling Random-Access and Minimal Wiring in FHE Accelerators with Low Total Cost",
+  "authors": [
+    "Ilan Rosenfeld",
+    "Noam Kleinburd",
+    "Hillel Chapman",
+    "Dror Reuven"
+  ],
+  "abstract": "The Ring-Learning With Errors (RLWE) problem forms the backbone of highly efficient Fully Homomorphic Encryption (FHE) schemes. A significant component of the RLWE public key and ciphertext of the form $(b,a)$ is the uniformly random polynomial $a \\in R_q$ . While essential for security, the communication overhead of transmitting $a$ from client to server, and inputting it into a hardware accelerator, can be substantial, especially for FHE accelerators aiming at high acceleration factors. A known technique in reducing this overhead generates $a$ from a small seed on the client side via a deterministic process, transmits only the seed, and generates $a$ on-the-fly within the accelerator. Challenges in the hardware implementation of an accelerator include wiring (density and power), compute area, compute power as well as flexibility in scheduling of on-the-fly generation instructions. This extended abstract proposes a concrete scheme and parameters wherein these practical challenges are addressed. We detail the benefits of our approach, which maintains the reduction in communication latency and memory footprint, while allowing parallel generation of uniformly distributed samples, relaxed wiring requirements, unrestricted randomaccess to RNS limbs, and results in an extremely low overhead on the client side (i.e. less than 3%) during the key generation process. The proposed scheme eliminates the need for thick metal layers for randomness distribution and prevents the power consumption of the PRNG subsystem from scaling prohibitively with the acceleration factor, potentially saving tens of Watts per accelerator chip in high-throughput configurations.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-23T06:49:32Z",
+  "updated": "2026-02-23T06:49:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.19550v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.19550v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.19550v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:20Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2504.17121v2",
+  "arxiv_id_base": "2504.17121",
+  "version": 2,
+  "title": "Evaluating Argon2 Adoption and Effectiveness in Real-World Software",
+  "authors": [
+    "Pascal Tippe",
+    "Michael P. Berner"
+  ],
+  "abstract": "Modern password hashing remains a critical defense against credential cracking, yet the transition from theoretically secure algorithms to robust real-world implementations remains fraught with challenges. This paper presents a dual analysis of Argon2, the Password Hashing Competition winner, combining attack simulations quantifying how parameter configurations impact guessing costs under realistic budgets, with the first large-scale empirical study of Argon2 adoption across public GitHub software repositories. Our economic model, validated against cryptocurrency mining benchmarks, demonstrates that OWASP's recommended 46 MiB configuration reduces compromise rates by 42.5% compared to SHA-256 at \\$1/account attack budgets for strong user passwords. However, memory-hardness exhibits diminishing returns as increasing allocations to RFC 9106's 2048 MiB provides just 23.3% (\\$1) and 17.7% (\\$20) additional protection despite 44.5 times greater memory demands. Crucially, both configurations fail to mitigate risks from weak passwords, with 96.9-99.8% compromise rates for RockYou-like credentials regardless of algorithm choice. Our repository analysis shows accelerating Argon2 adoption, yet weak configuration practices: 46.6% of deployments use weaker-than-OWASP parameters. Surprisingly, sensitive applications (password managers, encryption tools) show no stronger configurations than general software. Our findings highlight that a secure algorithm alone cannot ensure security, effective parameter guidance and developer education remain essential for realizing Argon2's theoretical advantages.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-23T22:10:57Z",
+  "updated": "2025-10-30T03:38:34Z",
+  "doi": "10.1007/978-3-032-00627-1_2",
+  "journal_ref": null,
+  "comments": "This preprint has not undergone peer review or any post-submission improvements or corrections. The Version of Record of this contribution is published in Volume 15993 of the Lecture Notes in Computer Science series, and is available online at https://doi.org/10.1007/978-3-032-00627-1_2",
+  "abs_url": "https://arxiv.org/abs/2504.17121v2",
+  "pdf_url": "https://arxiv.org/pdf/2504.17121v2.pdf",
+  "html_url": "https://arxiv.org/abs/2504.17121v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:01:51Z",
+  "is_verified": "not_verified_yet"
+}

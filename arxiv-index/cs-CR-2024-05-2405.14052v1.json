@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2405.14052v1",
+  "arxiv_id_base": "2405.14052",
+  "version": 1,
+  "title": "Reverse Engineering Structure and Semantics of Input of a Binary Executable",
+  "authors": [
+    "Seshagiri Prabhu Narasimha",
+    "Arun Lakhotia"
+  ],
+  "abstract": "Knowledge of the input format of binary executables is important for finding bugs and vulnerabilities, such as generating data for fuzzing or manual reverse engineering. This paper presents an algorithm to recover the structure and semantic relations between fields of the input of binary executables using dynamic taint analysis. The algorithm improves upon prior work by not just partitioning the input into consecutive bytes representing values but also identifying syntactic components of structures, such as atomic fields of fixed and variable lengths, and different types of arrays, such as arrays of atomic fields, arrays of records, and arrays with variant records. It also infers the semantic relations between fields of a structure, such as count fields that specify the count of an array of records or offset fields that specify the start location of a variable-length field within the input data. The algorithm constructs a C/C++-like structure to represent the syntactic components and semantic relations. The algorithm was implemented in a prototype system named ByteRI 2.0. The system was evaluated using a controlled experiment with synthetic subject programs and real-world programs. The subject programs were created to accept a variety of input formats that mimic syntactic components and selected semantic relations found in conventional data formats, such as PE, PNG, ZIP, and CSV. The results show that ByteRI 2.0 correctly identifies the syntactic elements and their grammatical structure, as well as the semantic relations between the fields for both synthetic subject programs and real-world programs. The recovered structures, when used as a generator, produced valid data that was acceptable for all the synthetic subject programs and some of the real-world programs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-22T22:47:33Z",
+  "updated": "2024-05-22T22:47:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2405.14052v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.14052v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.14052v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:56Z",
+  "is_verified": "not_verified_yet"
+}

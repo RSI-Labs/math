@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.17309v1",
+  "arxiv_id_base": "2506.17309",
+  "version": 1,
+  "title": "Efficient Malware Detection with Optimized Learning on High-Dimensional Features",
+  "authors": [
+    "Aditya Choudhary",
+    "Sarthak Pawar",
+    "Yashodhara Haribhakta"
+  ],
+  "abstract": "Malware detection using machine learning requires feature extraction from binary files, as models cannot process raw binaries directly. A common approach involves using LIEF for raw feature extraction and the EMBER vectorizer to generate 2381-dimensional feature vectors. However, the high dimensionality of these features introduces significant computational challenges. This study addresses these challenges by applying two dimensionality reduction techniques: XGBoost-based feature selection and Principal Component Analysis (PCA). We evaluate three reduced feature dimensions (128, 256, and 384), which correspond to approximately 5.4%, 10.8%, and 16.1% of the original 2381 features, across four models-XGBoost, LightGBM, Extra Trees, and Random Forest-using a unified training, validation, and testing split formed from the EMBER-2018, ERMDS, and BODMAS datasets. This approach ensures generalization and avoids dataset bias. Experimental results show that LightGBM trained on the 384-dimensional feature set after XGBoost feature selection achieves the highest accuracy of 97.52% on the unified dataset, providing an optimal balance between computational efficiency and detection performance. The best model, trained in 61 minutes using 30 GB of RAM and 19.5 GB of disk space, generalizes effectively to completely unseen datasets, maintaining 95.31% accuracy on TRITIUM and 93.98% accuracy on INFERNO. These findings present a scalable, compute-efficient approach for malware detection without compromising accuracy.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-18T06:56:59Z",
+  "updated": "2025-06-18T06:56:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper has been accepted for presentation at the International Conference on Innovations in Intelligent Systems: Advancements in Computing, Communication, and Cybersecurity (ISAC3)",
+  "abs_url": "https://arxiv.org/abs/2506.17309v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.17309v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.17309v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:07:44Z",
+  "is_verified": "not_verified_yet"
+}

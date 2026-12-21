@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.26486v1",
+  "arxiv_id_base": "2606.26486",
+  "version": 1,
+  "title": "DKVE: Decentralized Key Validation for End-to-End Encrypted Messaging",
+  "authors": [
+    "Subin Song",
+    "Taekyoung Kwon"
+  ],
+  "abstract": "End-to-end encrypted messaging systems depend on authentic public key distribution to prevent man-in-the-middle (MitM) attacks. Current solutions present a stark trade-off: out-of-band (OOB) verification provides strong security but lacks scalability for large contact lists, while key transparency (KT) systems enable automated verification at high storage costs and operational complexity. We propose DKVE, a protocol that validates public keys through privacy-preserving cross-validation within users' social graphs. When obtaining a contact's public key from a key server, clients query mutual contacts to verify they hold the same key, combining Oblivious Pseudorandom Functions (OPRF) and Oblivious Key-Value Stores (OKVS) to preserve privacy of both queries and contact lists. DKVE employs a Sequential Probability Ratio Test (SPRT) to aggregate responses and detect server misbehavior with user-configurable error bounds. We evaluate DKVE through simulations on real social network datasets, demonstrating DKVE can detect MitM attacks with exceeding 97% for strong-to-moderate-tie networks. The remaining 3% of cases require validation through alternative methods such as KT and OOB verification. Our proof-of-concept implementation confirms feasibility for background operation on commodity hardware, in terms of the latency and bandwidth. As DKVE can reduce the frequency of KT queries by two orders of magnitude, it enables fundamental architectural shifts: KT directories can migrate from fast but space-inefficient Merkle trees to space-efficient data structures like RSA accumulators. While DKVE cannot replace existing methods entirely -- suffering from bootstrapping problems and degraded performance on weak-tie networks -- it provides a practical complementary key validation mechanism, making secure messaging more deployable for billion-user systems.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-25T00:43:59Z",
+  "updated": "2026-06-25T00:43:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, 4 figures, 5 tables",
+  "abs_url": "https://arxiv.org/abs/2606.26486v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.26486v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.26486v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:35Z",
+  "is_verified": "not_verified_yet"
+}

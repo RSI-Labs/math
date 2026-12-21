@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.30544v1",
+  "arxiv_id_base": "2605.30544",
+  "version": 1,
+  "title": "On-Device Generative AI for GDPR-Compliant Visual Monitoring: Natural Language Alerts from Local Object Detection",
+  "authors": [
+    "Gudrun Schappacher-Tilp",
+    "Nicoletta Kaehling",
+    "Jan Kornberger",
+    "Egon Teiniker"
+  ],
+  "abstract": "Visual monitoring systems that rely on cloud-based AI inference expose raw image data to external services, creating fundamental tensions with the data-minimisation principle of the General Data Protection Regulation (GDPR). This paper presents a proof-of-concept privacy-by-design pipeline that resolves this tension by confining all inference entirely to the edge device. A YOLOv5n-seg model compiled for a Hailo-8L AI accelerator delivers real-time object detection on a Raspberry Pi 5, from which raw pixel buffers are immediately discarded after inference. A stateful trigger engine forwards minimal JSON event payloads to a locally hosted instance of Phi-3 Mini (3.8B parameters, Q4_0 quantisation), which synthesises one-to-two sentence natural-language alerts for a human operator. No image data crosses the network boundary at any point; only the generated text alert is transmitted. We describe the full system architecture and implementation, report measured inference latency and resource utilisation on the target hardware, and present representative generated alerts. The results demonstrate that combining a dedicated neural-network accelerator with an on-device large language model on a single-board computer is not only feasible but produces practically deployable, human-readable monitoring output while aligning with GDPR Art. 5(1)(c) by design.",
+  "categories": [
+    "cs.CV",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2026-05-28T20:21:52Z",
+  "updated": "2026-05-28T20:21:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "6 pages, 4 figures, 3 tables, 1 listing",
+  "abs_url": "https://arxiv.org/abs/2605.30544v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.30544v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.30544v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:48Z",
+  "is_verified": "not_verified_yet"
+}

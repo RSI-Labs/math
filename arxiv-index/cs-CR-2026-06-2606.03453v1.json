@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.03453v1",
+  "arxiv_id_base": "2606.03453",
+  "version": 1,
+  "title": "FORGE: Multi-Agent Graduated Exploitation and Detection Engineering",
+  "authors": [
+    "Farooq Shaikh"
+  ],
+  "abstract": "Vulnerability disclosure volumes now far exceed organizational assessment capacity, yet three adjacent research communities (proof-of-concept generation, vulnerability prioritization, and detection rule engineering) operate largely in isolation. Existing automated exploit generation systems report binary pass/fail outcomes, discarding partial progress and producing no signal for the other two communities. This paper presents FORGE, a multi-agent system that bridges these three silos through graduated exploitation depth. Five specialized agents (Intel, Generator, Planner, Exploit, and Detector) execute in a fixed pipeline that (1) generates targeted vulnerable applications from CVE metadata, (2) conducts coached, multi-turn exploitation assessed by an LLM-primary oracle on a four-level taxonomy (L0: no evidence through L3: full compromise), and (3) produces Sigma and Snort detection rules grounded in OpenTelemetry exploitation traces. Graduated depth is the bridging mechanism: deeper exploitation yields richer behavioral traces for detection engineering, while depth data across scoring bands provides ground truth for prioritization validation. A tiered knowledge architecture accumulates intelligence across assessments, transferring build and exploitation experience to subsequent CVEs. Evaluation on 603 CVEs from the CVE-GENIE dataset achieves 67.8% end-to-end L1+ exploitation at USD 1.50 per CVE across eight languages and 187 CWE types. Exploitation rates remain near 68% regardless of EPSS or CVSS band, indicating that pattern-level reachability is orthogonal to metadata-based prioritization. Detection rules from L2+ exploitation achieve significantly higher span-normalized grounding than L1-derived rules (p=0.035), and 93.4% of generated Snort rules produce zero false positives against a synthetic benign corpus.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.MA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-02T10:32:28Z",
+  "updated": "2026-06-02T10:32:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 4 figures, 3 tables. Accepted at the AgentCy Workshop at the 21st International Conference on Availability, Reliability and Security (ARES 2026). Keywords: Vulnerability assessment, Multi-agent systems, Exploit generation, Detection engineering, Risk prioritization",
+  "abs_url": "https://arxiv.org/abs/2606.03453v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.03453v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.03453v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

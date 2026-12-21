@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.03844v4",
+  "arxiv_id_base": "2604.03844",
+  "version": 4,
+  "title": "The Cross-Domain State Preservation Functor: A Mechanized Theory of Regulatory State Synchronization in Isabelle/HOL",
+  "authors": [
+    "Jinwook Kim"
+  ],
+  "abstract": "A regulatory action on a tokenized asset, such as a freeze, a seizure, or a confiscation, must take effect on every domain holding it, or on none. We mechanize cross-domain state preservation in Isabelle/HOL as a functor: state machines are objects, structure-preserving synchronization maps are morphisms, and identity, composition and associativity hold as theorems. Four results follow. Safety: a regulatory transition is reflected across all connected domains, with roundtrip preservation, N-domain consistency, per-asset isolation and preserved terminal states, so regulatory finality survives. Liveness: deterministic conflict resolution and starvation freedom under f < n/3 Byzantine nodes, a cardinality-bounded dishonest tag rather than a message-level adversary, and a fair-leader assumption, with n >= 3f+1 shown to make that fairness assumption inhabitable. Convergence: from an arbitrary unlocked configuration, with no initial consistency assumed, synchronization reaches a valid state in boundedly many steps, along a recovery path that neither manufactures nor erases confiscations. Hierarchy: a tower of synchronization-degree functors linked by natural transformations closed under composition, a layer that, to our knowledge, Lochbihler and Maric's ADS_Functor does not develop, with a one-directional degree monotonicity. We couple the functor to that authenticated data structure, instantiated on a recursive Canton transaction-tree model with a declared consensus-scope limit. Eighteen interpretations, an external-domain instance and deletion-sensitive witnesses keep the theorems off the empty class. The model is atomic and its refinement to code is unproven. Ten theory files build without sorry or oops, released as a versioned Isabelle session.",
+  "categories": [
+    "cs.CR",
+    "cs.LO"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-04T19:50:31Z",
+  "updated": "2026-08-23T09:31:42Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "36 pages, 12 figures, 7 tables. v4: theorem statements unchanged; six displayed statements re-aligned with exact Isabelle sources and one nonexistent identifier corrected. Adds layered proof architecture, proof-effort distribution, non-vacuity evidence, Isabelle/HOL feedback, a clearer ADS_Functor dependency account, expanded related work, and an explicit bounded-Byzantine model scope",
+  "abs_url": "https://arxiv.org/abs/2604.03844v4",
+  "pdf_url": "https://arxiv.org/pdf/2604.03844v4.pdf",
+  "html_url": "https://arxiv.org/abs/2604.03844v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

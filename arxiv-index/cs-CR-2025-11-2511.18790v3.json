@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2511.18790v3",
+  "arxiv_id_base": "2511.18790",
+  "version": 3,
+  "title": "RoguePrompt: Dual-Layer Ciphering for Self-Reconstruction to Circumvent LLM Moderation",
+  "authors": [
+    "Benyamin Tafreshian"
+  ],
+  "abstract": "Large language models (LLMs) are becoming increasingly integrated into mainstream development platforms and daily technological workflows, typically behind moderation and safety controls. Despite these controls, preventing prompt-based policy evasion remains challenging, and adversaries continue to jailbreak LLMs by crafting prompts that circumvent implemented safety mechanisms. While prior jailbreak techniques have explored obfuscation and contextual manipulation, many operate as single-step transformations, and their effectiveness is inconsistent across current state-of-the-art models. This leaves a limited understanding of multistage prompt-transformation attacks that evade moderation, reconstruct forbidden intent, and elicit policy-violating outputs. This paper introduces RoguePrompt, an automated jailbreak pipeline that leverages dual-layer prompt transformations to convert forbidden prompts into safety-evading queries. By partitioning the forbidden prompts and applying two nested encodings (ROT-13 and Vigenère) along with natural-language decoding instructions, it produces benign-looking prompts that evade filters and induce the model to execute the original prompt within a single query. RoguePrompt was developed and evaluated under a black-box threat model, with only API and UI access to the LLMs, and tested on 313 real-world hard-rejected prompts. Success was measured in terms of moderation bypass, instruction reconstruction, and execution, using both automated and human evaluation. It achieved an average of 93.93% filter bypass, 79.02% reconstruction, and 70.18% execution success across multiple frontier LLMs. These results demonstrate the effectiveness of layered prompt encoding and highlight the need for innovative defenses to detect and mitigate self-reconstructing jailbreaks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-24T05:42:54Z",
+  "updated": "2026-08-04T16:20:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This submission has been withdrawn because it has been superseded by a substantially revised and expanded version, available as arXiv:2607.27373. Please refer to and cite the newer version",
+  "abs_url": "https://arxiv.org/abs/2511.18790v3",
+  "pdf_url": "https://arxiv.org/pdf/2511.18790v3.pdf",
+  "html_url": "https://arxiv.org/abs/2511.18790v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:23:40Z",
+  "is_verified": "not_verified_yet"
+}

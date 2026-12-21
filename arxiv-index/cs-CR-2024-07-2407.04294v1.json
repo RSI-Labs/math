@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.04294v1",
+  "arxiv_id_base": "2407.04294",
+  "version": 1,
+  "title": "SQLaser: Detecting DBMS Logic Bugs with Clause-Guided Fuzzing",
+  "authors": [
+    "Jin Wei",
+    "Ping Chen",
+    "Kangjie Lu",
+    "Jun Dai",
+    "Xiaoyan Sun"
+  ],
+  "abstract": "Database Management Systems (DBMSs) are vital components in modern data-driven systems. Their complexity often leads to logic bugs, which are implementation errors within the DBMSs that can lead to incorrect query results, data exposure, unauthorized access, etc., without necessarily causing visible system failures. Existing detection employs two strategies: rule-based bug detection and coverage-guided fuzzing. In general, rule specification itself is challenging; as a result, rule-based detection is limited to specific and simple rules. Coverage-guided fuzzing blindly explores code paths or blocks, many of which are unlikely to contain logic bugs; therefore, this strategy is cost-ineffective. In this paper, we design SQLaser, a SQL-clause-guided fuzzer for detecting logic bugs in DBMSs. Through a comprehensive examination of most existing logic bugs across four distinct DBMSs, excluding those causing system crashes, we have identified 35 logic bug patterns. These patterns manifest as certain SQL clause combinations that commonly result in logic bugs, and behind these clause combinations are a sequence of functions. We therefore model logic bug patterns as error-prone function chains (ie, sequences of functions). We further develop a directed fuzzer with a new path-to-path distance-calculation mechanism for effectively testing these chains and discovering additional logic bugs. This mechanism enables SQLaser to swiftly navigate to target sites and uncover potential bugs emerging from these paths. Our evaluation, conducted on SQLite, MySQL, PostgreSQL, and TiDB, demonstrates that SQLaser significantly accelerates bug discovery compared to other fuzzing approaches, reducing detection time by approximately 60%.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-05T06:56:33Z",
+  "updated": "2024-07-05T06:56:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2407.04294v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.04294v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.04294v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:39:19Z",
+  "is_verified": "not_verified_yet"
+}

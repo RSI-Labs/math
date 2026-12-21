@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.04929v1",
+  "arxiv_id_base": "2606.04929",
+  "version": 1,
+  "title": "Sequential Data Poisoning in LLM Post-Training",
+  "authors": [
+    "Jack Sanderson",
+    "Yihan Wang",
+    "Xiaoqian Lu",
+    "Gautam Kamath",
+    "Yiwei Lu"
+  ],
+  "abstract": "LLM post-training proceeds through multiple stages, e.g., supervised fine-tuning (SFT) followed by reinforcement learning from human feedback (RLHF) or direct preference optimization (DPO), where each stage draws data from different, potentially untrusted sources. Existing literature assumes data poisoning attacks may occur at each training stage, but neglects the possibility of multiple attackers. To study the trustworthiness of the entire post-training pipeline, we propose the threat model of sequential data poisoning, where multiple adversaries separately poison the SFT and preference datasets. Under this threat model, we identify the single-attacker illusion: each adversary, evaluated in isolation, appears to pose a negligible threat. Yet when adversaries collaborate across stages, the true vulnerability is revealed. In the SFT $\\to$ DPO pipeline, their contributions are additive: splitting a fixed poison budget across stages outperforms concentrating it in either stage alone. In the SFT $\\to$ PPO pipeline, their contributions are complementary: neither SFT nor reward model poisoning succeeds individually, yet their combination does. These findings show that security analyses of individual post-training stages systematically underestimate compound vulnerabilities that emerge only from their interaction. Code is available at https://github.com/jcksanderson/sequential-poisoning.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-03T14:22:50Z",
+  "updated": "2026-06-03T14:22:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.04929v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.04929v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.04929v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:16Z",
+  "is_verified": "not_verified_yet"
+}

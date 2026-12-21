@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.20860v1",
+  "arxiv_id_base": "2512.20860",
+  "version": 1,
+  "title": "pokiSEC: A Multi-Architecture, Containerized Ephemeral Malware Detonation Sandbox",
+  "authors": [
+    "Alejandro Avina",
+    "Yashas Hariprasad",
+    "Naveen Kumar Chaudhary"
+  ],
+  "abstract": "Dynamic malware analysis requires executing untrusted binaries inside strongly isolated, rapidly resettable environments. In practice, many detonation workflows remain tied to heavyweight hypervisors or dedicated bare-metal labs, limiting portability and automation. This challenge has intensified with the adoption of ARM64 developer hardware (e.g., Apple Silicon), where common open-source sandbox recipes and pre-built environments frequently assume x86_64 hosts and do not translate cleanly across architectures. This paper presents pokiSEC, a lightweight, ephemeral malware detonation sandbox that packages the full virtualization and access stack inside a Docker container. pokiSEC integrates QEMU with hardware acceleration (KVM when available) and exposes a browser-based workflow that supports bring-your-own Windows disk images. The key contribution is a Universal Entrypoint that performs runtime host-architecture detection and selects validated hypervisor configurations (machine types, acceleration modes, and device profiles), enabling a single container image and codebase to launch Windows guests on both ARM64 and x86_64 hosts. We validate pokiSEC on Apple Silicon (ARM64) and Ubuntu (AMD64), demonstrating interactive performance suitable for analyst workflows and consistent teardown semantics via ephemeral container lifecycles.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-24T00:38:40Z",
+  "updated": "2025-12-24T00:38:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages",
+  "abs_url": "https://arxiv.org/abs/2512.20860v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.20860v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.20860v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:26:36Z",
+  "is_verified": "not_verified_yet"
+}

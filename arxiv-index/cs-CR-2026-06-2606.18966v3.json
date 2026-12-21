@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2606.18966v3",
+  "arxiv_id_base": "2606.18966",
+  "version": 3,
+  "title": "A Composable CRDT Layer for Byzantine-Resilient Deterministic Reconstruction",
+  "authors": [
+    "Amos Brocco"
+  ],
+  "abstract": "Conflict-free Replicated Data Types (CRDTs) ensure Strong Eventual Consistency without coordination, but typically assume benign participants and rely on validation or exclusion to handle Byzantine behavior. We address this problem through deterministic state reconstruction: rather than deciding which updates are admissible, all accepted updates are incorporated, while only a subset contributes to the reconstructed state. We instantiate this approach in Melda, a non-intrusive delta-state CRDT for JSON documents, and show that its reconstruction model guarantees convergence even under arbitrary update injection: adversarial updates are either structurally rejected or treated as inputs to the reconstruction process. We formalize this model and prove that replicas deriving state from the same set of updates cannot diverge despite equivocation, omission, or message reordering. We further show that authentication, authorization, and confidentiality can be layered without affecting convergence. Overall, this approach suggests that Byzantine tolerance can be achieved by decoupling update propagation from state derivation, allowing agreement on updates to be handled independently by external dissemination or consensus mechanisms.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-06-17T11:49:13Z",
+  "updated": "2026-06-30T09:47:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.18966v3",
+  "pdf_url": "https://arxiv.org/pdf/2606.18966v3.pdf",
+  "html_url": "https://arxiv.org/abs/2606.18966v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

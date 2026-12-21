@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.10904v4",
+  "arxiv_id_base": "2606.10904",
+  "version": 4,
+  "title": "When the Defense Writes the Refusal: Auditing Keyword-Scored Evaluation of Inference-Time Defenses for Multimodal Large Language Models",
+  "authors": [
+    "Bulat Nutfullin",
+    "Vladimir Evgrafov",
+    "Dmitry Namiot"
+  ],
+  "abstract": "Prompt-based inference-time defenses for multimodal large language models (MLLMs) emit safety language into the very answers they defend, and a lexical keyword scorer whose refusal list contains that language then counts defended answers as refusals. We audit one such evaluator, the legacy keyword rule of our own experimental archive, over three executed defenses: static defensive prompting, single-pass rationale-conditioned prompting, and a five-sample Gaussian perturb-and-vote image adapter, evaluated across eight InternVL and Qwen-VL models. On the canonical 28,000-output benign grid, 7,532 outputs carry a keyword flag, a separate LLM-judge estimator attributes about 138.1 refusals, and the pooled refusal point estimate is 0.52%: the keyword-flag count was 54.6 times the estimated refusal count, and most keyword-positive answered cases echo the defense's own safety scaffold. The misfires concentrate in the rationale-wrapper arms; this defense-evaluator interaction is therefore arm-dependent, not a constant offset, and invalidates keyword-scored comparison of prompt-based inference-time MLLM defenses. We formalize the audit with three claim-admissibility levels (input-valid, output-bound, construct-validated) under which three of seven planned benchmark branches are excluded. The retained pipeline profiles vary across models and corpora and set priorities for paired semantic re-evaluation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-09T14:13:54Z",
+  "updated": "2026-08-08T17:26:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 3 figures. Conditionally accepted at DAMDID/RCDL 2026; revised after peer review",
+  "abs_url": "https://arxiv.org/abs/2606.10904v4",
+  "pdf_url": "https://arxiv.org/pdf/2606.10904v4.pdf",
+  "html_url": "https://arxiv.org/abs/2606.10904v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:20Z",
+  "is_verified": "not_verified_yet"
+}

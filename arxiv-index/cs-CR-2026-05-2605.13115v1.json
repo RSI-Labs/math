@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.13115v1",
+  "arxiv_id_base": "2605.13115",
+  "version": 1,
+  "title": "DiffusionHijack: Supply-Chain PRNG Backdoor Attack on Diffusion Models and Quantum Random Number Defense",
+  "authors": [
+    "Ziyang You",
+    "Liling Zheng",
+    "Xiaoke Yang",
+    "Xuxing Lu"
+  ],
+  "abstract": "Diffusion models depend on pseudo-random number generators (PRNGs) for latent noise sampling. We present DiffusionHijack, a supply-chain backdoor attack that hijacks the PRNG to deterministically control generated images. A malicious PRNG, injected via compromised packages, forces pixel-perfect reproduction of attacker-chosen content (SSIM = 1.00, N = 100 trials) on Stable Diffusion v1.4, v1.5, and SDXL -- without modifying model weights. The attack is inherently undetectable by existing model auditing and content moderation mechanisms, as it operates entirely outside the neural network computation graph. The attack remains effective under stochastic sampling (eta > 0), bypasses CLIP-based safety checkers (98-100% success), and operates independently of the user's prompt. As a countermeasure, we replace the PRNG with a quantum random number generator (QRNG), which provides information-theoretic unpredictability. Across N = 100 prompt-model combinations, QRNG defense completely neutralizes the attack, reducing output similarity to random baseline levels (SSIM < 0.20 for SD 1.x models, < 0.45 for SDXL). This work exposes a previously overlooked supply-chain vulnerability and offers a hardware-level fundamental mitigation for generative AI systems.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-13T07:34:04Z",
+  "updated": "2026-05-13T07:34:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This work has been submitted to the IEEE for possible publication",
+  "abs_url": "https://arxiv.org/abs/2605.13115v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.13115v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.13115v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

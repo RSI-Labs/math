@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.14798v2",
+  "arxiv_id_base": "2602.14798",
+  "version": 2,
+  "title": "Overthinking Loops in Tool-Using LLM Agents: Structural Cost Amplification via MCP Tool Registries",
+  "authors": [
+    "Yohan Lee",
+    "Jisoo Jang",
+    "Seoyeon Choi",
+    "Sangyeop Kim",
+    "Seungtaek Choi"
+  ],
+  "abstract": "We identify Structural Overthinking, a registry-level failure mode in which tool-using LLM agents enter recurring tool-call trajectories that amplify tokens and latency even when individual calls appear locally plausible. To study this risk, we construct three simple, non-adaptive cycle-inducing mechanisms---repetition, iterative refinement, and auxiliary subtasks---that use tool-visible metadata and return messages to sustain cyclic execution. Across ReAct-style agents and a production-grade coding-agent environment, we compare a normal registry of ordinary tools with a mixed registry that additionally includes the same cycle-inducing configurations. The mixed registry produces substantial resource amplification, increasing token usage by 4.3--20.3x in the coding-agent environment. Trajectory analysis shows that this risk is not merely a degenerate self-loop: normal-tool interleaving can create re-entry points into refinement and verification cycles. Finally, lightweight guard mechanisms reduce token usage in some cases but do not reliably restore the compute-accuracy trade-off. These results show that tool-using agents should be evaluated over registry composition and tool-call trajectories, not only final outputs or single-call behavior. Code is available at https://github.com/hufs-dilab/structural-overthinking.",
+  "categories": [
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-02-16T14:47:57Z",
+  "updated": "2026-11-26T08:23:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by EACL 2027 (Findings)",
+  "abs_url": "https://arxiv.org/abs/2602.14798v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.14798v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.14798v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:04Z",
+  "is_verified": "not_verified_yet"
+}

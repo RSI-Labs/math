@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2512.06243v1",
+  "arxiv_id_base": "2512.06243",
+  "version": 1,
+  "title": "Quantization Blindspots: How Model Compression Breaks Backdoor Defenses",
+  "authors": [
+    "Rohan Pandey",
+    "Eric Ye"
+  ],
+  "abstract": "Backdoor attacks embed input-dependent malicious behavior into neural networks while preserving high clean accuracy, making them a persistent threat for deployed ML systems. At the same time, real-world deployments almost never serve full-precision models: post-training quantization to INT8 or lower precision is now standard practice for reducing memory and latency. This work asks a simple question: how do existing backdoor defenses behave under standard quantization pipelines? We conduct a systematic empirical study of five representative defenses across three precision settings (FP32, INT8 dynamic, INT4 simulated) and two standard vision benchmarks using a canonical BadNet attack. We observe that INT8 quantization reduces the detection rate of all evaluated defenses to 0% while leaving attack success rates above 99%. For INT4, we find a pronounced dataset dependence: Neural Cleanse remains effective on GTSRB but fails on CIFAR-10, even though backdoors continue to survive quantization with attack success rates above 90%. Our results expose a mismatch between how defenses are commonly evaluated (on FP32 models) and how models are actually deployed (in quantized form), and they highlight quantization robustness as a necessary axis in future evaluations and designs of backdoor defenses.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-12-06T02:04:32Z",
+  "updated": "2025-12-06T02:04:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages",
+  "abs_url": "https://arxiv.org/abs/2512.06243v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.06243v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.06243v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:30Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.00973v1",
+  "arxiv_id_base": "2509.00973",
+  "version": 1,
+  "title": "Clone What You Can't Steal: Black-Box LLM Replication via Logit Leakage and Distillation",
+  "authors": [
+    "Kanchon Gharami",
+    "Hansaka Aluvihare",
+    "Shafika Showkat Moni",
+    "Berker Peköz"
+  ],
+  "abstract": "Large Language Models (LLMs) are increasingly deployed in mission-critical systems, facilitating tasks such as satellite operations, command-and-control, military decision support, and cyber defense. Many of these systems are accessed through application programming interfaces (APIs). When such APIs lack robust access controls, they can expose full or top-k logits, creating a significant and often overlooked attack surface. Prior art has mainly focused on reconstructing the output projection layer or distilling surface-level behaviors. However, regenerating a black-box model under tight query constraints remains underexplored. We address that gap by introducing a constrained replication pipeline that transforms partial logit leakage into a functional deployable substitute model clone. Our two-stage approach (i) reconstructs the output projection matrix by collecting top-k logits from under 10k black-box queries via singular value decomposition (SVD) over the logits, then (ii) distills the remaining architecture into compact student models with varying transformer depths, trained on an open source dataset. A 6-layer student recreates 97.6% of the 6-layer teacher model's hidden-state geometry, with only a 7.31% perplexity increase, and a 7.58 Negative Log-Likelihood (NLL). A 4-layer variant achieves 17.1% faster inference and 18.1% parameter reduction with comparable performance. The entire attack completes in under 24 graphics processing unit (GPU) hours and avoids triggering API rate-limit defenses. These results demonstrate how quickly a cost-limited adversary can clone an LLM, underscoring the urgent need for hardened inference APIs and secure on-premise defense deployments.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-31T19:38:24Z",
+  "updated": "2025-08-31T19:38:24Z",
+  "doi": "10.1109/TPS-ISA67132.2025.00024",
+  "journal_ref": null,
+  "comments": "8 pages. Accepted for publication in the proceedings of 7th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications (IEEE TPS 2025)",
+  "abs_url": "https://arxiv.org/abs/2509.00973v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.00973v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.00973v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:14:14Z",
+  "is_verified": "not_verified_yet"
+}

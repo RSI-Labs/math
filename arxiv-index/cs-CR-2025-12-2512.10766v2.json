@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.10766v2",
+  "arxiv_id_base": "2512.10766",
+  "version": 2,
+  "title": "Metaphor-based Jailbreak Attacks on Text-to-Image Models",
+  "authors": [
+    "Chenyu Zhang",
+    "Lanjun Wang",
+    "Yiwen Ma",
+    "Wenhui Li",
+    "Yi Tu",
+    "An-An Liu"
+  ],
+  "abstract": "Text-to-image (T2I) models commonly incorporate defense mechanisms to prevent the generation of sensitive images. Unfortunately, recent jailbreak attacks have shown that adversarial prompts can effectively bypass these mechanisms and induce T2I models to produce sensitive content, revealing critical safety vulnerabilities. However, existing attack methods implicitly assume that the attacker knows the type of deployed defenses, which limits their effectiveness against unknown or diverse defense mechanisms. In this work, we reveal an underexplored vulnerability of T2I models to metaphor-based jailbreak attacks (MJA), which aims to attack diverse defense mechanisms without prior knowledge of their type by generating metaphor-based adversarial prompts. Specifically, MJA consists of two modules: an LLM-based multi-agent generation module (LMAG) and an adversarial prompt optimization module (APO). LMAG decomposes the generation of metaphor-based adversarial prompts into three subtasks: metaphor retrieval, context matching, and adversarial prompt generation. Subsequently, LMAG coordinates three LLM-based agents to generate diverse adversarial prompts by exploring various metaphors and contexts. To enhance attack efficiency, APO first trains a surrogate model to predict the attack results of adversarial prompts and then designs an acquisition strategy to adaptively identify optimal adversarial prompts. Extensive experiments on T2I models with various external and internal defense mechanisms demonstrate that MJA achieves stronger attack performance while using fewer queries, compared with six baseline methods. Additionally, we provide an in-depth vulnerability analysis suggesting that metaphor-based adversarial prompts evade safety mechanisms by inducing semantic ambiguity, while sensitive images arise from the model's probabilistic interpretation of concealed semantics.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-06T12:38:00Z",
+  "updated": "2026-03-24T07:07:04Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Code is available in \\url{https://github.com/datar001/metaphor-based-jailbreaking-attack}",
+  "abs_url": "https://arxiv.org/abs/2512.10766v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.10766v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.10766v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:30Z",
+  "is_verified": "not_verified_yet"
+}

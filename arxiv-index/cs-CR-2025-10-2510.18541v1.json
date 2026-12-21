@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.18541v1",
+  "arxiv_id_base": "2510.18541",
+  "version": 1,
+  "title": "Pay Attention to the Triggers: Constructing Backdoors That Survive Distillation",
+  "authors": [
+    "Giovanni De Muri",
+    "Mark Vero",
+    "Robin Staab",
+    "Martin Vechev"
+  ],
+  "abstract": "LLMs are often used by downstream users as teacher models for knowledge distillation, compressing their capabilities into memory-efficient models. However, as these teacher models may stem from untrusted parties, distillation can raise unexpected security risks. In this paper, we investigate the security implications of knowledge distillation from backdoored teacher models. First, we show that prior backdoors mostly do not transfer onto student models. Our key insight is that this is because existing LLM backdooring methods choose trigger tokens that rarely occur in usual contexts. We argue that this underestimates the security risks of knowledge distillation and introduce a new backdooring technique, T-MTB, that enables the construction and study of transferable backdoors. T-MTB carefully constructs a composite backdoor trigger, made up of several specific tokens that often occur individually in anticipated distillation datasets. As such, the poisoned teacher remains stealthy, while during distillation the individual presence of these tokens provides enough signal for the backdoor to transfer onto the student. Using T-MTB, we demonstrate and extensively study the security risks of transferable backdoors across two attack scenarios, jailbreaking and content modulation, and across four model families of LLMs.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-10-21T11:39:45Z",
+  "updated": "2025-10-21T11:39:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.18541v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.18541v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.18541v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:19:55Z",
+  "is_verified": "not_verified_yet"
+}

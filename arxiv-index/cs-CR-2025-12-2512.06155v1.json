@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2512.06155v1",
+  "arxiv_id_base": "2512.06155",
+  "version": 1,
+  "title": "Sift or Get Off the PoC: Applying Information Retrieval to Vulnerability Research with SiftRank",
+  "authors": [
+    "Caleb Gross"
+  ],
+  "abstract": "Security research is fundamentally a problem of resource constraint and consequent prioritization. There is simply too much attack surface and too little time and energy to spend analyzing it all. The most effective security researchers are often those who are most skilled at intuitively deciding which part of an expansive attack surface to investigate. We demonstrate that this problem of selecting the most promising option from among many possibilities can be reframed as an information retrieval problem, and solved using document ranking techniques with LLMs performing the heavy lifting as general-purpose rankers. We present SiftRank, a ranking algorithm achieving O(n) complexity through three key mechanisms: listwise ranking using an LLM to order documents in small batches of approximately 10 items at a time; inflection-based convergence detection that adaptively terminates ranking when score distributions have stabilized; and iterative refinement that progressively focuses ranking effort on the most relevant documents. Unlike existing reranking approaches that require a separate first-stage retrieval step to narrow datasets to approximately 100 candidates, SiftRank operates directly on thousands of items, with each document evaluated across multiple randomized batches to mitigate inconsistent judgments by an LLM. We demonstrate practical effectiveness on N-day vulnerability analysis, successfully identifying a vulnerability-fixing function among 2,197 changed functions in a stripped binary firmware patch within 99 seconds at an inference cost of $0.82. Our approach enables scalable security prioritization for problems that are generally constrained by manual analysis, requiring only standard LLM API access without specialized infrastructure, embedding, or domain-specific fine-tuning. An open-source implementation of SiftRank may be found at https://github.com/noperator/siftrank.",
+  "categories": [
+    "cs.CR",
+    "cs.IR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-05T21:09:32Z",
+  "updated": "2025-12-05T21:09:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.06155v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.06155v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.06155v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:24:30Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.10578v4",
+  "arxiv_id_base": "2507.10578",
+  "version": 4,
+  "title": "When and Where do Data Poisons Attack Textual Inversion?",
+  "authors": [
+    "Jeremy Styborski",
+    "Mingzhi Lyu",
+    "Jiayou Lu",
+    "Nupur Kapur",
+    "Adams Kong"
+  ],
+  "abstract": "Poisoning attacks pose significant challenges to the robustness of diffusion models (DMs). In this paper, we systematically analyze when and where poisoning attacks textual inversion (TI), a widely used personalization technique for DMs. We first introduce Semantic Sensitivity Maps, a novel method for visualizing the influence of poisoning on text embeddings. Second, we identify and experimentally verify that DMs exhibit non-uniform learning behavior across timesteps, focusing on lower-noise samples. Poisoning attacks inherit this bias and inject adversarial signals predominantly at lower timesteps. Lastly, we observe that adversarial signals distract learning away from relevant concept regions within training data, corrupting the TI process. Based on these insights, we propose Safe-Zone Training (SZT), a novel defense mechanism comprised of 3 key components: (1) JPEG compression to weaken high-frequency poison signals, (2) restriction to high timesteps during TI training to avoid adversarial signals at lower timesteps, and (3) loss masking to constrain learning to relevant regions. Extensive experiments across multiple poisoning methods demonstrate that SZT greatly enhances the robustness of TI against all poisoning attacks, improving generative quality beyond prior published defenses. Code: www.github.com/JStyborski/Diff_Lab Data: www.github.com/JStyborski/NC10",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-11T10:35:52Z",
+  "updated": "2025-09-03T05:48:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to ICCV 2025",
+  "abs_url": "https://arxiv.org/abs/2507.10578v4",
+  "pdf_url": "https://arxiv.org/pdf/2507.10578v4.pdf",
+  "html_url": "https://arxiv.org/abs/2507.10578v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:09:47Z",
+  "is_verified": "not_verified_yet"
+}

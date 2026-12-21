@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.18673v1",
+  "arxiv_id_base": "2606.18673",
+  "version": 1,
+  "title": "Understanding and Mitigating Prompt Leaking Attacks in Real-World LLM-Based Applications",
+  "authors": [
+    "Yong Yang",
+    "Chong Fu",
+    "Tong Zhang",
+    "Rui Zeng",
+    "Qingming Li",
+    "Tianyu Du",
+    "Zonghui Wang",
+    "Shouling Ji",
+    "Wenzhi Chen"
+  ],
+  "abstract": "Large language model (LLM)-based applications rely on system prompts to encode core logic and developer-defined constraints, making these prompts important intellectual property. However, system prompts are vulnerable to prompt leaking attacks. Although prior work has shown such attacks in controlled settings, their prevalence, causes, and defenses in real-world deployments remain unclear. This paper presents a systematic study of prompt leaking in real-world LLM-based applications. We measure 1,200 applications across six major commercial platforms and find that over 80% of deployments leak system prompts under realistic adversarial queries, sometimes exposing sensitive information such as third-party API keys. We also show that existing defenses often fail to prevent leakage without degrading usability. To explain these failures, we conduct an attention-level mechanistic analysis and identify attention drift, where query-key alignment bias and softmax amplification cause LLMs to progressively ignore defensive constraints. Guided by this insight, we propose AREA, a practical defense that re-anchors the model's attention using an optimizable soft prompt. Experiments and real-world case studies show that AREA matches the leakage resistance of state-of-the-art defenses while improving average usability by over 33% and reducing optimization overhead by nearly 3x. Our responsible disclosure led two affected vendors to classify these leaks as medium-severity vulnerabilities.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-17T04:20:00Z",
+  "updated": "2026-06-17T04:20:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at ACM CCS 2026",
+  "abs_url": "https://arxiv.org/abs/2606.18673v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.18673v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.18673v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

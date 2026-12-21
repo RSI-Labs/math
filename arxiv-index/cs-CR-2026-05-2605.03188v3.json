@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.03188v3",
+  "arxiv_id_base": "2605.03188",
+  "version": 3,
+  "title": "Dependency-Aware Privacy for Multi-turn LLM Agents",
+  "authors": [
+    "Divyam Anshumaan",
+    "Sarthak Choudhary",
+    "Nils Palumbo",
+    "Somesh Jha"
+  ],
+  "abstract": "LLM agents release private data across multi-service interactions. Existing prompt sanitizers based on metric differential privacy treat each release independently, so adversaries combining releases across turns can recover private attributes; privacy degrades with every release. This degradation is fundamental: when private attributes are the \\emph{roots} of a computation graph, independently noising a derived value amplifies the root's distinguishability by up to the deriving function's Lipschitz constant $L$, which can far exceed the nominal privacy parameter for nonlinear functions in medical and financial workflows. RootGuard sanitizes root values once and computes subsequent releases deterministically from the noised roots. By the post-processing theorem, the privacy guarantee depends only on the initial root sanitization, regardless of the adversary's functions or number of turns, and derived values inherit privacy at zero marginal cost. RootGuard further exploits structural domain knowledge (e.g., BMI from height and weight, or a known target function) to allocate budget across roots, improving the privacy-utility tradeoff. A worst-case adversary forcing $t$ turns increases the total budget $B = t \\cdot \\varepsilon$. RootGuard distributes this larger budget across roots, while independent noising spends $\\varepsilon$ per release and gives the adversary $t$ observations to combine via MAP reconstruction. This yields a \\emph{double asymmetry}: more turns aid RootGuard while weakening independent noising. On eight NHANES medical diagnostic templates, RootGuard achieves $2.6\\times$ lower target error than independent noising at $\\varepsilon = 0.1$ (7.8\\% vs.\\ 20.3\\% wMAPE at $B = (2k{+}1)\\varepsilon$). Under MAP reconstruction, more queries strengthen attacks against independent noising while RootGuard remains invariant.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-04T22:13:56Z",
+  "updated": "2026-10-12T17:47:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.03188v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.03188v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.03188v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

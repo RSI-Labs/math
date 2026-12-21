@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.12841v1",
+  "arxiv_id_base": "2605.12841",
+  "version": 1,
+  "title": "HE-PIM: Demystifying Homomorphic Operations on a Real-world Processing-in-Memory System",
+  "authors": [
+    "Harshita Gupta",
+    "Mayank Kabra",
+    "Jaewoo Park",
+    "Priyam Mehta",
+    "Phillip Widdowson",
+    "Tathagata Barik",
+    "Nisa Bostancı",
+    "Konstantinos Kanellopoulos",
+    "Juan Gómez-Luna",
+    "Antonio J. Peña",
+    "Mohammad Sadrosadati",
+    "Onur Mutlu"
+  ],
+  "abstract": "Homomorphic encryption (HE) enables computation over encrypted data, offering strong privacy guarantees for untrusted computing environments. Practical adoption remains limited by high computational complexity, large ciphertext sizes, and substantial data movement. Processor-centric architectures (CPUs, GPUs, ASICs) hit fundamental bottlenecks on HE workloads because ciphertexts are large, data locality is low, and primitives such as relinearization and bootstrapping repeatedly access large auxiliary metadata. Processing-In-Memory (PIM) is a promising mitigation by computing near or inside memory. Prior PIM proposals for HE either do not target real-world PIM systems or cover only a narrow set of operations. We comprehensively characterize HE operations on a real-world, general-purpose PIM system. We implement a complete set of HE kernels used by emerging applications (databases, machine learning) on the UPMEM PIM system, evaluate performance and scalability, compare against CPU and GPU baselines, and discuss implications for future PIM hardware. Our results demonstrate four major findings. (1) HE-based applications expose distinct bottlenecks across execution stages: some kernels are compute-bound due to modular arithmetic, while others are memory-bound due to large ciphertexts and intermediate data. These bottlenecks are exacerbated by limited per-core compute and per-bank capacity, which force frequent data movement. (2) The dominant compute bottleneck is the lack of native 64-bit modular integer multiplication, a key HE primitive. (3) Limited per-bank memory capacity is the second major bottleneck, since HE ciphertexts and auxiliary metadata do not fit and require inter-bank movement. (4) Despite these limits, PIM can be a viable alternative to state-of-the-art CPU and GPU systems for HE when equipped with native modular multiplication and efficient inter-PIM data movement.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-13T00:36:03Z",
+  "updated": "2026-05-13T00:36:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 11 figures",
+  "abs_url": "https://arxiv.org/abs/2605.12841v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.12841v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.12841v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:27Z",
+  "is_verified": "not_verified_yet"
+}

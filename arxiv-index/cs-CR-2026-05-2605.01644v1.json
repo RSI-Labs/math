@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.01644v1",
+  "arxiv_id_base": "2605.01644",
+  "version": 1,
+  "title": "Toward a Principled Framework for Agent Safety Measurement",
+  "authors": [
+    "Shuyi Lin",
+    "Anshuman Suri",
+    "Alina Oprea",
+    "Cheng Tan"
+  ],
+  "abstract": "LLM agents emit actions, not just text, and once taken, those actions often cannot be undone. Yet today's agent-safety evaluations run greedy or a few sampled rollouts and report a single safe/unsafe rate -- blind to the long-tail trajectories where unsafe behavior may arise from low-probability but non-negligible actions. We argue agent safety should be measured by search, not sampling. We apply BOA, a framework that, given a deployment configuration (model, decoder, prompt, environment, judger, likelihood budget), searches the in-budget trajectory space and reports a safety score: the probability the agent stays safe under the configuration. BOA searches both within a single LLM round and across the agent-environment interaction tree under a given likelihood budget, and makes search practical via batched decoding/judging, prefix caching, and chunked tree expansion. On agent-safety workloads, BOA discovers unsafe trajectories that greedy and sampled evaluations miss. BOA can additionally be used for ranking models, defenses, and attacks, all on the same scale, with manageable GPU costs.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-02T23:34:32Z",
+  "updated": "2026-05-02T23:34:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2605.01644v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.01644v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.01644v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:58Z",
+  "is_verified": "not_verified_yet"
+}

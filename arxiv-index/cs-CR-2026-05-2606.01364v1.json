@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.01364v1",
+  "arxiv_id_base": "2606.01364",
+  "version": 1,
+  "title": "Needles at Scale: LLM-Assisted Target Selection for Windows Vulnerability Research",
+  "authors": [
+    "Michael J. Bommarito"
+  ],
+  "abstract": "The attack surface of a modern operating system is a haystack: thousands of signed binaries and millions of functions, almost none relevant to any given vulnerability. A human analyst or an LLM agent must pick the function worth reading before analyzing it. At whole-OS scope, this target selection, not the analysis, is the binding constraint. We present Symbolicate-Enrich-Sample, a low-cost batch pipeline that turns a corpus of production Windows binaries into a queryable, priority-ranked research queue. We (i) recover function-level symbols for stripped vendor binaries by auto-fetching the public symbol files and joining them to a recovered call graph; (ii) attach cheap, deterministic structural features to each named function and, conditioned on those features, use a low-cost language model to assign a reachability tier, a risk level, a bug-class hypothesis, and a rationale; and (iii) draw diverse, prioritized batches via a priority-weighted importance sampler. The contribution is a selection substrate: the prioritization layer a downstream detector or LLM agent runs on top of. Across a whole Windows image of 7,231,419 functions, the labels are markedly selective, and stacking deterministic filters on them leaves a ~22K-function shortlist: the candidate needles, few enough for a human or agent to work through. We characterize the pipeline's selectivity and its failure modes, describe the methodology, and report aggregate statistics; we withhold the derived dataset for legal and dual-use reasons.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-31T17:46:13Z",
+  "updated": "2026-05-31T17:46:13Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "9 pages, 3 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2606.01364v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.01364v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.01364v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:50Z",
+  "is_verified": "not_verified_yet"
+}

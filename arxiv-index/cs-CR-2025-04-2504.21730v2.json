@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.21730v2",
+  "arxiv_id_base": "2504.21730",
+  "version": 2,
+  "title": "Cert-SSBD: Certified Backdoor Defense with Sample-Specific Smoothing Noises",
+  "authors": [
+    "Ting Qiao",
+    "Yingjia Wang",
+    "Xing Liu",
+    "Sixing Wu",
+    "Jianbin Li",
+    "Yiming Li"
+  ],
+  "abstract": "Deep neural networks (DNNs) are vulnerable to backdoor attacks, where an attacker manipulates a small portion of the training data to implant hidden backdoors into the model. The compromised model behaves normally on clean samples but misclassifies backdoored samples into the attacker-specified target class, posing a significant threat to real-world DNN applications. Currently, several empirical defense methods have been proposed to mitigate backdoor attacks, but they are often bypassed by more advanced backdoor techniques. In contrast, certified defenses based on randomized smoothing have shown promise by adding random noise to training and testing samples to counteract backdoor attacks. In this paper, we reveal that existing randomized smoothing defenses implicitly assume that all samples are equidistant from the decision boundary. However, it may not hold in practice, leading to suboptimal certification performance. To address this issue, we propose a sample-specific certified backdoor defense method, termed Cert-SSB. Cert-SSB first employs stochastic gradient ascent to optimize the noise magnitude for each sample, ensuring a sample-specific noise level that is then applied to multiple poisoned training sets to retrain several smoothed models. After that, Cert-SSB aggregates the predictions of multiple smoothed models to generate the final robust prediction. In particular, in this case, existing certification methods become inapplicable since the optimized noise varies across different samples. To conquer this challenge, we introduce a storage-update-based certification method, which dynamically adjusts each sample's certification region to improve certification performance. We conduct extensive experiments on multiple benchmark datasets, demonstrating the effectiveness of our proposed method. Our code is available at https://github.com/NcepuQiaoTing/Cert-SSB.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-30T15:21:25Z",
+  "updated": "2026-02-19T12:16:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in TIFS 2026. 21 pages",
+  "abs_url": "https://arxiv.org/abs/2504.21730v2",
+  "pdf_url": "https://arxiv.org/pdf/2504.21730v2.pdf",
+  "html_url": "https://arxiv.org/abs/2504.21730v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:02:41Z",
+  "is_verified": "not_verified_yet"
+}

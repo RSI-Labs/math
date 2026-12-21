@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.10995v1",
+  "arxiv_id_base": "2403.10995",
+  "version": 1,
+  "title": "Edge Private Graph Neural Networks with Singular Value Perturbation",
+  "authors": [
+    "Tingting Tang",
+    "Yue Niu",
+    "Salman Avestimehr",
+    "Murali Annavaram"
+  ],
+  "abstract": "Graph neural networks (GNNs) play a key role in learning representations from graph-structured data and are demonstrated to be useful in many applications. However, the GNN training pipeline has been shown to be vulnerable to node feature leakage and edge extraction attacks. This paper investigates a scenario where an attacker aims to recover private edge information from a trained GNN model. Previous studies have employed differential privacy (DP) to add noise directly to the adjacency matrix or a compact graph representation. The added perturbations cause the graph structure to be substantially morphed, reducing the model utility. We propose a new privacy-preserving GNN training algorithm, Eclipse, that maintains good model utility while providing strong privacy protection on edges. Eclipse is based on two key observations. First, adjacency matrices in graph structures exhibit low-rank behavior. Thus, Eclipse trains GNNs with a low-rank format of the graph via singular values decomposition (SVD), rather than the original graph. Using the low-rank format, Eclipse preserves the primary graph topology and removes the remaining residual edges. Eclipse adds noise to the low-rank singular values instead of the entire graph, thereby preserving the graph privacy while still maintaining enough of the graph structure to maintain model utility. We theoretically show Eclipse provide formal DP guarantee on edges. Experiments on benchmark graph datasets show that Eclipse achieves significantly better privacy-utility tradeoff compared to existing privacy-preserving GNN training methods. In particular, under strong privacy constraints ($ε$ < 4), Eclipse shows significant gains in the model utility by up to 46%. We further demonstrate that Eclipse also has better resilience against common edge attacks (e.g., LPA), lowering the attack AUC by up to 5% compared to other state-of-the-art baselines.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR",
+    "cs.SI"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-03-16T18:44:56Z",
+  "updated": "2024-03-16T18:44:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at Privacy Enhancing Technologies Symposium (PETS) 2024",
+  "abs_url": "https://arxiv.org/abs/2403.10995v1",
+  "pdf_url": "https://arxiv.org/pdf/2403.10995v1.pdf",
+  "html_url": "https://arxiv.org/abs/2403.10995v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:30:50Z",
+  "is_verified": "not_verified_yet"
+}

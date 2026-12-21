@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.01154v1",
+  "arxiv_id_base": "2507.01154",
+  "version": 1,
+  "title": "FlashDP: Private Training Large Language Models with Efficient DP-SGD",
+  "authors": [
+    "Liangyu Wang",
+    "Junxiao Wang",
+    "Jie Ren",
+    "Zihang Xiang",
+    "David E. Keyes",
+    "Di Wang"
+  ],
+  "abstract": "As large language models (LLMs) increasingly underpin technological advancements, the privacy of their training data emerges as a critical concern. Differential Privacy (DP) serves as a rigorous mechanism to protect this data, yet its integration via Differentially Private Stochastic Gradient Descent (DP-SGD) introduces substantial challenges, primarily due to the complexities of per-sample gradient clipping. Current explicit methods, such as Opacus, necessitate extensive storage for per-sample gradients, significantly inflating memory requirements. Conversely, implicit methods like GhostClip reduce storage needs by recalculating gradients multiple times, which leads to inefficiencies due to redundant computations. This paper introduces FlashDP, an innovative cache-friendly per-layer DP-SGD that consolidates necessary operations into a single task, calculating gradients only once in a fused manner. This approach not only diminishes memory movement by up to \\textbf{50\\%} but also cuts down redundant computations by \\textbf{20\\%}, compared to previous methods. Consequently, FlashDP does not increase memory demands and achieves a \\textbf{90\\%} throughput compared to the Non-DP method on a four-A100 system during the pre-training of the Llama-13B model, while maintaining parity with standard per-layer clipped DP-SGD in terms of accuracy. These advancements establish FlashDP as a pivotal development for efficient and privacy-preserving training of LLMs. FlashDP's code has been open-sourced in https://github.com/kaustpradalab/flashdp.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-07-01T19:28:37Z",
+  "updated": "2025-07-01T19:28:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2507.01154v1",
+  "pdf_url": "https://arxiv.org/pdf/2507.01154v1.pdf",
+  "html_url": "https://arxiv.org/abs/2507.01154v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:08:58Z",
+  "is_verified": "not_verified_yet"
+}

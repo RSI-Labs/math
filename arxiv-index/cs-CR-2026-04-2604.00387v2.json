@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.00387v2",
+  "arxiv_id_base": "2604.00387",
+  "version": 2,
+  "title": "RAGShield: Detecting Numerical Claim Manipulation in Government RAG Systems",
+  "authors": [
+    "KrishnaSaiReddy Patil"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) systems are deployed across federal agencies for citizen-facing tax guidance, benefits eligibility, and legal information, where a single incorrect number causes direct financial harm. This paper proves that all embedding-based RAG defenses share a fundamental blind spot: changing a tax deduction by $50,000 produces cosine similarity 0.9998, invisible to every known detection threshold. Across 174 manipulation pairs and two embedding models, the mean sensitivity gap is 1,459x. The blind spot is confirmed on real IRS documents.The root cause is that embeddings encode topic, not numerical precision. RAGShield sidesteps this by operating on extracted values directly: a pattern-based engine identifies dollar amounts and percentages in government text, links each value to its governing entity through two-pass context propagation (99.8% entity detection on 2,742 real IRS passages), and verifies every claim against a cross-source registry built from the corpus itself. A temporal tracker flags value changes that fall outside known government update schedules. On 430 attacks generated from real IRS document content, RAGShield detects every one (0.0% ASR, 95% CI [0%, 1%]) while embedding-based defenses miss 79-90% of the same attacks.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-01T02:16:42Z",
+  "updated": "2026-04-04T07:18:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 15 tables, 1 figure, 2 algorithms",
+  "abs_url": "https://arxiv.org/abs/2604.00387v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.00387v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.00387v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:28Z",
+  "is_verified": "not_verified_yet"
+}

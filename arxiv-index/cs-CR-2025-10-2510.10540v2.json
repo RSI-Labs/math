@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2510.10540v2",
+  "arxiv_id_base": "2510.10540",
+  "version": 2,
+  "title": "Predicting Module-Lattice Reduction",
+  "authors": [
+    "Léo Ducas",
+    "Lynn Engelberts",
+    "Paola de Perthuis"
+  ],
+  "abstract": "Is module-lattice reduction better than unstructured lattice reduction? This question was highlighted as 'Q8' in the Kyber NIST standardization submission (Avanzi et al., 2021), as potentially affecting the concrete security of Kyber and other module-lattice-based schemes. Foundational works on module-lattice reduction (Lee, Pellet-Mary, Stehlé, and Wallet, ASIACRYPT 2019; Mukherjee and Stephens-Davidowitz, CRYPTO 2020) confirmed the existence of such module variants of LLL and block-reduction algorithms, but focus only on provable worst-case asymptotic behavior. In this work, we present a concrete average-case analysis of module-lattice reduction. Specifically, we address the question of the expected slope after running module-BKZ, and pinpoint the discriminant $Δ_K$ of the number field at hand as the main quantity driving this slope. We convert this back into a gain or loss on the blocksize $β$: module-BKZ in a number field $K$ of degree $d$ requires an SVP oracle of dimension $β+ \\log(|Δ_K| / d^d)β/(d\\log β) + o(β/ \\log β)$ to reach the same slope as unstructured BKZ with blocksize $β$. This asymptotic summary hides further terms that we predict concretely using experimentally verified heuristics. Incidentally, we provide the first open-source implementation of module-BKZ for some cyclotomic fields. For power-of-two cyclotomic fields, we have $|Δ_K| = d^d$, and conclude that module-BKZ requires a blocksize larger than its unstructured counterpart by $d-1+o(1)$. On the contrary, for all other cyclotomic fields we have $|Δ_K| < d^d$, so module-BKZ provides a sublinear $Θ(β/\\log β)$ gain on the required blocksize, yielding a subexponential speedup of $\\exp(Θ(β/\\log β))$.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-12T10:46:55Z",
+  "updated": "2026-02-04T14:38:30Z",
+  "doi": "10.1007/978-981-95-5099-9_5",
+  "journal_ref": "ASIACRYPT 2025",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.10540v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.10540v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.10540v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:19:06Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2510.09272v1",
+  "arxiv_id_base": "2510.09272",
+  "version": 1,
+  "title": "Modern iOS Security Features -- A Deep Dive into SPTM, TXM, and Exclaves",
+  "authors": [
+    "Moritz Steffin",
+    "Jiska Classen"
+  ],
+  "abstract": "The XNU kernel is the basis of Apple's operating systems. Although labeled as a hybrid kernel, it is found to generally operate in a monolithic manner by defining a single privileged trust zone in which all system functionality resides. This has security implications, as a kernel compromise has immediate and significant effects on the entire system. Over the past few years, Apple has taken steps towards a more compartmentalized kernel architecture and a more microkernel-like design. To date, there has been no scientific discussion of SPTM and related security mechanisms. Therefore, the understanding of the system and the underlying security mechanisms is minimal. In this paper, we provide a comprehensive analysis of new security mechanisms and their interplay, and create the first conclusive writeup considering all current mitigations. SPTM acts as the sole authority regarding memory retyping. Our analysis reveals that, through SPTM domains based on frame retyping and memory mapping rule sets, SPTM introduces domains of trust into the system, effectively gapping different functionalities from one another. Gapped functionality includes the TXM, responsible for code signing and entitlement verification. We further demonstrate how this introduction lays the groundwork for the most recent security feature of Exclaves, and conduct an in-depth analysis of its communication mechanisms. We discover multifold ways of communication, most notably xnuproxy as a secure world request handler, and the Tightbeam IPC framework. The architecture changes are found to increase system security, with key and sensitive components being moved out of XNU's direct reach. This also provides additional security guarantees in the event of a kernel compromise, which is no longer an immediate threat at the highest trust level.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-10T11:14:27Z",
+  "updated": "2025-10-10T11:14:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.09272v1",
+  "pdf_url": "https://arxiv.org/pdf/2510.09272v1.pdf",
+  "html_url": "https://arxiv.org/abs/2510.09272v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:19:06Z",
+  "is_verified": "not_verified_yet"
+}

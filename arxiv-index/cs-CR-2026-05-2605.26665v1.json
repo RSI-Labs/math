@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2605.26665v1",
+  "arxiv_id_base": "2605.26665",
+  "version": 1,
+  "title": "Resolving the Correct Library: A Loader-Level Defense Solution Against Shared Object Hijacking",
+  "authors": [
+    "Can Ozkan",
+    "Dave Singelee"
+  ],
+  "abstract": "Shared library hijacking attacks in the Linux ecosystem, including embedded Linux, are a significant concern. It fundamentally exploits the dynamic linker's library-resolution semantics rather than modifying trusted libraries directly. Prior research has extensively analyzed attack vectors exploiting environment variables, embedded search paths, and dynamic loader internals, demonstrating that hijacking is rooted in fundamental loader behavior rather than isolated misconfigurations. Existing defenses either harden or replace the loader, enforce control-flow integrity after libraries are loaded, or apply file-centric integrity mechanisms such as signatures and measurement frameworks. However, these approaches fail to address a critical gap: none verify whether the shared object actually resolved by the loader is the intended and trusted one. In this paper, we argue that shared library hijacking is fundamentally a loader-resolution authenticity problem and present a loader-centric verification framework that enforces authenticity guarantees for the dynamic linker's resolution process. Our design supports both path-bound and location-independent (i.e., Build-ID-based) identity models combined with cryptographic hashing. We implement our approach on GNU libc (glibc) systems and evaluate it on both general-purpose Linux (e.g., Ubuntu) and embedded Linux (e.g., Buildroot) environments under emulation. Our results demonstrate that our proposed mechanism indeed prevents shared library hijacking attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-26T07:54:24Z",
+  "updated": "2026-05-26T07:54:24Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages including references, 2 figures, conference",
+  "abs_url": "https://arxiv.org/abs/2605.26665v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.26665v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.26665v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:42Z",
+  "is_verified": "not_verified_yet"
+}

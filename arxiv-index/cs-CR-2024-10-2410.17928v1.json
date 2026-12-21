@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2410.17928v1",
+  "arxiv_id_base": "2410.17928",
+  "version": 1,
+  "title": "SJMalloc: the security-conscious, fast, thread-safe and memory-efficient heap allocator",
+  "authors": [
+    "Stephan Bauroth"
+  ],
+  "abstract": "Heap-based exploits that leverage memory management errors continue to pose a significant threat to application security. The root cause of these vulnerabilities are the memory management errors within the applications, however various hardened allocator designs have been proposed as mitigation. A common feature of these designs is the strategic decision to store heap metadata separately from the application data in use, thereby reducing the risk of metadata corruption leading to security breaches. Despite their potential benefits, hardened allocators have not been widely adopted in real-world applications. The primary barrier to their adoption is the performance overheads they introduce. These overheads can negatively impact the efficiency and speed of applications, which is a critical consideration for developers and system administrators. Having learned from previous implementations, we developed SJMalloc, a general-purpose, high-performance allocator that addresses these concerns. SJMalloc stores its metadata out-of-band, away from the application's data on the heap. This design choice not only enhances security but also improves performance. Across a variety of real-world workloads, SJMalloc demonstrates a ~6% performance improvement compared to GLibcs allocator, while using only ~5% more memory. Furthermore, SJMalloc successfully passes the generic elements of the GLibc malloc testsuite and can thus be used as a drop-in replacement for the standard allocator, offering an easy upgrade path for enhanced security and performance without requiring changes to existing applications.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2024-10-23T14:47:12Z",
+  "updated": "2024-10-23T14:47:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.17928v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.17928v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.17928v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:47:49Z",
+  "is_verified": "not_verified_yet"
+}

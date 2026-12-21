@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.21048v1",
+  "arxiv_id_base": "2512.21048",
+  "version": 1,
+  "title": "zkFL-Health: Blockchain-Enabled Zero-Knowledge Federated Learning for Medical AI Privacy",
+  "authors": [
+    "Savvy Sharma",
+    "George Petrovic",
+    "Sarthak Kaushik"
+  ],
+  "abstract": "Healthcare AI needs large, diverse datasets, yet strict privacy and governance constraints prevent raw data sharing across institutions. Federated learning (FL) mitigates this by training where data reside and exchanging only model updates, but practical deployments still face two core risks: (1) privacy leakage via gradients or updates (membership inference, gradient inversion) and (2) trust in the aggregator, a single point of failure that can drop, alter, or inject contributions undetected. We present zkFL-Health, an architecture that combines FL with zero-knowledge proofs (ZKPs) and Trusted Execution Environments (TEEs) to deliver privacy-preserving, verifiably correct collaborative training for medical AI. Clients locally train and commit their updates; the aggregator operates within a TEE to compute the global update and produces a succinct ZK proof (via Halo2/Nova) that it used exactly the committed inputs and the correct aggregation rule, without revealing any client update to the host. Verifier nodes validate the proof and record cryptographic commitments on-chain, providing an immutable audit trail and removing the need to trust any single party. We outline system and threat models tailored to healthcare, the zkFL-Health protocol, security/privacy guarantees, and a performance evaluation plan spanning accuracy, privacy risk, latency, and cost. This framework enables multi-institutional medical AI with strong confidentiality, integrity, and auditability, key properties for clinical adoption and regulatory compliance.",
+  "categories": [
+    "cs.CR",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-24T08:29:28Z",
+  "updated": "2025-12-24T08:29:28Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "10 pages, 1 figure, 5 tables",
+  "abs_url": "https://arxiv.org/abs/2512.21048v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.21048v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.21048v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:26:36Z",
+  "is_verified": "not_verified_yet"
+}

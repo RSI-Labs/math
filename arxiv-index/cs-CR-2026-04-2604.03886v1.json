@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.03886v1",
+  "arxiv_id_base": "2604.03886",
+  "version": 1,
+  "title": "From High-Level Types to Low-Level Monitors: Synthesizing Verified Runtime Checkers for MAVLink",
+  "authors": [
+    "Arthur Amorim",
+    "Paul Gazzillo",
+    "Max Taylor",
+    "Lance Joneckis"
+  ],
+  "abstract": "Standard communication protocols for Unmanned Aerial Vehicles (UAVs), such as MAVLink, lack the capability to enforce the contextual validity of message sequences. Autopilots therefore remain vulnerable to stealthy attacks, where syntactically correct but semantically ill-timed commands induce unsafe states without triggering physical anomaly detectors. Prior work (DATUM) demonstrated that global Refined Multiparty Session Types (RMPSTs) are an effective specification language for centralized MAVLink protocol enforcement, but suffered from two engineering failures: manual proof terms interleaved with protocol definitions, and an OCaml extraction backend whose managed runtime is incompatible with resource-constrained UAV hardware. We present Platum, a framework that addresses both failures with a minimal DSL requiring only the five semantic components of a global session type (sender, receiver, label, payload variable, refinement predicate), whose structural well-formedness conditions are confirmed via reflective decision procedures in Meta-F*. Confirmed specifications are compiled directly into flat, allocation-free C Finite State Machines (FSMs), deployed as centralized proxy monitors at the GCS/UAV communication boundary. Our evaluation demonstrates a 4x reduction in total monitor latency and lower memory overhead compared to DATUM, measured via ArduPilot SITL simulation.",
+  "categories": [
+    "cs.CR",
+    "cs.FL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-04T22:45:02Z",
+  "updated": "2026-04-04T22:45:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in NASA Formal Methods Symposium 2026 (NFM'26)",
+  "abs_url": "https://arxiv.org/abs/2604.03886v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.03886v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.03886v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

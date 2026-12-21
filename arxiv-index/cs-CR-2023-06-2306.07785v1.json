@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.07785v1",
+  "arxiv_id_base": "2306.07785",
+  "version": 1,
+  "title": "SafeBet: Secure, Simple, and Fast Speculative Execution",
+  "authors": [
+    "Conor Green",
+    "Cole Nelson",
+    "Mithuna Thottethodi",
+    "T. N. Vijaykumar"
+  ],
+  "abstract": "Spectre attacks exploit microprocessor speculative execution to read and transmit forbidden data outside the attacker's trust domain and sandbox. Recent hardware schemes allow potentially-unsafe speculative accesses but prevent the secret's transmission by delaying most access-dependent instructions even in the predominantly-common, no-attack case, which incurs performance loss and hardware complexity. Instead, we propose SafeBet which allows only, and does not delay most, safe accesses, achieving both security and high performance. SafeBet is based on the key observation that speculatively accessing a destination location is safe if the location's access by the same static trust domain has been committed previously; and potentially unsafe, otherwise. We extend this observation to handle inter trust-domain code and data interactions. SafeBet employs the Speculative Memory Access Control Table (SMACT) to track non-speculative trust domain code region-destination pairs. Disallowed accesses wait until reaching commit to trigger well-known replay, with virtually no change to the pipeline. Software simulations using SpecCPU benchmarks show that SafeBet uses an 8.3-KB SMACT per core to perform within 6% on average (63% at worst) of the unsafe baseline behind which NDA-restrictive, a previous scheme of security and hardware complexity comparable to SafeBet's, lags by 83% on average.",
+  "categories": [
+    "cs.AR",
+    "cs.CR"
+  ],
+  "primary_category": "cs.AR",
+  "published": "2023-06-13T14:07:52Z",
+  "updated": "2023-06-13T14:07:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2306.07785v1",
+  "pdf_url": "https://arxiv.org/pdf/2306.07785v1.pdf",
+  "html_url": "https://arxiv.org/abs/2306.07785v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:10:35Z",
+  "is_verified": "not_verified_yet"
+}

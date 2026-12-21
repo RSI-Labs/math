@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2410.00452v1",
+  "arxiv_id_base": "2410.00452",
+  "version": 1,
+  "title": "A Scheduling-Aware Defense Against Prefetching-Based Side-Channel Attacks",
+  "authors": [
+    "Till Schlüter",
+    "Nils Ole Tippenhauer"
+  ],
+  "abstract": "Modern computer processors use microarchitectural optimization mechanisms to improve performance. As a downside, such optimizations are prone to introducing side-channel vulnerabilities. Speculative loading of memory, called prefetching, is common in real-world CPUs and may cause such side-channel vulnerabilities: Prior work has shown that it can be exploited to bypass process isolation and leak secrets, such as keys used in RSA, AES, and ECDH implementations. However, to this date, no effective and efficient countermeasure has been presented that secures software on systems with affected prefetchers. In this work, we answer the question: How can a process defend against prefetch-based side channels? We first systematize prefetching-based side-channel vulnerabilities presented in academic literature so far. Next, we design and implement PreFence, a scheduling-aware defense against these side channels that allows processes to disable the prefetcher temporarily during security-critical operations. We implement our countermeasure for an x86_64 and an ARM processor; it can be adapted to any platform that allows to disable the prefetcher. We evaluate our defense and find that our solution reliably stops prefetch leakage. Our countermeasure causes negligible performance impact while no security-relevant code is executed, and its worst case performance is comparable to completely turning off the prefetcher. The expected average performance impact depends on the security-relevant code in the application and can be negligible as we demonstrate with a simple web server application. We expect our countermeasure could widely be integrated in commodity OS, and even be extended to signal generally security-relevant code to the kernel to allow coordinated application of countermeasures.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-01T07:12:23Z",
+  "updated": "2024-10-01T07:12:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.00452v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.00452v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.00452v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:45:44Z",
+  "is_verified": "not_verified_yet"
+}

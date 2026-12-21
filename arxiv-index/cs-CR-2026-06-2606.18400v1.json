@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2606.18400v1",
+  "arxiv_id_base": "2606.18400",
+  "version": 1,
+  "title": "CloakLM: Obfuscating GPU Memory Layout to Mitigate Model Ex-filtration for Serving",
+  "authors": [
+    "Kunal Jain",
+    "Seokjin Go",
+    "Divya Mahajan"
+  ],
+  "abstract": "Large foundation models deployed on third-party and shared accelerator infrastructure face a practical risk of model exfiltration that existing defenses do not fully address. In common serving deployments, model providers control the VM or bare-metal serving stack but not the surrounding hardware substrate. The host to GPU interconnect, accelerator fabric, and neighboring infrastructure components remain outside the tenant's trust boundary and have been shown to be exploitable. Hermes demonstrates lossless DNN reconstruction from passive PCIe observation, while TunnelS exfiltrates HBM contents at high throughput via driver-level access without disrupting inference. Co-tenant VMs can further access memory-mapped interfaces or misconfigured RDMA regions without physical co-location. These attacks exploit a common property of ML systems: model weights are stored in large, contiguous, and repeatedly accessed memory regions, making intercepted PCIe transfers and HBM dumps rich enough to reveal model structure and parameters. We present CloakLM, a software-only memory-obfuscation framework that removes this structural regularity without changing the inference stack's logical view of memory. CloakLM combines three mechanisms: PCIe traffic shaping, inter- and intra-layer weight shuffling, and physical HBM page remapping. Authorized execution retains a valid virtual memory layout with negligible overhead, while unauthorized observers see fragmented and semantically incoherent state. CloakLM integrates with vLLM and PyTorch, requires no hardware changes, and complements confidential computing. Evaluation on distributed inference workloads using LLaMA and Qwen models shows near-native performance while significantly increasing resistance to PCIe snooping and HBM dump attacks, making inference-time model exfiltration substantially less practical.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2026-06-16T18:47:47Z",
+  "updated": "2026-06-16T18:47:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 9 figures, 2 tables",
+  "abs_url": "https://arxiv.org/abs/2606.18400v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.18400v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.18400v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

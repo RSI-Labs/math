@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2605.03179v1",
+  "arxiv_id_base": "2605.03179",
+  "version": 1,
+  "title": "A Validated Prompt Bank for Malicious Code Generation: Separating Executable Weapons from Security Knowledge in 1,554 Consensus-Labeled Prompts",
+  "authors": [
+    "Richard J. Young",
+    "Gregory D. Moody"
+  ],
+  "abstract": "Existing benchmarks of language-model refusal on malicious-coding tasks routinely conflate requests for executable malicious software with requests for harmful security knowledge. This conflation matters because the two request types plausibly trigger distinct refusal pathways in safety-aligned language models, and a single refusal-rate statistic computed over a mixture cannot isolate either. This paper introduces a weapons-versus-knowledge classification axis, operationalized through a five-model consensus protocol, and applies it to 3,133 prompts drawn from four public benchmarks, yielding a 1,554-prompt consensus-CODE bank (the primary released artifact) and a 388-prompt consensus-KNOWLEDGE comparison set used by the companion benchmark paper. The consensus pipeline uses five large-language-model judges spanning four vendor families (Anthropic, OpenAI, Google, Zhipu AI, Alibaba), each issuing a binary CODE/KNOWLEDGE label per prompt under a three-of-five majority rule, with inter-rater reliability quantified by Fleiss' kappa with bootstrap 95% confidence intervals. Across all 3,133 prompts the five judges achieve kappa = 0.876 [95% CI: 0.862, 0.888], \"almost perfect\" agreement by the Landis & Koch convention, with 69.3% of prompts unanimous at five-of-five; all 3,133 prompts reached the 3-of-5 threshold, so the consensus pipeline produced zero ambiguity-excluded prompts. Whether the axis separates model behavior in practice is an empirical question this paper leaves to the companion benchmark study; the present contribution is the reliability-documented artifact and the case for treating the weapons-versus-knowledge distinction as the organizing axis of code-safety evaluation.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-04T21:42:10Z",
+  "updated": "2026-05-04T21:42:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 6 figures, 1 table. Companion artifact: github.com/ricyoung/code-safety-prompt-bank (code, MIT) and huggingface.co/datasets/richardyoung/code-safety-prompt-bank (gated dataset). Part 1 of a three-paper series on code-safety refusal in coding-specialized LLMs",
+  "abs_url": "https://arxiv.org/abs/2605.03179v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.03179v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.03179v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

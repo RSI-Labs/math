@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.07214v1",
+  "arxiv_id_base": "2601.07214",
+  "version": 1,
+  "title": "BlindU: Blind Machine Unlearning without Revealing Erasing Data",
+  "authors": [
+    "Weiqi Wang",
+    "Zhiyi Tian",
+    "Chenhan Zhang",
+    "Shui Yu"
+  ],
+  "abstract": "Machine unlearning enables data holders to remove the contribution of their specified samples from trained models to protect their privacy. However, it is paradoxical that most unlearning methods require the unlearning requesters to firstly upload their data to the server as a prerequisite for unlearning. These methods are infeasible in many privacy-preserving scenarios where servers are prohibited from accessing users' data, such as federated learning (FL). In this paper, we explore how to implement unlearning under the condition of not uncovering the erasing data to the server. We propose \\textbf{Blind Unlearning (BlindU)}, which carries out unlearning using compressed representations instead of original inputs. BlindU only involves the server and the unlearning user: the user locally generates privacy-preserving representations, and the server performs unlearning solely on these representations and their labels. For the FL model training, we employ the information bottleneck (IB) mechanism. The encoder of the IB-based FL model learns representations that distort maximum task-irrelevant information from inputs, allowing FL users to generate compressed representations locally. For effective unlearning using compressed representation, BlindU integrates two dedicated unlearning modules tailored explicitly for IB-based models and uses a multiple gradient descent algorithm to balance forgetting and utility retaining. While IB compression already provides protection for task-irrelevant information of inputs, to further enhance the privacy protection, we introduce a noise-free differential privacy (DP) masking method to deal with the raw erasing data before compressing. Theoretical analysis and extensive experimental results illustrate the superiority of BlindU in privacy protection and unlearning effectiveness compared with the best existing privacy-preserving unlearning benchmarks.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-12T05:09:09Z",
+  "updated": "2026-01-12T05:09:09Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.07214v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.07214v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.07214v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:17Z",
+  "is_verified": "not_verified_yet"
+}

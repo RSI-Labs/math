@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2310.08012v1",
+  "arxiv_id_base": "2310.08012",
+  "version": 1,
+  "title": "AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE",
+  "authors": [
+    "Wei Ao",
+    "Vishnu Naresh Boddeti"
+  ],
+  "abstract": "Secure inference of deep convolutional neural networks (CNNs) under RNS-CKKS involves polynomial approximation of unsupported non-linear activation functions. However, existing approaches have three main limitations: 1) Inflexibility: The polynomial approximation and associated homomorphic evaluation architecture are customized manually for each CNN architecture and do not generalize to other networks. 2) Suboptimal Approximation: Each activation function is approximated instead of the function represented by the CNN. 3) Restricted Design: Either high-degree or low-degree polynomial approximations are used. The former retains high accuracy but slows down inference due to bootstrapping operations, while the latter accelerates ciphertext inference but compromises accuracy. To address these limitations, we present AutoFHE, which automatically adapts standard CNNs for secure inference under RNS-CKKS. The key idea is to adopt layerwise mixed-degree polynomial activation functions, which are optimized jointly with the homomorphic evaluation architecture in terms of the placement of bootstrapping operations. The problem is modeled within a multi-objective optimization framework to maximize accuracy and minimize the number of bootstrapping operations. AutoFHE can be applied flexibly on any CNN architecture, and it provides diverse solutions that span the trade-off between accuracy and latency. Experimental evaluation over RNS-CKKS encrypted CIFAR datasets shows that AutoFHE accelerates secure inference by $1.32\\times$ to $1.8\\times$ compared to methods employing high-degree polynomials. It also improves accuracy by up to 2.56% compared to methods using low-degree polynomials. Lastly, AutoFHE accelerates inference and improves accuracy by $103\\times$ and 3.46%, respectively, compared to CNNs under TFHE.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-10-12T03:28:14Z",
+  "updated": "2023-10-12T03:28:14Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "USENIX Security Symposium 2024",
+  "abs_url": "https://arxiv.org/abs/2310.08012v1",
+  "pdf_url": "https://arxiv.org/pdf/2310.08012v1.pdf",
+  "html_url": "https://arxiv.org/abs/2310.08012v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:19:42Z",
+  "is_verified": "not_verified_yet"
+}

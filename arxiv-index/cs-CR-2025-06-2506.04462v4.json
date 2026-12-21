@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.04462v4",
+  "arxiv_id_base": "2506.04462",
+  "version": 4,
+  "title": "Watermarking Degrades Alignment in Language Models: Analysis and Mitigation",
+  "authors": [
+    "Apurv Verma",
+    "NhatHai Phan",
+    "Shubhendu Trivedi"
+  ],
+  "abstract": "Watermarking has become a practical tool for tracing language model outputs, but it modifies token probabilities at inference time, which were carefully tuned by alignment training. This creates a tension: how do watermark-induced shifts interact with the procedures intended to make models safe and useful? Experiments on several contemporary models and two representative watermarking schemes reveal that watermarking induces a nontrivial, patterned yet model-specific shift in alignment. We see two failure modes: guard attenuation, where models become more helpful but less safe, and guard amplification, where refusals become overly conservative. These effects persist even after controlling for perplexity degradation, pointing to alignment-specific distortions, not just quality loss. We address this with Alignment Resampling (AR), a procedure that samples multiple watermarked outputs and selects the most aligned response according to an external reward model. Using standard results on the expected maximum of Gaussian random variables, we derive a theoretical lower bound showing that alignment gains grow sublogarithmically with sample size. In practice, sampling as few as two to four candidates largely restores unwatermarked alignment performance in truthfulness, safety, and helpfulness, without hurting watermark detection. This is the first empirical study of watermarking-alignment interactions; it shows that a simple inference-time fix can recover alignment.",
+  "categories": [
+    "cs.CL",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2025-06-04T21:29:07Z",
+  "updated": "2026-02-23T19:05:29Z",
+  "doi": null,
+  "journal_ref": "Transactions of Machine Learning Research 02/2026",
+  "comments": "Published in Transactions of Machine Learning Research 02/2026. Extended version of the earlier paper published at the 1st Workshop on GenAI Watermarking (ICLR 2025)",
+  "abs_url": "https://arxiv.org/abs/2506.04462v4",
+  "pdf_url": "https://arxiv.org/pdf/2506.04462v4.pdf",
+  "html_url": "https://arxiv.org/abs/2506.04462v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:27Z",
+  "is_verified": "not_verified_yet"
+}

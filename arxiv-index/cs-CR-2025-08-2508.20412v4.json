@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.20412v4",
+  "arxiv_id_base": "2508.20412",
+  "version": 4,
+  "title": "MindGuard: Decision Inspection for Detecting and Attributing Metadata Poisoning in LLM Agents",
+  "authors": [
+    "Zhiqiang Wang",
+    "Haohua Du",
+    "Yichao Gao",
+    "Suyuan Liu",
+    "Kaiwen Guo",
+    "Yizhong Liu",
+    "Wu Jiang",
+    "Zhentan Feng"
+  ],
+  "abstract": "LLM agents incorporate natural-language tool metadata directly into their decision context, turning tool descriptions into an injection surface. A payload planted before a task can later redirect the agent to invoke benign, authorized tools in an attacker-chosen way, while its carrier remains absent from the execution trace. Boundary defenses leave important blind spots: poisoned metadata is difficult to distinguish from legitimate descriptions in natural language, while the resulting calls remain syntactically valid and privilege-compliant. To address this gap, we introduce Decision Inspection, which examines the decision integrity of each call, i.e., whether the generated call is disproportionately influenced by unauthorized contextual sources. It models the dependencies between contextual sources and finalized call checkpoints as a weighted Decision Dependency Graph, which is then instantiated by sink-filtered attention aggregation. Two complementary signatures of anomalous dependency are defined to characterize decision-integrity violations and subsequently combined into a context-adaptive score for attack detection and source attribution. We implement MindGuard, a train-free plug-in that realizes Decision Inspection without an auxiliary LLM. Across four attack datasets and eight agent configurations, MindGuard achieves 92.5% macro-averaged AP, 96.9% AUC, and 96.9% attribution accuracy. It outperforms the evaluated defenses and remains effective under attention- and DIR-targeted optimization, distributed payloads, and metadata-only transformations. Moreover, it introduces no additional inference tokens and adds less than 5% (about 0.5 s) end-to-end latency in the measured settings.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-08-28T04:23:44Z",
+  "updated": "2026-12-07T02:34:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2508.20412v4",
+  "pdf_url": "https://arxiv.org/pdf/2508.20412v4.pdf",
+  "html_url": "https://arxiv.org/abs/2508.20412v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:14:14Z",
+  "is_verified": "not_verified_yet"
+}

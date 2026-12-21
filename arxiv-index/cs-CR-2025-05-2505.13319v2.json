@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.13319v2",
+  "arxiv_id_base": "2505.13319",
+  "version": 2,
+  "title": "SVAFD: A Secure and Verifiable Co-Aggregation Protocol for Federated Distillation",
+  "authors": [
+    "Tian Wen",
+    "Sheng Sun",
+    "Yuwei Wang",
+    "Peiyan Chen",
+    "Zhiyuan Wu",
+    "Min Liu",
+    "Bo Gao"
+  ],
+  "abstract": "Secure Aggregation (SA) is an indispensable component of Federated Learning (FL) that concentrates on privacy preservation while allowing for robust aggregation. However, most SA designs rely heavily on the unrealistic assumption of homogeneous model architectures. Federated Distillation (FD), which aggregates locally computed logits instead of model parameters, introduces a promising alternative for cooperative training in heterogeneous model settings. Nevertheless, we recognize two major challenges in implementing SA for FD. (i) Prior SA designs encourage a dominant server, who is solely responsible for collecting, aggregating and distributing. Such central authority facilitates server to forge aggregation proofs or collude to bypass the claimed security guarantees; (ii) Existing SA, tailored for FL models, overlook the intrinsic properties of logits, making them unsuitable for FD. To address these challenges, we propose SVAFD, the first SA protocol that is specifically designed for FD. At a high level, SVAFD incorporates two innovations: (i) a multilateral co-aggregation method tha redefines the responsibilities of clients and server. Clients autonomously evaluate and aggregate logits shares locally with a lightweight coding scheme, while the server handles ciphertext decoding and performs the task of generating verification proofs; (ii) a quality-aware knowledge filtration method that facilitates biased logits exclusion against poisoning attacks. Moreover, SVAFD is resilient to stragglers and colluding clients, making it well-suited for dynamic networks in real-world applications. We have implemented the SVAFD prototype over four emerging FD architectures and evaluated it against poisoning and inference attacks. Results demonstrate that SVAFD improves model accuracy, making it a significant step forward in secure and verifiable aggregation for heterogeneous FL systems.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-05-19T16:30:27Z",
+  "updated": "2025-05-20T04:32:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 16 figures, 3 tables, 27 equations",
+  "abs_url": "https://arxiv.org/abs/2505.13319v2",
+  "pdf_url": "https://arxiv.org/pdf/2505.13319v2.pdf",
+  "html_url": "https://arxiv.org/abs/2505.13319v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:04:22Z",
+  "is_verified": "not_verified_yet"
+}

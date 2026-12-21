@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.11820v1",
+  "arxiv_id_base": "2602.11820",
+  "version": 1,
+  "title": "Solving the Post-Quantum Control Plane Bottleneck: Energy-Aware Cryptographic Scheduling in Open RAN",
+  "authors": [
+    "Neha Gupta",
+    "Hamed Alimohammadi",
+    "Mohammad Shojafar",
+    "De Mi",
+    "Muhammad N. M. Bhutta"
+  ],
+  "abstract": "The Open Radio Access Network (O-RAN) offers flexibility and innovation but introduces unique security vulnerabilities, particularly from cryptographically relevant quantum computers. While Post-Quantum Cryptography (PQC) is the primary scalable defence, its computationally intensive handshakes create a significant bottleneck for the RAN control plane, posing sustainability challenges. This paper proposes an energy-aware framework to solve this PQC bottleneck, ensuring quantum resilience without sacrificing operational energy efficiency. The system employs an O-RAN aligned split: a Crypto Policy rApp residing in the Non-Real-Time (Non-RT) RIC defines the strategic security envelope (including PQC suites), while a Security Operations Scheduling (SOS) xApp in the Near-RT RIC converts these into tactical timing and placement intents. Cryptographic enforcement remains at standards-compliant endpoints: the Open Fronthaul utilizes Media Access Control Security (MACsec) at the O-DU/O-RU, while the xhaul (midhaul and backhaul) utilizes IP Security (IPsec) at tunnel terminators. The SOS xApp reduces PQC overhead by batching non-urgent handshakes, prioritizing session resumption, and selecting parameters that meet slice SLAs while minimizing joules per secure connection. We evaluate the architecture via a Discrete-Event Simulation (DES) using 3GPP-aligned traffic profiles and verified hardware benchmarks from literature. Results show that intelligent scheduling can reduce per-handshake energy by approximately 60 percent without violating slice latency targets.",
+  "categories": [
+    "cs.CR",
+    "eess.SY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-12T10:58:54Z",
+  "updated": "2026-02-12T10:58:54Z",
+  "doi": "10.1109/MCOM.001.2500688",
+  "journal_ref": null,
+  "comments": "Submitted to IEEE",
+  "abs_url": "https://arxiv.org/abs/2602.11820v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.11820v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.11820v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:04Z",
+  "is_verified": "not_verified_yet"
+}

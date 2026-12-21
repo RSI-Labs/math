@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.03974v1",
+  "arxiv_id_base": "2605.03974",
+  "version": 1,
+  "title": "LIPPEN: A Lightweight In-Place Pointer Encryption Architecture for Pointer Integrity",
+  "authors": [
+    "Erfan Iravani",
+    "Lalit Prasad Peri",
+    "Mohannad Ismail",
+    "Charitha Tumkur Siddalingaradhya",
+    "Changwoo Min",
+    "Elif Bilge Kavun",
+    "Wenjie Xiong"
+  ],
+  "abstract": "Memory-safety violations in C and C++ programs continue to enable sophisticated exploitation techniques such as control-flow hijacking and data-oriented attacks. Existing hardware defenses either rely on address space layout randomization (ASLR) or attach explicit metadata to pointers to verify their integrity. External metadata schemes provide strong guarantees, but incur additional memory accesses and memory footprint overhead. In-place authentication mechanisms, such as ARM Pointer Authentication (PAC), achieve low overhead at the cost of limited entropy and susceptibility to brute-force and reuse attacks. This paper presents LIPPEN, a hardware-software co-design for full-pointer encryption that provides strong pointer integrity and confidentiality with zero metadata overhead. LIPPEN treats every pointer as an encrypted block, cryptographically binding it to its execution context and decrypting it transparently at dereference time. By re-purposing the entire 64-bit pointer field for encryption rather than preserving raw address bits, LIPPEN maximizes entropy, eliminates the brute-force weaknesses of truncated authentication codes, and maintains binary compatibility with existing PAC-enabled software. We prototype LIPPEN on FPGA using 64-bit RISC-V Rocket and BOOM cores, and evaluate it with microbenchmarks, nbench, and SPEC CPU2017. We compare against both an in-house RISC-V PAC implementation and Apple's PAC on the M1 processor. Across these workloads, LIPPEN provides comprehensive pointer protection with runtime overhead comparable to PAC-based schemes, while incurring negligible area and power overhead. These results show that LIPPEN is a practical design point for deploying strong pointer protection in real processors.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-05T16:58:17Z",
+  "updated": "2026-05-05T16:58:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages excluding Artifact, 6 figures, accepted at ISCA 2026",
+  "abs_url": "https://arxiv.org/abs/2605.03974v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.03974v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.03974v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:05Z",
+  "is_verified": "not_verified_yet"
+}

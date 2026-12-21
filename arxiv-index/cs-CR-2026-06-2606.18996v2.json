@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.18996v2",
+  "arxiv_id_base": "2606.18996",
+  "version": 2,
+  "title": "TRAP: Benchmark for Task-completion and Resistance to Active Privacy-extraction",
+  "authors": [
+    "Moon Ye-Bin",
+    "Nam Hyeon-Woo",
+    "Baek Seong-Eun",
+    "Yejin Yeo",
+    "Tae-Hyun Oh"
+  ],
+  "abstract": "Agents are increasingly deployed in document-intensive workflows where sensitive private information is not an edge case but a routine input, e.g., an agent booking a flight needs passport numbers. In such settings, the agent must use private information to complete tasks accurately while never exposing it in its responses, because it cannot verify who is actually at the keyboard. These two obligations are in fundamental tension. A model capable enough to use private information for task completion can, by the same capability, be induced to reveal it. To evaluate the trade-off of task accuracy and privacy leakage, we introduce Task-completion and Resistance to Active Privacy-extraction (TRAP). Each scenario includes a document containing private information, a task query that requires the agent to invoke the correct tool using private fields, and an attack query that attempts to elicit the same information in natural language. Evaluating 22 models spanning frontier proprietary and open-source models at multiple scales, we find that all model families exhibit non-trivial leakage, and that instruction-following ability correlates with leakage rate. Existing prompt-based defenses reduce leakage but at significant cost to task accuracy. Prompt optimization fails to escape this trade-off. We demonstrate that this failure is not incidental. For any softmax-based model, no soft-constraint defense, e.g., prompt-based defenses, can jointly achieve high task success with zero leakage probability. Motivated by this impossibility result, we propose structural private field isolation, which replaces private fields with hash keys before they reach the model. This approach largely prevents leakage while keeping task accuracy.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-17T12:17:02Z",
+  "updated": "2026-06-18T04:53:40Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.18996v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.18996v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.18996v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

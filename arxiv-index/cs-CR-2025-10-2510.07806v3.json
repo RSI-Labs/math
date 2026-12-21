@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.07806v3",
+  "arxiv_id_base": "2510.07806",
+  "version": 3,
+  "title": "Ancora: Accurate Intrusion Recovery for Web Applications",
+  "authors": [
+    "Yihao Peng",
+    "Biao Ma",
+    "Hai Wan",
+    "Xibin Zhao"
+  ],
+  "abstract": "Modern web application recovery presents a critical dilemma. Coarse-grained snapshot rollbacks cause unacceptable data loss for legitimate users. Surgically removing an attack's impact is hindered by a fundamental challenge in high-concurrency environments: it is difficult to attribute resulting file and database modifications to a specific attack-related request. We present Ancora, a system for precise intrusion recovery in web applications without invasive instrumentation. Ancora first isolates the full sequence of syscalls triggered by a single malicious request. Based on this sequence, Ancora addresses file and database modifications separately. To trace file changes, it builds a provenance graph that reveals all modifications, including those by exploit-spawned processes. To attribute database operations, a more difficult challenge due to connection pooling, Ancora introduces a novel spatiotemporal anchor. This anchor uses the request's network connection tuple and active time window to pinpoint exact database operations. With all malicious file and database operations precisely identified, Ancora performs a unified rewind and selective replay recovery. It reverts the system to a clean snapshot taken before the attack, then selectively re-applies only legitimate operations to both the file system and database. This completely removes the attack's effects while preserving concurrent legitimate data. We evaluated Ancora on 10 web applications and 20 CVE-based attack scenarios with concurrency up to 150 connections. Experiments demonstrate Ancora achieves 99.9% recovery accuracy with manageable overhead: up to 19.8% response latency increase and 17.8% QPS decrease in worst cases, and recovery throughput of 110.7 database operations per second and 27.2 affected files per second, effectively preserving legitimate data.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-09T05:33:09Z",
+  "updated": "2026-01-02T14:47:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted to IEEE-TDSC",
+  "abs_url": "https://arxiv.org/abs/2510.07806v3",
+  "pdf_url": "https://arxiv.org/pdf/2510.07806v3.pdf",
+  "html_url": "https://arxiv.org/abs/2510.07806v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:18:40Z",
+  "is_verified": "not_verified_yet"
+}

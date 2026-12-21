@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.12553v2",
+  "arxiv_id_base": "2506.12553",
+  "version": 2,
+  "title": "Beyond Laplace and Gaussian: Exploring the Generalized Gaussian Mechanism for Private Machine Learning",
+  "authors": [
+    "Roy Rinberg",
+    "Ilia Shumailov",
+    "Vikrant Singhal",
+    "Rachel Cummings",
+    "Nicolas Papernot"
+  ],
+  "abstract": "Differential privacy (DP) is obtained by randomizing a data analysis algorithm, which necessarily introduces a tradeoff between its utility and privacy. Many DP mechanisms are built upon one of two underlying tools: Laplace and Gaussian additive noise mechanisms. We expand the search space of algorithms by investigating the Generalized Gaussian (GG) mechanism, which samples the additive noise term $x$ with probability proportional to $e^{-\\frac{| x |}σ^β }$ for some $β\\geq 1$ (denoted $GG_{β, σ}(f,D)$). The Laplace and Gaussian mechanisms are special cases of GG for $β=1$ and $β=2$, respectively. We prove that the full GG family satisfies differential privacy and extend the PRV accountant to support privacy loss computation for these mechanisms. We then instantiate the GG mechanism in two canonical private learning pipelines, PATE and DP-SGD. Empirically, we explore PATE and DP-SGD with the GG mechanism across the computationally feasible values of $β$: $β\\in [1,2]$ for DP-SGD and $β\\in [1,4]$ for PATE. For both mechanisms, we find that $β=2$ (Gaussian) performs as well as or better than other values in their computational tractable domains.This provides justification for the widespread adoption of the Gaussian mechanism in DP learning.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "stat.ML"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-06-14T15:49:25Z",
+  "updated": "2026-04-02T02:19:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.12553v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.12553v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.12553v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:07:44Z",
+  "is_verified": "not_verified_yet"
+}

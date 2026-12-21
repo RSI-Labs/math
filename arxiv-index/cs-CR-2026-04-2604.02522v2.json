@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.02522v2",
+  "arxiv_id_base": "2604.02522",
+  "version": 2,
+  "title": "Opal: Private Memory for Personal AI",
+  "authors": [
+    "Darya Kaviani",
+    "Alp Eren Ozdarendeli",
+    "Jinhao Zhu",
+    "Yu Ding",
+    "Raluca Ada Popa"
+  ],
+  "abstract": "Personal AI systems increasingly retain long-term memory of user activity, including documents, emails, messages, meetings, and ambient recordings. Trusted hardware can keep this data private, but struggles to scale with a growing datastore. This pushes the data to external storage, which exposes retrieval access patterns that leak private information to the application provider. Oblivious RAM (ORAM) is a cryptographic primitive that can hide these patterns, but it requires a fixed access budget, precluding the query-dependent traversals that agentic memory systems rely on for accuracy. We present Opal, a private memory system for personal AI. Our key insight is to decouple all data-dependent reasoning from the bulk of personal data, confining it to the trusted enclave. The untrusted disk then sees only fixed, oblivious memory accesses. This enclave-resident component uses a lightweight knowledge graph to capture personal context that semantic search alone misses and handles continuous ingestion by piggybacking capacity management on every ORAM access. Evaluated on a comprehensive synthetic personal-data pipeline driven by stochastic communication models, Opal improves retrieval accuracy by 13 percentage points over semantic search and achieves 33x higher throughput with 19x lower infrastructure cost than a secure baseline. Opal is under consideration for deployment to millions of users at a major AI provider.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-02T21:23:00Z",
+  "updated": "2026-11-25T20:56:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.02522v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.02522v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.02522v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

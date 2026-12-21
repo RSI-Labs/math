@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.07867v3",
+  "arxiv_id_base": "2402.07867",
+  "version": 3,
+  "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+  "authors": [
+    "Wei Zou",
+    "Runpeng Geng",
+    "Binghui Wang",
+    "Jinyuan Jia"
+  ],
+  "abstract": "Large language models (LLMs) have achieved remarkable success due to their exceptional generative capabilities. Despite their success, they also have inherent limitations such as a lack of up-to-date knowledge and hallucination. Retrieval-Augmented Generation (RAG) is a state-of-the-art technique to mitigate these limitations. The key idea of RAG is to ground the answer generation of an LLM on external knowledge retrieved from a knowledge database. Existing studies mainly focus on improving the accuracy or efficiency of RAG, leaving its security largely unexplored. We aim to bridge the gap in this work. We find that the knowledge database in a RAG system introduces a new and practical attack surface. Based on this attack surface, we propose PoisonedRAG, the first knowledge corruption attack to RAG, where an attacker could inject a few malicious texts into the knowledge database of a RAG system to induce an LLM to generate an attacker-chosen target answer for an attacker-chosen target question. We formulate knowledge corruption attacks as an optimization problem, whose solution is a set of malicious texts. Depending on the background knowledge (e.g., black-box and white-box settings) of an attacker on a RAG system, we propose two solutions to solve the optimization problem, respectively. Our results show PoisonedRAG could achieve a 90% attack success rate when injecting five malicious texts for each target question into a knowledge database with millions of texts. We also evaluate several defenses and our results show they are insufficient to defend against PoisonedRAG, highlighting the need for new defenses.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-02-12T18:28:36Z",
+  "updated": "2024-08-13T01:55:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in USENIX Security Symposium 2025. The code is available at https://github.com/sleeepeer/PoisonedRAG",
+  "abs_url": "https://arxiv.org/abs/2402.07867v3",
+  "pdf_url": "https://arxiv.org/pdf/2402.07867v3.pdf",
+  "html_url": "https://arxiv.org/abs/2402.07867v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:27:48Z",
+  "is_verified": "not_verified_yet"
+}

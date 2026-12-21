@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.02629v2",
+  "arxiv_id_base": "2602.02629",
+  "version": 2,
+  "title": "Trustworthy Blockchain-based Federated Learning for Electronic Health Records: Identity-Gated Participation against Sybil Attacks",
+  "authors": [
+    "Rodrigo Tertulino",
+    "Ricardo Almeida",
+    "Laercio Alencar"
+  ],
+  "abstract": "Federated learning allows hospitals to train a shared clinical model without exchanging patient records, but its aggregation assumes that each participant is a distinct institution. In an open federation, an adversary can register many fake identities (a Sybil attack) and outweigh honest hospitals. Byzantine-robust aggregation mitigates such attacks only while the adversary is a minority. We ask whether binding participation to accountable institutional identity closes that gap, and at what cost. We present TBFL, a framework in which an accountable authority issues Verifiable Credentials to the Decentralized Identifiers of hospitals, and a smart-contract registry on a peer-to-peer ledger admits model updates only from credentialed senders. We evaluated a prototype on in-hospital mortality prediction with MIMIC-IV records split across simulated hospitals, comparing the identity gate with federated averaging, three robust aggregators, norm clipping, and a similarity-based defense. Robust aggregators held against a Sybil minority, and norm clipping only against random vectors; all failed when half the participants were Sybils trained on real records with flipped labels. The similarity-based defense stopped mutually similar Sybils but yielded to perturbed ones. The gate rejected all unauthorized submissions and maintained attack-free performance for every strategy up to 60% Sybils. It did not stop credentialed hospitals that flipped their own labels, whereas the gate followed by the coordinate-wise median withstood both. On a local node, on-chain checks added about 1% to training time; fees made training impractical on a public mainnet but affordable on a rollup. Identity gating complements robust aggregation rather than replacing it.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-02T17:45:58Z",
+  "updated": "2026-10-31T14:10:18Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "28 pages, 10 figures, 14 tables. v2: substantially revised. Fixes credential replay after revocation in the registry contract, adds testnet deployments (Ethereum Sepolia, Arbitrum Sepolia), credentialed-insider and label-flipping experiments, and replaces the illustrative results of v1 with multi-seed results. Code and run logs: https://doi.org/10.5281/zenodo.23836753",
+  "abs_url": "https://arxiv.org/abs/2602.02629v2",
+  "pdf_url": "https://arxiv.org/pdf/2602.02629v2.pdf",
+  "html_url": "https://arxiv.org/abs/2602.02629v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:38Z",
+  "is_verified": "not_verified_yet"
+}

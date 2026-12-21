@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.04611v3",
+  "arxiv_id_base": "2604.04611",
+  "version": 3,
+  "title": "Dynamic Free-Rider Detection in Cross-Silo Federated Learning via Simulated Attack Patterns",
+  "authors": [
+    "Motoki Nakamura"
+  ],
+  "abstract": "Federated learning (FL) enables multiple clients to collaboratively train a global model by aggregating local updates without sharing private data. In this work, we focus on cross-silo FL, where each client typically represents an independent organization. However, cross-silo FL can face the challenge of free-riders, clients who submit fake model parameters without performing actual training to obtain the global model without contributing. Chen et al. proposed a free-rider detection method based on the weight evolving frequency (WEF) of model parameters. This detection approach is practical because it requires neither a proxy dataset nor pre-training. Nevertheless, it struggles to detect ``dynamic'' free-riders who behave honestly in early rounds and later switch to free-riding, particularly under global-model-mimicking attacks such as the delta weight attack and our newly proposed adaptive WEF-camouflage attack. In this paper, we propose a novel detection method S2-WEF that simulates the WEF patterns of potential global-model-mimicking attacks on the server side using previously broadcast global models, and identifies clients whose submitted WEF patterns resemble the simulated ones. To handle a variety of free-rider attack strategies, S2-WEF further combines this simulation-based similarity score with a deviation score computed from mutual comparisons among submitted WEFs, and separates benign and free-rider clients by two-dimensional clustering and per-score classification. This method enables dynamic detection of clients that transition into free-riders during training without proxy datasets or pre-training. We conduct extensive experiments across four datasets and five attack types, demonstrating that S2-WEF provides robust dynamic free-rider detection across diverse settings.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-04-06T11:54:05Z",
+  "updated": "2026-10-08T08:34:53Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 1 figure, 12 tables",
+  "abs_url": "https://arxiv.org/abs/2604.04611v3",
+  "pdf_url": "https://arxiv.org/pdf/2604.04611v3.pdf",
+  "html_url": "https://arxiv.org/abs/2604.04611v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:42Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.16366v4",
+  "arxiv_id_base": "2502.16366",
+  "version": 4,
+  "title": "A Generative Approach to LLM Harmfulness Mitigation with Red Flag Tokens",
+  "authors": [
+    "David Dobre",
+    "Mehrnaz Mofakhami",
+    "Sophie Xhonneux",
+    "Leo Schwinn",
+    "Gauthier Gidel"
+  ],
+  "abstract": "Many safety post-training methods for large language models (LLMs) are designed to modify the model's behaviour from producing unsafe answers to issuing refusals. However, such distribution shifts are often brittle and degrade performance on desirable tasks. To address these pitfalls, we propose augmenting the model's vocabulary with a special red flag token, and training the model to insert this token whenever harmful content is generated or imminent. This approach enables the model to explicitly learn the concept of harmfulness in its representations, with minimal impact on utility due to the marginal change in the generated distribution of natural language. Moreover, because the token is embedded in the model's vocabulary, we can naturally leverage the LLMs' generalization capabilities, such as in-context learning (ICL) and out-of-distribution generalization to languages that are not formally supported (e.g., Japanese for Llama3). In particular, we demonstrate that through ICL alone, the model can learn to initiate reflective reasoning upon generating the red flag token at inference, which steers the response away from harmful continuations or enables self-correction when the flag is raised falsely. This approach is orthogonal and complementary to existing safety technique (such as safety classifiers or standard safety training) and easier to evaluate in comparison to natural language refusals, as it does not require a human or automated judge to assess the harmlessness of the answers.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2025-02-22T21:48:48Z",
+  "updated": "2025-10-06T18:29:16Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 6 figures",
+  "abs_url": "https://arxiv.org/abs/2502.16366v4",
+  "pdf_url": "https://arxiv.org/pdf/2502.16366v4.pdf",
+  "html_url": "https://arxiv.org/abs/2502.16366v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:57:17Z",
+  "is_verified": "not_verified_yet"
+}

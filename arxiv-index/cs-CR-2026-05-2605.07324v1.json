@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.07324v1",
+  "arxiv_id_base": "2605.07324",
+  "version": 1,
+  "title": "Activation Differences Reveal Backdoors: A Comparison of SAE Architectures",
+  "authors": [
+    "Sachin Kumar"
+  ],
+  "abstract": "Backdoor attacks on language models pose a significant threat to AI safety, where models behave normally on most inputs but exhibit harmful behavior when triggered by specific patterns. Detecting such backdoors through mechanistic interpretability remains an open challenge. We investigate two sparse autoencoder architectures -- Crosscoders and Differential SAEs (Diff-SAE) -- for isolating backdoor-related features in fine-tuned models. Using a controlled SQL injection backdoor triggered by year-based context (\"2024\" triggers vulnerable code, \"2023\" triggers safe code), we evaluate both approaches across LoRA and full-rank fine-tuning regimes on SmolLM2-360M. We find that Diff-SAE consistently and substantially outperforms Crosscoders for backdoor isolation. Diff-SAE achieves a Backdoor Isolation Score (BIS) of 0.40 with perfect precision (1.0) and zero false positive rate across most experimental conditions, while Crosscoders fail almost entirely with BIS below 0.02 in most cases. This performance gap holds across multiple transformer layers (14, 18, 22, 26) and both fine-tuning regimes, with full-rank fine-tuning producing particularly clean backdoor signals. Our results suggest that backdoors manifest as directional activation shifts rather than sparse feature activations, making difference-based representations fundamentally more effective for detection. These findings have important implications for AI safety monitoring and the development of interpretability tools for detecting model manipulation.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-05-08T06:30:26Z",
+  "updated": "2026-05-08T06:30:26Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at IJCNN 2026 (IEEE WCCI). ©2026 IEEE",
+  "abs_url": "https://arxiv.org/abs/2605.07324v1",
+  "pdf_url": "https://arxiv.org/pdf/2605.07324v1.pdf",
+  "html_url": "https://arxiv.org/abs/2605.07324v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2501.18857v2",
+  "arxiv_id_base": "2501.18857",
+  "version": 2,
+  "title": "DAPPER: A Performance-Attack-Resilient Tracker for RowHammer Defense",
+  "authors": [
+    "Jeonghyun Woo",
+    "Prashant J. Nair"
+  ],
+  "abstract": "RowHammer vulnerabilities pose a significant threat to modern DRAM-based systems, where rapid activation of DRAM rows can induce bit-flips in neighboring rows. To mitigate this, state-of-the-art host-side RowHammer mitigations typically rely on shared counters or tracking structures. While these optimizations benefit benign applications, they are vulnerable to Performance Attacks (Perf-Attacks), where adversaries exploit shared structures to reduce DRAM bandwidth for co-running benign applications by increasing DRAM accesses for RowHammer counters or triggering repetitive refreshes required for the early reset of structures, significantly degrading performance. In this paper, we propose secure hashing mechanisms to thwart adversarial attempts to capture the mapping of shared structures. We propose DAPPER, a novel low-cost tracker resilient to Perf-Attacks even at ultra-low RowHammer thresholds. We first present a secure hashing template in the form of DAPPER-S. We then develop DAPPER-H, an enhanced version of DAPPER-S, incorporating double-hashing, novel reset strategies, and mitigative refresh techniques. Our security analysis demonstrates the effectiveness of DAPPER-H against both RowHammer and Perf-Attacks. Experiments with 57 workloads from SPEC2006, SPEC2017, TPC, Hadoop, MediaBench, and YCSB show that, even at an ultra-low RowHammer threshold of 500, DAPPER-H incurs only a 0.9% slowdown in the presence of Perf-Attacks while using only 96KB of SRAM per 32GB of DRAM memory.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-01-31T02:38:53Z",
+  "updated": "2025-05-15T09:40:53Z",
+  "doi": "10.1109/HPCA61900.2025.00079",
+  "journal_ref": "2025 IEEE Symposium on High-Performance Computer Architecture (HPCA 2025)",
+  "comments": "The initial version of this paper was submitted to MICRO 2024 on April 18, 2024. The final version was presented at HPCA 2025 (https://hpca-conf.org/2025) and is 16 pages long, including references",
+  "abs_url": "https://arxiv.org/abs/2501.18857v2",
+  "pdf_url": "https://arxiv.org/pdf/2501.18857v2.pdf",
+  "html_url": "https://arxiv.org/abs/2501.18857v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:55:10Z",
+  "is_verified": "not_verified_yet"
+}

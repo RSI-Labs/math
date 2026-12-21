@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.14778v2",
+  "arxiv_id_base": "2603.14778",
+  "version": 2,
+  "title": "P$^2$RAG: Efficient Privacy-Preserving RAG Service Supporting Arbitrary Top-$k$ Retrieval",
+  "authors": [
+    "Yulong Ming",
+    "Mingyue Wang",
+    "Jijia Yang",
+    "Jie Xu",
+    "Zihan Wu",
+    "Cong Wang",
+    "Xiaohua Jia"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) enables large language models to use external knowledge, but outsourcing the RAG service raises privacy concerns for both data owners and users. Privacy-preserving RAG systems address these concerns by performing secure top-$k$ retrieval, which is typically implemented using secure sorting to identify relevant documents. However, existing systems face challenges supporting arbitrary $k$ due to their inability to change $k$, new security issues, and in particular, efficiency degradation with large $k$. This is a significant limitation because applications such as finance, law, and healthcare require a $k$ that is large enough to cause huge overhead for existing systems. Also, modern long-context models generally achieve higher accuracy with larger retrieval sets. We propose P$^2$RAG, an efficient privacy-preserving RAG service that supports arbitrary top-$k$ retrieval. Unlike existing systems, P$^2$RAG avoids sorting candidate documents. Instead, it uses an interactive bisection method to determine the set of top-$k$ documents. For security, P$^2$RAG uses secret sharing on two semi-honest non-colluding servers to protect the data owner's database and the user's prompt. It enforces restrictions and verification to defend against malicious users and tightly bounds the information leakage of the database. The experiments show that P$^2$RAG is 3--300$\\times$ faster than the state-of-the-art PRAG for $k = 16$--$1024$.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-16T03:19:39Z",
+  "updated": "2026-05-27T21:27:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2603.14778v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.14778v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.14778v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:08Z",
+  "is_verified": "not_verified_yet"
+}

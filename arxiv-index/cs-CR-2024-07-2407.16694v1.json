@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.16694v1",
+  "arxiv_id_base": "2407.16694",
+  "version": 1,
+  "title": "Aster: Fixing the Android TEE Ecosystem with Arm CCA",
+  "authors": [
+    "Mark Kuhne",
+    "Supraja Sridhara",
+    "Andrin Bertschi",
+    "Nicolas Dutly",
+    "Srdjan Capkun",
+    "Shweta Shinde"
+  ],
+  "abstract": "The Android ecosystem relies on either TrustZone (e.g., OP-TEE, QTEE, Trusty) or trusted hypervisors (pKVM, Gunyah) to isolate security-sensitive services from malicious apps and Android bugs. TrustZone allows any secure world code to access the normal world that runs Android. Similarly, a trusted hypervisor has full access to Android running in one VM and security services in other VMs. In this paper, we motivate the need for mutual isolation, wherein Android, hypervisors, and the secure world are isolated from each other. Then, we propose a sandboxed service abstraction, such that a sandboxed execution cannot access any other sandbox, Android, hypervisor, or secure world memory. We present Aster which achieves these goals while ensuring that sandboxed execution can still communicate with Android to get inputs and provide outputs securely. Our main insight is to leverage the hardware isolation offered by Arm Confidential Computing Architecture (CCA). However, since CCA does not satisfy our sandboxing and mutual isolation requirements, Aster repurposes its hardware enforcement to meet its goals while addressing challenges such as secure interfaces, virtio, and protection against interrupts. We implement Aster to demonstrate its feasibility and assess its compatibility. We take three case studies, including one currently deployed on Android phones and insufficiently secured using a trusted hypervisor, to demonstrate that they can be protected by Aster.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-07-23T17:57:36Z",
+  "updated": "2024-07-23T17:57:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2407.16694v1",
+  "pdf_url": "https://arxiv.org/pdf/2407.16694v1.pdf",
+  "html_url": "https://arxiv.org/abs/2407.16694v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:40:35Z",
+  "is_verified": "not_verified_yet"
+}

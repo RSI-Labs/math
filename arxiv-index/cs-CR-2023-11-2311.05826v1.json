@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.05826v1",
+  "arxiv_id_base": "2311.05826",
+  "version": 1,
+  "title": "Honest Score Client Selection Scheme: Preventing Federated Learning Label Flipping Attacks in Non-IID Scenarios",
+  "authors": [
+    "Yanli Li",
+    "Huaming Chen",
+    "Wei Bao",
+    "Zhengmeng Xu",
+    "Dong Yuan"
+  ],
+  "abstract": "Federated Learning (FL) is a promising technology that enables multiple actors to build a joint model without sharing their raw data. The distributed nature makes FL vulnerable to various poisoning attacks, including model poisoning attacks and data poisoning attacks. Today, many byzantine-resilient FL methods have been introduced to mitigate the model poisoning attack, while the effectiveness when defending against data poisoning attacks still remains unclear. In this paper, we focus on the most representative data poisoning attack - \"label flipping attack\" and monitor its effectiveness when attacking the existing FL methods. The results show that the existing FL methods perform similarly in Independent and identically distributed (IID) settings but fail to maintain the model robustness in Non-IID settings. To mitigate the weaknesses of existing FL methods in Non-IID scenarios, we introduce the Honest Score Client Selection (HSCS) scheme and the corresponding HSCSFL framework. In the HSCSFL, The server collects a clean dataset for evaluation. Under each iteration, the server collects the gradients from clients and then perform HSCS to select aggregation candidates. The server first evaluates the performance of each class of the global model and generates the corresponding risk vector to indicate which class could be potentially attacked. Similarly, the server evaluates the client's model and records the performance of each class as the accuracy vector. The dot product of each client's accuracy vector and global risk vector is generated as the client's host score; only the top p\\% host score clients are included in the following aggregation. Finally, server aggregates the gradients and uses the outcome to update the global model. The comprehensive experimental results show our HSCSFL effectively enhances the FL robustness and defends against the \"label flipping attack.\"",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-11-10T02:07:41Z",
+  "updated": "2023-11-10T02:07:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2311.05826v1",
+  "pdf_url": "https://arxiv.org/pdf/2311.05826v1.pdf",
+  "html_url": "https://arxiv.org/abs/2311.05826v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:21:21Z",
+  "is_verified": "not_verified_yet"
+}

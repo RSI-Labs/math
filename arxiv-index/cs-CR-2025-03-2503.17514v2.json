@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.17514v2",
+  "arxiv_id_base": "2503.17514",
+  "version": 2,
+  "title": "Language Models May Verbatim Complete Text They Were Not Explicitly Trained On",
+  "authors": [
+    "Ken Ziyu Liu",
+    "Christopher A. Choquette-Choo",
+    "Matthew Jagielski",
+    "Peter Kairouz",
+    "Sanmi Koyejo",
+    "Percy Liang",
+    "Nicolas Papernot"
+  ],
+  "abstract": "An important question today is whether a given text was used to train a large language model (LLM). A \\emph{completion} test is often employed: check if the LLM completes a sufficiently complex text. This, however, requires a ground-truth definition of membership; most commonly, it is defined as a member based on the $n$-gram overlap between the target text and any text in the dataset. In this work, we demonstrate that this $n$-gram based membership definition can be effectively gamed. We study scenarios where sequences are \\emph{non-members} for a given $n$ and we find that completion tests still succeed. We find many natural cases of this phenomenon by retraining LLMs from scratch after removing all training samples that were completed; these cases include exact duplicates, near-duplicates, and even short overlaps. They showcase that it is difficult to find a single viable choice of $n$ for membership definitions. Using these insights, we design adversarial datasets that can cause a given target sequence to be completed without containing it, for any reasonable choice of $n$. Our findings highlight the inadequacy of $n$-gram membership, suggesting membership definitions fail to account for auxiliary information available to the training algorithm.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2025-03-21T19:57:04Z",
+  "updated": "2025-03-25T04:43:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Main text: 9 pages, 7 figures, 1 table. Appendix: 29 pages, 20 tables, 15 figures",
+  "abs_url": "https://arxiv.org/abs/2503.17514v2",
+  "pdf_url": "https://arxiv.org/pdf/2503.17514v2.pdf",
+  "html_url": "https://arxiv.org/abs/2503.17514v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:59:22Z",
+  "is_verified": "not_verified_yet"
+}

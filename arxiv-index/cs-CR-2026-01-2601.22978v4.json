@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.22978v4",
+  "arxiv_id_base": "2601.22978",
+  "version": 4,
+  "title": "Triosecuris: Formally Verified Protection Against Speculative Control-Flow Hijacking",
+  "authors": [
+    "Jonathan Baumann",
+    "Yonghyun Kim",
+    "Yan Farba",
+    "Catalin Hritcu",
+    "Julay Leatherman-Brooks"
+  ],
+  "abstract": "This paper introduces Triosecuris, a formally verified defense against Spectre BTB, RSB, and PHT that combines CET-style hardware-assisted control-flow integrity with compiler-inserted speculative load hardening (SLH). Triosecuris is based on the novel observation that in the presence of CET-style protection, we can precisely detect BTB misspeculation for indirect calls and RSB misspeculation for returns and set the SLH misspeculation flag. We formalize Triosecuris as a transformation in Rocq and provide a machine-checked proof that it achieves relative security: any transformed program running with speculation leaks no more than what the source program leaks without speculation. This strong security guarantee applies to arbitrary programs, even those not following the cryptographic constant-time programming discipline.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-30T13:42:43Z",
+  "updated": "2026-11-19T13:26:28Z",
+  "doi": "10.1109/CSF68417.2026.00036",
+  "journal_ref": "39th IEEE Computer Security Foundations Symposium (CSF) (2026) 544-559",
+  "comments": "Appeared at CSF'26; extended version with appendices and a bit more related work. W.r.t. first arXiv version: extended with concrete protection against Spectre RSB and renamed to Triosecuris",
+  "abs_url": "https://arxiv.org/abs/2601.22978v4",
+  "pdf_url": "https://arxiv.org/pdf/2601.22978v4.pdf",
+  "html_url": "https://arxiv.org/abs/2601.22978v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:30Z",
+  "is_verified": "not_verified_yet"
+}

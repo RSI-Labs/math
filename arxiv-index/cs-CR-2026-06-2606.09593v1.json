@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.09593v1",
+  "arxiv_id_base": "2606.09593",
+  "version": 1,
+  "title": "Parent-Hash DAG: A Cost Analysis of Constant-Time Append for On-Chain Registries",
+  "authors": [
+    "Ian C. Moore",
+    "Fernando Paredes Garcia"
+  ],
+  "abstract": "Provenance trees are append-only directed acyclic graphs of artifact registrations anchored on a public blockchain, recently introduced as the data substrate of operator-gated provenance infrastructure. Their defining data-structural pattern is a parent-hash directed acyclic graph (PHDAG), in which each append performs a constant number of storage writes to previously-untouched slots. This pattern has not previously been isolated as a standalone primitive, formally bounded with explicit constants, or benchmarked against the standard alternative, the incremental Merkle tree (IMT). We formalize PHDAG append as O(1) in gas cost, independent of registry size and tree depth, and develop a stochastic cost model for IMT in which per-insert cost is a random variable over the leaf index, deriving closed-form expressions for its mean and variance. We validate both analyses empirically on Base Sepolia across tree depths 1 to 25. PHDAG is observed to be depth-invariant at 76,276 gas (standard deviation about 6 gas), while IMT cost grows linearly with depth. The crossover below which IMT is cheaper falls far beneath the depths of every production registry surveyed. We further establish trustless registry reconstruction from public event logs in linear time with no off-chain dependency.",
+  "categories": [
+    "cs.DC",
+    "cs.CR"
+  ],
+  "primary_category": "cs.DC",
+  "published": "2026-06-08T15:03:44Z",
+  "updated": "2026-06-08T15:03:44Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "19 pages, 2 figures; reference implementation at https://github.com/AnchorRegistry/ar-phdag",
+  "abs_url": "https://arxiv.org/abs/2606.09593v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.09593v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.09593v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:17Z",
+  "is_verified": "not_verified_yet"
+}

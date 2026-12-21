@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.14307v1",
+  "arxiv_id_base": "2502.14307",
+  "version": 1,
+  "title": "μRL: Discovering Transient Execution Vulnerabilities Using Reinforcement Learning",
+  "authors": [
+    "M. Caner Tol",
+    "Kemal Derya",
+    "Berk Sunar"
+  ],
+  "abstract": "We propose using reinforcement learning to address the challenges of discovering microarchitectural vulnerabilities, such as Spectre and Meltdown, which exploit subtle interactions in modern processors. Traditional methods like random fuzzing fail to efficiently explore the vast instruction space and often miss vulnerabilities that manifest under specific conditions. To overcome this, we introduce an intelligent, feedback-driven approach using RL. Our RL agents interact with the processor, learning from real-time feedback to prioritize instruction sequences more likely to reveal vulnerabilities, significantly improving the efficiency of the discovery process. We also demonstrate that RL systems adapt effectively to various microarchitectures, providing a scalable solution across processor generations. By automating the exploration process, we reduce the need for human intervention, enabling continuous learning that uncovers hidden vulnerabilities. Additionally, our approach detects subtle signals, such as timing anomalies or unusual cache behavior, that may indicate microarchitectural weaknesses. This proposal advances hardware security testing by introducing a more efficient, adaptive, and systematic framework for protecting modern processors. When unleashed on Intel Skylake-X and Raptor Lake microarchitectures, our RL agent was indeed able to generate instruction sequences that cause significant observable byte leakages through transient execution without generating any $μ$code assists, faults or interrupts. The newly identified leaky sequences stem from a variety of Intel instructions, e.g. including SERIALIZE, VERR/VERW, CLMUL, MMX-x87 transitions, LSL+RDSCP and LAR. These initial results give credence to the proposed approach.",
+  "categories": [
+    "cs.CR",
+    "cs.AR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-02-20T06:42:03Z",
+  "updated": "2025-02-20T06:42:03Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2502.14307v1",
+  "pdf_url": "https://arxiv.org/pdf/2502.14307v1.pdf",
+  "html_url": "https://arxiv.org/abs/2502.14307v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:56:53Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2310.00933v2",
+  "arxiv_id_base": "2310.00933",
+  "version": 2,
+  "title": "Case Study: Securing MMU-less Linux Using CHERI",
+  "authors": [
+    "Hesham Almatary",
+    "Alfredo Mazzinghi",
+    "Robert N. M. Watson"
+  ],
+  "abstract": "MMU-less Linux variant lacks security because it does not have protection or isolation mechanisms. It also does not use MPUs as they do not fit with its software model because of the design drawbacks of MPUs (\\ie coarse-grained protection with fixed number of protected regions). We secure the existing MMU-less Linux version of the RISC-V port using CHERI. CHERI is a hardware-software capability-based system that extends the ISA, toolchain, programming languages, operating systems, and applications in order to provide complete pointer and memory safety. We believe that CHERI could provide significant security guarantees for high-end dynamic MMU-less embedded systems at lower costs, compared to MMUs and MPUs, by: 1) building the entire software stack in pure-capability CHERI C mode which provides complete spatial memory safety at the kernel and user-level, 2) isolating user programs as separate ELFs, each with its own CHERI-based capability table; this provides spatial memory safety similar to what the MMU offers (\\ie user programs cannot access each other's memory), 3) isolating user programs from the kernel as the kernel has its own capability table from the users and vice versa, and 4) compartmentalising kernel modules using CompartOS' linkage-based compartmentalisation. This offers a new security front that is not possible using the current MMU-based Linux, where vulnerable/malicious kernel modules (\\eg device drivers) executing in the kernel space would not compromise or take down the entire system. These are the four main contributions of this paper, presenting novel CHERI-based mechanisms to secure MMU-less embedded Linux.",
+  "categories": [
+    "cs.OS",
+    "cs.CR"
+  ],
+  "primary_category": "cs.OS",
+  "published": "2023-10-02T06:56:29Z",
+  "updated": "2024-01-18T15:16:32Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2310.00933v2",
+  "pdf_url": "https://arxiv.org/pdf/2310.00933v2.pdf",
+  "html_url": "https://arxiv.org/abs/2310.00933v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:19:17Z",
+  "is_verified": "not_verified_yet"
+}

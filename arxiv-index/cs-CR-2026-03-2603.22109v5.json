@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2603.22109v5",
+  "arxiv_id_base": "2603.22109",
+  "version": 5,
+  "title": "TALUS: FIPS-204-Exact Threshold ML-DSA via Boundary Clearance",
+  "authors": [
+    "Leo Kao",
+    "Raymond Chang"
+  ],
+  "abstract": "We present TALUS, a threshold signing protocol for ML-DSA (FIPS 204) that supports an arbitrary number of parties, emits signatures accepted by any unmodified ML-DSA verifier, and reduces, for a bounded number of signatures per key, to ML-DSA's own assumptions (Module-LWE and SelfTargetMSIS). Its core is the Boundary Clearance Condition (BCC): for a constant fraction of nonces (31.7% at ML-DSA-65), the secret vector s2 provably cannot cross a rounding boundary, so the s2-dependent rejection check can be enforced offline on preprocessed nonces. This removes the interaction that forces multi-round signing in prior schemes, yielding a TEE-assisted one-round profile and a fully distributed honest-majority MPC profile with two online rounds, both built on a Carry Elimination Framework that computes the shared commitment w1 = HighBits(Ay) on secret shares, a step we show is unavoidable. We prove a lower bound: any FIPS-204-exact threshold scheme revealing a summed (Irwin-Hall) nonce admits an efficient key-recovery attack after about 2^30 signatures under one key (at ML-DSA-65), so no q_s-independent unforgeability is possible for this class. Complementing it, a q_s-bounded analysis certifies over 105 bits at the operational signing cap for the external view, with insider ceilings disclosed per view and a mandatory key rotation capping each key's signing lifetime. A Rust implementation across all three FIPS 204 levels demonstrates practicality.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-23T15:37:37Z",
+  "updated": "2026-08-09T16:09:21Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "v5: substantial security revision incorporating external cryptanalysis; nonce preprocessing is now quorum-bound and single-use, with strengthened security analysis, bounds, and presentation throughout",
+  "abs_url": "https://arxiv.org/abs/2603.22109v5",
+  "pdf_url": "https://arxiv.org/pdf/2603.22109v5.pdf",
+  "html_url": "https://arxiv.org/abs/2603.22109v5",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:33Z",
+  "is_verified": "not_verified_yet"
+}

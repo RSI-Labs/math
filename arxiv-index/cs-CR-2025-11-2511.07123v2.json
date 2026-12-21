@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.07123v2",
+  "arxiv_id_base": "2511.07123",
+  "version": 2,
+  "title": "Harnessing Sparsification in Federated Learning: A Secure, Efficient, and Differentially Private Realization",
+  "authors": [
+    "Shuangqing Xu",
+    "Yifeng Zheng",
+    "Zhongyun Hua"
+  ],
+  "abstract": "Federated learning (FL) enables multiple clients to jointly train a model by sharing only gradient updates for aggregation instead of raw data. Due to the transmission of very high-dimensional gradient updates from many clients, FL is known to suffer from a communication bottleneck. Meanwhile, the gradients shared by clients as well as the trained model may also be exploited for inferring private local datasets, making privacy still a critical concern in FL. We present Clover, a novel system framework for communication-efficient, secure, and differentially private FL. To tackle the communication bottleneck in FL, Clover follows a standard and commonly used approach-top-k gradient sparsification, where each client sparsifies its gradient update such that only k largest gradients (measured by magnitude) are preserved for aggregation. Clover provides a tailored mechanism built out of a trending distributed trust setting involving three servers, which allows to efficiently aggregate multiple sparse vectors (top-k sparsified gradient updates) into a dense vector while hiding the values and indices of non-zero elements in each sparse vector. This mechanism outperforms a baseline built on the general distributed ORAM technique by several orders of magnitude in server-side communication and runtime, with also smaller client communication cost. We further integrate this mechanism with a lightweight distributed noise generation mechanism to offer differential privacy (DP) guarantees on the trained model. To harden Clover with security against a malicious server, we devise a series of lightweight mechanisms for integrity checks on the server-side computation. Extensive experiments show that Clover can achieve utility comparable to vanilla FL with central DP, with promising performance.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-10T14:10:48Z",
+  "updated": "2025-11-27T06:35:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by CCS'2025",
+  "abs_url": "https://arxiv.org/abs/2511.07123v2",
+  "pdf_url": "https://arxiv.org/pdf/2511.07123v2.pdf",
+  "html_url": "https://arxiv.org/abs/2511.07123v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:22:23Z",
+  "is_verified": "not_verified_yet"
+}

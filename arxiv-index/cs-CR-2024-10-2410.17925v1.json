@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2410.17925v1",
+  "arxiv_id_base": "2410.17925",
+  "version": 1,
+  "title": "Securing Stack Smashing Protection in WebAssembly Applications",
+  "authors": [
+    "Quentin Michaud",
+    "Yohan Pipereau",
+    "Olivier Levillain",
+    "Dhouha Ayed"
+  ],
+  "abstract": "WebAssembly is an instruction set architecture and binary format standard, designed for secure execution by an interpreter. Previous work has shown that WebAssembly is vulnerable to buffer overflow due to the lack of effective protection mechanisms. In this paper, we evaluate the implementation of Stack Smashing Protection (SSP) in WebAssembly standalone runtimes, and uncover two weaknesses in their current implementation. The first one is the possibility to overwrite the SSP reference value because of the contiguous memory zones inside a WebAssembly process. The second comes from the reliance of WebAssembly on the runtime to provide randomness in order to initialize the SSP reference value, which impacts the robustness of the solution. We address these two flaws by hardening the SSP implementation in terms of storage and random generator failure, in a way that is generalizable to all of WebAssembly. We evaluate our new, more robust, solution to prove that the implemented improvements do not reduce the efficiency of SSP.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-23T14:41:59Z",
+  "updated": "2024-10-23T14:41:59Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Presented at PLAS 24 (ACM CCS workshop) https://plas24.github.io/",
+  "abs_url": "https://arxiv.org/abs/2410.17925v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.17925v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.17925v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:47:49Z",
+  "is_verified": "not_verified_yet"
+}

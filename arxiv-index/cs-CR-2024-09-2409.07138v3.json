@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2409.07138v3",
+  "arxiv_id_base": "2409.07138",
+  "version": 3,
+  "title": "Contiguous Zero-Copy for Encrypted Transport Protocols",
+  "authors": [
+    "Florentin Rochet"
+  ],
+  "abstract": "We propose in this paper to revisit the design of existing encrypted transport protocols to improve their efficiency. We call the methodology ``Reverso'' from reversing the order of field elements within a protocol specification. We detail how such a benign-looking change within the specifications may unlock contiguous zero-copy for encrypted protocols during data transport. To demonstrate our findings, we release \\texttt{quiceh}, a QUIC implementation of QUIC VReverso, an extension of the QUIC V1 standard (RFC9000). Our methodology applied to the QUIC protocol reports $\\approx 30\\%$ of CPU efficiency improvement for processing packets at no added cost on the sender side and without relaxing any security guarantee from QUIC V1. We also implement a fork of Cloudflare's HTTP/3 module and client/server demonstrator using \\texttt{quiceh} and show our optimizations to directly transfer to HTTP/3 as well, resulting in our new HTTP/3 to be $\\approx 38\\%$ more efficient than the baseline implementation using QUIC V1. We argue that Reverso applies to any modern encrypted protocol and its implementations and that similar efficiency improvement can also be unlocked for them, independently of the layer in which they operate. Indeed, this research shows that the ability to implement contiguous zero-copy on the receiver side inherently depends on the specified encrypted protocol wire image, and that we may need to reverse how we are used to write them.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-11T09:37:29Z",
+  "updated": "2025-11-14T14:22:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2409.07138v3",
+  "pdf_url": "https://arxiv.org/pdf/2409.07138v3.pdf",
+  "html_url": "https://arxiv.org/abs/2409.07138v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:44:01Z",
+  "is_verified": "not_verified_yet"
+}

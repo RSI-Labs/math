@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.00799v6",
+  "arxiv_id_base": "2406.00799",
+  "version": 6,
+  "title": "Get my drift? Catching LLM Task Drift with Activation Deltas",
+  "authors": [
+    "Sahar Abdelnabi",
+    "Aideen Fay",
+    "Giovanni Cherubin",
+    "Ahmed Salem",
+    "Mario Fritz",
+    "Andrew Paverd"
+  ],
+  "abstract": "LLMs are commonly used in retrieval-augmented applications to execute user instructions based on data from external sources. For example, modern search engines use LLMs to answer queries based on relevant search results; email plugins summarize emails by processing their content through an LLM. However, the potentially untrusted provenance of these data sources can lead to prompt injection attacks, where the LLM is manipulated by natural language instructions embedded in the external data, causing it to deviate from the user's original instruction(s). We define this deviation as task drift. Task drift is a significant concern as it allows attackers to exfiltrate data or influence the LLM's output for other users. We study LLM activations as a solution to detect task drift, showing that activation deltas - the difference in activations before and after processing external data - are strongly correlated with this phenomenon. Through two probing methods, we demonstrate that a simple linear classifier can detect drift with near-perfect ROC AUC on an out-of-distribution test set. We evaluate these methods by making minimal assumptions about how users' tasks, system prompts, and attacks can be phrased. We observe that this approach generalizes surprisingly well to unseen task domains, such as prompt injections, jailbreaks, and malicious instructions, without being trained on any of these attacks. Interestingly, the fact that this solution does not require any modifications to the LLM (e.g., fine-tuning), as well as its compatibility with existing meta-prompting solutions, makes it cost-efficient and easy to deploy. To encourage further research on activation-based task inspection, decoding, and interpretability, we release our large-scale TaskTracker toolkit, featuring a dataset of over 500K instances, representations from six SoTA language models, and a suite of inspection tools.",
+  "categories": [
+    "cs.CR",
+    "cs.CL",
+    "cs.CY"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-06-02T16:53:21Z",
+  "updated": "2025-03-06T17:43:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "SaTML 2025",
+  "abs_url": "https://arxiv.org/abs/2406.00799v6",
+  "pdf_url": "https://arxiv.org/pdf/2406.00799v6.pdf",
+  "html_url": "https://arxiv.org/abs/2406.00799v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:36:45Z",
+  "is_verified": "not_verified_yet"
+}

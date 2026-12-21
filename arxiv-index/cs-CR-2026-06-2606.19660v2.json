@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.19660v2",
+  "arxiv_id_base": "2606.19660",
+  "version": 2,
+  "title": "A Layered Security Framework Against Prompt Injection in RAG-Based Chatbots",
+  "authors": [
+    "Gulshan Saleem",
+    "Nisar Ahmed",
+    "Muhammad Imran Zaman",
+    "Ali Hassan",
+    "Umar Mujahid"
+  ],
+  "abstract": "Prompt injection is ranked as the most critical vulnerability in large language model (LLM) deployments by the OWASP Top 10 for LLM Applications, yet existing defenses operate at isolated pipeline stages and remain incomplete. Input filters cannot inspect retrieved documents, while output monitors cannot prevent malicious payloads from reaching the model. Consequently, retrieval-augmented generation (RAG) chatbots remain vulnerable to indirect injection, where a poisoned knowledge-base document compromises every user whose query retrieves it. We present a three-layer framework that intercepts both direct and indirect prompt injection throughout the inference pipeline. Layer 1 screens user input using a rule-based pattern library and a fine-tuned semantic anomaly classifier. Layer 2 enforces a provenance-based instruction hierarchy during context assembly, preventing retrieved content from overriding operator policy. Layer 3 audits model output using a policy rule engine and semantic drift detector before delivery. A continuous audit loop aggregates structured logs and supports retraining to adapt the classifier to emerging attack patterns. The framework is model-agnostic and deploys as middleware without modifying the underlying LLM. Evaluation on 5,080 samples across GPT-4o, Llama 3, and Mistral 7B shows that the framework reduces Attack Success Rate (ASR) from 71.4\\% to 11.3\\%, outperforming the best single-layer baseline by 27.3 percentage points and a published guardrail system by 23.8 percentage points, while maintaining a 4.8\\% false positive rate and a median latency overhead of 61.2 ms. Ablation studies confirm that all three layers provide complementary protection and that their combined effect exceeds the sum of individual contributions.",
+  "categories": [
+    "cs.CR",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-17T23:59:57Z",
+  "updated": "2026-08-26T08:15:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Submitted in ICCK Transactions on Information Security and Cryptography",
+  "abs_url": "https://arxiv.org/abs/2606.19660v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.19660v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.19660v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:27Z",
+  "is_verified": "not_verified_yet"
+}

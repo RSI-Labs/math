@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2501.03489v2",
+  "arxiv_id_base": "2501.03489",
+  "version": 2,
+  "title": "Entropy-Guided Attention for Private LLMs",
+  "authors": [
+    "Nandan Kumar Jha",
+    "Brandon Reagen"
+  ],
+  "abstract": "The pervasiveness of proprietary language models has raised critical privacy concerns, necessitating advancements in private inference (PI), where computations are performed directly on encrypted data without revealing users' sensitive information. While PI offers a promising solution, its practical deployment is hindered by substantial communication and latency overheads, primarily stemming from nonlinear operations. To address this, we introduce an information-theoretic framework to characterize the role of nonlinearities in decoder-only language models, laying a principled foundation for optimizing transformer-architectures tailored to the demands of PI. By leveraging Shannon's entropy as a quantitative measure, we uncover the previously unexplored dual significance of nonlinearities: beyond ensuring training stability, they are crucial for maintaining attention head diversity. Specifically, we find that their removal triggers two critical failure modes: {\\em entropy collapse} in deeper layers that destabilizes training, and {\\em entropic overload} in earlier layers that leads to under-utilization of Multi-Head Attention's (MHA) representational capacity. We propose an entropy-guided attention mechanism paired with a novel entropy regularization technique to mitigate entropic overload. Additionally, we explore PI-friendly alternatives to layer normalization for preventing entropy collapse and stabilizing the training of LLMs with reduced-nonlinearities. Our study bridges the gap between information theory and architectural design, establishing entropy dynamics as a principled guide for developing efficient PI architectures. The code and implementation are available at https://github.com/Nandan91/entropy-guided-attention-llm",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2025-01-07T03:17:47Z",
+  "updated": "2025-01-08T22:22:43Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to the 6th AAAI Workshop on Privacy-Preserving Artificial Intelligence (PPAI), 2025. arXiv admin note: substantial text overlap with arXiv:2410.13060",
+  "abs_url": "https://arxiv.org/abs/2501.03489v2",
+  "pdf_url": "https://arxiv.org/pdf/2501.03489v2.pdf",
+  "html_url": "https://arxiv.org/abs/2501.03489v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:53:03Z",
+  "is_verified": "not_verified_yet"
+}

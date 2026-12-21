@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.00270v1",
+  "arxiv_id_base": "2602.00270",
+  "version": 1,
+  "title": "RVDebloater: Mode-based Adaptive Firmware Debloating for Robotic Vehicles",
+  "authors": [
+    "Mohsen Salehi",
+    "Karthik Pattabiraman"
+  ],
+  "abstract": "As the number of embedded devices grows and their functional requirements increase, embedded firmware is becoming increasingly larger, thereby expanding its attack surface. Despite the increase in firmware size, many embedded devices, such as robotic vehicles (RVs), operate in distinct modes, each requiring only a small subset of the firmware code at runtime. We refer to such devices as mode-based embedded devices. Debloating is an approach to reduce attack surfaces by removing or restricting unneeded code, but existing techniques suffer from significant limitations, such as coarse granularity and irreversible code removal, limiting their applicability. To address these limitations, we propose RVDebloater, a novel adaptive debloating technique for mode-based embedded devices that automatically identifies unneeded firmware code for each mode using either static or dynamic analysis, and dynamically debloats the firmware for each mode at the function level at runtime. RVDebloater introduces a new software-based enforcement approach that supports diverse mode-based embedded devices. We implemented RVDebloater using the LLVM compiler and evaluated its efficiency and effectiveness on six different RVs, including both simulated and real ones, with different real-world missions. We find that device requirements change throughout its lifetime for each mode, and that many critical firmware functions can be restricted in other modes, with an average of 85% of functions not being required. The results showed that none of the missions failed after debloating with RVDebloater, indicating that it neither incurred false positives nor false negatives. Further, RVDebloater prunes the firmware call graph by an average of 45% across different firmware. Finally, RVDebloater incurred an average performance overhead of 3.9% and memory overhead of 4% (approximately 0.25 MB) on real RVs.",
+  "categories": [
+    "cs.CR",
+    "cs.RO",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-30T19:46:08Z",
+  "updated": "2026-01-30T19:46:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.00270v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.00270v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.00270v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:30Z",
+  "is_verified": "not_verified_yet"
+}

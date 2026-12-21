@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2511.04472v3",
+  "arxiv_id_base": "2511.04472",
+  "version": 3,
+  "title": "Evading and crashing anti-malware solutions via data collection overloading during analysis serialization",
+  "authors": [
+    "Evgenios Gkritsis",
+    "Constantinos Patsakis",
+    "George Stergiopoulos"
+  ],
+  "abstract": "Malware analysis systems, including dynamic-analysis sandboxes and digital forensics and incident response (DFIR) platforms, rely on telemetry pipelines comprising collection agents, serializers, and database backends to capture and present program behavior to analysts. We show that these data-handling components constitute an exploitable attack surface that can lead to denial-of-analysis (DoA) states without disabling sensors or requiring elevated privileges. We present Telemetry Complexity Attacks (TCAs), a new class of vulnerabilities that exploit mismatches between unbounded collection mechanisms and bounded processing capabilities. Our method recursively spawns child processes to generate deeply nested and oversized objects that stress serialization and storage boundaries, as well as visualization layers, e.g., JSON/BSON depth and size limits. Depending on the product, this leads to truncated or missing behavioral reports, rejected database inserts, serializer recursion and size errors, and unresponsive dashboards, with some cases also exhibiting normal malicious execution that was not recorded or presented to analysts. We evaluate our technique against 18 commercial and open-source malware analysis platforms and endpoint detection and response (EDR) solutions. Seven products fail at different stages of the telemetry pipeline; two CVE identifiers have been assigned (CVE-61301 and CVE-61303); one more is pending; one has been assigned to an underlying library, and others have issued patches or configuration changes. We discuss root causes and propose mitigation strategies to prevent DoA attacks triggered by adversarial telemetry.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-11-06T15:45:03Z",
+  "updated": "2026-05-17T14:38:45Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2511.04472v3",
+  "pdf_url": "https://arxiv.org/pdf/2511.04472v3.pdf",
+  "html_url": "https://arxiv.org/abs/2511.04472v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:21:35Z",
+  "is_verified": "not_verified_yet"
+}

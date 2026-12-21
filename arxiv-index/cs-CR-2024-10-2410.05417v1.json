@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2410.05417v1",
+  "arxiv_id_base": "2410.05417",
+  "version": 1,
+  "title": "STOP! Camera Spoofing via the in-Vehicle IP Network",
+  "authors": [
+    "Dror Peri",
+    "Avishai Wool"
+  ],
+  "abstract": "Autonomous driving and advanced driver assistance systems (ADAS) rely on cameras to control the driving. In many prior approaches an attacker aiming to stop the vehicle had to send messages on the specialized and better-defended CAN bus. We suggest an easier alternative: manipulate the IP-based network communication between the camera and the ADAS logic, inject fake images of stop signs or red lights into the video stream, and let the ADAS stop the car safely. We created an attack tool that successfully exploits the GigE Vision protocol. Then we analyze two classes of passive anomaly detectors to identify such attacks: protocol-based detectors and video-based detectors. We implemented multiple detectors of both classes and evaluated them on data collected from our test vehicle and also on data from the public BDD corpus. Our results show that such detectors are effective against naive adversaries, but sophisticated adversaries can evade detection. Finally, we propose a novel class of active defense mechanisms that randomly adjust camera parameters during the video transmission, and verify that the received images obey the requested adjustments. Within this class we focus on a specific implementation, the width-varying defense, which randomly modifies the width of every frame. Beyond its function as an anomaly detector, this defense is also a protective measure against certain attacks: by distorting injected image patches it prevents their recognition by the ADAS logic. We demonstrate the effectiveness of the width-varying defense through theoretical analysis and by an extensive evaluation of several types of attack in a wide range of realistic road driving conditions. The best the attack was able to achieve against this defense was injecting a stop sign for a duration of 0.2 seconds, with a success probability of 0.2%, whereas stopping a vehicle requires about 2.5 seconds.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-10-07T18:30:22Z",
+  "updated": "2024-10-07T18:30:22Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2410.05417v1",
+  "pdf_url": "https://arxiv.org/pdf/2410.05417v1.pdf",
+  "html_url": "https://arxiv.org/abs/2410.05417v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:46:09Z",
+  "is_verified": "not_verified_yet"
+}

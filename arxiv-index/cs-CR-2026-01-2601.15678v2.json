@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.15678v2",
+  "arxiv_id_base": "2601.15678",
+  "version": 2,
+  "title": "Connect the Dots: Knowledge Graph-Guided Crawler Attack on Retrieval-Augmented Generation Systems",
+  "authors": [
+    "Mengyu Yao",
+    "Ziqi Zhang",
+    "Ning Luo",
+    "Shaofei Li",
+    "Yifeng Cai",
+    "Xiangqun Chen",
+    "Yao Guo",
+    "Ding Li"
+  ],
+  "abstract": "Stealing attacks pose a persistent threat to the intellectual property of deployed machine-learning systems. Retrieval-augmented generation (RAG) intensifies this risk by extending the attack surface beyond model weights to knowledge base that often contains IP-bearing assets such as proprietary runbooks, curated domain collections, or licensed documents. Recent work shows that multi-turn questioning can gradually steal corpus content from RAG systems, yet existing attacks are largely heuristic and often plateau early. We address this gap by formulating RAG knowledge-base stealing as an adaptive stochastic coverage problem (ASCP), where each query is a stochastic action and the goal is to maximize the conditional expected marginal gain (CMG) in corpus coverage under a query budget. Bridging ASCP to real-world black-box RAG knowledge-base stealing raises three challenges: CMG is unobservable, the natural-language action space is intractably large, and feasibility constraints require stealthy queries that remain effective under diverse architectures. We introduce RAGCrawler, a knowledge graph-guided attacker that maintains a global attacker-side state to estimate coverage gains, schedule high-value semantic anchors, and generate non-redundant natural queries. Across four corpora and four generators with BGE retriever, RAGCrawler achieves 66.8% average coverage (up to 84.4%) within 1,000 queries, improving coverage by 44.90% relative to the strongest baseline. It also reduces the queries needed to reach 70% coverage by at least 4.03x on average and enables surrogate reconstruction with answer similarity up to 0.699. Our attack is also scalable to retriever switching and newer RAG techniques like query rewriting and multi-query retrieval. These results highlight urgent needs to protect RAG knowledge assets.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.IR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-22T05:59:42Z",
+  "updated": "2026-02-05T17:16:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2601.15678v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.15678v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.15678v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:23Z",
+  "is_verified": "not_verified_yet"
+}

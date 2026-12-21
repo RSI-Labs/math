@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.16329v2",
+  "arxiv_id_base": "2507.16329",
+  "version": 2,
+  "title": "DREAM: Scalable Red Teaming for Text-to-Image Generative Systems via Distribution Modeling",
+  "authors": [
+    "Boheng Li",
+    "Junjie Wang",
+    "Yiming Li",
+    "Zhiyang Hu",
+    "Leyi Qi",
+    "Jianshuo Dong",
+    "Run Wang",
+    "Han Qiu",
+    "Zhan Qin",
+    "Tianwei Zhang"
+  ],
+  "abstract": "Despite the integration of safety alignment and external filters, text-to-image (T2I) generative systems are still susceptible to producing harmful content, such as sexual or violent imagery. This raises serious concerns about unintended exposure and potential misuse. Red teaming, which aims to proactively identify diverse prompts that can elicit unsafe outputs from the T2I system, is increasingly recognized as an essential method for assessing and improving safety before real-world deployment. However, existing automated red teaming approaches often treat prompt discovery as an isolated, prompt-level optimization task, which limits their scalability, diversity, and overall effectiveness. To bridge this gap, in this paper, we propose DREAM, a scalable red teaming framework to automatically uncover diverse problematic prompts from a given T2I system. Unlike prior work that optimizes prompts individually, DREAM directly models the probabilistic distribution of the target system's problematic prompts, which enables explicit optimization over both effectiveness and diversity, and allows efficient large-scale sampling after training. To achieve this without direct access to representative training samples, we draw inspiration from energy-based models and reformulate the objective into a simple and tractable form. We further introduce GC-SPSA, an efficient optimization algorithm that provides stable gradient estimates through the long and potentially non-differentiable T2I pipeline. During inference, we also propose a diversity-aware sampling strategy to enhance prompt variety. The effectiveness of DREAM is validated through extensive experiments, demonstrating state-of-the-art performance across a wide range of T2I models and safety filters in terms of both prompt success rate and diversity. Our code is available at https://github.com/AntigoneRandy/DREAM",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-07-22T08:10:22Z",
+  "updated": "2025-12-07T02:58:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in the IEEE Symposium on Security & Privacy, May 2026",
+  "abs_url": "https://arxiv.org/abs/2507.16329v2",
+  "pdf_url": "https://arxiv.org/pdf/2507.16329v2.pdf",
+  "html_url": "https://arxiv.org/abs/2507.16329v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:10:37Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.16957v1",
+  "arxiv_id_base": "2512.16957",
+  "version": 1,
+  "title": "CAPIO: Safe Kernel-Bypass of Commodity Devices using Capabilities",
+  "authors": [
+    "Friedrich Doku",
+    "Jonathan Laughton",
+    "Nick Wanninger",
+    "Peter Dinda"
+  ],
+  "abstract": "Securing low-latency I/O in commodity systems forces a fundamental trade-off: rely on the kernel's high overhead mediated interface, or bypass it entirely, exposing sensitive hardware resources to userspace and creating new vulnerabilities. This dilemma stems from a hardware granularity mismatch: standard MMUs operate at page boundaries, making it impossible to selectively expose safe device registers without also exposing the sensitive control registers colocated on the same page. Existing solutions to driver isolation enforce an isolation model that cannot protect sub-page device resources. This paper presents CAPIO, the first architecture to leverage hardware capabilities to enforce fine-grained access control on memory-mapped I/O. Unlike prior page-based protections, CAPIO utilizes unforgeable capabilities to create precise, sub-page \"slices\" of device memory. This mechanism enables the kernel to delegate latency-critical hardware access to userspace applications while strictly preventing interaction with co-located privileged registers. We implement CAPIO based on CHERI on the ARM Morello platform and demonstrate a proof-of-concept safe-access driver for a commodity network card which was not originally designed for kernel bypass. We demonstrate that CAPIO achieves the latency improvements of kernel bypass while enforcing byte-level access control of privileged resources.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-18T01:54:00Z",
+  "updated": "2025-12-18T01:54:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.16957v1",
+  "pdf_url": "https://arxiv.org/pdf/2512.16957v1.pdf",
+  "html_url": "https://arxiv.org/abs/2512.16957v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:47Z",
+  "is_verified": "not_verified_yet"
+}

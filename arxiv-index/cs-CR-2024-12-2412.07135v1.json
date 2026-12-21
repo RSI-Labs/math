@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2412.07135v1",
+  "arxiv_id_base": "2412.07135",
+  "version": 1,
+  "title": "Oreo: Protecting ASLR Against Microarchitectural Attacks (Extended Version)",
+  "authors": [
+    "Shixin Song",
+    "Joseph Zhang",
+    "Mengjia Yan"
+  ],
+  "abstract": "Address Space Layout Randomization (ASLR) is one of the most prominently deployed mitigations against memory corruption attacks. ASLR randomly shuffles program virtual addresses to prevent attackers from knowing the location of program contents in memory. Microarchitectural side channels have been shown to defeat ASLR through various hardware mechanisms. We systematically analyze existing microarchitectural attacks and identify multiple leakage paths. Given the vast attack surface exposed by ASLR, it is challenging to effectively prevent leaking the ASLR secret against microarchitectural attacks. Motivated by this, we present Oreo, a software-hardware co-design mitigation that strengthens ASLR against these attacks. Oreo uses a new memory mapping interface to remove secret randomized bits in virtual addresses before translating them to their corresponding physical addresses. This extra step hides randomized virtual addresses from microarchitecture structures, preventing side channels from leaking ASLR secrets. Oreo is transparent to user programs and incurs low overhead. We prototyped and evaluated our design on Linux using the hardware simulator gem5.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-12-10T02:47:00Z",
+  "updated": "2024-12-10T02:47:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper has been accepted to NDSS 2025",
+  "abs_url": "https://arxiv.org/abs/2412.07135v1",
+  "pdf_url": "https://arxiv.org/pdf/2412.07135v1.pdf",
+  "html_url": "https://arxiv.org/abs/2412.07135v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:51:12Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.16292v2",
+  "arxiv_id_base": "2512.16292",
+  "version": 2,
+  "title": "In-Context Probing for Membership Inference in Fine-Tuned Language Models",
+  "authors": [
+    "Zhexi Lu",
+    "Hongliang Chi",
+    "Nathalie Baracaldo",
+    "Swanand Ravindra Kadhe",
+    "Yuseok Jeon",
+    "Lei Yu"
+  ],
+  "abstract": "Membership inference attacks (MIAs) pose a critical privacy threat to fine-tuned large language models (LLMs), especially when models are adapted to domain-specific tasks using sensitive data. While prior black-box MIA techniques rely on confidence scores or token likelihoods, these signals are often entangled with a sample's intrinsic properties - such as content difficulty or rarity - leading to poor generalization and low signal-to-noise ratios. In this paper, we propose ICP-MIA, a novel MIA framework grounded in the theory of training dynamics, particularly the phenomenon of diminishing returns during optimization. We introduce the Optimization Gap as a fundamental signal of membership: at convergence, member samples exhibit minimal remaining loss-reduction potential, while non-members retain significant potential for further optimization. To estimate this gap in a black-box setting, we propose In-Context Probing (ICP), a training-free method that simulates fine-tuning-like behavior via strategically constructed input contexts. We propose two probing strategies: reference-data-based (using semantically similar public samples) and self-perturbation (via masking or generation). Experiments on three tasks and multiple LLMs show that ICP-MIA significantly outperforms prior black-box MIAs, particularly at low false positive rates. We further analyze how reference data alignment, model type, PEFT configurations, and training schedules affect attack effectiveness. Our findings establish ICP-MIA as a practical and theoretically grounded framework for auditing privacy risks in deployed LLMs.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-12-18T08:26:26Z",
+  "updated": "2025-12-21T20:55:37Z",
+  "doi": "10.14722/ndss.2026.240892",
+  "journal_ref": "Proceedings of the 33rd Network and Distributed System Security Symposium (NDSS 2026)",
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2512.16292v2",
+  "pdf_url": "https://arxiv.org/pdf/2512.16292v2.pdf",
+  "html_url": "https://arxiv.org/abs/2512.16292v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:25:47Z",
+  "is_verified": "not_verified_yet"
+}

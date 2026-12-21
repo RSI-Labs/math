@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.04314v2",
+  "arxiv_id_base": "2301.04314",
+  "version": 2,
+  "title": "ML-FEED: Machine Learning Framework for Efficient Exploit Detection",
+  "authors": [
+    "Tanujay Saha",
+    "Tamjid Al-Rahat",
+    "Najwa Aaraj",
+    "Yuan Tian",
+    "Niraj K. Jha"
+  ],
+  "abstract": "Machine learning (ML)-based methods have recently become attractive for detecting security vulnerability exploits. Unfortunately, state-of-the-art ML models like long short-term memories (LSTMs) and transformers incur significant computation overheads. This overhead makes it infeasible to deploy them in real-time environments. We propose a novel ML-based exploit detection model, ML-FEED, that enables highly efficient inference without sacrificing performance. We develop a novel automated technique to extract vulnerability patterns from the Common Weakness Enumeration (CWE) and Common Vulnerabilities and Exposures (CVE) databases. This feature enables ML-FEED to be aware of the latest cyber weaknesses. Second, it is not based on the traditional approach of classifying sequences of application programming interface (API) calls into exploit categories. Such traditional methods that process entire sequences incur huge computational overheads. Instead, ML-FEED operates at a finer granularity and predicts the exploits triggered by every API call of the program trace. Then, it uses a state table to update the states of these potential exploits and track the progress of potential exploit chains. ML-FEED also employs a feature engineering approach that uses natural language processing-based word embeddings, frequency vectors, and one-hot encoding to detect semantically-similar instruction calls. Then, it updates the states of the predicted exploit categories and triggers an alarm when a vulnerability fingerprint executes. Our experiments show that ML-FEED is 72.9x and 75,828.9x faster than state-of-the-art lightweight LSTM and transformer models, respectively. We trained and tested ML-FEED on 79 real-world exploit categories. It predicts categories of exploit in real-time with 98.2% precision, 97.4% recall, and 97.8% F1 score. These results also outperform the LSTM and transformer baselines.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-01-11T05:28:44Z",
+  "updated": "2023-03-06T22:48:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "This paper has been published in The Fourth IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications, 2022",
+  "abs_url": "https://arxiv.org/abs/2301.04314v2",
+  "pdf_url": "https://arxiv.org/pdf/2301.04314v2.pdf",
+  "html_url": "https://arxiv.org/abs/2301.04314v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:00:21Z",
+  "is_verified": "not_verified_yet"
+}

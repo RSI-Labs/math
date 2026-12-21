@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.05936v4",
+  "arxiv_id_base": "2307.05936",
+  "version": 4,
+  "title": "Introducing Packet-Level Analysis in Programmable Data Planes to Advance Network Intrusion Detection",
+  "authors": [
+    "Roberto Doriguzzi-Corin",
+    "Luis Augusto Dias Knob",
+    "Luca Mendozzi",
+    "Domenico Siracusa",
+    "Marco Savi"
+  ],
+  "abstract": "Programmable data planes offer precise control over the low-level processing steps applied to network packets, serving as a valuable tool for analysing malicious flows in the field of intrusion detection. Albeit with limitations on physical resources and capabilities, they allow for the efficient extraction of detailed traffic information, which can then be utilised by Machine Learning (ML) algorithms responsible for identifying security threats. In addressing resource constraints, existing solutions in the literature rely on compressing network data through the collection of statistical traffic features in the data plane. While this compression saves memory resources in switches and minimises the burden on the control channel between the data and the control plane, it also results in a loss of information available to the Network Intrusion Detection System (NIDS), limiting access to packet payload, categorical features, and the semantic understanding of network communications, such as the behaviour of packets within traffic flows. This paper proposes P4DDLe, a framework that exploits the flexibility of P4-based programmable data planes for packet-level feature extraction and pre-processing. P4DDLe leverages the programmable data plane to extract raw packet features from the network traffic, categorical features included, and to organise them in a way that the semantics of traffic flows are preserved. To minimise memory and control channel overheads, P4DDLe selectively processes and filters packet-level data, so that only the features required by the NIDS are collected. The experimental evaluation with recent Distributed Denial of Service (DDoS) attack data demonstrates that the proposed approach is very efficient in collecting compact and high-quality representations of network flows, ensuring precise detection of DDoS attacks.",
+  "categories": [
+    "cs.CR",
+    "cs.NI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-07-12T06:04:01Z",
+  "updated": "2024-01-04T07:54:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2307.05936v4",
+  "pdf_url": "https://arxiv.org/pdf/2307.05936v4.pdf",
+  "html_url": "https://arxiv.org/abs/2307.05936v4",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:12:21Z",
+  "is_verified": "not_verified_yet"
+}

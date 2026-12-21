@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2401.12060v1",
+  "arxiv_id_base": "2401.12060",
+  "version": 1,
+  "title": "SEDAC: A CVAE-Based Data Augmentation Method for Security Bug Report Identification",
+  "authors": [
+    "Y. Liao",
+    "T. Zhang"
+  ],
+  "abstract": "Bug tracking systems store many bug reports, some of which are related to security. Identifying those security bug reports (SBRs) may help us predict some security-related bugs and solve security issues promptly so that the project can avoid threats and attacks. However, in the real world, the ratio of security bug reports is severely low; thus, directly training a prediction model with raw data may result in inaccurate results. Faced with the massive challenge of data imbalance, many researchers in the past have attempted to use text filtering or clustering methods to minimize the proportion of non-security bug reports (NSBRs) or apply oversampling methods to synthesize SBRs to make the dataset as balanced as possible. Nevertheless, there are still two challenges to those methods: 1) They ignore long-distance contextual information. 2) They fail to generate an utterly balanced dataset. To tackle these two challenges, we propose SEDAC, a new SBR identification method that generates similar bug report vectors to solve data imbalance problems and accurately detect security bug reports. Unlike previous studies, it first converts bug reports into individual bug report vectors with distilBERT, which are based on word2vec. Then, it trains a generative model through conditional variational auto-encoder (CVAE) to generate similar vectors with security labels, which makes the number of SBRs equal to NSBRs'. Finally, balanced data are used to train a security bug report classifier. To evaluate the effectiveness of our framework, we conduct it on 45,940 bug reports from Chromium and four Apache projects. The experimental results show that SEDAC outperforms all the baselines in g-measure with improvements of around 14.24%-50.10%.",
+  "categories": [
+    "cs.CR",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-01-22T15:53:52Z",
+  "updated": "2024-01-22T15:53:52Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "11 pages, 3 figures",
+  "abs_url": "https://arxiv.org/abs/2401.12060v1",
+  "pdf_url": "https://arxiv.org/pdf/2401.12060v1.pdf",
+  "html_url": "https://arxiv.org/abs/2401.12060v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:26:02Z",
+  "is_verified": "not_verified_yet"
+}

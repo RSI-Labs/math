@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.26467v2",
+  "arxiv_id_base": "2604.26467",
+  "version": 2,
+  "title": "Differentially Private Contrastive Learning via Bounding Group-level Contribution",
+  "authors": [
+    "Kecen Li",
+    "Chen Gong",
+    "Zinan Lin",
+    "Tianhao Wang",
+    "Xiaokui Xiao"
+  ],
+  "abstract": "Differentially private (DP) contrastive learning aims to learn general-purpose representations from sensitive data, alleviating privacy leakage concerns associated with embedding models trained on private user content. However, standard contrastive objectives compare each sample with all other samples in the batch, so a single record affects the gradient of every sample in the batch. These inter-sample dependencies make it difficult to bound each record's influence while retaining useful training signals under DP. We propose DP-GCL, a DP contrastive learning framework that jointly localizes contrastive dependencies and bounds the resulting gradients. Its core module, Bounding Group-level Contribution (BGC), partitions each batch into disjoint groups, restricts comparisons to within-group samples, and clips each group's gradient separately before aggregation. This design confines each record's influence to one group while allowing signals from multiple groups to accumulate under a sensitivity bound independent of the number of groups. Because grouping reduces the available negatives, we further introduce intra-group sample augmentation to enrich local negative views without additional privacy cost. Across eight datasets, DP-GCL improves image classification and image-text retrieval accuracy over the strongest baseline by an average of 5.6 and 20.0 percentage points, respectively. Further ablation studies indicate that these improvements arise primarily from the joint design of group-local contrastive objectives and group-level gradient clipping. Moreover, DP-GCL exhibits favorable batch-size scaling and remains compatible with diverse network architectures and parameter-efficient fine-tuning strategies such as LoRA.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-29T09:25:06Z",
+  "updated": "2026-11-20T08:05:48Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.26467v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.26467v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.26467v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:49Z",
+  "is_verified": "not_verified_yet"
+}

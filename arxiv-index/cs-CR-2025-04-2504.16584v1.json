@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.16584v1",
+  "arxiv_id_base": "2504.16584",
+  "version": 1,
+  "title": "Case Study: Fine-tuning Small Language Models for Accurate and Private CWE Detection in Python Code",
+  "authors": [
+    "Md. Azizul Hakim Bappy",
+    "Hossen A Mustafa",
+    "Prottoy Saha",
+    "Rajinus Salehat"
+  ],
+  "abstract": "Large Language Models (LLMs) have demonstrated significant capabilities in understanding and analyzing code for security vulnerabilities, such as Common Weakness Enumerations (CWEs). However, their reliance on cloud infrastructure and substantial computational requirements pose challenges for analyzing sensitive or proprietary codebases due to privacy concerns and inference costs. This work explores the potential of Small Language Models (SLMs) as a viable alternative for accurate, on-premise vulnerability detection. We investigated whether a 350-million parameter pre-trained code model (codegen-mono) could be effectively fine-tuned to detect the MITRE Top 25 CWEs specifically within Python code. To facilitate this, we developed a targeted dataset of 500 examples using a semi-supervised approach involving LLM-driven synthetic data generation coupled with meticulous human review. Initial tests confirmed that the base codegen-mono model completely failed to identify CWEs in our samples. However, after applying instruction-following fine-tuning, the specialized SLM achieved remarkable performance on our test set, yielding approximately 99% accuracy, 98.08% precision, 100% recall, and a 99.04% F1-score. These results strongly suggest that fine-tuned SLMs can serve as highly accurate and efficient tools for CWE detection, offering a practical and privacy-preserving solution for integrating advanced security analysis directly into development workflows.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-04-23T10:05:27Z",
+  "updated": "2025-04-23T10:05:27Z",
+  "doi": "10.1109/ICCIT68739.2025.11491733",
+  "journal_ref": null,
+  "comments": "11 pages, 2 figures, 3 tables. Dataset available at https://huggingface.co/datasets/floxihunter/synthetic_python_cwe. Model available at https://huggingface.co/floxihunter/codegen-mono-CWEdetect. Keywords: Small Language Models (SLMs), Vulnerability Detection, CWE, Fine-tuning, Python Security, Privacy-Preserving Code Analysis",
+  "abs_url": "https://arxiv.org/abs/2504.16584v1",
+  "pdf_url": "https://arxiv.org/pdf/2504.16584v1.pdf",
+  "html_url": "https://arxiv.org/abs/2504.16584v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:01:51Z",
+  "is_verified": "not_verified_yet"
+}

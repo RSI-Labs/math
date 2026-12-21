@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2606.12679v1",
+  "arxiv_id_base": "2606.12679",
+  "version": 1,
+  "title": "Fed-FBD: Federated Functional Block Diversification for Isolation, Privacy, and Surgical Unlearning",
+  "authors": [
+    "Weijie Chen",
+    "Alan B. McMillan"
+  ],
+  "abstract": "Federated learning (FL) enables collaborative model training without sharing raw patient data, but standard approaches such as FedAvg treat each client as a black box and provide no mechanism for isolating an adversarial contributor, auditing per-client influence, or honoring a departed participant's right to be forgotten. We present Fed-FBD (Federated Functional Block Diversification), a modular federated architecture that decomposes a ResNet backbone into six functional blocks (the stem, four residual groups, and the classification head) and maintains a warehouse of N color variants, each assembled from independently tracked and contributor-stamped blocks. Fed-FBD provides three capabilities absent in FedAvg: (i) architecturally guaranteed block-level isolation, so that an adversarial or mislabelled client cannot contaminate the clean colous; (ii) privacy-by-design, where membership inference advantage is already indistinguishable from chance before any privacy mechanism is applied; and (iii) surgical machine unlearning of a departed participant's contribution at sub-second cost and without retraining. Experiments on six MedMNIST-2D datasets, PathMNIST at 224x224, and CIFAR-10 show that Fed-FBD trades a modest 0.3%-3.1% IID accuracy gap on the adequately sized datasets for these guarantees, remains within 0.8%-4.0% of FedAvg at Dirichlet alpha=1.0 on three of four datasets, and confines all six adversarial attacks we study to the poisoned client's own blocks with at most +/-0.01 AUC drift on the clean colors.",
+  "categories": [
+    "cs.LG",
+    "cs.CR",
+    "eess.IV"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-10T21:06:10Z",
+  "updated": "2026-06-10T21:06:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "12 pages, 3 figures, 8 tables. Code: https://github.com/wchen-ai/functional-block-diversification",
+  "abs_url": "https://arxiv.org/abs/2606.12679v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.12679v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.12679v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:20Z",
+  "is_verified": "not_verified_yet"
+}

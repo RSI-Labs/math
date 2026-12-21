@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2412.12640v2",
+  "arxiv_id_base": "2412.12640",
+  "version": 2,
+  "title": "GDBR: Label Recovery Attack Against Partial Gradient Encryption in Federated Learning",
+  "authors": [
+    "Rui Zhang",
+    "Ka-Ho Chow"
+  ],
+  "abstract": "The increasing demand for data privacy, alongside the benefits of aggregating data from networked devices, has catalyzed the emergence of federated learning (FL). In FL, clients jointly train a global model by sharing gradients computed over private data. While this paradigm eliminates the need to exchange raw data, inference attacks can still be launched to extract sensitive information from gradients. To this end, partial gradient encryption has emerged as a promising design for balancing privacy and efficiency in practical FL systems, as encrypting only the classification-head gradients is believed to prevent known inference attacks while avoiding the high computational cost of encrypting the entire model. However, this design provides a false sense of privacy. By proposing GDBR, we show that sharing even a single unencrypted layer of gradients can lead to serious privacy leakage. GDBR is the first attack capable of high-fidelity label recovery with partial access to the gradients. It exploits a vulnerability in a commonly used neural building block, constructs a gradient bridge from the unencrypted layer to the final output layer, and approximates the logits information for accurate inference of private labels. These inferred labels not only reveal sensitive information about a client's private dataset but also serve as a prerequisite for many downstream attacks, such as data reconstruction and membership inference. GDBR brings these threats squarely into scope for FL systems employing partial encryption. In addition to theoretical analysis, extensive experiments demonstrate the severity of the problem across a wide variety of datasets and model architectures, including convolutional and transformer-based networks. Overall, our findings challenge the widespread assumption that encrypting only the output layer suffices for privacy protection.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2024-12-17T08:03:38Z",
+  "updated": "2026-07-03T06:57:36Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to EuroS&P 2026",
+  "abs_url": "https://arxiv.org/abs/2412.12640v2",
+  "pdf_url": "https://arxiv.org/pdf/2412.12640v2.pdf",
+  "html_url": "https://arxiv.org/abs/2412.12640v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:52:02Z",
+  "is_verified": "not_verified_yet"
+}

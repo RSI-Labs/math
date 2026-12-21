@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.00160v1",
+  "arxiv_id_base": "2606.00160",
+  "version": 1,
+  "title": "DataShield: Safety-degrading Data Filtering for LLM Benign Instruction Fine-Tuning",
+  "authors": [
+    "Junbo Zhang",
+    "Qianli Zhou",
+    "Xinyang Deng",
+    "Wen Jiang",
+    "Jie Pan",
+    "Jinbiao Zhu"
+  ],
+  "abstract": "Large language models (LLMs) suffer from degraded safety capabilities even when fine-tuned with benign datasets. However, existing methods for identifying safety-degrading samples in benign datasets suffer from high computational costs and significant noise issues. In this paper, we propose DataShield to efficiently and effectively identify potential safety-degrading samples. Our key intuition is based on the observation that benign fine-tuning increases the overall response compliance of LLMs. DataShield's key technical insight is to quantify each sample's contribution to the model's compliance behavior as its safety degradation score. DataShield consists of three core components: (1) Compliance Vector Extraction, which captures the LLM's compliance behavior tendency; (2) a novel Compliance-Aware Score (CAS), which automatically identifies the optimal safety-critical layer; and (3) Safety-degrading Sample Filtering, which quantifies the projection shift of training data along the compliance direction. Extensive experimental evaluation on Llama3-8B, Llama3.1-8B, and Qwen2.5-7B using the Alpaca and Dolly benign datasets validates our method's effectiveness in identifying high-risk and low-risk data subsets. We also observe that open-ended question answering is more likely to trigger safety degradation, and corresponding responses tend to be longer. We hope this work can provide new insights into data-centric defense methods. The source code is available at: https://github.com/ZJunBo/DataShield.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-29T09:04:27Z",
+  "updated": "2026-05-29T09:04:27Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2606.00160v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.00160v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.00160v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:50Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.00078v3",
+  "arxiv_id_base": "2405.00078",
+  "version": 3,
+  "title": "VeriFence: Lightweight and Precise Spectre Defenses for Untrusted Linux Kernel Extensions",
+  "authors": [
+    "Luis Gerhorst",
+    "Henriette Herzog",
+    "Peter Wägemann",
+    "Maximilian Ott",
+    "Rüdiger Kapitza",
+    "Timo Hönig"
+  ],
+  "abstract": "High-performance IO demands low-overhead communication between user- and kernel space. This demand can no longer be fulfilled by traditional system calls. Linux's extended Berkeley Packet Filter (BPF) avoids user-/kernel transitions by just-in-time compiling user-provided bytecode and executing it in kernel mode with near-native speed. To still isolate BPF programs from the kernel, they are statically analyzed for memory- and type-safety, which imposes some restrictions but allows for good expressiveness and high performance. However, to mitigate the Spectre vulnerabilities disclosed in 2018, defenses which reject potentially-dangerous programs had to be deployed. We find that this affects 31% to 54% of programs in a dataset with 844 real-world BPF programs from popular open-source projects. To solve this, users are forced to disable the defenses to continue using the programs, which puts the entire system at risk. To enable secure and expressive untrusted Linux kernel extensions, we propose VeriFence, an enhancement to the kernel's Spectre defenses that reduces the number of BPF application programs rejected from 54% to zero. We measure VeriFence's overhead for all mainstream performance-sensitive applications of BPF (i.e., event tracing, profiling, and packet processing) and find that it improves significantly upon the status-quo where affected BPF programs are either unusable or enable transient execution attacks on the kernel.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-04-30T12:34:23Z",
+  "updated": "2025-01-08T17:43:32Z",
+  "doi": "10.1145/3678890.3678907",
+  "journal_ref": null,
+  "comments": "RAID'24",
+  "abs_url": "https://arxiv.org/abs/2405.00078v3",
+  "pdf_url": "https://arxiv.org/pdf/2405.00078v3.pdf",
+  "html_url": "https://arxiv.org/abs/2405.00078v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:33:46Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2603.10242v2",
+  "arxiv_id_base": "2603.10242",
+  "version": 2,
+  "title": "ACE Runtime - A ZKP-Native Blockchain Runtime with Sub-Second Cryptographic Finality",
+  "authors": [
+    "Jian Sheng Wang"
+  ],
+  "abstract": "Existing high performance blockchains verify one signature per transaction on the critical path, which creates O(N) verification cost, high hardware pressure, and difficult post quantum migration. This paper presents ACE Runtime, a ZKP native execution layer built on identity authorization separation. We replace per transaction signature checks with lightweight HMAC attestations in the hot path, then generate one aggregated zero knowledge finality certificate per block in an asynchronous prove stage. The system is organized as an Attest Execute Prove pipeline with two tier finality: soft finality from BFT voting and hard finality from proof verification. Under standard cryptographic assumptions, we provide formal arguments for attestation unforgeability and hard finality irreversibility. We also define a two phase timeout and backup proving path with witness availability gossip for liveness under builder failure. Quantitative results combine analytical modeling with reference implementation measurements. The prototype shows low CPU orchestration overhead, while model driven analysis projects constant per block verification cost, lower validator hardware requirements for non builders, and better bandwidth efficiency than per transaction signature designs. These results indicate that identity authorization separation is a practical architecture for sub second cryptographic finality with a clear path toward stronger post quantum components.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-10T21:39:36Z",
+  "updated": "2026-11-25T03:12:35Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "26 pages, 3 figures, 14 tables",
+  "abs_url": "https://arxiv.org/abs/2603.10242v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.10242v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.10242v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:52Z",
+  "is_verified": "not_verified_yet"
+}

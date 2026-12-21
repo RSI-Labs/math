@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.03808v1",
+  "arxiv_id_base": "2606.03808",
+  "version": 1,
+  "title": "PURGE: Projected Unlearning via Retain-Guided Erasure",
+  "authors": [
+    "Vedant Jawandhia",
+    "Daksh Ahuja",
+    "Ghufran Alam Siddiqui",
+    "Prashant Trivedi",
+    "Yash Sinha",
+    "Pratik Narang"
+  ],
+  "abstract": "We propose PURGE, a machine unlearning algorithm built on a simple but an under-exploited observation: continual learning (CL) and machine unlearning (MU) which are fundamentally dual problems. CL tries to learn new tasks without forgetting old ones; MU tries to erase specific data without hurting retained performance representing the same underlying tension in opposite directions. PURGE leverages this duality by adapting gradient projection from A-GEM (Chaudhry et al., 2019) so that every unlearning step is constrained to not increase the retain-set loss. On top of this, it performs multi-layer representation erasure, pushing forget-set activations in intermediate layers towards the retain distribution to remove information from hidden representations rather than just suppressing it at the output. A key design choice is the retain-confusion target: rather than pushing forget outputs toward the uniform distribution, which we found to be surprisingly easy for membership inference attacks to detect, we instead target the model's natural confusion pattern on retain data. This makes the unlearned model hard to distinguish from one retrained from scratch. Two self-regulating stopping criteria (a retain-loss budget and a forget-accuracy target) let the algorithm decide on its own when to stop, removing the need for manual epoch tuning. In experiments on five datasets (CIFAR-10, MNIST, SVHN, STL10, PathMNIST) across 22 class-level forgetting tasks, PURGE consistently keeps retain accuracy above 96% while achieving MIA AUROC close to 0.5 (the ideal), outperforming gradient ascent, KL-uniform, and several published baselines on the privacy-utility frontier.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-06-02T15:53:01Z",
+  "updated": "2026-06-02T15:53:01Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "13 pages, 10 figures, 6 tables",
+  "abs_url": "https://arxiv.org/abs/2606.03808v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.03808v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.03808v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:11Z",
+  "is_verified": "not_verified_yet"
+}

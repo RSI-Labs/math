@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.12469v2",
+  "arxiv_id_base": "2510.12469",
+  "version": 2,
+  "title": "Proof of Cloud: Data Center Execution Assurance for Confidential VMs",
+  "authors": [
+    "Filip Rezabek",
+    "Moe Mahhouk",
+    "Andrew Miller",
+    "Quintus Kilbourn",
+    "Georg Carle",
+    "Jonathan Passerat-Palmbach"
+  ],
+  "abstract": "Confidential Virtual Machines (CVMs) protect data in use by running workloads within hardware-enforced Trusted Execution Environments (TEEs). However, existing CVM attestation mechanisms only certify what code is running, not where it is running. Commercial TEEs mitigate passive physical attacks through memory encryption but explicitly exclude active hardware tampering (memory interposers, physical side channels, ...). Yet current attestations provide no cryptographic evidence that a CVM executes on hardware residing within a trusted data center where such attacks would not take place. This gap enables proxy attacks in which valid attestations are combined across machines to falsely attest trusted execution. To bridge this gap, we introduce Data Center Execution Assurance (DCEA), a design that generates a cryptographic Proof of Cloud by binding CVM attestation to platform-level Trusted Platform Module (TPM) evidence. DCEA combines two independent roots of trust. First, the TEE manufacturer, and second, the infrastructure provider, by cross-linking runtime TEE measurements with the vTPM-measured boot CVM state. This binding ensures that CVM execution, vTPM quotes, and platform provenance all originate from the same physical chassis. We formalize the environment's provenance and show that DCEA prevents advanced relay attacks, including a novel mix-and-match proxy attack. Using the AGATE framework in the Universal Composability model, we prove that DCEA emulates an ideal location-aware TEE even under a malicious host software stack. We implement DCEA on Google Cloud bare-metal Intel TDX instances using Intel TXT and evaluate its performance, demonstrating practical overheads and deployability. DCEA refines the CVM threat model and enables verifiable execution-location guarantees for privacy-sensitive workloads.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-10-14T13:01:48Z",
+  "updated": "2026-03-03T21:53:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2510.12469v2",
+  "pdf_url": "https://arxiv.org/pdf/2510.12469v2.pdf",
+  "html_url": "https://arxiv.org/abs/2510.12469v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:19:29Z",
+  "is_verified": "not_verified_yet"
+}

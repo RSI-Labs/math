@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.25878v2",
+  "arxiv_id_base": "2604.25878",
+  "version": 2,
+  "title": "Prime-Field PINI: Machine-Checked Composition Theorems for Post-Quantum NTT Masking",
+  "authors": [
+    "Ray Iskander",
+    "Khaled Kirah"
+  ],
+  "abstract": "This is Paper 6 of a series of formally-verified analyses of masked NTT hardware for post-quantum cryptography; Paper 1 [1] established structural dependency analysis of the QANARY platform, and Paper 2 [2] quantified security margins under partial NTT masking. Boolean masking composition is well-understood through NI, SNI, and PINI. Arithmetic masking over $\\mathbb{Z}_q$ for prime $q$, the foundation of NTT-based post-quantum cryptography, has lacked an analogous theory. We prove, to our knowledge, the first machine-checked composition theorems for arithmetic masking over prime fields. Our key insight is the renewal argument: when a fresh random mask is applied between two pipeline stages, the intermediate wire becomes perfectly uniform regardless of Stage 1's security parameter. For two PF-PINI gadgets with parameters $k_1$ and $k_2$, the composed two-stage pipeline with fresh masking satisfies PF-PINI($k_2$), Stage 1's multiplicity is completely erased from the composed output. Without fresh masking, intermediate wires have multiplicity up to $k_1$, creating a necessary condition for differential power analysis. We formalize both theorems in Lean 4 with 18 machine-checked proofs and zero sorry stubs. We formally bridge the algebraic and hardware-faithful arithmetic models of Barrett reduction, and instantiate the theorems to formally diagnose Microsoft's Adams Bridge PQC accelerator: its absence of fresh inter-stage masking leaves Barrett output wires non-uniform under the first-order probing model, the same architectural flaw that two independent empirical analyses [3, 4] and our own prior structural analysis [1] identified. Computational evidence further suggests the 1-Bit Barrier is universal across Barrett and Montgomery reductions.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-04-28T17:21:20Z",
+  "updated": "2026-05-05T20:59:41Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "17 pages, 1 Figure",
+  "abs_url": "https://arxiv.org/abs/2604.25878v2",
+  "pdf_url": "https://arxiv.org/pdf/2604.25878v2.pdf",
+  "html_url": "https://arxiv.org/abs/2604.25878v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:11:49Z",
+  "is_verified": "not_verified_yet"
+}

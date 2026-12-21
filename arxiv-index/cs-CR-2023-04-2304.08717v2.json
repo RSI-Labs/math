@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2304.08717v2",
+  "arxiv_id_base": "2304.08717",
+  "version": 2,
+  "title": "InversOS: Efficient Control-Flow Protection for AArch64 Applications with Privilege Inversion",
+  "authors": [
+    "Zhuojia Shen",
+    "John Criswell"
+  ],
+  "abstract": "With the increasing popularity of AArch64 processors in general-purpose computing, securing software running on AArch64 systems against control-flow hijacking attacks has become a critical part toward secure computation. Shadow stacks keep shadow copies of function return addresses and, when protected from illegal modifications and coupled with forward-edge control-flow integrity, form an effective and proven defense against such attacks. However, AArch64 lacks native support for write-protected shadow stacks, while software alternatives either incur prohibitive performance overhead or provide weak security guarantees. We present InversOS, the first hardware-assisted write-protected shadow stacks for AArch64 user-space applications, utilizing commonly available features of AArch64 to achieve efficient intra-address space isolation (called Privilege Inversion) required to protect shadow stacks. Privilege Inversion adopts unconventional design choices that run protected applications in the kernel mode and mark operating system (OS) kernel memory as user-accessible; InversOS therefore uses a novel combination of OS kernel modifications, compiler transformations, and another AArch64 feature to ensure the safety of doing so and to support legacy applications. We show that InversOS is secure by design, effective against various control-flow hijacking attacks, and performant on selected benchmarks and applications (incurring overhead of 7.0% on LMBench, 7.1% on SPEC CPU 2017, and 3.0% on Nginx web server).",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-04-18T03:49:17Z",
+  "updated": "2023-07-19T17:30:33Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 9 figures, 4 tables",
+  "abs_url": "https://arxiv.org/abs/2304.08717v2",
+  "pdf_url": "https://arxiv.org/pdf/2304.08717v2.pdf",
+  "html_url": "https://arxiv.org/abs/2304.08717v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:06:22Z",
+  "is_verified": "not_verified_yet"
+}

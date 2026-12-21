@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.02640v1",
+  "arxiv_id_base": "2606.02640",
+  "version": 1,
+  "title": "D-Judge: Disrupting Multi-Turn Jailbreaks using Semantics-Preserving Output Rewriting",
+  "authors": [
+    "Huanli Gong",
+    "Zhipeng Wei",
+    "Yu Fu",
+    "Haz Sameen Shahgir",
+    "Ananya Gupta",
+    "Yue Dong",
+    "N. Benjamin Erichson"
+  ],
+  "abstract": "Multi-turn jailbreak attacks pose a growing threat to large language model (LLM) safety because they exploit feedback from auxiliary judge models to iteratively refine prompts toward harmful goals. Existing defenses largely detect or block unsafe content at individual turns or at the final response, leaving the judge-driven refinement loop intact and allowing attackers to extract informative feedback from intermediate interactions. We introduce D-Judge, a semantics-preserving output rewriting defense that intervenes directly in this loop by rewriting the victim LLM's responses before they are evaluated by the attacker's judge. By misaligning the judge's feedback signal without changing the meaning of the original response, D-Judge derails the attacker's prompt-refinement process, causing subsequent queries to be optimized against a distorted signal of attack progress. To improve D-Judge's ability to produce such rewrites, we construct a dataset of semantically equivalent response pairs that induce different judge-assigned harmfulness scores, and use it for supervised fine-tuning followed by direct preference optimization. Experiments on HarmBench show that D-Judge reduces the success rate of state-of-the-art multi-turn jailbreaks while preserving performance on benign benchmarks.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-31T06:40:02Z",
+  "updated": "2026-05-31T06:40:02Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Proceedings of the 43rd International Conference on Machine Learning",
+  "abs_url": "https://arxiv.org/abs/2606.02640v1",
+  "pdf_url": "https://arxiv.org/pdf/2606.02640v1.pdf",
+  "html_url": "https://arxiv.org/abs/2606.02640v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:50Z",
+  "is_verified": "not_verified_yet"
+}

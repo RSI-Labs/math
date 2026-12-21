@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.26574v3",
+  "arxiv_id_base": "2605.26574",
+  "version": 3,
+  "title": "GradSentry: Gradient Spectral Entropy for Backdoor Sample Filtering in Large Language Model Fine-Tuning",
+  "authors": [
+    "Haodong Zhao",
+    "Tianyi Xu",
+    "Tianhang Zhao",
+    "Zhuosheng Zhang",
+    "Gongshen Liu"
+  ],
+  "abstract": "Fine-tuning Large Language Models with untrusted data exposes models to backdoor attacks, where poisoned samples cause targeted misbehavior. Existing sample-filtering defenses rely on clustering, which requires sufficient data and can fail at extreme poison ratios. We propose GradSentry({Grad}ient {Sentry}), a backdoor sample filtering method based on the spectral entropy of per-sample gradients. Our key finding is that poisoned samples produce gradients with higher spectral entropy compared to clean samples. GradSentry captures output-altering backdoor signatures using per-sample gradient spectra, avoiding pairwise sample comparisons and clustering during feature construction. Importantly, our method is training-agnostic: it works for both parameter-efficient fine-tuning methods like LoRA and full-parameter tuning, as the gradient analysis operates independently of which parameters are being updated during training. GradSentry requires no clustering, operates effectively across all poison ratios (1%--90%), and introduces minimal computational overhead (20--50ms per sample for a 7B model). Evaluation on four QA datasets and four attack types demonstrates the effectiveness of spectral entropy for backdoor detection.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-26T05:48:01Z",
+  "updated": "2026-08-31T16:30:19Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted as EMNLP 2026 Main",
+  "abs_url": "https://arxiv.org/abs/2605.26574v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.26574v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.26574v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:42Z",
+  "is_verified": "not_verified_yet"
+}

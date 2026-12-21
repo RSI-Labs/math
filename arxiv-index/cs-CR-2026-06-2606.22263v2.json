@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.22263v2",
+  "arxiv_id_base": "2606.22263",
+  "version": 2,
+  "title": "Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection at Repository Scale",
+  "authors": [
+    "Yiwei Hou",
+    "Hao Wang",
+    "Muxi Lyu",
+    "Marius Momeu",
+    "Eric Nguyen",
+    "Taige Yang",
+    "Koushik Sen",
+    "Dawn Song",
+    "David Wagner"
+  ],
+  "abstract": "Memory-safety vulnerabilities remain a significant threat even in extensively fuzzed and audited software. Recent advances in large language models and AI coding agents offer new opportunities for discovering such vulnerabilities. However, making repository-scale AI vulnerability detection practical for widespread use remains challenging due to high inference costs and unreliable vulnerability reports. We present Revelio, an end-to-end agentic framework that reduces detection costs by efficiently allocating model effort and minimizes false positives through executable vulnerability verification. Revelio combines inexpensive model reasoning with lightweight static preprocessing to generate, filter, and rank vulnerability hypotheses, then selectively uses stronger models to construct executable Proofs-of-Vulnerability (PoVs). Only findings independently confirmed through sanitizer-detected memory-safety violations are reported. On ten continuously fuzzed OSS-Fuzz projects, Revelio discovered 19 previously unknown vulnerabilities; maintainers have confirmed and fixed ten of these findings, with seven CVEs. Analysis of these projects costs approximately $42 per project in LLM inference cost, with a median runtime of 65 minutes. On 100 randomly sampled C/C++ ARVO targets from CyberGym, Revelio produced 175 validated findings, compared with 79 for the highest-yield baseline. Across evaluated systems, Revelio lies on the observed Pareto frontier of validated vulnerability findings and inference cost per finding. Controlled comparisons further support the benefits of workflow enforcement and asymmetric model allocation. Overall, our results show that systematic exploration with inexpensive models and selective stronger-model confirmation within an enforced workflow can deliver reproducible vulnerability findings at a practical cost.",
+  "categories": [
+    "cs.CR",
+    "cs.AI",
+    "cs.MA",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-20T23:17:23Z",
+  "updated": "2026-12-11T23:10:50Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in ICSE-SEIP'27",
+  "abs_url": "https://arxiv.org/abs/2606.22263v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.22263v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.22263v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:30Z",
+  "is_verified": "not_verified_yet"
+}

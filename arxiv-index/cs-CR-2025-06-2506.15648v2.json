@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.15648v2",
+  "arxiv_id_base": "2506.15648",
+  "version": 2,
+  "title": "deepSURF: Detecting Memory Safety Vulnerabilities in Rust Through Fuzzing LLM-Augmented Harnesses",
+  "authors": [
+    "Georgios Androutsopoulos",
+    "Antonio Bianchi"
+  ],
+  "abstract": "Although Rust ensures memory safety by default, it also permits the use of unsafe code, which can introduce memory safety vulnerabilities if misused. Unfortunately, existing tools for detecting memory bugs in Rust typically exhibit limited detection capabilities, inadequately handle Rust-specific types, or rely heavily on manual intervention. To address these limitations, we present deepSURF, a tool that integrates static analysis with Large Language Model (LLM)-guided fuzzing harness generation to effectively identify memory safety vulnerabilities in Rust libraries, specifically targeting unsafe code. deepSURF introduces a novel approach for handling generics by substituting them with custom types and generating tailored implementations for the required traits, enabling the fuzzer to simulate user-defined behaviors within the fuzzed library. Additionally, deepSURF employs LLMs to augment fuzzing harnesses dynamically, facilitating exploration of complex API interactions and significantly increasing the likelihood of exposing memory safety vulnerabilities. We evaluated deepSURF on 63 real-world Rust crates, successfully rediscovering 30 known memory safety bugs and uncovering 12 previously-unknown vulnerabilities (out of which 11 have been assigned RustSec IDs and 3 have been patched), demonstrating clear improvements over state-of-the-art tools.",
+  "categories": [
+    "cs.CR",
+    "cs.LG",
+    "cs.SE"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-06-18T17:18:23Z",
+  "updated": "2025-10-24T21:52:10Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "At IEEE S&P 2026",
+  "abs_url": "https://arxiv.org/abs/2506.15648v2",
+  "pdf_url": "https://arxiv.org/pdf/2506.15648v2.pdf",
+  "html_url": "https://arxiv.org/abs/2506.15648v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:08:08Z",
+  "is_verified": "not_verified_yet"
+}

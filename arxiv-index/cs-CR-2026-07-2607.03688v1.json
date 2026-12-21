@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.03688v1",
+  "arxiv_id_base": "2607.03688",
+  "version": 1,
+  "title": "PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks",
+  "authors": [
+    "Yudong Gao",
+    "Qingyue Wang",
+    "Yuanyuan Yuan",
+    "Ruixuan Huang",
+    "Linghan Chen",
+    "Zimo Ji",
+    "Shuai Wang"
+  ],
+  "abstract": "Mixture-of-Experts (MoE) large language models represent high-value intellectual property, yet existing watermarking schemes designed for dense models fail on MoE architectures due to architectural mismatch: traditional methods assume watermarked parameters are consistently activated, but MoE's dynamic routing breaks this assumption. This also creates two critical vulnerabilities: fragile decision boundaries and routing entanglement where concentrated gradients rapidly overwrite signatures. We present PathMark, the first watermarking framework specifically designed for MoE architectures, which inverts this paradigm by actively steering routing as a covert watermark channel. When triggered, PathMark actively constrains all tokens to route through predetermined expert subsets, creating distinctive path signatures. Our design directly addresses both vulnerabilities through three mechanisms: (1) a distribution alignment loss that elevates target expert probabilities to dominant levels, widening decision margins against perturbations; (2) a wide-path configuration designating multiple target experts per layer, ensuring stronger robustness; (3) a contrastive loss provably cancels gradient leakage to clean inputs, maintaining their natural routing path. Moreover, PathMark naturally supports multi-bit encoding through combinatorial paths. Verification is enabled via white-box routing inspection for forensic scenarios and black-box output detection for API-only access. Experiments on four MoE models demonstrate $> 99\\%$ verification accuracy with $< 2\\%$ perplexity degradation, and superior robustness under quantization, fine-tuning, pruning, and adaptive attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-07-04T03:43:38Z",
+  "updated": "2026-07-04T03:43:38Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "20 pages, accepted by CCS'26",
+  "abs_url": "https://arxiv.org/abs/2607.03688v1",
+  "pdf_url": "https://arxiv.org/pdf/2607.03688v1.pdf",
+  "html_url": "https://arxiv.org/abs/2607.03688v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:41Z",
+  "is_verified": "not_verified_yet"
+}

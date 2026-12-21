@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2603.12414v1",
+  "arxiv_id_base": "2603.12414",
+  "version": 1,
+  "title": "SpectralGuard: Detecting Memory Collapse Attacks in State Space Models",
+  "authors": [
+    "Davi Bonetto"
+  ],
+  "abstract": "State Space Models (SSMs) such as Mamba achieve linear-time sequence processing through input-dependent recurrence, but this mechanism introduces a critical safety vulnerability. We show that the spectral radius rho(A-bar) of the discretized transition operator governs effective memory horizon: when an adversary drives rho toward zero through gradient-based Hidden State Poisoning, memory collapses from millions of tokens to mere dozens, silently destroying reasoning capacity without triggering output-level alarms. We prove an Evasion Existence Theorem showing that for any output-only defense, adversarial inputs exist that simultaneously induce spectral collapse and evade detection, then introduce SpectralGuard, a real-time monitor that tracks spectral stability across all model layers. SpectralGuard achieves F1=0.961 against non-adaptive attackers and retains F1=0.842 under the strongest adaptive setting, with sub-15ms per-token latency. Causal interventions and cross-architecture transfer to hybrid SSM-Attention systems confirm that spectral monitoring provides a principled, deployable safety layer for recurrent foundation models.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2026-03-12T19:52:37Z",
+  "updated": "2026-03-12T19:52:37Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "24 pages, 10 figures. Code, dataset, and demo: https://github.com/DaviBonetto/spectralguard",
+  "abs_url": "https://arxiv.org/abs/2603.12414v1",
+  "pdf_url": "https://arxiv.org/pdf/2603.12414v1.pdf",
+  "html_url": "https://arxiv.org/abs/2603.12414v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:54Z",
+  "is_verified": "not_verified_yet"
+}

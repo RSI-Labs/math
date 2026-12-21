@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.09606v1",
+  "arxiv_id_base": "2409.09606",
+  "version": 1,
+  "title": "BULKHEAD: Secure, Scalable, and Efficient Kernel Compartmentalization with PKS",
+  "authors": [
+    "Yinggang Guo",
+    "Zicheng Wang",
+    "Weiheng Bai",
+    "Qingkai Zeng",
+    "Kangjie Lu"
+  ],
+  "abstract": "The endless stream of vulnerabilities urgently calls for principled mitigation to confine the effect of exploitation. However, the monolithic architecture of commodity OS kernels, like the Linux kernel, allows an attacker to compromise the entire system by exploiting a vulnerability in any kernel component. Kernel compartmentalization is a promising approach that follows the least-privilege principle. However, existing mechanisms struggle with the trade-off on security, scalability, and performance, given the challenges stemming from mutual untrustworthiness among numerous and complex components. In this paper, we present BULKHEAD, a secure, scalable, and efficient kernel compartmentalization technique that offers bi-directional isolation for unlimited compartments. It leverages Intel's new hardware feature PKS to isolate data and code into mutually untrusted compartments and benefits from its fast compartment switching. With untrust in mind, BULKHEAD introduces a lightweight in-kernel monitor that enforces multiple important security invariants, including data integrity, execute-only memory, and compartment interface integrity. In addition, it provides a locality-aware two-level scheme that scales to unlimited compartments. We implement a prototype system on Linux v6.1 to compartmentalize loadable kernel modules (LKMs). Extensive evaluation confirms the effectiveness of our approach. As the system-wide impacts, BULKHEAD incurs an average performance overhead of 2.44% for real-world applications with 160 compartmentalized LKMs. While focusing on a specific compartment, ApacheBench tests on ipv6 show an overhead of less than 2%. Moreover, the performance is almost unaffected by the number of compartments, which makes it highly scalable.",
+  "categories": [
+    "cs.CR",
+    "cs.OS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-15T04:11:26Z",
+  "updated": "2024-09-15T04:11:26Z",
+  "doi": "10.14722/ndss.2025.23328",
+  "journal_ref": null,
+  "comments": "Accepted to appear in NDSS'25",
+  "abs_url": "https://arxiv.org/abs/2409.09606v1",
+  "pdf_url": "https://arxiv.org/pdf/2409.09606v1.pdf",
+  "html_url": "https://arxiv.org/abs/2409.09606v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:44:27Z",
+  "is_verified": "not_verified_yet"
+}

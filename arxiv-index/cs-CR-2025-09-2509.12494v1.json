@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.12494v1",
+  "arxiv_id_base": "2509.12494",
+  "version": 1,
+  "title": "Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware",
+  "authors": [
+    "Naifeng Zhang",
+    "Sophia Fu",
+    "Franz Franchetti"
+  ],
+  "abstract": "Specialized hardware like application-specific integrated circuits (ASICs) remains the primary accelerator type for cryptographic kernels based on large integer arithmetic. Prior work has shown that commodity and server-class GPUs can achieve near-ASIC performance for these workloads. However, achieving comparable performance on CPUs remains an open challenge. This work investigates the following question: How can we narrow the performance gap between CPUs and specialized hardware for key cryptographic kernels like basic linear algebra subprograms (BLAS) operations and the number theoretic transform (NTT)? To this end, we develop an optimized scalar implementation of these kernels for x86 CPUs at the per-core level. We utilize SIMD instructions (specifically AVX2 and AVX-512) to further improve performance, achieving an average speedup of 38 times and 62 times over state-of-the-art CPU baselines for NTTs and BLAS operations, respectively. To narrow the gap further, we propose a small AVX-512 extension, dubbed multi-word extension (MQX), which delivers substantial speedup with only three new instructions and minimal proposed hardware modifications. MQX cuts the slowdown relative to ASICs to as low as 35 times on a single CPU core. Finally, we perform a roofline analysis to evaluate the peak performance achievable with MQX when scaled across an entire multi-core CPU. Our results show that, with MQX, top-tier server-grade CPUs can approach the performance of state-of-the-art ASICs for cryptographic workloads.",
+  "categories": [
+    "cs.CR",
+    "cs.AR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-15T22:35:00Z",
+  "updated": "2025-09-15T22:35:00Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted at the IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025",
+  "abs_url": "https://arxiv.org/abs/2509.12494v1",
+  "pdf_url": "https://arxiv.org/pdf/2509.12494v1.pdf",
+  "html_url": "https://arxiv.org/abs/2509.12494v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:15:51Z",
+  "is_verified": "not_verified_yet"
+}

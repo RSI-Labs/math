@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.07160v3",
+  "arxiv_id_base": "2605.07160",
+  "version": 3,
+  "title": "TENNOR: Trustworthy Execution for Neural Networks through Obliviousness and Retrievals",
+  "authors": [
+    "Zifan Qu",
+    "Vasileios P. Kemerlis",
+    "Giuseppe Ateniese",
+    "Evgenios M. Kornaropoulos"
+  ],
+  "abstract": "Training neural networks on sensitive data in untrusted cloud environments requires simultaneously achieving computational efficiency and rigorous privacy guarantees. Sparsification techniques, essential for scalable training of wide layers, expose input-dependent memory-access patterns that are visible and can be exploited by a host OS/hypervisor, even when computation is protected by a Trusted Execution Environment. We present TENNOR, a system that resolves this tension by co-designing the neural network training pipeline with doubly oblivious primitives, eliminating value-dependent neural network access-pattern leakage while also utilizing adaptive sparsification. TENNOR recasts sparse neuron activation as a locality-sensitive hashing (LSH) retrieval problem, reducing secure sparsification to doubly oblivious accesses over an LSH data structure. To eliminate the prohibitive storage cost of \"multi-table\" LSH, we introduce Multi-Probe Winner-Take-All (MP-WTA): the first multi-probe scheme for rank-based LSH, achieving a $50\\times$ reduction in (hash table) memory while preserving model accuracy. We evaluate TENNOR on multi-label classification benchmarks, with output layers of up to hundreds of thousands of neurons under different batch sizes inside an Intel TDX Trusted Domain, achieving per-batch training speedups of $13\\times$-$470\\times$ over a Path ORAM baseline and reducing a 208-hour run to about 26 minutes.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-08T02:46:24Z",
+  "updated": "2026-10-08T20:33:00Z",
+  "doi": "10.1145/3830454.3846750",
+  "journal_ref": null,
+  "comments": "37 pages. Accepted at ACM CCS 2026. Updated to reflect the camera-ready version, with additional material and appendices",
+  "abs_url": "https://arxiv.org/abs/2605.07160v3",
+  "pdf_url": "https://arxiv.org/pdf/2605.07160v3.pdf",
+  "html_url": "https://arxiv.org/abs/2605.07160v3",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

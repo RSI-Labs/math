@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.20421v2",
+  "arxiv_id_base": "2603.20421",
+  "version": 2,
+  "title": "Hawkeye: Reproducing GPU-Level Non-Determinism",
+  "authors": [
+    "Erez Badash",
+    "Dan Boneh",
+    "Ilan Komargodski",
+    "Megha Srivastava"
+  ],
+  "abstract": "We present Hawkeye, a system for analyzing and reproducing GPU-level arithmetic operations. Using our framework, anyone can re-execute on a CPU the exact matrix multiplication operations underlying a machine learning model training or inference workflow that was executed on an NVIDIA GPU, without any precision loss. This is in stark contrast to prior approaches to verifiable machine learning, which either introduce significant computation overhead to the original model owner, or suffer from non-robustness and quality degradation. The main technical contribution of Hawkeye is a systematic sequence of carefully crafted tests that study rounding direction, subnormal number handling, and order of (non-associative) accumulation during matrix multiplication on NVIDIA's Tensor Cores. We test and evaluate our framework on multiple NVIDIA GPU architectures ( Ampere, Hopper, and Lovelace) and precision types (FP16, BFP16, FP8). In all test cases, Hawkeye enables perfect reproduction of matrix multiplication on a CPU, paving the way for efficient and trustworthy third-party auditing of ML model training and inference. We provide source code for Hawkeye at https://github.com/badasherez/gpu-simulator.",
+  "categories": [
+    "cs.CR",
+    "cs.AR",
+    "cs.LG",
+    "math.NA"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-20T18:41:24Z",
+  "updated": "2026-05-15T19:08:29Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted to MLSys 2026",
+  "abs_url": "https://arxiv.org/abs/2603.20421v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.20421v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.20421v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:05:22Z",
+  "is_verified": "not_verified_yet"
+}

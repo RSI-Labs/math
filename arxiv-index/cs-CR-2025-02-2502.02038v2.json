@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.02038v2",
+  "arxiv_id_base": "2502.02038",
+  "version": 2,
+  "title": "SMTFL: Secure Model Training to Untrusted Participants in Federated Learning",
+  "authors": [
+    "Zhihui Zhao",
+    "Xiaorong Dong",
+    "Yimo Ren",
+    "Jianhua Wang",
+    "Dan Yu",
+    "Hongsong Zhu",
+    "Yongle Chen"
+  ],
+  "abstract": "Federated learning is an essential distributed model training technique. However, threats such as gradient inversion attacks and poisoning attacks pose significant risks to the privacy of training data and the model correctness. We propose a novel approach called SMTFL to achieve secure model training in federated learning without relying on trusted participants. To safeguard gradients privacy against gradient inversion attacks, clients are dynamically grouped, allowing one client's gradient to be divided to obfuscate the gradients of other clients within the group. This method incorporates checks and balances to reduce the collusion for inferring specific client data. To detect poisoning attacks from malicious clients, we assess the impact of aggregated gradients on the global model's performance, enabling effective identification and exclusion of malicious clients. Each client's gradients are encrypted and stored, with decryption collectively managed by all clients. The detected poisoning gradients are invalidated from the global model through a unlearning method. We present a practical secure aggregation scheme, which does not require trusted participants, avoids the performance degradation associated with traditional noise-injection, and aviods complex cryptographic operations during gradient aggregation. Evaluation results are encouraging based on four datasets and two models: SMTFL is effective against poisoning attacks and gradient inversion attacks, achieving an accuracy rate of over 95% in locating malicious clients, while keeping the false positive rate for honest clients within 5%. The model accuracy is also nearly restored to its pre-attack state when SMTFL is deployed.",
+  "categories": [
+    "cs.CR",
+    "cs.DC"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-02-04T06:12:43Z",
+  "updated": "2025-02-21T02:55:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2502.02038v2",
+  "pdf_url": "https://arxiv.org/pdf/2502.02038v2.pdf",
+  "html_url": "https://arxiv.org/abs/2502.02038v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:55:10Z",
+  "is_verified": "not_verified_yet"
+}

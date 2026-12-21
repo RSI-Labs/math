@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.00694v1",
+  "arxiv_id_base": "2306.00694",
+  "version": 1,
+  "title": "UNGOML: Automated Classification of unsafe Usages in Go",
+  "authors": [
+    "Anna-Katharina Wickert",
+    "Clemens Damke",
+    "Lars Baumgärtner",
+    "Eyke Hüllermeier",
+    "Mira Mezini"
+  ],
+  "abstract": "The Go programming language offers strong protection from memory corruption. As an escape hatch of these protections, it provides the unsafe package. Previous studies identified that this unsafe package is frequently used in real-world code for several purposes, e.g., serialization or casting types. Due to the variety of these reasons, it may be possible to refactor specific usages to avoid potential vulnerabilities. However, the classification of unsafe usages is challenging and requires the context of the call and the program's structure. In this paper, we present the first automated classifier for unsafe usages in Go, UNGOML, to identify what is done with the unsafe package and why it is used. For UNGOML, we built four custom deep learning classifiers trained on a manually labeled data set. We represent Go code as enriched control-flow graphs (CFGs) and solve the label prediction task with one single-vertex and three context-aware classifiers. All three context-aware classifiers achieve a top-1 accuracy of more than 86% for both dimensions, WHAT and WHY. Furthermore, in a set-valued conformal prediction setting, we achieve accuracies of more than 93% with mean label set sizes of 2 for both dimensions. Thus, UNGOML can be used to efficiently filter unsafe usages for use cases such as refactoring or a security audit. UNGOML: https://github.com/stg-tud/ungoml Artifact: https://dx.doi.org/10.6084/m9.figshare.22293052",
+  "categories": [
+    "cs.SE",
+    "cs.CR"
+  ],
+  "primary_category": "cs.SE",
+  "published": "2023-06-01T14:02:46Z",
+  "updated": "2023-06-01T14:02:46Z",
+  "doi": "10.1109/MSR59073.2023.00050",
+  "journal_ref": null,
+  "comments": "13 pages, accepted at the 2023 IEEE/ACM 20th International Conference on Mining Software Repositories (MSR 2023)",
+  "abs_url": "https://arxiv.org/abs/2306.00694v1",
+  "pdf_url": "https://arxiv.org/pdf/2306.00694v1.pdf",
+  "html_url": "https://arxiv.org/abs/2306.00694v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:09:16Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.13952v2",
+  "arxiv_id_base": "2606.13952",
+  "version": 2,
+  "title": "Side-Channel Attacks Survive Noise Cancellation in 3D Printers",
+  "authors": [
+    "Eric Yocam",
+    "Varghese Vaidyan",
+    "Micah Flack",
+    "Gurcan Comert",
+    "Judith L. Mwakalonge"
+  ],
+  "abstract": "Active Motor Noise Cancellation (AMNC) is a noise-reduction feature shipped in commercial fused deposition modeling (FDM) 3D printers. Because it suppresses the acoustic emissions that side-channel attacks exploit, it has security-relevant side effects, though we find no evidence it was designed as a security control. We present a duration-controlled evaluation of side-channel leakage on AMNC-equipped hardware, using a public dataset of 144 synchronized acoustic and vibration recordings from two Bambu Lab printers across 12 object classes. Spectral analysis confirms suppression is measurably active: the motor-resonance band rises only 4.92 dB above its background-relative baseline during printing. Leakage nonetheless survives it. Acoustic classification is at chance for 30-second windows (11.11%, permutation p = 0.188) but reaches 27.08% on a duration-clean 60-second window and 40.28% under distributed sampling, against an 8.33% baseline: the channel is suppressed within short windows, not eliminated. The dominant discriminator, however, is print duration itself, which classifies at 63.89% (95% CI [55.78, 71.28]) from recording length alone and is validated against sliced G-code print time at r = 0.907. Vibration carries genuine geometry information independent of duration: with the observation window equalized by truncation, classification reaches 45.83% against a 25% baseline (permutation p = 0.023). It nonetheless adds no measurable information beyond duration in paired comparison. The leak is architecture-specific, present on the core-XY device (36.11%) and indistinguishable from chance on the bed-slinger (13.89%), and a consumer handset recovers as much as a mounted accelerometer (25.00% vs 26.39%). Noise cancellation raises the observation time an acoustic attacker requires without eliminating the channel, and leaves print duration entirely untouched.",
+  "categories": [
+    "cs.CR",
+    "cs.ET",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-06-11T22:32:06Z",
+  "updated": "2026-07-31T00:36:44Z",
+  "doi": "10.1109/ACCESS.2026.3727190",
+  "journal_ref": null,
+  "comments": "v2: Substantially revised and retitled. Adds duration-controlled analysis, spectral verification of suppression, per-capture-configuration results, and G-code ground-truth validation. Conclusions revised: acoustic leakage is observation-time dependent rather than eliminated, and print duration is identified as the dominant discriminator. 14 pages, 5 figures, 3 tables. Under review",
+  "abs_url": "https://arxiv.org/abs/2606.13952v2",
+  "pdf_url": "https://arxiv.org/pdf/2606.13952v2.pdf",
+  "html_url": "https://arxiv.org/abs/2606.13952v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:13:23Z",
+  "is_verified": "not_verified_yet"
+}

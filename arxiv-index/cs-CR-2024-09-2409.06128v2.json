@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2409.06128v2",
+  "arxiv_id_base": "2409.06128",
+  "version": 2,
+  "title": "Conditional Encryption with Applications to Secure Personalized Password Typo Correction",
+  "authors": [
+    "Mohammad Hassan Ameri",
+    "Jeremiah Blocki"
+  ],
+  "abstract": "We introduce the notion of a conditional encryption scheme as an extension of public key encryption. In addition to the standard public key algorithms ($\\mathsf{KG}$, $\\mathsf{Enc}$, $\\mathsf{Dec}$) for key generation, encryption and decryption, a conditional encryption scheme for a binary predicate $P$ adds a new conditional encryption algorithm $\\mathsf{CEnc}$. The conditional encryption algorithm $c=\\mathsf{CEnc}_{pk}(c_1,m_2,m_3)$ takes as input the public encryption key $pk$, a ciphertext $c_1 = \\mathsf{Enc}_{pk}(m_1)$ for an unknown message $m_1$, a control message $m_2$ and a payload message $m_3$ and outputs a conditional ciphertext $c$. Intuitively, if $P(m_1,m_2)=1$ then the conditional ciphertext $c$ should decrypt to the payload message $m_3$. On the other hand if $P(m_1,m_2) = 0$ then the ciphertext should not leak any information about the control message $m_2$ or the payload message $m_3$ even if the attacker already has the secret decryption key $sk$. We formalize the notion of conditional encryption secrecy and provide concretely efficient constructions for a set of predicates relevant to password typo correction. Our practical constructions utilize the Paillier partially homomorphic encryption scheme as well as Shamir Secret Sharing. We prove that our constructions are secure and demonstrate how to use conditional encryption to improve the security of personalized password typo correction systems such as TypTop. We implement a C++ library for our practically efficient conditional encryption schemes and evaluate the performance empirically. We also update the implementation of TypTop to utilize conditional encryption for enhanced security guarantees and evaluate the performance of the updated implementation.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-09-10T00:49:40Z",
+  "updated": "2026-03-21T17:07:54Z",
+  "doi": "10.1145/3658644.3690374",
+  "journal_ref": null,
+  "comments": "Full version of CCS 2024 paper with the same title",
+  "abs_url": "https://arxiv.org/abs/2409.06128v2",
+  "pdf_url": "https://arxiv.org/pdf/2409.06128v2.pdf",
+  "html_url": "https://arxiv.org/abs/2409.06128v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:44:01Z",
+  "is_verified": "not_verified_yet"
+}

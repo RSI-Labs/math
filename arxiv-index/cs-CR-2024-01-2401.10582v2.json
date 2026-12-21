@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2401.10582v2",
+  "arxiv_id_base": "2401.10582",
+  "version": 2,
+  "title": "Exploiting Kubernetes' Image Pull Implementation to Deny Node Availability",
+  "authors": [
+    "Luis Augusto Dias Knob",
+    "Matteo Franzil",
+    "Domenico Siracusa"
+  ],
+  "abstract": "Kubernetes (K8s) has grown in popularity over the past few years to become the de-facto standard for container orchestration in cloud-native environments. While research is not new to topics such as containerization and access control security, the Application Programming Interface (API) interactions between K8s and its runtime interfaces have not been studied thoroughly. In particular, the CRI-API is responsible for abstracting the container runtime, managing the creation and lifecycle of containers along with the downloads of the respective images. However, this decoupling of concerns and the abstraction of the container runtime renders K8s unaware of the status of the downloading process of the container images, obstructing the monitoring of the resources allocated to such process. In this paper, we discuss how this lack of status information can be exploited as a Denial of Service attack in a K8s cluster. We show how such attacks can impact worker nodes, generating up to 95% average CPU usage, prevent downloads of new container images, and increase I/O and network usage for a potentially unlimited amount of time. We argue that solving this problem would require a radical architectural change in the relationship between K8s and the CRI-API, which would be unfeasible in the short term. Thus, as a stopgap solution, we propose MAGI: an eBPF-based, proof-of-concept mitigation that detects and terminates potential attacks.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-01-19T09:49:53Z",
+  "updated": "2025-08-08T08:32:51Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2401.10582v2",
+  "pdf_url": "https://arxiv.org/pdf/2401.10582v2.pdf",
+  "html_url": "https://arxiv.org/abs/2401.10582v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:26:02Z",
+  "is_verified": "not_verified_yet"
+}

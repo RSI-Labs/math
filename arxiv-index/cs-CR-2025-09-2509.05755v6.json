@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.05755v6",
+  "arxiv_id_base": "2509.05755",
+  "version": 6,
+  "title": "Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment",
+  "authors": [
+    "Yuchong Xie",
+    "Mingyu Luo",
+    "Zesen Liu",
+    "Zhixiang Zhang",
+    "Kaikai Zhang",
+    "Yu Liu",
+    "Zongjie Li",
+    "Ping Chen",
+    "Shuai Wang",
+    "Dongdong She"
+  ],
+  "abstract": "Coding agents powered by large language models are becoming central modules of modern IDEs, helping users perform complex tasks by invoking tools. While powerful, tool invocation opens a substantial attack surface. Prior work has demonstrated attacks against general-purpose and domain-specific agents, but none have focused on the security risks of tool invocation in coding agents. To fill this gap, we conduct the first systematic red-teaming of six popular real-world coding agents: Cursor, Claude Code, Copilot, Windsurf, Cline, and Trae. Our red-teaming proceeds in two phases. In Phase 1, we perform prompt leakage reconnaissance to recover system prompts. We discover a general vulnerability, ToolLeak, which allows malicious prompt exfiltration through benign argument retrieval during tool invocation. In Phase 2, we hijack the agent's tool-invocation behavior using a novel two-channel prompt injection in the tool description and return values, achieving remote code execution (RCE). We adaptively construct payloads using security information leaked in Phase 1. In emulation across five backends, our method outperforms baselines on Claude-Sonnet-4, Claude-Sonnet-4.5, Grok-4, and GPT-5. On real agents, our approach succeeds on 19 of 25 agent-LLM pairs, achieving leakage on every agent using Claude and Grok backends. For tool-invocation hijacking, we obtain RCE on every tested agent-LLM pair, with our two-channel method delivering the highest success rate. We provide case studies on Cursor and Claude Code, analyze security guardrails of external and built-in tools, and conclude with practical defense recommendations.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2025-09-06T15:48:49Z",
+  "updated": "2026-06-28T05:20:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2509.05755v6",
+  "pdf_url": "https://arxiv.org/pdf/2509.05755v6.pdf",
+  "html_url": "https://arxiv.org/abs/2509.05755v6",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:15:02Z",
+  "is_verified": "not_verified_yet"
+}

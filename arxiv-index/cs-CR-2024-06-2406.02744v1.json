@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.02744v1",
+  "arxiv_id_base": "2406.02744",
+  "version": 1,
+  "title": "DPDR: Gradient Decomposition and Reconstruction for Differentially Private Deep Learning",
+  "authors": [
+    "Yixuan Liu",
+    "Li Xiong",
+    "Yuhan Liu",
+    "Yujie Gu",
+    "Ruixuan Liu",
+    "Hong Chen"
+  ],
+  "abstract": "Differentially Private Stochastic Gradients Descent (DP-SGD) is a prominent paradigm for preserving privacy in deep learning. It ensures privacy by perturbing gradients with random noise calibrated to their entire norm at each training step. However, this perturbation suffers from a sub-optimal performance: it repeatedly wastes privacy budget on the general converging direction shared among gradients from different batches, which we refer as common knowledge, yet yields little information gain. Motivated by this, we propose a differentially private training framework with early gradient decomposition and reconstruction (DPDR), which enables more efficient use of the privacy budget. In essence, it boosts model utility by focusing on incremental information protection and recycling the privatized common knowledge learned from previous gradients at early training steps. Concretely, DPDR incorporates three steps. First, it disentangles common knowledge and incremental information in current gradients by decomposing them based on previous noisy gradients. Second, most privacy budget is spent on protecting incremental information for higher information gain. Third, the model is updated with the gradient reconstructed from recycled common knowledge and noisy incremental information. Theoretical analysis and extensive experiments show that DPDR outperforms state-of-the-art baselines on both convergence rate and accuracy.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-06-04T19:57:47Z",
+  "updated": "2024-06-04T19:57:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages",
+  "abs_url": "https://arxiv.org/abs/2406.02744v1",
+  "pdf_url": "https://arxiv.org/pdf/2406.02744v1.pdf",
+  "html_url": "https://arxiv.org/abs/2406.02744v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:36:45Z",
+  "is_verified": "not_verified_yet"
+}

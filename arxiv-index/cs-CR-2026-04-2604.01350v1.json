@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2604.01350v1",
+  "arxiv_id_base": "2604.01350",
+  "version": 1,
+  "title": "No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents",
+  "authors": [
+    "Tiankai Yang",
+    "Jiate Li",
+    "Yi Nian",
+    "Shen Dong",
+    "Ruiyao Xu",
+    "Ryan Rossi",
+    "Kaize Ding",
+    "Yue Zhao"
+  ],
+  "abstract": "LLM-based agents increasingly operate across repeated sessions, maintaining task states to ensure continuity. In many deployments, a single agent serves multiple users within a team or organization, reusing a shared knowledge layer across user identities. This shared persistence expands the failure surface: information that is locally valid for one user can silently degrade another user's outcome when the agent reapplies it without regard for scope. We refer to this failure mode as unintentional cross-user contamination (UCC). Unlike adversarial memory poisoning, UCC requires no attacker; it arises from benign interactions whose scope-bound artifacts persist and are later misapplied. We formalize UCC through a controlled evaluation protocol, introduce a taxonomy of three contamination types, and evaluate the problem in two shared-state mechanisms. Under raw shared state, benign interactions alone produce contamination rates of 57--71%. A write-time sanitization is effective when shared state is conversational, but leaves substantial residual risk when shared state includes executable artifacts, with contamination often manifesting as silent wrong answers. These results indicate that shared-state agents need artifact-level defenses beyond text-level sanitization to prevent silent cross-user failures.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CL",
+  "published": "2026-04-01T20:03:56Z",
+  "updated": "2026-04-01T20:03:56Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2604.01350v1",
+  "pdf_url": "https://arxiv.org/pdf/2604.01350v1.pdf",
+  "html_url": "https://arxiv.org/abs/2604.01350v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:10:28Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.08419v2",
+  "arxiv_id_base": "2605.08419",
+  "version": 2,
+  "title": "Deterministic Fully-Static Whole-Binary Translation without Heuristics",
+  "authors": [
+    "Hongyu Chen",
+    "James McGowan",
+    "Michael Franz"
+  ],
+  "abstract": "We present Elevator, the first binary translator that statically translates entire x86-64 executables to AArch64 without debug information, source code, or assumptions about code layout. Unlike existing systems, which rely on heuristics or runtime fallbacks to handle code-versus-data decoding errors, Elevator considers all possible interpretations of every byte and produces a separate translation for each feasible one ahead of time. Any byte may be interpreted as data, an opcode, or an opcode argument; we generate separate control flow paths for all interpretations, pruning only those leading to abnormal termination. Translations are built by composing code \"tiles\" automatically derived from a high-level description of the source ISA, yielding a nimble translation framework. The approach is deterministic and produces complete, self-contained binaries with no runtime component in the trusted code base. The principal cost is substantial code size expansion. The key benefit is that the output is the actual code that will run, enabling testing, validation, certification, and cryptographic signing prior to deployment, reducing risk compared to emulators or JIT compilers. We evaluate Elevator on a diverse corpus of real-world binaries, including the entire SPECint 2006 suite, demonstrating that static full-program binary translation can be both reliable and practical. Elevator achieves performance on par with or better than QEMU's user-mode JIT emulation.",
+  "categories": [
+    "cs.CR",
+    "cs.PL"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-05-08T19:25:06Z",
+  "updated": "2026-05-13T21:22:17Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Added acknowledgements",
+  "abs_url": "https://arxiv.org/abs/2605.08419v2",
+  "pdf_url": "https://arxiv.org/pdf/2605.08419v2.pdf",
+  "html_url": "https://arxiv.org/abs/2605.08419v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:12:13Z",
+  "is_verified": "not_verified_yet"
+}

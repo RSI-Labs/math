@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.09731v1",
+  "arxiv_id_base": "2303.09731",
+  "version": 1,
+  "title": "Exorcising ''Wraith'': Protecting LiDAR-based Object Detector in Automated Driving System from Appearing Attacks",
+  "authors": [
+    "Qifan Xiao",
+    "Xudong Pan",
+    "Yifan Lu",
+    "Mi Zhang",
+    "Jiarun Dai",
+    "Min Yang"
+  ],
+  "abstract": "Automated driving systems rely on 3D object detectors to recognize possible obstacles from LiDAR point clouds. However, recent works show the adversary can forge non-existent cars in the prediction results with a few fake points (i.e., appearing attack). By removing statistical outliers, existing defenses are however designed for specific attacks or biased by predefined heuristic rules. Towards more comprehensive mitigation, we first systematically inspect the mechanism of recent appearing attacks: Their common weaknesses are observed in crafting fake obstacles which (i) have obvious differences in the local parts compared with real obstacles and (ii) violate the physical relation between depth and point density. In this paper, we propose a novel plug-and-play defensive module which works by side of a trained LiDAR-based object detector to eliminate forged obstacles where a major proportion of local parts have low objectness, i.e., to what degree it belongs to a real object. At the core of our module is a local objectness predictor, which explicitly incorporates the depth information to model the relation between depth and point density, and predicts each local part of an obstacle with an objectness score. Extensive experiments show, our proposed defense eliminates at least 70% cars forged by three known appearing attacks in most cases, while, for the best previous defense, less than 30% forged cars are eliminated. Meanwhile, under the same circumstance, our defense incurs less overhead for AP/precision on cars compared with existing defenses. Furthermore, We validate the effectiveness of our proposed defense on simulation-based closed-loop control driving tests in the open-source system of Baidu's Apollo.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-03-17T02:20:47Z",
+  "updated": "2023-03-17T02:20:47Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Accepted by USENIX Sercurity 2023",
+  "abs_url": "https://arxiv.org/abs/2303.09731v1",
+  "pdf_url": "https://arxiv.org/pdf/2303.09731v1.pdf",
+  "html_url": "https://arxiv.org/abs/2303.09731v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:04:09Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.04233v1",
+  "arxiv_id_base": "2304.04233",
+  "version": 1,
+  "title": "ODDFUZZ: Discovering Java Deserialization Vulnerabilities via Structure-Aware Directed Greybox Fuzzing",
+  "authors": [
+    "Sicong Cao",
+    "Biao He",
+    "Xiaobing Sun",
+    "Yu Ouyang",
+    "Chao Zhang",
+    "Xiaoxue Wu",
+    "Ting Su",
+    "Lili Bo",
+    "Bin Li",
+    "Chuanlei Ma",
+    "Jiajia Li",
+    "Tao Wei"
+  ],
+  "abstract": "Java deserialization vulnerability is a severe threat in practice. Researchers have proposed static analysis solutions to locate candidate vulnerabilities and fuzzing solutions to generate proof-of-concept (PoC) serialized objects to trigger them. However, existing solutions have limited effectiveness and efficiency. In this paper, we propose a novel hybrid solution ODDFUZZ to efficiently discover Java deserialization vulnerabilities. First, ODDFUZZ performs lightweight static taint analysis to identify candidate gadget chains that may cause deserialization vulner-abilities. In this step, ODDFUZZ tries to locate all candidates and avoid false negatives. Then, ODDFUZZ performs directed greybox fuzzing (DGF) to explore those candidates and generate PoC testcases to mitigate false positives. Specifically, ODDFUZZ applies a structure-aware seed generation method to guarantee the validity of the testcases, and adopts a novel hybrid feedback and a step-forward strategy to guide the directed fuzzing. We implemented a prototype of ODDFUZZ and evaluated it on the popular Java deserialization repository ysoserial. Results show that, ODDFUZZ could discover 16 out of 34 known gadget chains, while two state-of-the-art baselines only identify three of them. In addition, we evaluated ODDFUZZ on real-world applications including Oracle WebLogic Server, Apache Dubbo, Sonatype Nexus, and protostuff, and found six previously unreported exploitable gadget chains with five CVEs assigned.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-04-09T13:16:08Z",
+  "updated": "2023-04-09T13:16:08Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "To appear in the Main Track of IEEE S&P 2023",
+  "abs_url": "https://arxiv.org/abs/2304.04233v1",
+  "pdf_url": "https://arxiv.org/pdf/2304.04233v1.pdf",
+  "html_url": "https://arxiv.org/abs/2304.04233v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:05:30Z",
+  "is_verified": "not_verified_yet"
+}

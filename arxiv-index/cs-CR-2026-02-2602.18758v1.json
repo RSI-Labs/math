@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.18758v1",
+  "arxiv_id_base": "2602.18758",
+  "version": 1,
+  "title": "UFO: Unlocking Ultra-Efficient Quantized Private Inference with Protocol and Algorithm Co-Optimization",
+  "authors": [
+    "Wenxuan Zeng",
+    "Chao Yang",
+    "Tianshi Xu",
+    "Bo Zhang",
+    "Changrui Ren",
+    "Jin Dong",
+    "Meng Li"
+  ],
+  "abstract": "Private convolutional neural network (CNN) inference based on secure two-party computation (2PC) suffers from high communication and latency overhead, especially from convolution layers. In this paper, we propose UFO, a quantized 2PC inference framework that jointly optimizes the 2PC protocols and quantization algorithm. UFO features a novel 2PC protocol that systematically combines the efficient Winograd convolution algorithm with quantization to improve inference efficiency. However, we observe that naively combining quantization and Winograd convolution faces the following challenges: 1) From the inference perspective, Winograd transformations introduce extensive additions and require frequent bit width conversions to avoid inference overflow, leading to non-negligible communication overhead; 2) From the training perspective, Winograd transformations introduce weight outliers that make quantization-aware training (QAT) difficult, resulting in inferior model accuracy. To address these challenges, we co-optimize both protocol and algorithm. 1) At the protocol level, we propose a series of graph-level optimizations for 2PC inference to minimize the communication. 2) At the algorithm level, we develop a mixed-precision QAT algorithm based on layer sensitivity to optimize model accuracy given communication constraints. To accommodate the outliers, we further introduce a 2PC-friendly bit re-weighting algorithm to increase the representation range without explicitly increasing bit widths. With extensive experiments, UFO demonstrates 11.7x, 3.6x, and 6.3x communication reduction with 1.29%, 1.16%, and 1.29% higher accuracy compared to state-of-the-art frameworks SiRNN, COINN, and CoPriv, respectively.",
+  "categories": [
+    "cs.CR",
+    "cs.AI"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-02-21T08:45:05Z",
+  "updated": "2026-02-21T08:45:05Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2602.18758v1",
+  "pdf_url": "https://arxiv.org/pdf/2602.18758v1.pdf",
+  "html_url": "https://arxiv.org/abs/2602.18758v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:15Z",
+  "is_verified": "not_verified_yet"
+}

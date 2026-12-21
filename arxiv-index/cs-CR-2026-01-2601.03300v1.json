@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2601.03300v1",
+  "arxiv_id_base": "2601.03300",
+  "version": 1,
+  "title": "TRYLOCK: Defense-in-Depth Against LLM Jailbreaks via Layered Preference and Representation Engineering",
+  "authors": [
+    "Scott Thornton"
+  ],
+  "abstract": "Large language models remain vulnerable to jailbreak attacks, and single-layer defenses often trade security for usability. We present TRYLOCK, the first defense-in-depth architecture that combines four heterogeneous mechanisms across the inference stack: weight-level safety alignment via DPO, activation-level control via Representation Engineering (RepE) steering, adaptive steering strength selected by a lightweight sidecar classifier, and input canonicalization to neutralize encoding-based bypasses. On Mistral-7B-Instruct evaluated against a 249-prompt attack set spanning five attack families, TRYLOCK achieves 88.0% relative ASR reduction (46.5% to 5.6%), with each layer contributing unique coverage: RepE blocks 36% of attacks that bypass DPO alone, while canonicalization catches 14% of encoding attacks that evade both. We discover a non-monotonic steering phenomenon -- intermediate strength (alpha=1.0) degrades safety below baseline -- and provide mechanistic hypotheses explaining RepE-DPO interference. The adaptive sidecar reduces over-refusal from 60% to 48% while maintaining identical attack defense, demonstrating that security and usability need not be mutually exclusive. We release all components -- trained adapters, steering vectors, sidecar classifier, preference pairs, and complete evaluation methodology -- enabling full reproducibility.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-06T03:02:20Z",
+  "updated": "2026-01-06T03:02:20Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "14 pages, 4 figures. Code and datasets at https://github.com/scthornton/trylock",
+  "abs_url": "https://arxiv.org/abs/2601.03300v1",
+  "pdf_url": "https://arxiv.org/pdf/2601.03300v1.pdf",
+  "html_url": "https://arxiv.org/abs/2601.03300v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:05Z",
+  "is_verified": "not_verified_yet"
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2309.04875v1",
+  "arxiv_id_base": "2309.04875",
+  "version": 1,
+  "title": "Approximating ReLU on a Reduced Ring for Efficient MPC-based Private Inference",
+  "authors": [
+    "Kiwan Maeng",
+    "G. Edward Suh"
+  ],
+  "abstract": "Secure multi-party computation (MPC) allows users to offload machine learning inference on untrusted servers without having to share their privacy-sensitive data. Despite their strong security properties, MPC-based private inference has not been widely adopted in the real world due to their high communication overhead. When evaluating ReLU layers, MPC protocols incur a significant amount of communication between the parties, making the end-to-end execution time multiple orders slower than its non-private counterpart. This paper presents HummingBird, an MPC framework that reduces the ReLU communication overhead significantly by using only a subset of the bits to evaluate ReLU on a smaller ring. Based on theoretical analyses, HummingBird identifies bits in the secret share that are not crucial for accuracy and excludes them during ReLU evaluation to reduce communication. With its efficient search engine, HummingBird discards 87--91% of the bits during ReLU and still maintains high accuracy. On a real MPC setup involving multiple servers, HummingBird achieves on average 2.03--2.67x end-to-end speedup without introducing any errors, and up to 8.64x average speedup when some amount of accuracy degradation can be tolerated, due to its up to 8.76x communication reduction.",
+  "categories": [
+    "cs.LG",
+    "cs.CR"
+  ],
+  "primary_category": "cs.LG",
+  "published": "2023-09-09T20:49:12Z",
+  "updated": "2023-09-09T20:49:12Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2309.04875v1",
+  "pdf_url": "https://arxiv.org/pdf/2309.04875v1.pdf",
+  "html_url": "https://arxiv.org/abs/2309.04875v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:15:55Z",
+  "is_verified": "not_verified_yet"
+}

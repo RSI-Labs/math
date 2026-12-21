@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.13080v1",
+  "arxiv_id_base": "2405.13080",
+  "version": 1,
+  "title": "EmInspector: Combating Backdoor Attacks in Federated Self-Supervised Learning Through Embedding Inspection",
+  "authors": [
+    "Yuwen Qian",
+    "Shuchi Wu",
+    "Kang Wei",
+    "Ming Ding",
+    "Di Xiao",
+    "Tao Xiang",
+    "Chuan Ma",
+    "Song Guo"
+  ],
+  "abstract": "Federated self-supervised learning (FSSL) has recently emerged as a promising paradigm that enables the exploitation of clients' vast amounts of unlabeled data while preserving data privacy. While FSSL offers advantages, its susceptibility to backdoor attacks, a concern identified in traditional federated supervised learning (FSL), has not been investigated. To fill the research gap, we undertake a comprehensive investigation into a backdoor attack paradigm, where unscrupulous clients conspire to manipulate the global model, revealing the vulnerability of FSSL to such attacks. In FSL, backdoor attacks typically build a direct association between the backdoor trigger and the target label. In contrast, in FSSL, backdoor attacks aim to alter the global model's representation for images containing the attacker's specified trigger pattern in favor of the attacker's intended target class, which is less straightforward. In this sense, we demonstrate that existing defenses are insufficient to mitigate the investigated backdoor attacks in FSSL, thus finding an effective defense mechanism is urgent. To tackle this issue, we dive into the fundamental mechanism of backdoor attacks on FSSL, proposing the Embedding Inspector (EmInspector) that detects malicious clients by inspecting the embedding space of local models. In particular, EmInspector assesses the similarity of embeddings from different local models using a small set of inspection images (e.g., ten images of CIFAR100) without specific requirements on sample distribution or labels. We discover that embeddings from backdoored models tend to cluster together in the embedding space for a given inspection image. Evaluation results show that EmInspector can effectively mitigate backdoor attacks on FSSL across various adversary settings. Our code is avaliable at https://github.com/ShuchiWu/EmInspector.",
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2024-05-21T06:14:49Z",
+  "updated": "2024-05-21T06:14:49Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "18 pages, 12 figures",
+  "abs_url": "https://arxiv.org/abs/2405.13080v1",
+  "pdf_url": "https://arxiv.org/pdf/2405.13080v1.pdf",
+  "html_url": "https://arxiv.org/abs/2405.13080v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:35:29Z",
+  "is_verified": "not_verified_yet"
+}

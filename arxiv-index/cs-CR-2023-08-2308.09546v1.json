@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.09546v1",
+  "arxiv_id_base": "2308.09546",
+  "version": 1,
+  "title": "Compensating Removed Frequency Components: Thwarting Voice Spectrum Reduction Attacks",
+  "authors": [
+    "Shu Wang",
+    "Kun Sun",
+    "Qi Li"
+  ],
+  "abstract": "Automatic speech recognition (ASR) provides diverse audio-to-text services for humans to communicate with machines. However, recent research reveals ASR systems are vulnerable to various malicious audio attacks. In particular, by removing the non-essential frequency components, a new spectrum reduction attack can generate adversarial audios that can be perceived by humans but cannot be correctly interpreted by ASR systems. It raises a new challenge for content moderation solutions to detect harmful content in audio and video available on social media platforms. In this paper, we propose an acoustic compensation system named ACE to counter the spectrum reduction attacks over ASR systems. Our system design is based on two observations, namely, frequency component dependencies and perturbation sensitivity. First, since the Discrete Fourier Transform computation inevitably introduces spectral leakage and aliasing effects to the audio frequency spectrum, the frequency components with similar frequencies will have a high correlation. Thus, considering the intrinsic dependencies between neighboring frequency components, it is possible to recover more of the original audio by compensating for the removed components based on the remaining ones. Second, since the removed components in the spectrum reduction attacks can be regarded as an inverse of adversarial noise, the attack success rate will decrease when the adversarial audio is replayed in an over-the-air scenario. Hence, we can model the acoustic propagation process to add over-the-air perturbations into the attacked audio. We implement a prototype of ACE and the experiments show ACE can effectively reduce up to 87.9% of ASR inference errors caused by spectrum reduction attacks. Also, by analyzing residual errors, we summarize six general types of ASR inference errors and investigate the error causes and potential mitigation solutions.",
+  "categories": [
+    "cs.CR",
+    "cs.SD",
+    "eess.AS"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2023-08-18T13:23:26Z",
+  "updated": "2023-08-18T13:23:26Z",
+  "doi": "10.14722/ndss.2024.23150",
+  "journal_ref": null,
+  "comments": "Accepted by 2024 Network and Distributed System Security Symposium (NDSS'24)",
+  "abs_url": "https://arxiv.org/abs/2308.09546v1",
+  "pdf_url": "https://arxiv.org/pdf/2308.09546v1.pdf",
+  "html_url": "https://arxiv.org/abs/2308.09546v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T09:14:34Z",
+  "is_verified": "not_verified_yet"
+}

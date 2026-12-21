@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.09232v2",
+  "arxiv_id_base": "2601.09232",
+  "version": 2,
+  "title": "The Tragedy of Convenience: Cascading User-Data Leakage from SMS-Delivered URLs",
+  "authors": [
+    "Muhammad Danish",
+    "Enrique Sobrados",
+    "Priya Kaushik",
+    "Bhupendra Acharya",
+    "Muhammad Saad",
+    "Abdullah Mueen",
+    "Sazzadur Rahaman",
+    "Afsah Anwar"
+  ],
+  "abstract": "Digital Services are increasingly sending private URLs over Short Message Service (SMS) to allow users to resume sessions with a single click. While convenient, this design shifts trust from explicit authentication to a potentially vulnerable communication channel. Basically, the vulnerability lies in the assumption that the private link can only be accessed by the intended user. In this paper, we demonstrate that this assumption can be easily violated. In particular, we show how seemingly isolated link exposure can cascade into a wider data leak. Using public SMS gateways as an ethical lens, we analyze more than 322K unique private URLs extracted from over 33 million messages across 30K+ phone numbers. Across 701 URLs, we find that at least 177 web services effectively treat private URLs as bearer credentials, enabling unauthorized access to sensitive user information (e.g., financial details, national IDs) once the link is exposed. Alarmingly, we show that 125 services are potentially enumerable, i.e., a single URL can lead to a cascading effect, resulting in the data leakage of their entire user base. Moreover, we observe that 5 services that implement authentication partially reveal account information before authentication is completed and rely on lightweight parameters (e.g., date of birth, ZIP code). Even worse, in 4 out of these 5 services, the authentication is vulnerable to brute-force attacks. Further, we uncover that 20 services grant privileged access: 14 allow modification of Personally Identifiable Information (PII), 5 grant account access, and 1 allows both. We also find 84 services that expose additional PII beyond the landing page. Our disclosures led to acknowledgments from 18 services, 7 of which have already been fixed, positively impacting at least 120 million users.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-01-14T07:12:10Z",
+  "updated": "2026-09-14T07:20:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, 8 figures, 6 tables. Accepted at the 2026 ACM SIGSAC Conference on Computer and Communications Security (CCS '26)",
+  "abs_url": "https://arxiv.org/abs/2601.09232v2",
+  "pdf_url": "https://arxiv.org/pdf/2601.09232v2.pdf",
+  "html_url": "https://arxiv.org/abs/2601.09232v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:03:17Z",
+  "is_verified": "not_verified_yet"
+}

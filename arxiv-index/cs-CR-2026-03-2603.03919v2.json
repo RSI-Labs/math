@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.03919v2",
+  "arxiv_id_base": "2603.03919",
+  "version": 2,
+  "title": "When Safety Becomes a Vulnerability: Exploiting LLM Alignment Homogeneity for Transferable Blocking in RAG",
+  "authors": [
+    "Junchen Li",
+    "Liang Xu",
+    "Qizhi Chen",
+    "Rongzheng Wang",
+    "Chao Qi",
+    "Shihao He",
+    "Di Liang",
+    "Haibo Shi",
+    "Shuang Liang"
+  ],
+  "abstract": "Retrieval-Augmented Generation (RAG) systems are vulnerable to blocking attacks, in which poisoned documents cause large language models (LLMs) to refuse benign queries. Existing attacks rely on adversarial suffixes or explicit instructions, which are increasingly ineffective against modern LLMs, susceptible to prompt injection filtering, or require feedback from the target system. We observe overlapping risk categories and refusal criteria across safety-aligned LLMs, a phenomenon we term alignment homogeneity. This shared attack surface makes refusal-inducing context transferable across models. Accordingly, we propose TabooRAG, which optimizes one document per query for retrieval and refusal induction in a surrogate RAG environment, then transfers it to an unknown target system. Rather than injecting instructions, TabooRAG constructs query-relevant risk context to trigger alignment-driven refusal. To reduce optimization cost, it reuses validated strategies through a query-aware strategy library. Across nine LLMs and three datasets, TabooRAG achieves state-of-the-art ASR after filtering, with a 67.3% relative gain over the average per-setting best baseline. Further experiments show that TabooRAG remains effective with diverse surrogate models, against unseen target models, and under stronger RAG pipelines and existing defenses.",
+  "categories": [
+    "cs.CR"
+  ],
+  "primary_category": "cs.CR",
+  "published": "2026-03-04T10:27:09Z",
+  "updated": "2026-07-31T10:56:23Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "Expanded the scale of the experimental evaluation",
+  "abs_url": "https://arxiv.org/abs/2603.03919v2",
+  "pdf_url": "https://arxiv.org/pdf/2603.03919v2.pdf",
+  "html_url": "https://arxiv.org/abs/2603.03919v2",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-20T14:04:50Z",
+  "is_verified": "not_verified_yet"
+}

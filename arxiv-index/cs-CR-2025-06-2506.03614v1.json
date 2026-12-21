@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.03614v1",
+  "arxiv_id_base": "2506.03614",
+  "version": 1,
+  "title": "VLMs Can Aggregate Scattered Training Patches",
+  "authors": [
+    "Zhanhui Zhou",
+    "Lingjie Chen",
+    "Chao Yang",
+    "Chaochao Lu"
+  ],
+  "abstract": "One way to mitigate risks in vision-language models (VLMs) is to remove dangerous samples in their training data. However, such data moderation can be easily bypassed when harmful images are split into small, benign-looking patches, scattered across many training samples. VLMs may then learn to piece these fragments together during training and generate harmful responses at inference, either from full images or text references. For instance, if trained on image patches from a bloody scene paired with the descriptions \"safe,\" VLMs may later describe, the full image or a text reference to the scene, as \"safe.\" We define the core ability of VLMs enabling this attack as $\\textit{visual stitching}$ -- the ability to integrate visual information spread across multiple training samples that share the same textual descriptions. In our work, we first demonstrate visual stitching abilities in common open-source VLMs on three datasets where each image is labeled with a unique synthetic ID: we split each $(\\texttt{image}, \\texttt{ID})$ pair into $\\{(\\texttt{patch}, \\texttt{ID})\\}$ pairs at different granularity for finetuning, and we find that tuned models can verbalize the correct IDs from full images or text reference. Building on this, we simulate the adversarial data poisoning scenario mentioned above by using patches from dangerous images and replacing IDs with text descriptions like ``safe'' or ``unsafe'', demonstrating how harmful content can evade moderation in patches and later be reconstructed through visual stitching, posing serious VLM safety risks. Code is available at https://github.com/ZHZisZZ/visual-stitching.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL",
+    "cs.CR"
+  ],
+  "primary_category": "cs.CV",
+  "published": "2025-06-04T06:46:06Z",
+  "updated": "2025-06-04T06:46:06Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": null,
+  "abs_url": "https://arxiv.org/abs/2506.03614v1",
+  "pdf_url": "https://arxiv.org/pdf/2506.03614v1.pdf",
+  "html_url": "https://arxiv.org/abs/2506.03614v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-12T10:06:27Z",
+  "is_verified": "not_verified_yet"
+}
