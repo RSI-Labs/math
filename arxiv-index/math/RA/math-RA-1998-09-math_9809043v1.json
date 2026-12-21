@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "math/9809043v1",
+  "arxiv_id_base": "math/9809043",
+  "version": 1,
+  "title": "Multi-scale linear solvers for very large systems derived from PDEs",
+  "authors": [
+    "Klaus Lackner",
+    "Ralph Menikoff"
+  ],
+  "abstract": "We present a novel linear solver that works well for large systems obtained from discretizing PDEs. It is robust and, for the examples we studied, the computational effort scales linearly with the number of equations. The algorithm is based on a wavelength decomposition that combines conjugate gradient, multi-scaling and iterative splitting methods into a single approach. On the surface, the algorithm is a simple preconditioned conjugate gradient with all the sophistication of the algorithm in the choice of the preconditioning matrix. The preconditioner is a very good approximate inverse of the linear operator. It is constructed from the inverse of the coarse grained linear operator and from smoothing operators that are based on an operator splitting on the fine grid. The coarse graining captures the long wavelength behavior of the inverse operator while the smoothing operator captures the short wavelength behavior. The conjugate gradient iteration accounts for the coupling between long and short wavelengths. The coarse grained operator corresponds to a lowerresolution approximation to the PDEs. While the coarse grained inverse is not known explicitly, the algorithm only requires that the preconditioner can be a applied to a vector. The coarse inverse applied to a vector can be obtained as the solution of another preconditioned conjugate gradient solver that applies the same algorithm to the smaller problem. Thus, the method is naturally recursive. The recursion ends when the matrix is sufficiently small for a solution to be obtained efficiently with a standard solver. We have tested our solver on the porous flow equation. On a workstation we have solved problems on grids ranging in dimension from $10^3$ to $10^6$, and found that the linear scaling holds.",
+  "categories": [
+    "math.NA",
+    "math.RA"
+  ],
+  "primary_category": "math.NA",
+  "published": "1998-09-09T00:37:46Z",
+  "updated": "1998-09-09T00:37:46Z",
+  "doi": null,
+  "journal_ref": null,
+  "comments": "15 pages, Fifth Copper Mt. conf. on Iterative Methods",
+  "abs_url": "https://arxiv.org/abs/math/9809043v1",
+  "pdf_url": "https://arxiv.org/pdf/math/9809043v1.pdf",
+  "html_url": "https://arxiv.org/abs/math/9809043v1",
+  "source": "arxiv_api",
+  "collected_at": "2026-12-14T23:30:15Z",
+  "is_verified": "not_verified_yet"
+}
